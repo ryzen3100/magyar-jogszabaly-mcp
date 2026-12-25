@@ -138,10 +138,11 @@ func retryAfter(h string) time.Duration {
 }
 
 // maxBodyBytes caps how much of a response body is read into memory.
-// ponytail: 20MB is ~20x the largest real njt.hu act page; a bigger body is
-// a broken/hostile origin, so it errors instead of OOMing the pipeline.
+// ponytail: act pages stay near 1MB, but one request for the deferred blocks
+// of a decree with embedded images exceeds 20MB. Beyond 100MB the origin is
+// broken/hostile, so it errors instead of OOMing the pipeline.
 // Upgrade path: stream to disk if a legitimate page ever outgrows this.
-const maxBodyBytes = 20 << 20
+const maxBodyBytes = 100 << 20
 
 // Fetch fetches a URL with rate limiting and retries on transient failures.
 // The User-Agent is applied unless overridden via opt.Headers.
