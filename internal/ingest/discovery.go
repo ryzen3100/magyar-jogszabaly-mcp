@@ -74,11 +74,20 @@ var (
 	// observed corpus.
 	// ponytail: trailing groups pinned to [0-9A-Z]{2}; widen if njt.hu
 	// introduces longer block numbers (the discovery census will show gaps).
+	// The per-day listings link a specific time-state ("<id>.<version>"); the
+	// version suffix is captured separately so the id stays canonical.
 	mainLinkPattern = regexp.MustCompile(
-		`(?i)(<a[^>]*href="jogszabaly/([0-9]{4}-[0-9A-Z]+-[0-9A-Z]{2}-[0-9A-Z]{2})"[^>]*>)([\s\S]*?)</a>`)
-	linkClassPattern   = regexp.MustCompile(`(?i)class="([^"]*)"`)
-	descriptionPattern = regexp.MustCompile(`(?i)<p[^>]*>([\s\S]*?)</p>`)
-	titleEnPattern     = regexp.MustCompile(`(?i)class="resultItem translation"[^>]*title="([^"]+)"`)
+		`(?i)(<a[^>]*href="jogszabaly/([0-9]{4}-[0-9A-Z]+-[0-9A-Z]{2}-[0-9A-Z]{2})(\.[0-9]+)?"[^>]*>)([\s\S]*?)</a>`)
+	// Result wrappers were <div>s until autumn 2026 and are <li>s since.
+	resultWrapperPattern = regexp.MustCompile(`(?i)<(?:div|li)\b[^>]*\bclass="resultItemWrapper"[^>]*>`)
+	// versionClassPattern captures the state class of each listed time-state.
+	versionClassPattern = regexp.MustCompile(`(?i)class="[^"]*\bversion\b[^"]*\b(now|past|future)"`)
+	// cappedResultPattern matches njt.hu's "Összesen több, mint 1000 találat"
+	// (more than 1000 results): only the first 1000 are then reachable.
+	cappedResultPattern = regexp.MustCompile(`több,\s+mint\s+\d+\s+találat`)
+	linkClassPattern    = regexp.MustCompile(`(?i)class="([^"]*)"`)
+	descriptionPattern  = regexp.MustCompile(`(?i)<p[^>]*>([\s\S]*?)</p>`)
+	titleEnPattern      = regexp.MustCompile(`(?i)class="resultItem translation"[^>]*title="([^"]+)"`)
 	// resultDate may carry extra classes on the current layout
 	// ("resultDate text-xsmall").
 	resultDatePattern = regexp.MustCompile(`(?i)<span[^>]*class="[^"]*resultDate[^"]*"[^>]*>([\s\S]*?)</span>`)
@@ -112,7 +121,7 @@ func ExtractTotalPages(html string) int {
 // ParseSearchResultPage extracts the discovered laws from one search result
 // page. Port of parseSearchResultPage; law URLs use the given base origin.
 func ParseSearchResultPage(html, baseURL string) []DiscoveredLaw {
-	chunks := strings.Split(html, `<div class="resultItemWrapper">`)[1:]
+	chunks := resultWrapperPattern.Split(html, -1)[1:]
 	laws := []DiscoveredLaw{}
 
 	for _, chunk := range chunks {
@@ -122,7 +131,7 @@ func ParseSearchResultPage(html, baseURL string) []DiscoveredLaw {
 		// not a justification variant.
 		var m []string
 		for _, cand := range mainLinkPattern.FindAllStringSubmatch(chunk, -1) {
-			if strings.Contains(cand[2], "-K0-") || strings.TrimSpace(HTMLToText(cand[3])) == "" {
+			if strings.Contains(cand[2], "-K0-") || strings.TrimSpace(HTMLToText(cand[4])) == "" {
 				continue
 			}
 			m = cand
@@ -134,7 +143,7 @@ func ParseSearchResultPage(html, baseURL string) []DiscoveredLaw {
 
 		linkTag := m[1]
 		documentID := m[2]
-		shortTitle := HTMLToText(m[3])
+		shortTitle := HTMLToText(m[4])
 
 		linkClasses := ""
 		if lm := linkClassPattern.FindStringSubmatch(linkTag); lm != nil {
@@ -173,6 +182,10 @@ func ParseSearchResultPage(html, baseURL string) []DiscoveredLaw {
 		case strings.Contains(linkClasses, "past"):
 			status = "repealed"
 		}
+		// A versioned link carries the state of that version, not of the law.
+		if m[3] != "" {
+			status = statusFromVersions(chunk, status)
+		}
 
 		laws = append(laws, DiscoveredLaw{
 			DocumentID:  documentID,
@@ -188,8 +201,38 @@ func ParseSearchResultPage(html, baseURL string) []DiscoveredLaw {
 	return laws
 }
 
-// fetchSearchPathForLaws resolves the tokenized search path for the discovery
-// query via the get_search_url.json endpoint.
+// statusFromVersions derives a law's current status from the states of its
+// listed versions. linkStatus is what the main link's own class implies; it
+// is the fallback when no version is listed, and keeps "amended" for a law
+// that is in force but flagged as changed.
+func statusFromVersions(chunk, linkStatus string) string {
+	states := map[string]bool{}
+	for _, m := range versionClassPattern.FindAllStringSubmatch(chunk, -1) {
+		states[strings.ToLower(m[1])] = true
+	}
+	switch {
+	case states["now"] && linkStatus == "amended":
+		return "amended"
+	case states["now"]:
+		return "in_force"
+	case states["past"]:
+		return "repealed"
+	case states["future"]:
+		return "not_yet_in_force"
+	}
+	return linkStatus
+}
+
+// parseResultPage is ParseSearchResultPage plus the layout check: a page that
+// lists results the parser cannot read must fail the run, not look empty.
+func parseResultPage(html, baseURL string) ([]DiscoveredLaw, error) {
+	laws := ParseSearchResultPage(html, baseURL)
+	if len(laws) == 0 && (strings.Contains(html, "resultItem") || ExtractTotalPages(html) > 1) {
+		return nil, fmt.Errorf("no laws parsed from a result page that lists some: njt.hu layout changed?")
+	}
+	return laws, nil
+}
+
 // fetchSearchPathForLaws resolves the tokenized search path for the discovery
 // query via the get_search_url.json endpoint. authorType is the njt.hu
 // jogszabálytípus code ("0000" = törvény, "2220" = Korm. rendelet; "" = all).
@@ -293,8 +336,16 @@ func (p *Pipeline) discoverLaws(ctx context.Context, inForceOnly bool, authorTyp
 			return nil, fmt.Errorf("discovery page fetch failed (HTTP %d)", firstPage.Status)
 		}
 
+		if cappedResultPattern.MatchString(firstPage.Body) {
+			return nil, fmt.Errorf("njt.hu truncates the listing for type %q: a full discovery would be incomplete; use -since to update an existing corpus", authorType)
+		}
+
 		totalPages := ExtractTotalPages(firstPage.Body)
-		for _, law := range ParseSearchResultPage(firstPage.Body, p.BaseURL) {
+		pageLaws, err := parseResultPage(firstPage.Body, p.BaseURL)
+		if err != nil {
+			return nil, fmt.Errorf("discovery type %q page 1: %w", authorType, err)
+		}
+		for _, law := range pageLaws {
 			discoveredMap[law.DocumentID] = law
 		}
 
@@ -308,7 +359,11 @@ func (p *Pipeline) discoverLaws(ctx context.Context, inForceOnly bool, authorTyp
 				return nil, fmt.Errorf("discovery page %d failed (HTTP %d)", page, resp.Status)
 			}
 
-			for _, law := range ParseSearchResultPage(resp.Body, p.BaseURL) {
+			pageLaws, err := parseResultPage(resp.Body, p.BaseURL)
+			if err != nil {
+				return nil, fmt.Errorf("discovery type %q page %d: %w", authorType, page, err)
+			}
+			for _, law := range pageLaws {
 				discoveredMap[law.DocumentID] = law
 			}
 

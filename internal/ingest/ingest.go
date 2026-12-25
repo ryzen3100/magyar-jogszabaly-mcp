@@ -39,6 +39,10 @@ type Options struct {
 	SkipFetch        bool
 	DiscoverOnly     bool
 	InForceOnly      bool
+	// Since (YYYY-MM-DD) updates an existing corpus: only laws with a
+	// time-state that started or ended on or after this day are fetched, and
+	// they are re-fetched even when a seed exists.
+	Since string
 	// AuthorTypes selects the njt.hu jogszabálytípus filter codes passed to
 	// discovery (one search per code, results merged). "0000" = törvény,
 	// "2220" = Korm. rendelet; the empty string means every type. Empty
@@ -389,6 +393,12 @@ func (p *Pipeline) Run(ctx context.Context, opts Options) error {
 	if opts.Full {
 		mode = "full corpus discovery"
 	}
+	if opts.Since != "" {
+		if opts.Full || opts.SkipFetch {
+			return fmt.Errorf("-since cannot be combined with -full or -skip-fetch")
+		}
+		mode = "changes since " + opts.Since
+	}
 	p.printf("  Mode: %s\n", mode)
 
 	if opts.Full {
@@ -413,7 +423,15 @@ func (p *Pipeline) Run(ctx context.Context, opts Options) error {
 
 	var acts []ActIndexEntry
 
-	if opts.Full {
+	if opts.Since != "" {
+		var err error
+		if acts, err = p.changedActs(ctx, opts.Since, opts.Resume); err != nil {
+			return err
+		}
+		// The change list already accounts for resume; an existing seed is
+		// exactly what has to be replaced.
+		opts.Resume = false
+	} else if opts.Full {
 		var discovered []DiscoveredLaw
 		if !opts.RefreshDiscovery {
 			discovered = p.readDiscoveryCache(opts.InForceOnly, opts.AuthorTypes)
