@@ -1,6 +1,6 @@
 module github.com/ryzen3100/magyar-jogszabaly-mcp/v2
 
-go 1.26.6
+go 1.26.12
 
 require (
 	github.com/google/jsonschema-go v0.4.3
