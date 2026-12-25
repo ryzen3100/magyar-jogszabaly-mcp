@@ -563,7 +563,10 @@ func ToMetadataOnlyAct(act ActIndexEntry) seed.DocumentSeed {
 	}
 }
 
-var deferredBlockStartPattern = regexp.MustCompile(`class="pH borderStart"data-show-order="(\d+)"`)
+var deferredBlockStartPattern = regexp.MustCompile(`class="pH borderStart"\s*data-show-order="(\d+)"`)
+
+// deferredBlockClass marks a part of a long act that njt.hu loads on scroll.
+const deferredBlockClass = `class="pH borderStart"`
 
 // ExtractDeferredBlockStarts returns the sorted show-order values of the
 // deferred blocks in an act page.
@@ -597,6 +600,11 @@ func (p *Pipeline) HydrateDeferredBlocks(
 	ctx context.Context, html string, act ActIndexEntry, logHydration bool,
 ) (string, error) {
 	starts := ExtractDeferredBlockStarts(html)
+	// njt.hu once added whitespace to this markup and every long law lost its
+	// later sections unnoticed: an unread placeholder must fail the act.
+	if n := strings.Count(html, deferredBlockClass); n != len(starts) {
+		return "", fmt.Errorf("read %d of %d deferred block markers for %s: njt.hu layout changed?", len(starts), n, act.ID)
+	}
 	if len(starts) == 0 {
 		return html, nil
 	}
@@ -647,7 +655,9 @@ func (p *Pipeline) HydrateDeferredBlocks(
 		p.printf("    -> hydrated %d deferred block ranges\n", len(ranges))
 	}
 
-	return html + "\n" + appended.String(), nil
+	// Renaming the placeholders marks them as loaded, so the hydrated page can
+	// be cached and re-parsed offline.
+	return strings.ReplaceAll(html, deferredBlockClass, `class="pH borderLoaded"`) + "\n" + appended.String(), nil
 }
 
 // ParseSourceCacheKey is the source-cache file stem for an act: the njt.hu
@@ -925,6 +935,11 @@ func (r *actRunner) ingestOneAct(
 	hydratedHTML, err := p.HydrateDeferredBlocks(ctx, html, act, r.verbose)
 	if err != nil {
 		return err
+	}
+	if hydratedHTML != html {
+		if err := writeFileAtomic(sourceFile, []byte(hydratedHTML), 0o644); err != nil {
+			return err
+		}
 	}
 	parsed := ParseHungarianHTML(hydratedHTML, act)
 
