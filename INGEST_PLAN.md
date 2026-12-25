@@ -70,7 +70,7 @@ ID-agnostic, and `build-db` is seed-driven.
 Cloned to /tmp and inspected all five Ansvar-Systems repos:
 
 | Repo | Data in repo? | Reusable? |
-|---|---|---|
+| --- | --- | --- |
 | `Hungarian-law-mcp` | yes — 4,314 seed JSONs (206 MB), same corpus as ours | no new data (it's our corpus minus rendeletek) |
 | `hungarian-financial-regulation-mcp` | no — mnb.hu scraper only, DB in private release | no |
 | `hungarian-competition-mcp` | no — gvh.hu scraper only, fake sample rows | no |

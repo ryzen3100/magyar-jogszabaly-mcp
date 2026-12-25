@@ -94,7 +94,7 @@ A teljes szövegű keresés a **magyar nyelvű** jogszabályi szövegen fut, sz�
 ## Az adatbázis tartalma
 
 | Kategória | Darabszám | Részletek |
-|-----------|------|-----------|
+| ----------- | ------ | ----------- |
 | **Jogszabályok** | 72 932 | Az njt.hu-ról származó teljes magyar joganyag |
 | **Rendelkezések** | 1 113 243 | FTS5-alapú teljes szövegű keresés |
 | **Fogalom-definíciók** | 25 109 | A szabályozási fogalmak kinyert definíciói |
@@ -111,7 +111,7 @@ A teljes szövegű keresés a **magyar nyelvű** jogszabályi szövegen fut, sz�
 ### Alapvető jogi kutatási eszközök (8)
 
 | Eszköz | Leírás |
-|--------|--------|
+| -------- | -------- |
 | `search_legislation` | FTS5-alapú teljes szövegű keresés 1 113 243 rendelkezésben, BM25 szerinti rangsorolással |
 | `get_provision` | Konkrét rendelkezés lekérése a jogszabály azonosítója és a szakaszszám alapján |
 | `validate_citation` | Hivatkozás ellenőrzése az adatbázisban; a magyar formátumokat is támogatja (`"2012. évi I. törvény 116. §"`) |
@@ -124,7 +124,7 @@ A teljes szövegű keresés a **magyar nyelvű** jogszabályi szövegen fut, sz�
 ### Uniós jogi eszközök (5)
 
 | Eszköz | Leírás |
-|--------|--------|
+| -------- | -------- |
 | `get_eu_basis` | Az adott magyar jogszabály alapjául szolgáló uniós irányelvek és rendeletek lekérése |
 | `get_hungarian_implementations` | Egy adott uniós jogi aktushoz kapcsolódó magyar végrehajtási jogszabályok keresése |
 | `search_eu_implementations` | Uniós dokumentumok keresése a magyar átültetési vagy végrehajtási számuk alapján |
@@ -151,7 +151,7 @@ Felhasználó kérdése
 ### Elérhető skillek
 
 | Skill | Terület |
-|-------|---------|
+| ------- | --------- |
 | **kkv-jogi-router** | Orchestrator — a kérdést automatikusan a megfelelő skillhez irányítja |
 | **kkv-munkajog** | Munkaszerződés, felmondás, szabadság, túlóra és home office (Mt.) |
 | **kkv-ado** | ÁFA, TAO, KIVA, KATA, számlázás és adóellenőrzés (Art. + ÁFA tv.) |
@@ -185,6 +185,7 @@ A tartalom hiteles magyar jogi forrásokból származik:
 > **EZ AZ ESZKÖZ NEM NYÚJT JOGI TANÁCSADÁST**
 >
 > A jogszabályszövegek az njt.hu és a Magyar Közlöny hivatalos kiadványaiból származnak. Ennek ellenére:
+>
 > - Ez **kutatási eszköz**; nem helyettesíti a szakszerű jogi tanácsadást.
 > - **A bírósági beadványokban használt kritikus hivatkozásokat ellenőrizd** az elsődleges forrásokban.
 > - **Az uniós kereszthivatkozások** a magyar jogszabályszövegből származnak, és nem az EUR-Lex teljes szövegéből.
