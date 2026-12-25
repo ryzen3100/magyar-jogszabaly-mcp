@@ -1,0 +1,2393 @@
+{
+  "id": "hu-law-2018-18-b0-8e",
+  "type": "statute",
+  "title": "18/2018. (V. 31.) ORFK utasítás az Informatikai Biztonsági Szabályzatról",
+  "status": "repealed",
+  "in_force_date": "2018-06-01",
+  "url": "https://njt.jog.gov.hu/jogszabaly/2018-18-B0-8E",
+  "description": "az Informatikai Biztonsági Szabályzatról",
+  "provisions": [
+    {
+      "provision_ref": "s1",
+      "section": "1",
+      "title": "1",
+      "content": "A jogalkotásról szóló 2010. évi CXXX. törvény 23. § (4) bekezdés c) pontjában, valamint a Rendőrségről szóló 1994. évi XXXIV. törvény 6. § (1) bekezdés b) pontjában foglaltak alapján, az állami és önkormányzati szervek elektronikus információbiztonságáról szóló 2013. évi L. törvény 11. § (1) bekezdés f) pontjában meghatározott feladatok végrehajtása érdekében kiadom az alábbi utasítást:"
+    },
+    {
+      "provision_ref": "s2",
+      "section": "2",
+      "title": "2",
+      "content": "I. FEJEZET"
+    },
+    {
+      "provision_ref": "s3",
+      "section": "3",
+      "title": "3",
+      "content": "ÁLTALÁNOS RENDELKEZÉSEK"
+    },
+    {
+      "provision_ref": "s4",
+      "section": "4",
+      "title": "4",
+      "content": "1. Az utasítás hatálya"
+    },
+    {
+      "provision_ref": "s5",
+      "section": "5",
+      "title": "5",
+      "content": "1. Az utasítás hatálya kiterjed:"
+    },
+    {
+      "provision_ref": "s6",
+      "section": "6",
+      "title": "6",
+      "content": "a) az Országos Rendőr-főkapitányságra (a továbbiakban: ORFK);"
+    },
+    {
+      "provision_ref": "s7",
+      "section": "7",
+      "title": "7",
+      "content": "b) a Készenléti Rendőrségre, a Repülőtéri Rendőr Igazgatóságra, a Nemzetközi Bűnügyi Együttműködési Központra, a Rendőrségi Oktatási és Kiképző Központra és a vármegyei (fővárosi) rendőr-főkapitányságokra (a továbbiakban együtt: területi szervek);"
+    },
+    {
+      "provision_ref": "s8",
+      "section": "8",
+      "title": "8",
+      "content": "c) a rendőrkapitányságokra és a határrendészeti kirendeltségekre (a továbbiakban együtt: helyi szervek)."
+    },
+    {
+      "provision_ref": "s9",
+      "section": "9",
+      "title": "9",
+      "content": "2. Az utasítás tárgyi hatálya az általános rendőrségi feladatok ellátására létrehozott szerv (a továbbiakban: Rendőrség) használatában lévő vagy általa üzemeltetett valamennyi elektronikus információs rendszerre (a továbbiakban: rendszer) és azok környezetét alkotó rendszerelemekre (adatok, szoftverek teljes körére, a folyamatokra, valamennyi telephelyére és létesítményére), az informatikai folyamatban szereplő valamennyi dokumentációra, azok teljes életciklusában kiterjed, kivéve a minősített adatokat kezelő rendszereket."
+    },
+    {
+      "provision_ref": "s10",
+      "section": "10",
+      "title": "10",
+      "content": "2. Értelmező rendelkezések"
+    },
+    {
+      "provision_ref": "s11",
+      "section": "11",
+      "title": "11",
+      "content": "3. Az utasítás alkalmazásában:"
+    },
+    {
+      "provision_ref": "s12",
+      "section": "12",
+      "title": "12",
+      "content": "a) adatállomány: informatikai infrastruktúrában lévő adatok logikai és fizikai összefogása, melyet egy névvel jelölnek vagy azonosítanak;"
+    },
+    {
+      "provision_ref": "s13",
+      "section": "13",
+      "title": "13",
+      "content": "b) adatátvitel: adatok szállítása összeköttetéseken, összekötő utakon keresztül (különösen számítógépek között);"
+    },
+    {
+      "provision_ref": "s14",
+      "section": "14",
+      "title": "14",
+      "content": "c) adathordozó: az elektronikus adatkezelő rendszerhez csatlakoztatható vagy abba beépített olyan eszköz, amelynek segítségével az elektronikus adatok tárolása megvalósítható;"
+    },
+    {
+      "provision_ref": "s15",
+      "section": "15",
+      "title": "15",
+      "content": "d) alkalmazás: egy célfeladatot megvalósító szoftver;"
+    },
+    {
+      "provision_ref": "s16",
+      "section": "16",
+      "title": "16",
+      "content": "e) biztonságtudatosság: a Rendőrség biztonságáért vállalt felelősség; a meghatározott biztonsági szintnek mint követelménynek az elfogadása, illetve a hiánya következményeinek elismerése, valamint a biztonság szempontjából etikus magatartás;"
+    },
+    {
+      "provision_ref": "s17",
+      "section": "17",
+      "title": "17",
+      "content": "f) dokumentum: a rendszer által használt vagy létrehozott olyan termék, amely információt tartalmazhat, és amelyet a rendszer hozott létre vagy dolgozott fel;"
+    },
+    {
+      "provision_ref": "s18",
+      "section": "18",
+      "title": "18",
+      "content": "g) folyamatgazda: a folyamat megtervezéséért, végrehajtásáért, ellenőrzéséért és javításáért felelős személy vagy csoport, aki figyelemmel kíséri a külső és belső szabályok betartását, az adott folyamatot értékeli, és szükség esetén javaslatot tesz a módosításokra, fejlesztésekre;"
+    },
+    {
+      "provision_ref": "s19",
+      "section": "19",
+      "title": "19",
+      "content": "h) hardver: informatikai eszközök kézzel közvetlenül megfogható részeinek gyűjtőneve;"
+    },
+    {
+      "provision_ref": "s20",
+      "section": "20",
+      "title": "20",
+      "content": "i) hálózat: az informatikai eszközök közötti adatátvitelt megvalósító logikai és fizikai eszközök összessége;"
+    },
+    {
+      "provision_ref": "s21",
+      "section": "21",
+      "title": "21",
+      "content": "j) hálózati aktív eszközök: a hálózat működését biztosító elektronikus elemek (különösen tűzfal, router, switch, HUB, optikai átkapcsoló);"
+    },
+    {
+      "provision_ref": "s22",
+      "section": "22",
+      "title": "22",
+      "content": "k) hálózati passzív eszközök: a hálózati aktív eszközök kapcsolatát és kommunikációját biztosító elemek (különösen kábelezés, kábelcsatornák, fali csatlakozók és a rendezőszekrények);"
+    },
+    {
+      "provision_ref": "s23",
+      "section": "23",
+      "title": "23",
+      "content": "kk) eseménykezelő központ: az eseménykezelő központok feladat- és hatásköréről, valamint a biztonsági események kezelésének és műszaki vizsgálatának, továbbá a sérülékenységvizsgálat lefolytatásának szabályairól szóló 271/2018. (XII. 20.) Korm. rendelet 2. §-ában kijelölt eseménykezelő központ."
+    },
+    {
+      "provision_ref": "s24",
+      "section": "24",
+      "title": "24",
+      "content": "l) helyi rendszer: helyi szerv által üzemeltetett és menedzselt rendszer;"
+    },
+    {
+      "provision_ref": "s25",
+      "section": "25",
+      "title": "25",
+      "content": "m) hozzáférési jog: annak meghatározása, hogy a kezelésre jogosult milyen szoftvert, adatot vagy adathordozót kezelhet, illetve azokkal milyen műveleteket végezhet;"
+    },
+    {
+      "provision_ref": "s26",
+      "section": "26",
+      "title": "26",
+      "content": "n) információbiztonság: olyan előírások, szabályok és szabványok betartásának eredménye, amelyek az elektronikus információs rendszerben kezelt adatok és információk bizalmasságának, sértetlenségének és rendelkezésre állásának, valamint az elektronikus információs rendszer és elemeinek sértetlenségének és rendelkezésre állásának zárt, teljes körű, folytonos és kockázatokkal arányos védelmének biztosítását érintik, és amelyeket az informatikai rendszer alkalmazása során megelőző biztonsági intézkedésekkel lehet elérni;"
+    },
+    {
+      "provision_ref": "s27",
+      "section": "27",
+      "title": "27",
+      "content": "o) informatikai biztonság: az informatikai rendszer olyan kedvező állapota, amelyben a kezelt adatok bizalmassága, sértetlensége és rendelkezésre állása biztosított, valamint a rendszer elemeinek biztonsága szempontjából zárt, teljes körű, folytonos és kockázatokkal arányos, a biztonság elvárt szintje és az ezt megvalósító intézkedések jellege függ az adott informatikai rendszer biztonsági osztályától;"
+    },
+    {
+      "provision_ref": "s28",
+      "section": "28",
+      "title": "28",
+      "content": "p) informatikai eszköz: minden olyan digitális eszköz és ennek funkcionális tartozéka, amely adatok összegyűjtésére, feldolgozására (rendezésére, csoportosítására, kiszámítására), előállítására, tárolására és megjelenítésére, illetve az e tevékenységekkel kapcsolatos adatmódosításra és adattovábbításra alkalmas;"
+    },
+    {
+      "provision_ref": "s29",
+      "section": "29",
+      "title": "29",
+      "content": "q) intézkedés: a kockázatkezelés eszközei, beleértve a szabályzatokat, eljárásokat, irányelveket, gyakorlatokat, képzést vagy egyéb intézkedést, amelyek lehetnek adminisztratív, műszaki, irányítási vagy jogi természetűek;"
+    },
+    {
+      "provision_ref": "s30",
+      "section": "30",
+      "title": "30",
+      "content": "r) integritás: a sérthetetlenségen túl a teljességet, továbbá az ellentmondás mentességet és a korrektséget jelenti, amelynek eredményeként az információ valamennyi része rendelkezésre áll, elérhető;"
+    },
+    {
+      "provision_ref": "s31",
+      "section": "31",
+      "title": "31",
+      "content": "s) javítás: a hardver vagy szoftver konfigurációjának változásával, az eszközök elszállításával járó hibaelhárítási feladat;"
+    },
+    {
+      "provision_ref": "s32",
+      "section": "32",
+      "title": "32",
+      "content": "t) karbantartás: a rendszerben vagy azok elemein végzett munka, melynek során a telepített hardver és szoftver konfiguráció nem változik, karbantartásnak minősül különösen a biztonsági réseket befoltozó hibajavítások telepítése;"
+    },
+    {
+      "provision_ref": "s33",
+      "section": "33",
+      "title": "33",
+      "content": "u) katasztrófahelyzet: az informatikai erőforrások (különösen az elektronikus adatok, fájlok, szoftverek, számítógépek, hálózati aktív és passzív eszközök) fenyegetettsége, minden olyan nemkívánatos esemény, amely az adatok teljességét, sértetlenségét, megbízhatóságát vagy rendelkezésre állását hátrányosan befolyásolja, a fenyegetettség lehet külső esemény (tűzeset, vízkár, számítógépvírusok), vagy lehet belső tényező (hanyag kezelés, rosszindulatú adatmódosítás, szoftverhiba);"
+    },
+    {
+      "provision_ref": "s34",
+      "section": "34",
+      "title": "34",
+      "content": "v) katasztrófa: bekövetkezett katasztrófahelyzet;"
+    },
+    {
+      "provision_ref": "s35",
+      "section": "35",
+      "title": "35",
+      "content": "w) kibertér: a számítógépes hálózatok és az általuk összekötött számítógépek és egyéb berendezések által alkotott virtuális tér, az a környezet, amelyben az adat technikai eszközökön (számítógépes hálózatokon) keresztül áramlik, elektronikus adatok tárolódnak, online adatforgalom és kommunikáció zajlik;"
+    },
+    {
+      "provision_ref": "s36",
+      "section": "36",
+      "title": "36",
+      "content": "x) korrektív kontroll: az eredeti állapot visszaállítását célzó intézkedés;"
+    },
+    {
+      "provision_ref": "s37",
+      "section": "37",
+      "title": "37",
+      "content": "y) központi rendszer: az ORFK által üzemeltetett vagy menedzselt elektronikus információs rendszer;"
+    },
+    {
+      "provision_ref": "s38",
+      "section": "38",
+      "title": "38",
+      "content": "z) operációs rendszer: a számítógépek működésének elengedhetetlen részét képező szoftver, amelynek feladata az alapvető szolgáltatások biztosítása a programok számára, valamint az alkalmazások és a felhasználó közötti kommunikáció biztosítása;"
+    },
+    {
+      "provision_ref": "s39",
+      "section": "39",
+      "title": "39",
+      "content": "aa) privilegizált felhasználó: az a felhasználó, aki a rendszer/hálózat üzemeltetési vagy fejlesztési feladatainak végrehajtásához kiemelt jogosultsággal rendelkezik;"
+    },
+    {
+      "provision_ref": "s40",
+      "section": "40",
+      "title": "40",
+      "content": "bb) privilegizált funkció: a rendszer/hálózat üzemeltetéséhez vagy fejlesztéséhez szükséges beavatkozás;"
+    },
+    {
+      "provision_ref": "s41",
+      "section": "41",
+      "title": "41",
+      "content": "cc) rendszerüzemeltető: az a természetes személy, jogi személy vagy egyéni vállalkozó, aki vagy amely az elektronikus információs rendszer vagy annak részei működtetését végzi, és a működésért felelős;"
+    },
+    {
+      "provision_ref": "s42",
+      "section": "42",
+      "title": "42",
+      "content": "dd) szakmai adatgazda: annak a szervezeti egységnek vagy elemnek a vezetője, ahová jogszabály, közjogi szervezetszabályozó eszköz vagy belső norma az adat kezelését rendeli, aki az adathoz a hozzáférési jogosultságot engedélyezi, illetve ahol az adat keletkezik, támogató rendszer esetén a rendszer üzemeltetője;"
+    },
+    {
+      "provision_ref": "s43",
+      "section": "43",
+      "title": "43",
+      "content": "ee) szerver: szervernek minősül az olyan számítógép, amely hálózati szolgáltatásokat nyújt és/vagy kliensek kapcsolódnak hozzá;"
+    },
+    {
+      "provision_ref": "s44",
+      "section": "44",
+      "title": "44",
+      "content": "ff) szoftver: valamely informatikai eszköz olyan logikai (kézzel nem megfogható) része, amely a hardver(ek) működtetéséhez, vezérléséhez szükséges (különösen alkalmazások, operációs rendszerek);"
+    },
+    {
+      "provision_ref": "s45",
+      "section": "45",
+      "title": "45",
+      "content": "gg) területi rendszer: a területi szerv által üzemeltetett és menedzselt rendszer;"
+    },
+    {
+      "provision_ref": "s46",
+      "section": "46",
+      "title": "46",
+      "content": "hh) vírus: olyan szoftvertörzs, amely egy szoftver részeként illegálisan készült, a szoftver alkalmazása során átterjedhet, „megfertőzhet” más, az informatikai rendszerben lévő rendszer-, illetve felhasználói szoftvert, sokszorozva önmagát, károkat és teljes működésképtelenséget okozhat;"
+    },
+    {
+      "provision_ref": "s47",
+      "section": "47",
+      "title": "47",
+      "content": "ii) adatosztályozás: az a tevékenység, amely során a szervezet az adatairól, az információs vagyontárgyairól meghatározza, hogy melyek a védendőek és milyen mértékben;"
+    },
+    {
+      "provision_ref": "s48",
+      "section": "48",
+      "title": "48",
+      "content": "jj) támogató rendszer: minden olyan rendszer, ami nem szakrendszer."
+    },
+    {
+      "provision_ref": "s49",
+      "section": "49",
+      "title": "49",
+      "content": "II. FEJEZET"
+    },
+    {
+      "provision_ref": "s50",
+      "section": "50",
+      "title": "50",
+      "content": "RÉSZLETES RENDELKEZÉSEK"
+    },
+    {
+      "provision_ref": "s51",
+      "section": "51",
+      "title": "51",
+      "content": "3. Alapelvek"
+    },
+    {
+      "provision_ref": "s52",
+      "section": "52",
+      "title": "52",
+      "content": "4. A felhasználó kötelessége az információvédelem területén az adott helyzetben általában elvárható magatartást tanúsítani és tartózkodni minden károkozó tevékenységtől."
+    },
+    {
+      "provision_ref": "s53",
+      "section": "53",
+      "title": "53",
+      "content": "5. Az informatikai eszköz felhasználója csak az a személy lehet, aki a Rendőrséggel foglalkoztatási jogviszonyban áll, a munkavégzéshez megfelelő informatikai ismeretekkel rendelkezik, legalább osztályvezető beosztású elöljárója engedélyével szükséges mértékű hozzáférési jogosultságot kapott a Rendőrség rendszereihez, és azokat az információbiztonsági tudatosság szem előtt tartásával használja, valamint nyilatkozik az utasításban foglaltak tudomásul vételéről."
+    },
+    {
+      "provision_ref": "s54",
+      "section": "54",
+      "title": "54",
+      "content": "6. A munkaköri leírásban el kell különíteni a jogköröket és a feladatköröket az egyes személyek között annak érdekében, hogy a rendszer vagy informatikai eszköz (a továbbiakban: eszköz) személyes felelősség megállapítása mindenkor biztosított legyen."
+    },
+    {
+      "provision_ref": "s55",
+      "section": "55",
+      "title": "55",
+      "content": "7. A rendszert úgy kell kialakítani, hogy biztosított legyen a megbízható, az egyes alrendszer vagy rendszerelem funkcionalitásának megfelelő zavartalan és folyamatos működése."
+    },
+    {
+      "provision_ref": "s56",
+      "section": "56",
+      "title": "56",
+      "content": "8. A Rendőrség tulajdonát képező vagy használatában álló eszközöket rendeltetésszerűen, munkavégzés céljából, a Rendőrség érdekeinek szem előtt tartásával, a Rendőrség által meghatározott módon, a felhasználó felelősségére lehet használni. Az eszközök minden egyéb célú, különösen magáncélú használata tilos."
+    },
+    {
+      "provision_ref": "s57",
+      "section": "57",
+      "title": "57",
+      "content": "9. A felhasználó felelősséggel tartozik a munkavégzés céljából átvett eszközért, köteles megőrizni annak hardver- és szoftverintegritását. Az integritás sérelmének minősül a rendeltetésellenes használat, hardveres (különösen az informatikai eszközből történő eltávolítása, illetve alkatrész behelyezése) vagy szoftveres módosítás (különösen nem engedélyezett program telepítése, terjesztése, a gyártói támogatással rendelkező verzió módosítása, biztonsági beállítások átállítása)."
+    },
+    {
+      "provision_ref": "s58",
+      "section": "58",
+      "title": "58",
+      "content": "10. A felhasználó csak a saját azonosítójával jelentkezhet be a Rendőrség hálózatára, másnak a saját bejelentkezési hozzáférését nem adhatja át, nem teheti lehetővé, hogy más hozzáférjen."
+    },
+    {
+      "provision_ref": "s59",
+      "section": "59",
+      "title": "59",
+      "content": "11. A nem a Rendőrség tulajdonában álló, idegen, információs, számítástechnikai és telekommunikációs eszközt az informatikai üzemeltetésért felelős vezető engedélye nélkül a Rendőrség informatikai struktúrájához csatlakoztatni tilos."
+    },
+    {
+      "provision_ref": "s60",
+      "section": "60",
+      "title": "60",
+      "content": "12. A felhasználó köteles a biztonságot támogató szoftverek használatára, azokat az általa használt eszközről nem törölheti le, nem kapcsolhatja ki."
+    },
+    {
+      "provision_ref": "s61",
+      "section": "61",
+      "title": "61",
+      "content": "13. A felhasználó kizárólag olyan szoftvereket, programokat használhat, amelyek a szolgálati munkavégzés céljából szükségesek, engedélyezettek."
+    },
+    {
+      "provision_ref": "s62",
+      "section": "62",
+      "title": "62",
+      "content": "14. A felhasználó kötelessége az általa tapasztalt hibát, felismert biztonsági eseményt vagy az általa feltárt biztonsági sebezhetőséget haladéktalanul jelezni a rendszerüzemeltetőnek, hogy annak elhárítása a lehető leghamarabb megtörténjen."
+    },
+    {
+      "provision_ref": "s63",
+      "section": "63",
+      "title": "63",
+      "content": "4. A Rendőrség rendszereinek biztonsági osztályba sorolása és a szervezetek biztonsági szintbe sorolása"
+    },
+    {
+      "provision_ref": "s64",
+      "section": "64",
+      "title": "64",
+      "content": "15. A rendszerek biztonsági osztályba sorolását kockázatelemzés (1. melléklet) alapján a szakmai adatgazda végzi, amelynek végrehajtásában az elektronikus információs rendszer biztonságáért felelős személy (a továbbiakban: e-biztonságért felelős) és a rendszerüzemeltető közreműködik."
+    },
+    {
+      "provision_ref": "s65",
+      "section": "65",
+      "title": "65",
+      "content": "16. A területi és a helyi szintű rendszerek biztonsági osztályba sorolása esetén a hatósági nyilvántartásba vételt követően a területi szerv soron kívül tájékoztatja az ORFK Gazdasági Főigazgatóság Informatikai Főosztály (a továbbiakban: INFO) E-biztonság Felügyeleti Osztály (a továbbiakban: EBFO) vezetőjét a biztonsági osztályba sorolás eredményéről."
+    },
+    {
+      "provision_ref": "s66",
+      "section": "66",
+      "title": "66",
+      "content": "17. A biztonsági osztályba sorolást követően 90 napon belül meg kell határozni a biztonsági osztály követelményeinek teljesítéséhez szükséges intézkedéseket."
+    },
+    {
+      "provision_ref": "s67",
+      "section": "67",
+      "title": "67",
+      "content": "18. A biztonsági osztályba és szintbe sorolás eredményéről naprakész nyilvántartást kell vezetni."
+    },
+    {
+      "provision_ref": "s68",
+      "section": "68",
+      "title": "68",
+      "content": "18/A. A központi rendszerek biztonsági osztályba sorolási eredményeinek összesítéséről és naprakészen tartásáról az EBFO vezetője gondoskodik. Az erről szóló dokumentumot a gazdasági országos rendőrfőkapitány-helyettes terjeszti fel jóváhagyás céljából az országos rendőrfőkapitány részére."
+    },
+    {
+      "provision_ref": "s69",
+      "section": "69",
+      "title": "69",
+      "content": "19. Az ORFK biztonsági szintje 4. biztonsági szint."
+    },
+    {
+      "provision_ref": "s70",
+      "section": "70",
+      "title": "70",
+      "content": "5. Informatikai Biztonsági Szabályzat"
+    },
+    {
+      "provision_ref": "s71",
+      "section": "71",
+      "title": "71",
+      "content": "20. Az egységes rendőrségi informatikai rendszer megteremtése céljából az országos rendőrfőkapitány kizárólagos hatáskörébe tartozik a Rendőrség informatikai tárgyi és technikai feltételeinek biztosítását célzó intézkedések jóváhagyása. Az országos rendőrfőkapitány kizárólagos hatáskörébe tartozó informatikai biztonsági döntések előkészítéséről a gazdasági országos rendőrfőkapitány-helyettes gondoskodik."
+    },
+    {
+      "provision_ref": "s72",
+      "section": "72",
+      "title": "72",
+      "content": "21. A területi szerv informatikai biztonsági szabályzatát az utasítással összhangban kell elkészíteni. A területi szerv az informatikai biztonsági szabályzatát az állami és önkormányzati szervek elektronikus információbiztonságáról szóló 2013. évi L. törvényben (a továbbiakban: Ibtv.) meghatározott hatósági nyilvántartásba vételt követően tájékoztatásul megküldi az EBFO vezetőjének."
+    },
+    {
+      "provision_ref": "s73",
+      "section": "73",
+      "title": "73",
+      "content": "6. Rendszerbiztonsági Terv"
+    },
+    {
+      "provision_ref": "s74",
+      "section": "74",
+      "title": "74",
+      "content": "22. A Rendőrség által üzemeltetett vagy szolgáltatásként igénybe vett rendszer esetében (az éles-, a tartalék-, a teszt-, a fejlesztői, az oktatói és az integrációs környezetre is, amennyiben az értelmezhető) Rendszerbiztonsági Tervet kell készíteni és naprakészen tartani. A Rendszerbiztonsági Tervben kötelező megjeleníteni a rendszerrel kapcsolatos technikai, valamint humán kockázati elemeket, maradványkockázatokat és az információbiztonság növelése érdekében javasolt fejlesztési lehetőségeket."
+    },
+    {
+      "provision_ref": "s75",
+      "section": "75",
+      "title": "75",
+      "content": "23. A Rendszerbiztonsági Terv kidolgozása és naprakészen tartása – a rendszer teljes életciklusában – az érintett szakterületekkel és külső személyekkel szorosan együttműködve a rendszerüzemeltető feladata."
+    },
+    {
+      "provision_ref": "s76",
+      "section": "76",
+      "title": "76",
+      "content": "23/A. Ha a rendszer alkalmazásüzemeltetési és szerverüzemeltetési szolgáltatásait más rendőri szerv biztosítja, a Rendszerbiztonsági Terv elkészítéséért a rendszerüzemeltetők egyetemlegesen felelnek."
+    },
+    {
+      "provision_ref": "s77",
+      "section": "77",
+      "title": "77",
+      "content": "24. A Rendszerbiztonsági Tervet frissíteni kell a rendszerben vagy annak üzemeltetési környezetében történt változások, valamint a védelmi intézkedések értékelése során feltárt kockázatok esetén, egyeztetve az érintett szakterületekkel és a külső személyekkel."
+    },
+    {
+      "provision_ref": "s78",
+      "section": "78",
+      "title": "78",
+      "content": "25. A Rendszerbiztonsági Tervet a 2. mellékletben meghatározott követelmények alapján kell elkészíteni."
+    },
+    {
+      "provision_ref": "s79",
+      "section": "79",
+      "title": "79",
+      "content": "26. A Rendszerbiztonsági Tervet – annak módosulása esetén is – az EBFO vezetőjének jóváhagyásra meg kell küldeni."
+    },
+    {
+      "provision_ref": "s80",
+      "section": "80",
+      "title": "80",
+      "content": "7. Hálózatbiztonsági Terv"
+    },
+    {
+      "provision_ref": "s81",
+      "section": "81",
+      "title": "81",
+      "content": "27. A Rendőrség által üzemeltetett vagy szolgáltatásként igénybe vett rendszerek részét képező, illetőleg ezeket összekötő hálózatok tekintetében Hálózatbiztonsági Tervet kell készíteni és naprakészen tartani. A Hálózatbiztonsági Tervben kötelező megjeleníteni az informatikai hálózattal kapcsolatos technikai, valamint humán kockázati elemeket, maradványkockázatokat és az információbiztonság növelése érdekében javasolt fejlesztési lehetőségeket."
+    },
+    {
+      "provision_ref": "s82",
+      "section": "82",
+      "title": "82",
+      "content": "28. A Hálózatbiztonsági Terv kidolgozása és naprakészen tartása – a hálózati aktív és passzív eszközök teljes életciklusában érintett szakterületekkel és külső személyekkel szorosan együttműködve – a hálózatüzemeltető feladata."
+    },
+    {
+      "provision_ref": "s83",
+      "section": "83",
+      "title": "83",
+      "content": "29. A Hálózatbiztonsági Tervet frissíteni kell a hálózatban vagy annak üzemeltetési környezetében történt változások és a terv végrehajtása vagy a védelmi intézkedések értékelése során feltárt kockázatok esetén, egyeztetve az érintett szakterületekkel és a külső személyekkel."
+    },
+    {
+      "provision_ref": "s84",
+      "section": "84",
+      "title": "84",
+      "content": "30. A Hálózatbiztonsági Tervet a 3. mellékletben meghatározott követelmények alapján kell elkészíteni."
+    },
+    {
+      "provision_ref": "s85",
+      "section": "85",
+      "title": "85",
+      "content": "31. A Hálózatbiztonsági Tervet – annak módosulása esetén is – az EBFO vezetőjének jóváhagyásra meg kell küldeni."
+    },
+    {
+      "provision_ref": "s86",
+      "section": "86",
+      "title": "86",
+      "content": "8. Üzletmenet-folytonossági és katasztrófaelhárítási tervek"
+    },
+    {
+      "provision_ref": "s87",
+      "section": "87",
+      "title": "87",
+      "content": "32. Az Üzletmenet-folytonossági (Business Continuity Plan, a továbbiakban: BCP) és katasztrófaelhárítási tervek (Disaster Recovery Plan, a továbbiakban: DRP) az utasítás hatálya alá tartozó szolgáltatásokat biztosító informatikai infrastruktúra elvárt szinten való működését biztosító, nem tervezett, negatív hatású események bekövetkezése esetére vonatkozó eljárások dokumentációja, ennek megfelelően a kritikus folyamaton elvégzett folyamatalapú kockázatmenedzsment egyik eredménye."
+    },
+    {
+      "provision_ref": "s88",
+      "section": "88",
+      "title": "88",
+      "content": "33. A BCP/DRP tervek kidolgozása és karbantartása a folyamatgazda feladata."
+    },
+    {
+      "provision_ref": "s89",
+      "section": "89",
+      "title": "89",
+      "content": "34. A rendszer BCP érintettségét a Rendszerbiztonsági Terv tartalmazza."
+    },
+    {
+      "provision_ref": "s90",
+      "section": "90",
+      "title": "90",
+      "content": "35. A hálózat BCP érintettségét a Hálózatbiztonsági Terv tartalmazza."
+    },
+    {
+      "provision_ref": "s91",
+      "section": "91",
+      "title": "91",
+      "content": "9. Információbiztonsági nyilvántartások"
+    },
+    {
+      "provision_ref": "s92",
+      "section": "92",
+      "title": "92",
+      "content": "36. A Rendőrség információbiztonsági nyilvántartása az erre a célra rendszeresített irányítás-, kockázat- és megfelelés-menedzsment rendszer, amelyben rögzíteni kell rendszerbiztonsági terv és a hálózatbiztonsági terv alapján összegyűjtött információkat."
+    },
+    {
+      "provision_ref": "s93",
+      "section": "93",
+      "title": "93",
+      "content": "37. Az irányítás-, kockázat- és megfelelésmenedzsment rendszer naprakészen tartásáért a rendszerüzemeltető, illetve a hálózatüzemeltető felelős."
+    },
+    {
+      "provision_ref": "s94",
+      "section": "94",
+      "title": "94",
+      "content": "10. Az információbiztonság szervezeti felépítése, szerepkörök, feladat- és hatáskörök, felelősségi szabályok"
+    },
+    {
+      "provision_ref": "s95",
+      "section": "95",
+      "title": "95",
+      "content": "38. Az információbiztonsági szerepköröket betöltő személyek kijelölése vagy kinevezése során törekedni kell arra, hogy a Rendőrség szervezetén belül az információbiztonság megvalósítását és működtetését kezdeményezni és felügyelni tudják."
+    },
+    {
+      "provision_ref": "s96",
+      "section": "96",
+      "title": "96",
+      "content": "39. Az információbiztonsági szerepköröket azonosítani kell az alábbiak szerint:"
+    },
+    {
+      "provision_ref": "s97",
+      "section": "97",
+      "title": "97",
+      "content": "a) az információbiztonsággal kapcsolatos felelősséget meg kell határozni, és személyekhez kell rendelni;"
+    },
+    {
+      "provision_ref": "s98",
+      "section": "98",
+      "title": "98",
+      "content": "b) az utasítás tárgyi hatálya alá tartozó valamennyi rendszer vonatkozásában ki kell jelölni az üzemeltetésért és biztonságért felelős szervezetet vagy személyeket, akiknek kötelessége a felhasználókkal betartatni a rendszer üzemeltetésével kapcsolatos szabályokat;"
+    },
+    {
+      "provision_ref": "s99",
+      "section": "99",
+      "title": "99",
+      "content": "c)"
+    },
+    {
+      "provision_ref": "s100",
+      "section": "100",
+      "title": "100",
+      "content": "40. Az informatikai biztonsági szabályok betartásáról az ORFK vonatkozásában az országos rendőrfőkapitány, területi szerv vonatkozásában a területi szerv vezetője által kinevezett vagy megbízott e-biztonságért felelős személy gondoskodik."
+    },
+    {
+      "provision_ref": "s101",
+      "section": "101",
+      "title": "101",
+      "content": "41. Az ORFK e-biztonságért felelőse az EBFO vezetője."
+    },
+    {
+      "provision_ref": "s102",
+      "section": "102",
+      "title": "102",
+      "content": "42. Az EBFO vezetője informatikai biztonsági kérdésekben irányítja, felügyeli és ellenőrzi az informatikai biztonsági előírások teljesítésével összefüggő tevékenységet, az ORFK és a központi rendszerek vonatkozásában ellátja az Ibtv. 13. §-ában az e-biztonságért felelős számára meghatározott feladatokat, így különösen"
+    },
+    {
+      "provision_ref": "s103",
+      "section": "103",
+      "title": "103",
+      "content": "a) a központi rendszerek vonatkozásában gondoskodik a cselekvési terv elkészítéséről;"
+    },
+    {
+      "provision_ref": "s104",
+      "section": "104",
+      "title": "104",
+      "content": "b) az ORFK munkaállomásainak informatikai biztonsági felügyeletével összefüggésben működtetési korlátozásokat írhat elő és ellenőrizheti azok betartását;"
+    },
+    {
+      "provision_ref": "s105",
+      "section": "105",
+      "title": "105",
+      "content": "c) informatikai biztonsági ellenőrzéseket hajt végre;"
+    },
+    {
+      "provision_ref": "s106",
+      "section": "106",
+      "title": "106",
+      "content": "d) gondoskodik az ORFK felhasználóinak biztonságtudatossági képzéséről;"
+    },
+    {
+      "provision_ref": "s107",
+      "section": "107",
+      "title": "107",
+      "content": "e) jóváhagyja a Rendszerbiztonsági Tervet és a Hálózatbiztonsági Tervet."
+    },
+    {
+      "provision_ref": "s108",
+      "section": "108",
+      "title": "108",
+      "content": "43. Az e-biztonságért felelős tevékenysége során szükség szerint együttműködik az adatvédelmi tisztviselővel, a biztonsági vezetővel, a védelmi tiszttel, a biztonsági összekötővel, az informatikai üzemeltetésért felelős vezetővel, a rendszerüzemeltetővel, valamint az Ibtv.-ben és végrehajtási rendeleteiben meghatározott szervekkel."
+    },
+    {
+      "provision_ref": "s109",
+      "section": "109",
+      "title": "109",
+      "content": "44. Az e-biztonságért felelős információbiztonsági szempontból véleményezi az információbiztonságot érintő beszerzéseket és megkötendő megállapodásokat, illetve javaslatot tehet a már megkötött megállapodások módosítására, amennyiben azok nincsenek összhangban az elvárt biztonsági követelményekkel."
+    },
+    {
+      "provision_ref": "s110",
+      "section": "110",
+      "title": "110",
+      "content": "45. Az e-biztonságért felelős véleményezi az utasítás tárgyi hatálya alá tartozó beruházások információbiztonsági követelményeinek teljesülését, felügyeli azok megvalósítását a beruházás teljes életciklusa során."
+    },
+    {
+      "provision_ref": "s111",
+      "section": "111",
+      "title": "111",
+      "content": "46. A Rendőrség információbiztonságát érintő döntések előkészítését szolgáló egyeztetésekre – különösen a munkacsoport értekezletekre – meg kell hívni az e-biztonságért felelőst."
+    },
+    {
+      "provision_ref": "s112",
+      "section": "112",
+      "title": "112",
+      "content": "47."
+    },
+    {
+      "provision_ref": "s113",
+      "section": "113",
+      "title": "113",
+      "content": "48. Az e-biztonságért felelős kijelölése, illetve személyi változása esetén a területi szerv vezetője soron kívül tájékoztatja az EBFO vezetőjét."
+    },
+    {
+      "provision_ref": "s114",
+      "section": "114",
+      "title": "114",
+      "content": "49."
+    },
+    {
+      "provision_ref": "s115",
+      "section": "115",
+      "title": "115",
+      "content": "50. A Rendőrségen központi, területi és helyi szintű informatikai rendszerek üzemeltethetők, melyekről az informatikai üzemeltetésért felelős vezető naprakész nyilvántartást vezet."
+    },
+    {
+      "provision_ref": "s116",
+      "section": "116",
+      "title": "116",
+      "content": "50/A. Az ORFK informatikai üzemeltetésért felelős vezető az INFO vezetője."
+    },
+    {
+      "provision_ref": "s117",
+      "section": "117",
+      "title": "117",
+      "content": "51. Az INFO vezetője irányítja a Rendőrség informatikai és telekommunikációs üzemeltetési tevékenységét a központi rendszerek tekintetében."
+    },
+    {
+      "provision_ref": "s118",
+      "section": "118",
+      "title": "118",
+      "content": "52. Központi szintű informatikai infrastruktúra üzemeltetés során biztonsági esemény vagy kritikus hibajavítás esetén az infrastrukturális alrendszerek, szolgáltatások ideiglenes vagy időszakos szüneteltetéséről, felfüggesztéséről az INFO vezetője, területi és helyi rendszer esetén a területi szerv informatikai üzemeltetésért felelős vezetője dönthet."
+    },
+    {
+      "provision_ref": "s119",
+      "section": "119",
+      "title": "119",
+      "content": "53. Az üzemeltetésért és a fejlesztésért felelős, továbbá az e-biztonságért felelős – egymással együttműködve – úgy köteles eljárni, hogy a rendszer teljes életciklusában megvalósuljon és biztosított legyen a rendszerben kezelt adatok és információk bizalmassága, sértetlensége és rendelkezésre állása, valamint a rendszer és elemeinek sértetlensége és rendelkezésre állása zárt, teljes körű, folytonos és kockázatokkal arányos védelme."
+    },
+    {
+      "provision_ref": "s120",
+      "section": "120",
+      "title": "120",
+      "content": "54. A szakmai adatgazda feladatai:"
+    },
+    {
+      "provision_ref": "s121",
+      "section": "121",
+      "title": "121",
+      "content": "a) igényelt jogosultságok elbírálása;"
+    },
+    {
+      "provision_ref": "s122",
+      "section": "122",
+      "title": "122",
+      "content": "b) a hozzá rendelt adatállomány és szolgáltatás vonatkozásában a kockázatok mértékének a bizalmasság, rendelkezésre állás és sértetlenség szempontjából történő meghatározása, az 1. mellékletben foglaltak alapján;"
+    },
+    {
+      "provision_ref": "s123",
+      "section": "123",
+      "title": "123",
+      "content": "c) a felelősségi körébe tartozó információs vagyonelemekre vonatkozó szakmai döntések meghozatala;"
+    },
+    {
+      "provision_ref": "s124",
+      "section": "124",
+      "title": "124",
+      "content": "d) az információbiztonsági követelmények alapján az információbiztonsági kockázatok felmérése;"
+    },
+    {
+      "provision_ref": "s125",
+      "section": "125",
+      "title": "125",
+      "content": "e) a hozzáférésre jogosult felhasználók adatainak és jogosultságainak naprakész nyilvántartása;"
+    },
+    {
+      "provision_ref": "s126",
+      "section": "126",
+      "title": "126",
+      "content": "f) az érintett szakmai folyamatok kidolgozása;"
+    },
+    {
+      "provision_ref": "s127",
+      "section": "127",
+      "title": "127",
+      "content": "g) az adatszivárgás elleni védelem érdekében az adatosztályozás elvégzése;"
+    },
+    {
+      "provision_ref": "s128",
+      "section": "128",
+      "title": "128",
+      "content": "h) a kivezetés előtt álló, már a napi üzem során nem használt rendszerek szakmai gondozása, a kivezetés végrehajtása, annak koordinációja."
+    },
+    {
+      "provision_ref": "s129",
+      "section": "129",
+      "title": "129",
+      "content": "54/A. A szakmai adatgazda évente jelentésben összesíti az általa aktualizált és felügyelt szakmai folyamatokat, a szakmai kockázatok megjelölésével, státuszjelentést ad az adatosztályozásról. A jelentést a tárgyévet követő év május 31-ig az e-biztonságért felelősön keresztül a szervezet vezetője részére kell felterjeszteni."
+    },
+    {
+      "provision_ref": "s130",
+      "section": "130",
+      "title": "130",
+      "content": "55. A rendszer üzemeltetéséért felelőst meg kell nevezni a Rendszerbiztonsági Tervben. A rendszerüzemeltetési feladatok konkrét meghatározását a munkaköri leírásban kell rögzíteni."
+    },
+    {
+      "provision_ref": "s131",
+      "section": "131",
+      "title": "131",
+      "content": "55/A. Az ORFK munkaállomásainak üzemeltetéséről külön megállapodás alapján a Készenléti Rendőrség informatikai üzemeltetéstámogatással foglalkozó szervezeti eleme gondoskodik."
+    },
+    {
+      "provision_ref": "s132",
+      "section": "132",
+      "title": "132",
+      "content": "56. A hálózat üzemeltetésért felelőst a hálózat vonatkozásában írásban meg kell nevezni a Hálózatbiztonsági Tervben. A hálózatüzemeltetési feladatok konkrét meghatározását a munkaköri leírásban kell rögzíteni."
+    },
+    {
+      "provision_ref": "s133",
+      "section": "133",
+      "title": "133",
+      "content": "57. A rendszerhez való hozzáférés engedélyezése előtt írásbeli nyilatkozattételre kell kötelezni a hozzáférési jogosultságot igénylő személyt, felhasználót, aki nyilatkozatával igazolja, hogy a rendszer használatához kapcsolódó, rá vonatkozó biztonsági szabályokat és kötelezettségeket megismerte, saját felelősségére betartja."
+    },
+    {
+      "provision_ref": "s134",
+      "section": "134",
+      "title": "134",
+      "content": "11. Együttműködés a hatóságokkal"
+    },
+    {
+      "provision_ref": "s135",
+      "section": "135",
+      "title": "135",
+      "content": "58. A területi szerv vezetője az e-biztonságért felelős útján az Ibtv.-ben meghatározott hatósági bejelentéssel kapcsolatos feladatainak ellátásáról tájékoztatja az EBFO vezetőjét."
+    },
+    {
+      "provision_ref": "s136",
+      "section": "136",
+      "title": "136",
+      "content": "59. A kibertérből származó kockázatokra vonatkozó figyelmeztetéseket az e-biztonságért felelős fogadja az eseménykezelő központtól, azokat elemzi, és ha intézkedés szükséges, azok végrehajtásáról tájékoztatja az EBFO-t."
+    },
+    {
+      "provision_ref": "s137",
+      "section": "137",
+      "title": "137",
+      "content": "60. Az e-biztonságért felelős a biztonsági események felderítése, elhárítása és megelőzése érdekében kapcsolatot tart az eseménykezelő központtal."
+    },
+    {
+      "provision_ref": "s138",
+      "section": "138",
+      "title": "138",
+      "content": "12. Információbiztonsági kockázatok kezelése"
+    },
+    {
+      "provision_ref": "s139",
+      "section": "139",
+      "title": "139",
+      "content": "61. A kockázatkezelés célja, hogy a Rendőrség képes legyen azonosítani az információs vagyontárgyait veszélyeztető kockázati tényezőket, és az azonosított kockázatokkal arányos védelmi intézkedéseket dolgozzon ki az információs vagyontárgyak védelmének érdekében."
+    },
+    {
+      "provision_ref": "s140",
+      "section": "140",
+      "title": "140",
+      "content": "62. Az ORFK az általa használt kockázatkezelési módszertanát az ORFK integrált kockázatkezelési szabályzatában írja elő."
+    },
+    {
+      "provision_ref": "s141",
+      "section": "141",
+      "title": "141",
+      "content": "63. Az ORFK az általa üzemeltetett vagy szolgáltatásként igénybe vett rendszer kockázatfelmérését és kockázatelemzését az adott rendszer Rendszerbiztonsági Tervében valósítja meg, melyet az erre a célra rendszeresített irányítás-, kockázat- és megfelelésmenedzsment rendszerben naprakész állapotban tartva dokumentál, meghatározva egyes kockázati elemek felelőseit és a kockázatok elhárításában tevékenyen részt vevőket."
+    },
+    {
+      "provision_ref": "s142",
+      "section": "142",
+      "title": "142",
+      "content": "64. A Rendőrség a rendszereit összekapcsoló informatikai infrastruktúra kockázatfelmérését és kockázatelemzését a Hálózatbiztonsági Tervében valósítja meg, melyet az erre a célra rendszeresített irányítás-, kockázat- és megfelelés-menedzsment rendszerben naprakész állapotban tartva dokumentál, meghatározva egyes kockázati elemek felelőseit és a kockázatok elhárításában tevékenyen részt vevőket."
+    },
+    {
+      "provision_ref": "s143",
+      "section": "143",
+      "title": "143",
+      "content": "65. Az ORFK a felmért és dokumentált folyamatai kapcsán a BCP-vel összhangban folyamatalapú kockázatelemzést végez a kockázatért felelős és a kockázat elhárításában tevékenyen részt vevő bevonásával, a kockázatok kezelésének elvárt minősége érdekében."
+    },
+    {
+      "provision_ref": "s144",
+      "section": "144",
+      "title": "144",
+      "content": "66. A Rendszerbiztonsági Tervben és a Hálózatbiztonsági Tervben meg kell jeleníteni a maradványkockázati elemeket is."
+    },
+    {
+      "provision_ref": "s145",
+      "section": "145",
+      "title": "145",
+      "content": "13. Információbiztonsági feladatok tervezése, megvalósítása"
+    },
+    {
+      "provision_ref": "s146",
+      "section": "146",
+      "title": "146",
+      "content": "67. Az információbiztonsági célok elérése és a kockázatok csökkentésére tervezett intézkedések összehangolt megvalósítása érdekében a javasolt intézkedéseket a rendszerbiztonsági tervek és a Hálózatbiztonsági Terv alapján kell összeállítani."
+    },
+    {
+      "provision_ref": "s147",
+      "section": "147",
+      "title": "147",
+      "content": "68. A szervezet vezetője az információbiztonsági feladatokat felelőshöz és határidőhöz rendelten hagyja jóvá, elfogadva a maradványkockázatokat. Meg kell határozni"
+    },
+    {
+      "provision_ref": "s148",
+      "section": "148",
+      "title": "148",
+      "content": "a) az intézkedéseket,"
+    },
+    {
+      "provision_ref": "s149",
+      "section": "149",
+      "title": "149",
+      "content": "b) az intézkedések elvárt célját és a célok mérési módszerét,"
+    },
+    {
+      "provision_ref": "s150",
+      "section": "150",
+      "title": "150",
+      "content": "c) az intézkedések erőforrás szükségletét,"
+    },
+    {
+      "provision_ref": "s151",
+      "section": "151",
+      "title": "151",
+      "content": "d) az erőforrások forrását."
+    },
+    {
+      "provision_ref": "s152",
+      "section": "152",
+      "title": "152",
+      "content": "68/A. A védelmi intézkedések értékelése céljából az ORFK és a területi szerv vezetője által meghatározott gyakorisággal a külső audit lefolytatására független értékelőket kell felkérni."
+    },
+    {
+      "provision_ref": "s153",
+      "section": "153",
+      "title": "153",
+      "content": "14. Beszámolás az információbiztonsági feladatok végrehajtásáról"
+    },
+    {
+      "provision_ref": "s154",
+      "section": "154",
+      "title": "154",
+      "content": "69. A területi szerv e-biztonságért felelőse évente jelentésben értékeli a területi szerv és az alárendelt adatkezelő szervek informatikai biztonsági helyzetét, felülvizsgálja az informatikai biztonsági szabályzatot."
+    },
+    {
+      "provision_ref": "s155",
+      "section": "155",
+      "title": "155",
+      "content": "70. Az értékelő jelentést minden év március 31-ig a területi szerv vezetőjének, valamint az EBFO vezetőjén keresztül a gazdasági országos rendőrfőkapitány-helyettes részére kell felterjeszteni."
+    },
+    {
+      "provision_ref": "s156",
+      "section": "156",
+      "title": "156",
+      "content": "71. Az értékelő jelentésekből készített országos helyzetet összefoglaló jelentést minden év április 30-ig az országos rendőrfőkapitány részére kell felterjeszteni."
+    },
+    {
+      "provision_ref": "s157",
+      "section": "157",
+      "title": "157",
+      "content": "72. Az ORFK e-biztonságért felelőse az Ibtv.-ben és végrehajtási rendeleteiben meghatározott követelmények teljesüléséről az illetékességi területén az érintett szakterületről tájékoztatást vagy adatot kérhet be."
+    },
+    {
+      "provision_ref": "s158",
+      "section": "158",
+      "title": "158",
+      "content": "15. Személyi biztonság"
+    },
+    {
+      "provision_ref": "s159",
+      "section": "159",
+      "title": "159",
+      "content": "73. Amennyiben nemzetbiztonsági ellenőrzés alá eső munkaköröket ellátó személyek esetén kockázati tényező merül fel, a jogosultságokat azonnal vissza kell vonni, ezzel egyidejűleg az EBFO-t tájékoztatni kell."
+    },
+    {
+      "provision_ref": "s160",
+      "section": "160",
+      "title": "160",
+      "content": "74. A felhasználó köteles az e-biztonságért felelős által meghatározott módon és időközönként információbiztonsági tudatosságot fokozó képzésen részt venni. A biztonságtudatossági képzés célja az érintett személyek felkészítése a belső fenyegetések felismerésére és a jelentési kötelezettségek tudatosítása."
+    },
+    {
+      "provision_ref": "s161",
+      "section": "161",
+      "title": "161",
+      "content": "75. A rendszerüzemeltetői és a hálózatüzemeltetői feladatokat ellátó állomány képzéséről az egyes rendszerek és a hálózat vonatkozásában a Rendszerbiztonsági Terv és a Hálózatbiztonsági Terv rendelkezik."
+    },
+    {
+      "provision_ref": "s162",
+      "section": "162",
+      "title": "162",
+      "content": "16. A beosztás, megbízás megszűnésével vagy munkakör változásával kapcsolatos információvédelmi feladatok"
+    },
+    {
+      "provision_ref": "s163",
+      "section": "163",
+      "title": "163",
+      "content": "76. Az utasítás személyi hatálya alá tartozókkal szemben érvényesíteni kell a jogviszony megszűnése vagy megváltozása utáni időszakra vonatkozó titoktartási megállapodások megszegésének jogkövetkezményeit."
+    },
+    {
+      "provision_ref": "s164",
+      "section": "164",
+      "title": "164",
+      "content": "77. Munkakör változás esetén, illetve a foglalkoztatási jogviszony megszűnésével vagy megváltozásával egyidejűleg intézkedni kell a személynek az utasítás tárgyi hatálya alá tartozó rendszerben levő hozzáférési jogosultságainak, egyéni hitelesítő eszközeinek a felülvizsgálatára, illetve visszavonására, továbbá el kell számoltatni a rábízott informatikai eszközökkel."
+    },
+    {
+      "provision_ref": "s165",
+      "section": "165",
+      "title": "165",
+      "content": "17. Fizikai és környezeti biztonság"
+    },
+    {
+      "provision_ref": "s166",
+      "section": "166",
+      "title": "166",
+      "content": "78. A rendszer védelmét a rendszer biztonsági osztályba sorolásának megfelelő fizikai biztonság kialakításával kell biztosítani. A rendszer fizikai és környezeti védelmi elemeit a Rendszerbiztonsági Tervben kell rögzíteni."
+    },
+    {
+      "provision_ref": "s167",
+      "section": "167",
+      "title": "167",
+      "content": "79. A hálózati aktív és passzív eszköz fizikai és környezeti védelmi elemeit a Hálózatbiztonsági Tervben és az erre a célra rendszeresített irányítás-, kockázat- és megfelelésmenedzsment rendszerben kell rögzíteni."
+    },
+    {
+      "provision_ref": "s168",
+      "section": "168",
+      "title": "168",
+      "content": "80. Az olyan helyiségeket, ahol informatikai eszközökkel történik a munkavégzés, távollét esetén a jogosulatlan hozzáférést megakadályozó módon zárva kell tartani."
+    },
+    {
+      "provision_ref": "s169",
+      "section": "169",
+      "title": "169",
+      "content": "81. Az új építésű épületek vagy helyiségek esetében fel kell mérni, hogy ott milyen biztonsági osztályú rendszert fognak üzemeltetni, és ennek megfelelően kell a fizikai környezetet kialakítani."
+    },
+    {
+      "provision_ref": "s170",
+      "section": "170",
+      "title": "170",
+      "content": "82. Amennyiben a személyes felügyelet nem biztosított, az informatikai erőforrásokat koncentráltan tartalmazó helyiségek bejáratát zárva kell tartani. Munkaidőn túl a belépés csak előzetes bejelentkezés és engedélyezés után szabályozott módon lehetséges."
+    },
+    {
+      "provision_ref": "s171",
+      "section": "171",
+      "title": "171",
+      "content": "83. Azokon az épületeken belül, ahol rendszer üzemel, a nap 24 órájára személyi vagy biztonság technikai felügyeletet kell biztosítani."
+    },
+    {
+      "provision_ref": "s172",
+      "section": "172",
+      "title": "172",
+      "content": "84. A belépési eljárásokat és a belépési jogosultságok rendszerét minden olyan helyiségben szabályozni és ellenőrizhetően dokumentálni kell, ahol rendszer vagy annak eleme üzemel."
+    },
+    {
+      "provision_ref": "s173",
+      "section": "173",
+      "title": "173",
+      "content": "85. A tűzvédelmi előírásokat az adott épületre vonatkozóan annak megfelelően kell kialakítani, hogy az épületben milyen biztonsági osztályba sorolt rendszer üzemel."
+    },
+    {
+      "provision_ref": "s174",
+      "section": "174",
+      "title": "174",
+      "content": "86. Az informatikai erőforrásokat koncentráltan tartalmazó helyiségeket, automatikus működtetésű oltórendszerrel és szellőztető rendszerrel kell ellátni."
+    },
+    {
+      "provision_ref": "s175",
+      "section": "175",
+      "title": "175",
+      "content": "87. Az elektromos és szünetmentes hálózatot, a túlfeszültség-, az érintés- és villámvédelmet, valamint a vészkikapcsoló, továbbá a szükségvilágítást biztosító berendezéseket az adott épületre vonatkozóan annak megfelelően kell kialakítani, hogy az épületben milyen biztonsági osztályba sorolt rendszer üzemel."
+    },
+    {
+      "provision_ref": "s176",
+      "section": "176",
+      "title": "176",
+      "content": "88. Az energiaellátás biztonsága érdekében a szünetmentes tápegység mellett szükség-áramellátó diesel-elektromos gépcsoportot is telepíteni kell, amely automatikus indítású és szabályozású, ezen kívül teljesítménye képes kiszolgálni a számítástechnikai eszközökön túl az azok működéséhez szükséges segédüzemi berendezéseket (különösen a klímaberendezéseket) is."
+    },
+    {
+      "provision_ref": "s177",
+      "section": "177",
+      "title": "177",
+      "content": "89. A hőmérséklet és páratartalom szintjét az informatikai erőforrásokat koncentráltan tartalmazó helyiségekben szabályozni kell."
+    },
+    {
+      "provision_ref": "s178",
+      "section": "178",
+      "title": "178",
+      "content": "90. Az informatikai erőforrásokat koncentráltan tartalmazó helyiségekben csak az elengedhetetlenül szükséges közműhálózat csatlakozhat, a helyiségen belül nem mehet át víz-, gáz-, csatorna és egyéb közművezeték, felette és a határoló falfelületek mentén vizesblokkot tartalmazó helyiségrész nem lehet, az esetleges vízbetörés érzékelését biztosítani kell."
+    },
+    {
+      "provision_ref": "s179",
+      "section": "179",
+      "title": "179",
+      "content": "91. Az informatikai erőforrásokat koncentráltan tartalmazó helyiségekben a nyílászárókat zártságot ellenőrző eszközzel kell ellátni, a belső terek védelmét mozgásérzékelővel kell biztosítani. A védelem ki- és bekapcsolása a bejáraton kívül elhelyezett vezérlővel történhet."
+    },
+    {
+      "provision_ref": "s180",
+      "section": "180",
+      "title": "180",
+      "content": "92. Az informatikai erőforrásokat koncentráltan tartalmazó helyiségek ablakait betekintés és behatolás ellen védő biztonsági fóliával kell védeni. Ablakok elkerülhetetlen létesítése esetén azok közforgalomtól elzárt területre, belső udvarra kell, hogy nézzenek."
+    },
+    {
+      "provision_ref": "s181",
+      "section": "181",
+      "title": "181",
+      "content": "93. Az informatikai erőforrásokat koncentráltan tartalmazó helyiségekben a padlóburkolatoknak, az álpadlónak, a berendezési tárgyaknak antisztatikus kivitelűeknek kell lenniük."
+    },
+    {
+      "provision_ref": "s182",
+      "section": "182",
+      "title": "182",
+      "content": "94. Tilos az informatikai erőforrásokat koncentráltan tartalmazó helyiség funkciójától eltérő anyagot vagy eszközt tárolni."
+    },
+    {
+      "provision_ref": "s183",
+      "section": "183",
+      "title": "183",
+      "content": "95. A Rendőrség rendszereiről vagy azok elemeiről magáncélú hang- és képfelvétel készítése tilos."
+    },
+    {
+      "provision_ref": "s184",
+      "section": "184",
+      "title": "184",
+      "content": "96. Az adatkommunikációs kábelek fizikai védelme érdekében biztosítani kell, hogy az alkalmazott technológiák védjék a kábeleket mechanikai sérülés, elektromágneses zavarok, illegális rácsatlakozás, szándékos rongálás, szabotázs és lopás ellen."
+    },
+    {
+      "provision_ref": "s185",
+      "section": "185",
+      "title": "185",
+      "content": "18. Vagyonelemek kezelése, védelme és ellenőrzése"
+    },
+    {
+      "provision_ref": "s186",
+      "section": "186",
+      "title": "186",
+      "content": "97. Az utasítás tárgyi hatálya alá tartozó vagyonelemeket a rendszerüzemeltetőnek, illetve a hálózatüzemeltetőnek azonosítani kell, és nyilvántartást kell (a továbbiakban: Konfiguráció nyilvántartás) vezetni róluk."
+    },
+    {
+      "provision_ref": "s187",
+      "section": "187",
+      "title": "187",
+      "content": "98. Az információs vagyonelemeket és az információfeldolgozó eszközöket egyedi azonosító alapján azonosítani kell, ezeket a vagyonelemeket leltárba kell venni, és azt naprakészen kell tartani."
+    },
+    {
+      "provision_ref": "s188",
+      "section": "188",
+      "title": "188",
+      "content": "99. A Konfiguráció nyilvántartást az utasítás tárgyi hatálya alá tartozó valamennyi rendszerre (hálózatra, információs rendszerekre és a rendszerekhez hozzáférést biztosító eszközökre) el kell készíteni, melyet a hálózat tekintetében a Hálózatbiztonsági Tervben, az információs rendszerek tekintetében a Rendszerbiztonsági Tervben és az erre a célra rendszeresített irányítás-, kockázat- és megfelelésmenedzsment rendszerben kell rögzíteni, valamint ki kell jelölni a vagyonelem felelősét."
+    },
+    {
+      "provision_ref": "s189",
+      "section": "189",
+      "title": "189",
+      "content": "100. A Konfiguráció nyilvántartásnak pontosan tükröznie kell az utasítás hatálya alá tartozó elektronikus információs rendszerek aktuális állapotát és a hatókörébe eső valamennyi hardver- és szoftverelemet, továbbá tartalmaznia kell a szükséges és elégséges licenc-, valamint tanúsítványállományt."
+    },
+    {
+      "provision_ref": "s190",
+      "section": "190",
+      "title": "190",
+      "content": "101. A rendszerekhez hozzáférést biztosító eszközök tekintetében a nyilvántartásnak tartalmaznia kell az eszköz valamennyi hardver-, szoftverelemét (típus, gyártási szám, azonosító, megnevezés, verziószám) és felhasználóit."
+    },
+    {
+      "provision_ref": "s191",
+      "section": "191",
+      "title": "191",
+      "content": "102. Az információs vagyonelemeket és az információfeldolgozó eszközöket egyedi azonosítóval kell ellátni."
+    },
+    {
+      "provision_ref": "s192",
+      "section": "192",
+      "title": "192",
+      "content": "103. Az informatikai eszközök (adathordozók) átadása, átvétele, szállítása, megsemmisítése kizárólag dokumentáltan történhet."
+    },
+    {
+      "provision_ref": "s193",
+      "section": "193",
+      "title": "193",
+      "content": "104. Az utasítás hatálya alá tartozó rendszerekben kizárólag az engedélyezett és a Konfiguráció nyilvántartásban szereplő vagyonelemek, eszközök használhatók."
+    },
+    {
+      "provision_ref": "s194",
+      "section": "194",
+      "title": "194",
+      "content": "105. A jóváhagyott konfigurációban bekövetkező bármilyen változtatás, beleértve a konfiguráció egészének vagy egy elemének áthelyezését is, amennyiben rendelkezésre áll, az ORFK által rendszeresített változáskezelést támogató informatikai rendszer alapján lehetséges."
+    },
+    {
+      "provision_ref": "s195",
+      "section": "195",
+      "title": "195",
+      "content": "106. A konfiguráció engedély nélküli megváltoztatását biztonsági eseményként kell kezelni, és ki kell vizsgálni."
+    },
+    {
+      "provision_ref": "s196",
+      "section": "196",
+      "title": "196",
+      "content": "107. A jogosulatlan rendszerelemek automatikus észlelésére automatizált mechanizmusokat kell működtetni."
+    },
+    {
+      "provision_ref": "s197",
+      "section": "197",
+      "title": "197",
+      "content": "108. Az eszközök csak a zárt helyiségben hagyhatóak felügyelet nélkül."
+    },
+    {
+      "provision_ref": "s198",
+      "section": "198",
+      "title": "198",
+      "content": "109. A Rendőrség által biztosított felhasználói eszközöket jelszavas védelemmel kell ellátni. Az eszköz zárolásra kerül 5 perc inaktivitást követően."
+    },
+    {
+      "provision_ref": "s199",
+      "section": "199",
+      "title": "199",
+      "content": "110. Az utasítás hatálya alá tartozó létesítményekben hosszabb munkaszünet idejére el kell zárni a védendő információkat tartalmazó dokumentumokat és adattároló eszközöket."
+    },
+    {
+      "provision_ref": "s200",
+      "section": "200",
+      "title": "200",
+      "content": "111. Az eszközök képernyőjén a védendő dokumentumokat úgy szabad kezelni, hogy azok tartalmát illetéktelen személyek ne ismerhessék meg."
+    },
+    {
+      "provision_ref": "s201",
+      "section": "201",
+      "title": "201",
+      "content": "19. Adathordozók védelme"
+    },
+    {
+      "provision_ref": "s202",
+      "section": "202",
+      "title": "202",
+      "content": "112. Az adatok tárolására szolgáló külső adathordozókat nyilvántartásba kell venni, a nyilvántartás naprakészen tartása az informatikai üzemeltetésért felelős vezető feladata."
+    },
+    {
+      "provision_ref": "s203",
+      "section": "203",
+      "title": "203",
+      "content": "113. A nyilvántartásba vétellel kell biztosítani az adathordozó nyomonkövethetőségét, ezáltal a rajta tárolt adat mozgásának ellenőrizhetőségét, továbbá a személyi felelősség megállapíthatóságát."
+    },
+    {
+      "provision_ref": "s204",
+      "section": "204",
+      "title": "204",
+      "content": "114. Az adathordozó vírusellenőrzéséről az informatikai üzemeltetésért felelős vezetőnek központilag menedzselt rendszerrel kell gondoskodni."
+    },
+    {
+      "provision_ref": "s205",
+      "section": "205",
+      "title": "205",
+      "content": "115. A beépített adathordozóval ellátott rendszer önmagában is adathordozónak minősül. Adathordozónak kell továbbá tekinteni a digitális adatok tárolására és feldolgozására alkalmas mobil eszközöket."
+    },
+    {
+      "provision_ref": "s206",
+      "section": "206",
+      "title": "206",
+      "content": "116. Az adatot tartalmazó adathordozókat védeni kell a jogosulatlan hozzáféréstől, visszaéléstől vagy megrongálódástól."
+    },
+    {
+      "provision_ref": "s207",
+      "section": "207",
+      "title": "207",
+      "content": "117. Selejtezés alkalmával minden adathordozó tartalmát dokumentáltan törölni kell, ezután olyan fizikai roncsolással kell megsemmisíteni, hogy újbóli használatba vétele lehetetlenné váljon. A megsemmisítésről jegyzőkönyvet kell felvenni."
+    },
+    {
+      "provision_ref": "s208",
+      "section": "208",
+      "title": "208",
+      "content": "118. A mobil eszközöket biztonságos módon kell kezelni, annak érdekében, hogy ne kerülhessenek illetéktelen felhasználásra, ezért a rajta tárolt információkat, alkalmazás hozzáféréseket központi management eszközzel védeni kell."
+    },
+    {
+      "provision_ref": "s209",
+      "section": "209",
+      "title": "209",
+      "content": "119. Külső adathordozóra másolás előtt a felhasználónak vírusellenőrzést kell végrehajtania a másolandó adatállományon, a forrás munkaállomáson rendszeresített vírusellenőrző programmal."
+    },
+    {
+      "provision_ref": "s210",
+      "section": "210",
+      "title": "210",
+      "content": "20. A hozzáférés felügyelete"
+    },
+    {
+      "provision_ref": "s211",
+      "section": "211",
+      "title": "211",
+      "content": "120. Az információhoz és az információfeldolgozó eszközökhöz való hozzáférést korlátozni kell az arra jogosultak körére."
+    },
+    {
+      "provision_ref": "s212",
+      "section": "212",
+      "title": "212",
+      "content": "121. A felhasználók részére a rendszerhez történő hozzáférést a rendszer biztonsági beállításainak érvényesítése és azok ellenőrzését követően lehet biztosítani, amelyet a rendszerüzemeltető hajt végre a Rendszerbiztonsági Terv és a Hálózatbiztonsági Terv követelményei szerint."
+    },
+    {
+      "provision_ref": "s213",
+      "section": "213",
+      "title": "213",
+      "content": "122. A rendszernek alkalmasnak kell lenni a hozzáférési jogok egyedi vagy csoportszinten való megkülönböztetésére és szabályozására, valamint a felhasználók személyhez köthető egyedi azonosítására."
+    },
+    {
+      "provision_ref": "s214",
+      "section": "214",
+      "title": "214",
+      "content": "123. A felhasználót egyedi azonosítóval kell ellátni, melynek alapján nyomon követhető a rendszerben végzett tevékenysége."
+    },
+    {
+      "provision_ref": "s215",
+      "section": "215",
+      "title": "215",
+      "content": "124. A rendszerhez való hozzáférést a felhasználó megbízható azonosítása előzi meg. Ez történhet személyes használatra kiadott egyedi felhasználói névvel és ehhez tartozó, kizárólag a felhasználó által ismert jelszóval vagy a használt rendszer biztonsági osztályának megfelelő további azonosítással."
+    },
+    {
+      "provision_ref": "s216",
+      "section": "216",
+      "title": "216",
+      "content": "125. Minden felhasználó jelszava tekintetében a jelszavakra vonatkozó szabályok betartásának ellenőrzésére és érvényesítésére a rendszerben használt címtár felhasználóazonosító rendszerét, illetve az adott alkalmazás felhasználóazonosító rendszerét kell használni."
+    },
+    {
+      "provision_ref": "s217",
+      "section": "217",
+      "title": "217",
+      "content": "126. A felhasználó az első bejelentkezése után köteles azonnal megváltoztatni a jelszavát. Minden felhasználónak lehetőséget kell biztosítani arra, hogy jelszavát bármikor megváltoztathassa."
+    },
+    {
+      "provision_ref": "s218",
+      "section": "218",
+      "title": "218",
+      "content": "127. Amennyiben a jelszó kompromittálódásának gyanúja megalapozott, azt a felhasználó haladéktalanul köteles megváltoztatni."
+    },
+    {
+      "provision_ref": "s219",
+      "section": "219",
+      "title": "219",
+      "content": "128. Az informatikai üzemeltetésért felelős vezető az információbiztonság fenntartása érdekében az azonosítókat letilthatja, ha"
+    },
+    {
+      "provision_ref": "s220",
+      "section": "220",
+      "title": "220",
+      "content": "a) a jelszó kompromittálódásának gyanúja megalapozott;"
+    },
+    {
+      "provision_ref": "s221",
+      "section": "221",
+      "title": "221",
+      "content": "b) a felhasználó megsérti a rá vonatkozó adatkezelési szabályokat;"
+    },
+    {
+      "provision_ref": "s222",
+      "section": "222",
+      "title": "222",
+      "content": "c) a felhasználó foglalkoztatási jogviszonya megszűnt, szünetel vagy munkaköre megváltozott;"
+    },
+    {
+      "provision_ref": "s223",
+      "section": "223",
+      "title": "223",
+      "content": "d) az azonosítók azonnali letiltására utasítást kap az állományilletékes parancsnokától."
+    },
+    {
+      "provision_ref": "s224",
+      "section": "224",
+      "title": "224",
+      "content": "129. A jogosultságokat a munkavégzéshez minimálisan szükséges mértékű jogosultságokra kell korlátozni, a szükséges és elégséges ismeret elvének megfelelően."
+    },
+    {
+      "provision_ref": "s225",
+      "section": "225",
+      "title": "225",
+      "content": "130. Az erőforrásokhoz való hozzáférési jogosultságok kiadásánál törekedni kell a csoportszintű jogosultságok alkalmazására."
+    },
+    {
+      "provision_ref": "s226",
+      "section": "226",
+      "title": "226",
+      "content": "131. A felhasználók számára tiltani kell a következő tevékenységeket:"
+    },
+    {
+      "provision_ref": "s227",
+      "section": "227",
+      "title": "227",
+      "content": "a) BIOS hozzáférés;"
+    },
+    {
+      "provision_ref": "s228",
+      "section": "228",
+      "title": "228",
+      "content": "b) hardver telepítés;"
+    },
+    {
+      "provision_ref": "s229",
+      "section": "229",
+      "title": "229",
+      "content": "c) szoftver telepítés;"
+    },
+    {
+      "provision_ref": "s230",
+      "section": "230",
+      "title": "230",
+      "content": "d) hozzáférés a rendszerfájlokhoz (módosítás);"
+    },
+    {
+      "provision_ref": "s231",
+      "section": "231",
+      "title": "231",
+      "content": "e) rendszeridő és dátum módosítás;"
+    },
+    {
+      "provision_ref": "s232",
+      "section": "232",
+      "title": "232",
+      "content": "f) naplófájlok módosítása, törlése;"
+    },
+    {
+      "provision_ref": "s233",
+      "section": "233",
+      "title": "233",
+      "content": "g) operációs rendszer rendszerbeállításainak megváltoztatása;"
+    },
+    {
+      "provision_ref": "s234",
+      "section": "234",
+      "title": "234",
+      "content": "h) felhasználó jogainak megváltoztatása;"
+    },
+    {
+      "provision_ref": "s235",
+      "section": "235",
+      "title": "235",
+      "content": "i) szoftverterjesztés."
+    },
+    {
+      "provision_ref": "s236",
+      "section": "236",
+      "title": "236",
+      "content": "132. A rendszernek meg kell akadályoznia, hogy a nem privilegizált felhasználók privilegizált funkciókat hajtsanak végre, ideértve a biztonsági ellenintézkedések kikapcsolását, megkerülését vagy megváltoztatását."
+    },
+    {
+      "provision_ref": "s237",
+      "section": "237",
+      "title": "237",
+      "content": "133. A távoli hozzáférést, a vezeték nélküli hozzáférést és a privilegizált parancsok és biztonságkritikus információk eléréséhez távoli hozzáférési jogosultság megadását a Rendszerbiztonsági Terv és a Hálózatbiztonsági Terv követelményei alapján a szakmai adatgazda engedélyezheti."
+    },
+    {
+      "provision_ref": "s238",
+      "section": "238",
+      "title": "238",
+      "content": "134. A felhasználó számára csak olyan hálózatokhoz és hálózati szolgáltatásokhoz való hozzáférés biztosítható, amelyek használata engedélyezett a számára, beleértve, hogy rendelkezik megfelelő feltételekkel, és megkapta a szerepköréhez és feladatához kapcsolódó képzést."
+    },
+    {
+      "provision_ref": "s239",
+      "section": "239",
+      "title": "239",
+      "content": "135. A felhasználó hibájából bekövetkezett kompromittálódás vagy annak gyanúja esetén az informatikai üzemeltetésért felelős vezetőnek vizsgálni kell a felhasználói jogosultság azonnali felfüggesztésének indokoltságát."
+    },
+    {
+      "provision_ref": "s240",
+      "section": "240",
+      "title": "240",
+      "content": "136. A hozzáférési jogosultságokat a szakmai adatgazda személyügyi, munkaköri változások bekövetkezésekor minden esetben haladéktalanul felülvizsgálja, és indokolt esetben intézkedik a hozzáférési jogosultságok módosítására, visszavonására."
+    },
+    {
+      "provision_ref": "s241",
+      "section": "241",
+      "title": "241",
+      "content": "137. A 90 napja nem használt felhasználói fiókot és a hozzá tartozó postafiókot az informatikai üzemeltetésért felelős vezetőnek fel kell függeszteni."
+    },
+    {
+      "provision_ref": "s242",
+      "section": "242",
+      "title": "242",
+      "content": "138. A 90 napot meghaladó távollét, betegség esetén a felhasználó jogosultságait fel kell függeszteni, a helyettesítést a hozzáférési jogosultságok ideiglenes megváltoztatásával kell biztosítani."
+    },
+    {
+      "provision_ref": "s243",
+      "section": "243",
+      "title": "243",
+      "content": "139. Az e-biztonságért felelős feladata, hogy rendszeres információbiztonsági képzés keretében a felhasználók számára átadja a jelszavak használatával kapcsolatos ismereteket. A felkészítés alkalmával minden felhasználóban tudatosítani kell a helytelen jelszóhasználatból adódó veszélyeket és az ezzel járó felelősséget."
+    },
+    {
+      "provision_ref": "s244",
+      "section": "244",
+      "title": "244",
+      "content": "140. A rendszer- és alkalmazásszintű kontrollokat megkerülni képes, kiemelt jogokkal bíró programokat csak dokumentált és engedélyezett módon lehet használni. A programokat az e-biztonságért felelős jóváhagyásával a rendszerüzemeltető engedélyezheti."
+    },
+    {
+      "provision_ref": "s245",
+      "section": "245",
+      "title": "245",
+      "content": "141. Az utasítás hatálya alá tartozó rendszer nyitóoldalán a rendszer használatára vonatkozó figyelmeztetést kell közzétenni, amely ismerteti a rendszer engedélyezett használatának a feltételeit, és jelzi, hogy a felhasználó a Rendőrség rendszerét használja, a rendszerhasználatot az adatvédelmi szabályoknak megfelelően figyelhetik, rögzíthetik, naplózhatják, továbbá, hogy a rendszer jogosulatlan használata tilos, és büntetőjogi vagy polgárjogi felelősségre vonással járhat."
+    },
+    {
+      "provision_ref": "s246",
+      "section": "246",
+      "title": "246",
+      "content": "142. A figyelmeztetésben szerepeltetni kell, hogy a rendszer használatával a felhasználó tudomásul veszi a munkaköri feladatok ellátása érdekében biztosított rendszerhasználati jogosultság jogszerű gyakorlásának ellenőrzését, ennek érdekében a rendszerben végzett tevékenységének megfigyelését, naplózását és rögzítését."
+    },
+    {
+      "provision_ref": "s247",
+      "section": "247",
+      "title": "247",
+      "content": "21. Titkosítás"
+    },
+    {
+      "provision_ref": "s248",
+      "section": "248",
+      "title": "248",
+      "content": "143. Kriptográfiai mechanizmusokat kell alkalmazni"
+    },
+    {
+      "provision_ref": "s249",
+      "section": "249",
+      "title": "249",
+      "content": "a) az utasítás tárgyi hatálya alá tartozó informatikai szolgáltatásokkal kapcsolatos digitális adathordozókon tárolt információk bizalmasságának és sértetlenségének a védelmére, a Rendszerbiztonsági Tervben és a Hálózatbiztonsági Tervben rögzítettek szerint;"
+    },
+    {
+      "provision_ref": "s250",
+      "section": "250",
+      "title": "250",
+      "content": "b) az adatátvitel során az adatok jogosulatlan felfedése ellen, kivéve, ha az átvitel más, az érintett szervezet által meghatározott alternatív fizikai ellenintézkedéssel védett;"
+    },
+    {
+      "provision_ref": "s251",
+      "section": "251",
+      "title": "251",
+      "content": "c) a távoli hozzáférés munkaszakaszok bizalmasságának és sértetlenségének a védelmére;"
+    },
+    {
+      "provision_ref": "s252",
+      "section": "252",
+      "title": "252",
+      "content": "d) a naplóinformáció és a naplókezelő eszköz sértetlenségének védelmére."
+    },
+    {
+      "provision_ref": "s253",
+      "section": "253",
+      "title": "253",
+      "content": "144. A titkosító kulcsok használatát, védelmét a Rendszerbiztonsági Tervben és a Hálózatbiztonsági Tervben meghatározottak szerint kell biztosítani, azok teljes életciklusára kiterjedően."
+    },
+    {
+      "provision_ref": "s254",
+      "section": "254",
+      "title": "254",
+      "content": "145. Nyilvános kulcsú infrastruktúra alapú hitelesítés esetén a tanúsítványok érvényességét az informatikai üzemeltetésért felelős vezetőnek ellenőriznie kell."
+    },
+    {
+      "provision_ref": "s255",
+      "section": "255",
+      "title": "255",
+      "content": "22. Az üzemeltetés biztonsága"
+    },
+    {
+      "provision_ref": "s256",
+      "section": "256",
+      "title": "256",
+      "content": "146. Az üzemeltetési eljárásokat a Rendszerbiztonsági Tervben dokumentálni kell, és csak annak a felhasználónak lehet hozzáférhetővé tenni, akinek ez a munkaköri feladatainak ellátásához feltétlenül szükséges."
+    },
+    {
+      "provision_ref": "s257",
+      "section": "257",
+      "title": "257",
+      "content": "147. Dokumentált és engedélyezett módon kell kezelni minden olyan szervezeti, folyamatbeli, az információ feldolgozó rendszerelemet és rendszerkonfigurációt, valamint a rendszert és a hálózatot érintő változtatást vagy hibát, amelyeknek hatása van vagy lehet az információbiztonságra."
+    },
+    {
+      "provision_ref": "s258",
+      "section": "258",
+      "title": "258",
+      "content": "148. Az INFO vezetőjének a változtatások központi nyilvántartását úgy kell vezetni, hogy visszakereshető legyen minden, a rendszerben megvalósított változtatás dokumentációja."
+    },
+    {
+      "provision_ref": "s259",
+      "section": "259",
+      "title": "259",
+      "content": "149. Minden változtatás végrehajtása előtt el kell végezni a változtatás tesztelését, a rendszerkonfiguráció megváltoztatása előtt az új verziót mindig tesztelni és a Rendszerbiztonsági Tervben rögzíteni kell."
+    },
+    {
+      "provision_ref": "s260",
+      "section": "260",
+      "title": "260",
+      "content": "150. Az informatikai üzemeltetésért felelős vezetőnek minden változtatás engedélyezése előtt a változtatás elvégzésének információbiztonságra és az Üzletmenet-folytonosságra gyakorolt hatását értékelni kell."
+    },
+    {
+      "provision_ref": "s261",
+      "section": "261",
+      "title": "261",
+      "content": "151. A rendszerhez alapkonfigurációt kell összeállítani, azt dokumentálni kell, és karban kell tartani. Változatlan állapotban meg kell őrizni a rendszer alapkonfigurációját és annak előző verzióját, hogy szükség esetén lehetővé váljon az erre való visszatérés."
+    },
+    {
+      "provision_ref": "s262",
+      "section": "262",
+      "title": "262",
+      "content": "152. A szükséges rendszerteljesítmény biztosítása érdekében az erőforrások használatát nyomon kell követni, optimalizálni kell és a jövőbeni kapacitásszükségletet előre kell jelezni."
+    },
+    {
+      "provision_ref": "s263",
+      "section": "263",
+      "title": "263",
+      "content": "153. A rendszerüzemeltetésért felelős feladata, hogy folyamatosan figyelje a meglévő erőforrásokat és a várható kapacitás igényeket, illetve nyomon kövesse a rendszerek kihasználtságát."
+    },
+    {
+      "provision_ref": "s264",
+      "section": "264",
+      "title": "264",
+      "content": "154. A Rendszerbiztonsági Terv alapján el kell különíteni a fejlesztési és éles üzemi környezeteket."
+    },
+    {
+      "provision_ref": "s265",
+      "section": "265",
+      "title": "265",
+      "content": "155. Az INFO vezetőjének a rendszer elemeinek védelme érdekében folyamatos teszteket, auditokat kell végezni az audit terv alapján."
+    },
+    {
+      "provision_ref": "s266",
+      "section": "266",
+      "title": "266",
+      "content": "156. Az éles üzemi rendszerek ellenőrzésére is kiterjedő informatikai auditok követelményeit és a vizsgálati tevékenységeket gondosan meg kell tervezni és jóvá kell hagyni azért, hogy a Rendőrség napi működésének megzavarását minimalizálni lehessen."
+    },
+    {
+      "provision_ref": "s267",
+      "section": "267",
+      "title": "267",
+      "content": "157. A felhasználónak a bekövetkezett hardverelem-meghibásodást haladéktalanul jelentenie kell a rendszerüzemeltető szervezetnek."
+    },
+    {
+      "provision_ref": "s268",
+      "section": "268",
+      "title": "268",
+      "content": "158. A Rendőrség információfeldolgozó berendezéseit a gyártó vagy a forgalmazó előírásai szerint kell karbantartani, folyamatos rendelkezésre állásuk és sértetlenségük biztosítása érdekében."
+    },
+    {
+      "provision_ref": "s269",
+      "section": "269",
+      "title": "269",
+      "content": "159. A karbantartásokat és a javításokat dokumentálni kell. Minden bejegyzésnek tartalmaznia kell a dátumot, a személyeket és a végzett tevékenységet, beleértve a telepített, kiszerelt, javított vagy eltávolított elem megnevezését és egyedi azonosító adatait, valamint a végrehajtott informatikai feladatokat is."
+    },
+    {
+      "provision_ref": "s270",
+      "section": "270",
+      "title": "270",
+      "content": "160. A rendszer vagy annak elemének karbantartása vagy javítása kizárólag előre meghatározott, az érintett szakterülettel egyeztetett időpontban történhet."
+    },
+    {
+      "provision_ref": "s271",
+      "section": "271",
+      "title": "271",
+      "content": "161. A munkaállomások és szerverek karbantartási feladatai között ellenőrizni kell a telepített szoftverek listáját és verzióját, valamint a kritikus és biztonsági frissítések, tanúsítványok állapotát, összevetve az ORFK által elfogadott, és erre a célra rendszeresített, licenc- és tanúsítványgazdálkodást támogató egységes rendszer alkalmazásával."
+    },
+    {
+      "provision_ref": "s272",
+      "section": "272",
+      "title": "272",
+      "content": "162. Az utasítás tárgyi hatálya alá tartozó rendszerek azon elemeire, amelyek esetén a karbantartáshoz szükséges információk vagy szakértelem a szervezeten belül nem áll rendelkezésre, a rendszerüzemeltetőnek rendelkeznie kell karbantartásra vonatkozó üzemeltetéstámogatási megállapodással."
+    },
+    {
+      "provision_ref": "s273",
+      "section": "273",
+      "title": "273",
+      "content": "163. Az eszközre csak olyan támogatási, illetőleg karbantartási megállapodás köthető, amely rögzíti, hogy az eszköz javítása során a külső személyek részére az adathordozó nem kerül átadásra."
+    },
+    {
+      "provision_ref": "s274",
+      "section": "274",
+      "title": "274",
+      "content": "164. A karbantartásokat és javításokat megelőzően és azok befejeztével – a használatbavétel előtt – az informatikai üzemeltetésért felelős vezetőnek teljes konfiguráció ellenőrzést kell végrehajtani."
+    },
+    {
+      "provision_ref": "s275",
+      "section": "275",
+      "title": "275",
+      "content": "165. A rendszer rendelkezésre állását korlátozó munkálatok felhasználókkal történő egyeztetése a rendszerüzemeltető feladata, amelynek során figyelembe kell venni a Rendszerbiztonsági Tervben vállalt szolgáltatási szint megállapodást."
+    },
+    {
+      "provision_ref": "s276",
+      "section": "276",
+      "title": "276",
+      "content": "166. A rendszer elemének selejtezését az informatikai üzemeltetésért felelős vezetőnek dokumentált módon kell végrehajtani. A selejtezésről minden esetben selejtezési jegyzőkönyvet kell készíteni, amelyet az iratkezelési szabályoknak megfelelően kell tárolni."
+    },
+    {
+      "provision_ref": "s277",
+      "section": "277",
+      "title": "277",
+      "content": "167. A rendszerüzemeltető felelős azért, hogy az eszközök újrafelhasználása esetén a korábbi használatból adódóan adatok ne vesszenek el, illetve az adatok bizalmassága ne sérüljön."
+    },
+    {
+      "provision_ref": "s278",
+      "section": "278",
+      "title": "278",
+      "content": "168. Az éles üzemű rendszeren elvégzendő szoftvertelepítést, frissítést szabályozott változáskezelési eljáráson keresztül dokumentáltan kell végrehajtani, melyet a Rendszerbiztonsági Tervben rögzíteni kell."
+    },
+    {
+      "provision_ref": "s279",
+      "section": "279",
+      "title": "279",
+      "content": "169. A rendszeren telepített szoftverekről, tanúsítványokról a rendszerüzemeltető naprakész nyilvántartást vezet az ORFK által elfogadott, és erre a célra rendszeresített, licenc- és tanúsítványgazdálkodást támogató egységes rendszer alkalmazásával. A nyilvántartásnak tartalmaznia kell a szoftver megnevezését, verziószámát és a rendszer azon elemeinek listáját, ahol beüzemelésre került."
+    },
+    {
+      "provision_ref": "s280",
+      "section": "280",
+      "title": "280",
+      "content": "170. Az operációs rendszerek és a felhasználói programok kereskedelmi forrásból beszerzett, jogtiszta programok vagy a Rendőrség által fejlesztett alkalmazások lehetnek."
+    },
+    {
+      "provision_ref": "s281",
+      "section": "281",
+      "title": "281",
+      "content": "171. Az operációs rendszer, az alkalmazás és a hálózati aktív eszköz szoftver verzióját, valamint biztonsági patch szintjét tesztelést követően lehetőség szerint a gyártói támogatással rendelkező, legmagasabb szintre kell hozni."
+    },
+    {
+      "provision_ref": "s282",
+      "section": "282",
+      "title": "282",
+      "content": "172. A biztonsági beállítások meghatározásánál figyelembe kell venni a Rendszerbiztonsági Terv és a Hálózatbiztonsági Terv követelményeit, valamint az egyes gyártók és információbiztonsági szervezetek által kiadott biztonsági megerősítési útmutatóit (hardening guide)."
+    },
+    {
+      "provision_ref": "s283",
+      "section": "283",
+      "title": "283",
+      "content": "173. A biztonsági beállításokat az e-biztonságért felelős bármikor ellenőrizheti, azokon változtatást, auditálást ő engedélyezhet."
+    },
+    {
+      "provision_ref": "s284",
+      "section": "284",
+      "title": "284",
+      "content": "174. A rendszert úgy kell beállítani, hogy a működése során keletkező nem nyilvános maradvány információk (különösen az átmeneti fájlok) bizalmasságát, sértetlenségét védje."
+    },
+    {
+      "provision_ref": "s285",
+      "section": "285",
+      "title": "285",
+      "content": "175. Új rendszer bevezetését megelőzően vagy abban az esetben, ha a már meglévő rendszer sérülékenységére vonatkozó információ merül fel, az EBFO vezetője gondoskodik a sérülékenységvizsgálat lefolytatásáról."
+    },
+    {
+      "provision_ref": "s286",
+      "section": "286",
+      "title": "286",
+      "content": "176. A sérülékenységvizsgálat a Rendőrség rendszereinek napi üzemét nem veszélyeztetheti, azt kizárólag előzetesen jóváhagyott eszközökkel, dokumentáltan lehet lefolytatni."
+    },
+    {
+      "provision_ref": "s287",
+      "section": "287",
+      "title": "287",
+      "content": "177. Meglévő rendszer esetén a biztonságot közvetlenül veszélyeztető hibákat a lehető leghamarabb javítani kell, vagy korrektív kontroll alkalmazásával csökkenteni a kockázatokat. Új rendszer esetén feltárt sérülékenységet a használatbavételig javítani kell."
+    },
+    {
+      "provision_ref": "s288",
+      "section": "288",
+      "title": "288",
+      "content": "178. A hálózatok ki- és bemeneteli pontjait minimalizálni kell, továbbá a ki- és bemeneti pontok adatforgalmát elektronikusan naplózni, és a naplófájlokat ellenőrizni kell."
+    },
+    {
+      "provision_ref": "s289",
+      "section": "289",
+      "title": "289",
+      "content": "179. Az informatikai üzemeltetésért felelős vezetőnek a rendszer minden arra alkalmas – megfelelő hardver- és szoftverkörnyezettel rendelkező – elemére jóváhagyott, központilag rendszeresített vírusellenőrző szoftvert kell telepítenie és naprakészen tartania."
+    },
+    {
+      "provision_ref": "s290",
+      "section": "290",
+      "title": "290",
+      "content": "180. Az informatikai üzemeltetésért felelős vezetőnek a hálózatra csatlakozó eszközök esetében központilag, a hálózatra nem csatlakozó eszközök esetében egyenként kell a vírusellenőrző rendszert felügyelni."
+    },
+    {
+      "provision_ref": "s291",
+      "section": "291",
+      "title": "291",
+      "content": "181. Amennyiben kártékony kód elemzése szükséges, azt az informatikai üzemeltetésért felelős vezetőnek külön külső adathordozón kell tárolni, amelyen más, kártékony kódot nem tartalmazó adat, dokumentum nem lehet. Az adathordozón látható módon fel kell tüntetni, hogy vírust, kártékony kódot tartalmaz."
+    },
+    {
+      "provision_ref": "s292",
+      "section": "292",
+      "title": "292",
+      "content": "182. A kéretlen és kártékony kódot tartalmazó elektronikus levelek kiszűrésére olyan központilag menedzselt szűrőt kell üzemeltetni, amely automatikusan központilag frissíti az adatbázisát, és frissíti a rendszert új verziók elérhetővé válásakor."
+    },
+    {
+      "provision_ref": "s293",
+      "section": "293",
+      "title": "293",
+      "content": "183. A biztonsági mentés célja az információ és az adatfeldolgozó szoftverek épségének és rendelkezésre állásának biztosítása. A hatékony biztonsági adatmentés érdekében a munkaállomásokon feldolgozott adatállományokat tárolni kizárólag szervereken és központi kiszolgálókon, valamint az adatmentésre szolgáló médián lehet. Bármilyen más helyen történő adattárolás még átmenetileg is tilos."
+    },
+    {
+      "provision_ref": "s294",
+      "section": "294",
+      "title": "294",
+      "content": "184. Az adatokról, szoftverekről és rendszerképekről a jóváhagyott mentési és archiválási szabályozásnak megfelelően a rendszerüzemeltetőnek dokumentáltan kell mentéseket készíteni, és visszaállítási teszteket kell végrehajtani, a Rendszerbiztonsági Tervben meghatározottak szerint."
+    },
+    {
+      "provision_ref": "s295",
+      "section": "295",
+      "title": "295",
+      "content": "185. A rendszerüzemeltetőnek és a hálózatüzemeltetőnek minden olyan adatot menteni kell, amely az auditálás, ellenőrzés eszköze lehet (különösen naplófájlok, riportok). Ezeket az adatokat a többi felhasználói, illetve rendszer adattól elkülönítetten kell menteni, és minimum öt évig meg kell őrizni."
+    },
+    {
+      "provision_ref": "s296",
+      "section": "296",
+      "title": "296",
+      "content": "186. A naplóbejegyzések vizsgálatát, így különösen a lokális és központi naplóbejegyzések gyűjtését, összefüggéseinek elemzését és jelentését integrált folyamattá kell alakítani, amely a veszélyes vagy tiltott tevékenységekre és történésekre megfelelően képes reagálni."
+    },
+    {
+      "provision_ref": "s297",
+      "section": "297",
+      "title": "297",
+      "content": "187. A rendszernek naplóznia kell a felhasználói tevékenységet, valamint a privilegizált felhasználó privilegizált jogosultsággal végzett tevékenységeit."
+    },
+    {
+      "provision_ref": "s298",
+      "section": "298",
+      "title": "298",
+      "content": "188. A naplózásra becsült mennyiségű naplóesemény elvárt ideig való tárolásához elegendő méretű tárkapacitást kell biztosítani."
+    },
+    {
+      "provision_ref": "s299",
+      "section": "299",
+      "title": "299",
+      "content": "189. Törekedni kell az automatizált naplóesemény-elemző rendszer alkalmazására."
+    },
+    {
+      "provision_ref": "s300",
+      "section": "300",
+      "title": "300",
+      "content": "190. A rendszerüzemeltetőnek a naplózási eseményeket tartalmazó adatokról a Rendszerbiztonsági Terv szerint biztonsági mentést kell készíteni."
+    },
+    {
+      "provision_ref": "s301",
+      "section": "301",
+      "title": "301",
+      "content": "191. A naplózó eszközt, illetve a naplóinformációt meg kell védeni a jogosulatlan hozzáféréstől, törléstől, kiiktatástól vagy módosítástól."
+    },
+    {
+      "provision_ref": "s302",
+      "section": "302",
+      "title": "302",
+      "content": "23. A hálózat biztonsága"
+    },
+    {
+      "provision_ref": "s303",
+      "section": "303",
+      "title": "303",
+      "content": "192. A hálózatüzemeltetőnek a rendszer hálózati elemeit menedzselni és felügyelni kell. A hálózatmenedzsment segítségével kell megoldani a hálózatok biztonságát és az infrastruktúra védelmét."
+    },
+    {
+      "provision_ref": "s304",
+      "section": "304",
+      "title": "304",
+      "content": "193. Olyan ellenőrző-felügyeleti eszközöket kell használni, amelyek biztosítják a hálózatokban kezelt és továbbított adatok biztonságát, és megóvják a hálózatot a jogosulatlan hozzáférésektől."
+    },
+    {
+      "provision_ref": "s305",
+      "section": "305",
+      "title": "305",
+      "content": "194. Az INFO vezetője gondoskodik a hálózatok végpontjain komplex fizikai és logikai védelem alkalmazásáról."
+    },
+    {
+      "provision_ref": "s306",
+      "section": "306",
+      "title": "306",
+      "content": "195. A Rendőrség hálózatából más hálózatba csak előre definiált és a hálózatüzemeltető által engedélyezett eszközzel és módon szabad csatlakozni."
+    },
+    {
+      "provision_ref": "s307",
+      "section": "307",
+      "title": "307",
+      "content": "195/A. A Rendőrség tulajdonában vagy használatában álló eszközön a vezeték nélküli (WiFi) internet- és belső hálózati hozzáférési pont (Hotspot) kialakítása kizárólag az INFO vezetőjének engedélyével történhet."
+    },
+    {
+      "provision_ref": "s308",
+      "section": "308",
+      "title": "308",
+      "content": "196. A hálózatüzemeltető gondoskodik a hálózati eszközökön a naplózás beállításáról és a hálózati eszközök rendszeridejének szinkronizálásáról."
+    },
+    {
+      "provision_ref": "s309",
+      "section": "309",
+      "title": "309",
+      "content": "197. A Hálózatbiztonsági Tervben dokumentálni kell az alkalmazott hálózati szolgáltatás biztonsági jellemzőit. Amennyiben több hálózati szolgáltatás működik a rendszerben, úgy ezek egymásra gyakorolt hatását is elemezni kell biztonsági szempontból. A hálózati szolgáltatások biztonsági beállítása, valamint annak ellenőrzése, karbantartása a hálózatüzemeltető feladata."
+    },
+    {
+      "provision_ref": "s310",
+      "section": "310",
+      "title": "310",
+      "content": "198. Az EBFO vezetője a rendszerek összekapcsolását csak a rendszerek közötti adatforgalom felügyeletét lehetővé tevő és biztonságát garantáló rendszer közbeiktatásával engedélyezheti."
+    },
+    {
+      "provision_ref": "s311",
+      "section": "311",
+      "title": "311",
+      "content": "199. A rendszerek összekapcsolásának feltétele, hogy a magasabb biztonsági osztályba sorolt rendszer követelményeit kell teljesíteni, valamint sérülékenységvizsgálatot kell lefolytatni."
+    },
+    {
+      "provision_ref": "s312",
+      "section": "312",
+      "title": "312",
+      "content": "200. Tilos a hálózat biztonságos működését zavaró vagy veszélyeztető információk, programok terjesztése."
+    },
+    {
+      "provision_ref": "s313",
+      "section": "313",
+      "title": "313",
+      "content": "201. A hálózat nem használható az alábbi tevékenységekre:"
+    },
+    {
+      "provision_ref": "s314",
+      "section": "314",
+      "title": "314",
+      "content": "a) a jogszabályokba ütköző cselekmények előkészítése vagy végrehajtása, így mások személyiségi jogainak megsértése (különösen rágalmazás), tiltott haszonszerzésre irányuló tevékenység (különösen piramisjáték), szerzői jogok megsértése (különösen szoftver nem jogszerű terjesztése);"
+    },
+    {
+      "provision_ref": "s315",
+      "section": "315",
+      "title": "315",
+      "content": "b) profitszerzést célzó (különösen kriptovaluta bányászat), direkt üzleti célú tevékenység és reklám;"
+    },
+    {
+      "provision_ref": "s316",
+      "section": "316",
+      "title": "316",
+      "content": "c) a hálózat, a kapcsolódó hálózatok, illetve ezek erőforrásainak rendeltetésszerű működését és biztonságát megzavaró, veszélyeztető tevékenység, ilyen információknak és programoknak a terjesztése;"
+    },
+    {
+      "provision_ref": "s317",
+      "section": "317",
+      "title": "317",
+      "content": "d) a hálózatot, a kapcsolódó hálózatokat, illetve erőforrásaikat indokolatlanul, túlzott mértékben, pazarló módon igénybe vevő tevékenység (különösen nem hivatali körlevelek, hálózati játékok, kéretlen reklámok);"
+    },
+    {
+      "provision_ref": "s318",
+      "section": "318",
+      "title": "318",
+      "content": "e) a hálózat erőforrásaihoz, a hálózaton elérhető adatokhoz történő illetéktelen hozzáférés, azok illetéktelen használata, eszközök és szolgáltatások – akár tesztelés céljából történő – túlzott mértékben való szisztematikus próbálgatása (különösen TCP port scan);"
+    },
+    {
+      "provision_ref": "s319",
+      "section": "319",
+      "title": "319",
+      "content": "f) a hálózat erőforrásainak a hálózaton elérhető adatoknak illetéktelen kezelése, módosítása, elérhetetlenné tétele, törlése vagy bármely károkozásra irányuló tevékenység;"
+    },
+    {
+      "provision_ref": "s320",
+      "section": "320",
+      "title": "320",
+      "content": "g) másokra nézve sértő, vallási, etnikai, politikai vagy más jellegű érzékenységét bántó, zaklató tevékenység (különösen pornográf anyagok közzététele);"
+    },
+    {
+      "provision_ref": "s321",
+      "section": "321",
+      "title": "321",
+      "content": "h) hálózati üzenetek, hálózati eszközök hamisítása, olyan látszat keltése, mintha egy üzenet más gépről vagy más felhasználótól származna (spoofing)."
+    },
+    {
+      "provision_ref": "s322",
+      "section": "322",
+      "title": "322",
+      "content": "202. Minden hálózati szolgáltatásra meg kell határozni a biztonsági mechanizmusokat, a szolgáltatási szinteket és a kezelési követelményeket, melyeket a Hálózatbiztonsági Tervben rögzíteni kell."
+    },
+    {
+      "provision_ref": "s323",
+      "section": "323",
+      "title": "323",
+      "content": "203. Csak a biztonsági architektúrával összhangban elhelyezett határvédelmi eszközökön, felügyelt interfészeken keresztül kapcsolódhat a rendszer külső hálózathoz vagy külső rendszerhez."
+    },
+    {
+      "provision_ref": "s324",
+      "section": "324",
+      "title": "324",
+      "content": "204. Az eszközök távdiagnosztikai és konfigurációs portjainak használata csak a hálózatüzemeltető engedélyével, dokumentáltan lehetséges."
+    },
+    {
+      "provision_ref": "s325",
+      "section": "325",
+      "title": "325",
+      "content": "205. A hálózat külső határán aktív hálózati forgalom vizsgálatára és hálózati támadás felismerésére alkalmas, továbbá az alkalmazások és adatbázisok ellenőrzött hozzáférését biztosító tűzfalat kell üzemeltetni."
+    },
+    {
+      "provision_ref": "s326",
+      "section": "326",
+      "title": "326",
+      "content": "206. Minden külső infokommunikációs szolgáltatás használatakor felügyelt interfészt kell működtetni, amelyekhez forgalomáramlási szabályokat kell meghatározni és működtetni. A szabályok meghatározásánál az alapeseti visszautasításból kell kiindulni. A forgalomáramlási szabályok alóli minden kivételt dokumentálni kell, a kivételt alátámasztó alapfeladattal és az igényelt kivétel időtartamával együtt. Félévente dokumentáltan felül kell vizsgálni a forgalomáramlási szabályok alóli kivételeket, és el kell távolítani azokat a kivételeket, amelyeket közvetlen alapfeladat már nem indokol."
+    },
+    {
+      "provision_ref": "s327",
+      "section": "327",
+      "title": "327",
+      "content": "207. A hálózaton belül és kívül a rendszerek között csak az EBFO vezetője által jóváhagyott kapcsolatok, szolgáltatások és portok engedélyezhetők."
+    },
+    {
+      "provision_ref": "s328",
+      "section": "328",
+      "title": "328",
+      "content": "208. A rendszert és a hálózatot túlterheléses – szolgáltatás megtagadás jellegű – támadásokkal szembeni védelemmel kell ellátni."
+    },
+    {
+      "provision_ref": "s329",
+      "section": "329",
+      "title": "329",
+      "content": "209. Az információszolgáltatások, a felhasználók és a rendszerek különböző csoportjait a hálózatüzemeltetőnek el kell különíteni a hálózatban."
+    },
+    {
+      "provision_ref": "s330",
+      "section": "330",
+      "title": "330",
+      "content": "210. Külön hálózati szegmensbe kell szervezni"
+    },
+    {
+      "provision_ref": "s331",
+      "section": "331",
+      "title": "331",
+      "content": "a) a fizikai vagy logikai alhálózatban levő szerver gépeket és hálózati eszközöket;"
+    },
+    {
+      "provision_ref": "s332",
+      "section": "332",
+      "title": "332",
+      "content": "b) az éles üzemi környezet szerver gépeit és hálózati eszközeit;"
+    },
+    {
+      "provision_ref": "s333",
+      "section": "333",
+      "title": "333",
+      "content": "c) a teszt- és fejlesztői környezet szerver gépeit és hálózati eszközeit."
+    },
+    {
+      "provision_ref": "s334",
+      "section": "334",
+      "title": "334",
+      "content": "211. Új kommunikációs csatorna alkalmazását a Hálózatbiztonsági Tervben előzetesen rögzíteni kell."
+    },
+    {
+      "provision_ref": "s335",
+      "section": "335",
+      "title": "335",
+      "content": "212. A Rendszerbiztonsági Tervben dokumentálni kell az egyes rendszerkapcsolatokat, az interfészek paramétereit, a biztonsági követelményeket és a kapcsolaton keresztül átvitt adatok típusát."
+    },
+    {
+      "provision_ref": "s336",
+      "section": "336",
+      "title": "336",
+      "content": "213. Az elektronikus levelező rendszer elemeiről, különösen a szerverek fizikai, logikai védelméről folyamatosan gondoskodni kell."
+    },
+    {
+      "provision_ref": "s337",
+      "section": "337",
+      "title": "337",
+      "content": "214. Az elektronikus levelező rendszeren keresztül történő támadások esetén, amennyiben a rendszer védelme átmenetileg nem biztosított – különösen olyan vírustámadás esetén, amikor a vírusvédelmi rendszerek még nem nyújtanak kellő védelmet – az elektronikus levélforgalmat az informatikai üzemeltetésért felelős vezetőnek ideiglenesen le kell állítani. Ennek elrendelésére az e-biztonságért, illetőleg az informatikai üzemeltetésért felelős vezető jogosult."
+    },
+    {
+      "provision_ref": "s338",
+      "section": "338",
+      "title": "338",
+      "content": "215. A levelező rendszer kizárólag szolgálati feladatok ellátására használható, az abban tárolt és továbbított levelek a Rendőrség adatvagyonának részét képezik."
+    },
+    {
+      "provision_ref": "s339",
+      "section": "339",
+      "title": "339",
+      "content": "216. A Rendőrség elektronikus levelezési címjegyzéke külső személynek nem szolgáltatható ki."
+    },
+    {
+      "provision_ref": "s340",
+      "section": "340",
+      "title": "340",
+      "content": "217. Tilos az elektronikus üzenetek – rendszeres, illetve automatikus – átirányítása vagy másolat küldése külső postafiókba."
+    },
+    {
+      "provision_ref": "s341",
+      "section": "341",
+      "title": "341",
+      "content": "24. Rendszerek beszerzése, fejlesztése, használatba vétele és fenntartása"
+    },
+    {
+      "provision_ref": "s342",
+      "section": "342",
+      "title": "342",
+      "content": "218. Az információbiztonságot érintő beszerzéseket az EBFO vezetője véleményezi, a rendelkezésére bocsátott szakmai indoklás és műszaki dokumentáció alapján."
+    },
+    {
+      "provision_ref": "s343",
+      "section": "343",
+      "title": "343",
+      "content": "219. Az információbiztonságot érintő beszerzések teljes életciklusában az információ biztonsági követelményeknek történő megfelelésről gondoskodni kell."
+    },
+    {
+      "provision_ref": "s344",
+      "section": "344",
+      "title": "344",
+      "content": "219/A. A rendszer információbiztonságát érintő szerződéskötés esetén az e-biztonságért felelős bevonásával meg kell határozni a funkcionális és garanciális biztonsági követelményeket, a dokumentációs követelményeket és a dokumentumok védelmére vonatkozó követelményeket, továbbá meg kell határozni a fejlesztési környezetre és tervezett üzemeltetési környezetre vonatkozó előírásokat."
+    },
+    {
+      "provision_ref": "s345",
+      "section": "345",
+      "title": "345",
+      "content": "220. A rendszer fejlesztése során a jogszabályi követelmények és az információbiztonsági szakmai oldal elvárásai alapján a rendszerüzemeltetőnek előzetesen el kell készíteni vagy aktualizálnia kell a rendszerspecifikációra vonatkozó biztonsági követelményrendszert és a Rendszerbiztonsági Tervet."
+    },
+    {
+      "provision_ref": "s346",
+      "section": "346",
+      "title": "346",
+      "content": "221. A Rendőrség által vagy számára fejlesztett valamennyi rendszerre, továbbá adatátviteli hálózatra a biztonsági osztálynak megfelelő biztonsági szabályokat és ellenőrzéseket kell előírni és működtetni. A biztonsági szabályokat már a rendszer tervezése során, az e-biztonságért felelős egyetértésével definiálni kell, a rendszert ennek megfelelően kell fejleszteni, és a biztonsági előírások igazolt teljesülése esetén lehet használatba venni."
+    },
+    {
+      "provision_ref": "s347",
+      "section": "347",
+      "title": "347",
+      "content": "222. A fejlesztés során a biztonságos programozás irányelveit kell követni. A szoftverfejlesztés során a szoftver funkcionalitása mellett fokozott figyelmet kell fordítani a rendszer és a kapcsolódó rendszerek biztonsági követelményeinek betartására is."
+    },
+    {
+      "provision_ref": "s348",
+      "section": "348",
+      "title": "348",
+      "content": "223. A rendszerben megvalósuló valamennyi elemet a rendszer használatba vételét megelőzően biztonsági megfelelőség szempontjából tesztelni kell. A biztonsági feltételeket nem teljesítő rendszert alkalmazásba venni, üzemeltetni nem lehet."
+    },
+    {
+      "provision_ref": "s349",
+      "section": "349",
+      "title": "349",
+      "content": "223/A. A Nemzeti Hírközlési és Informatikai Tanácsról, valamint a Digitális Kormányzati Ügynökség Zártkörűen Működő Részvénytársaság és a kormányzati informatikai beszerzések központosított közbeszerzési rendszeréről szóló 301/2018. (XII. 27.) Korm. rendelet 7. §-ában foglalt éves informatikai beszerzési és éves informatikai fejlesztési terv elkészítése az INFO vezetőjének feladata. A tervekben az információbiztonsággal kapcsolatos beszerzéseket, fejlesztéseket el kell különíteni."
+    },
+    {
+      "provision_ref": "s350",
+      "section": "350",
+      "title": "350",
+      "content": "25. Beszállítói kapcsolatok"
+    },
+    {
+      "provision_ref": "s351",
+      "section": "351",
+      "title": "351",
+      "content": "224. A rendszereket és a hálózatot érintő megállapodások megkötésekor érvényesíteni kell az információbiztonsági követelményeket, beleértve a szabályzatok, eljárásrendek megismerésére és betartására irányuló kötelezettségvállalást és a titoktartási nyilatkozatot."
+    },
+    {
+      "provision_ref": "s352",
+      "section": "352",
+      "title": "352",
+      "content": "225. Külső személyek részéről a Rendőrség vagyonelemeihez való hozzáférésének kockázatát a megkötött megállapodásban dokumentált információbiztonsági követelményekkel kell csökkenteni."
+    },
+    {
+      "provision_ref": "s353",
+      "section": "353",
+      "title": "353",
+      "content": "226. A megállapodásban rögzíteni kell a biztonsági követelményeket, valamint a biztonsággal kapcsolatos dokumentációs követelményeket, meg kell határozni az információbiztonságot érintő szerep- és felelősségi köröket, köztük a biztonsági szerepkörökre és felelősségekre vonatkozó elvárásokat."
+    },
+    {
+      "provision_ref": "s354",
+      "section": "354",
+      "title": "354",
+      "content": "26. Biztonsági események kezelése"
+    },
+    {
+      "provision_ref": "s355",
+      "section": "355",
+      "title": "355",
+      "content": "227. Biztonsági eseménynek kell tekinteni minden olyan nem kívánt, illetve nem várt egyedi vagy sorozatos információbiztonsági kockázatot, amely veszélyeztetheti a Rendőrség tevékenységét, és fenyegetheti az információbiztonságot."
+    },
+    {
+      "provision_ref": "s356",
+      "section": "356",
+      "title": "356",
+      "content": "228. Biztonsági eseménynek kell tekinteni továbbá minden olyan tevékenységet vagy mulasztást, amely az utasítás be nem tartásával biztonsági eseményt eredményezhet."
+    },
+    {
+      "provision_ref": "s357",
+      "section": "357",
+      "title": "357",
+      "content": "229. A biztonsági eseménykezelési folyamatra olyan rendszert kell alkalmazni, amely támogatja az alábbi tevékenységeket:"
+    },
+    {
+      "provision_ref": "s358",
+      "section": "358",
+      "title": "358",
+      "content": "a) a biztonsági esemény jelentése;"
+    },
+    {
+      "provision_ref": "s359",
+      "section": "359",
+      "title": "359",
+      "content": "b) a biztonsági eseménnyel kapcsolatos információk gyűjtése;"
+    },
+    {
+      "provision_ref": "s360",
+      "section": "360",
+      "title": "360",
+      "content": "c) tudásbázis kiépítése;"
+    },
+    {
+      "provision_ref": "s361",
+      "section": "361",
+      "title": "361",
+      "content": "d) azonnali válaszlépés meghatározása;"
+    },
+    {
+      "provision_ref": "s362",
+      "section": "362",
+      "title": "362",
+      "content": "e) azonnali válaszlépés végrehajtása;"
+    },
+    {
+      "provision_ref": "s363",
+      "section": "363",
+      "title": "363",
+      "content": "f) átfogó válaszlépés szükségességének a meghatározása;"
+    },
+    {
+      "provision_ref": "s364",
+      "section": "364",
+      "title": "364",
+      "content": "g) javaslat kidolgozása az átfogó válaszlépésre;"
+    },
+    {
+      "provision_ref": "s365",
+      "section": "365",
+      "title": "365",
+      "content": "h) átfogó válaszlépés engedélyezése;"
+    },
+    {
+      "provision_ref": "s366",
+      "section": "366",
+      "title": "366",
+      "content": "i) átfogó válaszlépés végrehajtása;"
+    },
+    {
+      "provision_ref": "s367",
+      "section": "367",
+      "title": "367",
+      "content": "j) a végrehajtás leellenőrzése;"
+    },
+    {
+      "provision_ref": "s368",
+      "section": "368",
+      "title": "368",
+      "content": "k) a biztonsági esemény dokumentálása;"
+    },
+    {
+      "provision_ref": "s369",
+      "section": "369",
+      "title": "369",
+      "content": "l) biztonsági esemény kezelési képességek dokumentált tesztelése;"
+    },
+    {
+      "provision_ref": "s370",
+      "section": "370",
+      "title": "370",
+      "content": "m) statisztikai kimutatások készítése."
+    },
+    {
+      "provision_ref": "s371",
+      "section": "371",
+      "title": "371",
+      "content": "230. Biztonsági esemény felfedezése vagy gyanúja esetén a felhasználónak az eszközt haladéktalanul le kell választani a hálózatról, és értesíteni kell a rendszerüzemeltetőt, aki a halaszthatatlan intézkedések megtételével egyidejűleg értesíti az e-biztonságért felelőst,."
+    },
+    {
+      "provision_ref": "s372",
+      "section": "372",
+      "title": "372",
+      "content": "231. Az e-biztonságért felelős a biztonsági esemény teljes életciklusában tájékoztatja az EBFO vezetőjét a megtett intézkedésekről."
+    },
+    {
+      "provision_ref": "s373",
+      "section": "373",
+      "title": "373",
+      "content": "232. Ha a biztonsági esemény fokozott kockázatra utal, akkor az e-biztonságért felelős intézkedik annak kivizsgálására."
+    },
+    {
+      "provision_ref": "s374",
+      "section": "374",
+      "title": "374",
+      "content": "233. Az e-biztonságért felelős személy a biztonsági eseménnyel kapcsolatos információkat begyűjti, biztonsági esemény esetén tájékoztatja az eseménykezelő központot, és intézkedik a biztonsági esemény elhárítására."
+    },
+    {
+      "provision_ref": "s375",
+      "section": "375",
+      "title": "375",
+      "content": "234. A BCP-ben előírt tevékenységeket a biztonsági események kezelése során figyelembe kell venni, és össze kell hangolni az intézkedéseket."
+    },
+    {
+      "provision_ref": "s376",
+      "section": "376",
+      "title": "376",
+      "content": "235. Az e-biztonságért felelős elrendelheti és ellenőrizheti a rendszerüzemeltető számára az átfogó válaszlépés végrehajtását."
+    },
+    {
+      "provision_ref": "s377",
+      "section": "377",
+      "title": "377",
+      "content": "236. Az elektronikus információbiztonsági szabályokat megsértő személy felelősségének kivizsgálására kell intézkedni, melyre az e-biztonságért felelős javaslatot tehet."
+    },
+    {
+      "provision_ref": "s378",
+      "section": "378",
+      "title": "378",
+      "content": "27. Üzletmenet- és információbiztonsági folytonosság"
+    },
+    {
+      "provision_ref": "s379",
+      "section": "379",
+      "title": "379",
+      "content": "237. A BCP-ben folyamatosan biztosítani kell az információbiztonsági követelmények teljesülését."
+    },
+    {
+      "provision_ref": "s380",
+      "section": "380",
+      "title": "380",
+      "content": "238. A rendszerüzemeltető felelős azért, hogy egy rendszerösszeomlás, kompromittálódás vagy hiba esetén a rendszerek az utolsó ismert állapotba kerüljenek helyreállításra, és az utolsó ismert mentésből a tranzakciók is helyreállításra kerüljenek a Rendszerbiztonsági Tervben meghatározottak szerint."
+    },
+    {
+      "provision_ref": "s381",
+      "section": "381",
+      "title": "381",
+      "content": "239. A folyamatgazdának a működtetési környezet jelentős változásakor, de legalább évente el kell végezni a BCP felülvizsgálatát és tesztelését minden feldolgozási helyszínen. A rendszerüzemeltetőnek az eredmények alapján szükséges javításokat el kell végeztetnie."
+    },
+    {
+      "provision_ref": "s382",
+      "section": "382",
+      "title": "382",
+      "content": "240. A rendszer kritikus szolgáltatásait az adott rendszer BCP-jének megfelelő határidőn belül a tartalék helyszínen újra kell indítani, és üzemeltetni kell."
+    },
+    {
+      "provision_ref": "s383",
+      "section": "383",
+      "title": "383",
+      "content": "241. Az e-biztonságért felelős az információbiztonsággal kapcsolatos feladatainak ellátása során felügyeli a rendszer biztonsága érdekében bevezetett intézkedések megfelelőségét és hatékonyságát."
+    },
+    {
+      "provision_ref": "s384",
+      "section": "384",
+      "title": "384",
+      "content": "III. FEJEZET"
+    },
+    {
+      "provision_ref": "s385",
+      "section": "385",
+      "title": "385",
+      "content": "ZÁRÓ RENDELKEZÉSEK"
+    },
+    {
+      "provision_ref": "s386",
+      "section": "386",
+      "title": "386",
+      "content": "242. Ez az utasítás a közzétételét követő napon lép hatályba."
+    },
+    {
+      "provision_ref": "s387",
+      "section": "387",
+      "title": "387",
+      "content": "243."
+    },
+    {
+      "provision_ref": "s388",
+      "section": "388",
+      "title": "388",
+      "content": "244."
+    },
+    {
+      "provision_ref": "s389",
+      "section": "389",
+      "title": "389",
+      "content": "245."
+    },
+    {
+      "provision_ref": "s390",
+      "section": "390",
+      "title": "390",
+      "content": "246."
+    },
+    {
+      "provision_ref": "s391",
+      "section": "391",
+      "title": "391",
+      "content": "247."
+    },
+    {
+      "provision_ref": "s392",
+      "section": "392",
+      "title": "392",
+      "content": "248."
+    },
+    {
+      "provision_ref": "s393",
+      "section": "393",
+      "title": "393",
+      "content": "249."
+    },
+    {
+      "provision_ref": "s1mellklet",
+      "section": "1. melléklet",
+      "title": "1. melléklet",
+      "content": "1. melléklet a 18/2018. (V. 31.) ORFK utasításhoz ÚJ INFORMÁCIÓS RENDSZER BIZTONSÁGI OSZTÁLYBA SOROLÁSA Éles-, Tartalék-, Teszt-, Fejlesztői, Oktatói és Integrációs környezete 8R01772_0 A lehetséges károk Bizalmasság Sértetlenség Rendelkezésre állás „1. osztály”: jelentéktelen kár a) a közvetlen és anyagi kár11 az érintett szervezet költségvetéséhez képest jelentéktelen b) a kiesés 1 embernappal állítható helyre c) nincs bizalomvesztés, a probléma a szervezeti egységen belül kezelhető d) testi épség jelentéktelen sérülése egy-két személynél e) nem jogszabály által védett adat bizalmassága, sértetlensége vagy rendelkezésre állása sérülhet „2. osztály”: csekély kár a) a közvetlen és anyagi kár eléri az érintett szervezet költségvetésének 1%-át b) a kiesés 1 emberhónappal állítható helyre c) társadalmi-politikai hatás: kínos helyzet, ami az ORFK-n belül kezelhető d) könnyű személyi sérülés egy-két személynél e) személyes adatok bizalmassága, sértetlensége vagy rendelkezésre állása sérül f) csekély értékű üzleti titok vagy belső (intézményi) szabályzóval védett adat bizalmassága, sértetlensége vagy rendelkezésre állása sérül „3. osztály”: közepes kár a) a közvetlen és anyagi kár eléri az érintett szervezet költségvetésének 5%-át b) a kiesés 1 emberévvel állítható helyre c) társadalmi-politikai hatás: bizalomvesztés az ORFK középvezetésében, bocsánatkérést és/vagy fegyelmi intézkedést igényel d) több könnyű vagy egy-két súlyos személyi sérülés e) különleges személyes adatok bizalmassága, sértetlensége vagy rendelkezésre állása sérül f) nagy tömegű személyes adat bizalmassága, sértetlensége vagy rendelkezésre állása sérül g) közepes értékű üzleti titok vagy egyéb jogszabállyal (orvosi, ügyvédi, biztosítási, banktitok stb.) védett bizalmassága, sértetlensége vagy rendelkezésre állása sérül „4. osztály”: nagy kár a) a közvetlen és anyagi kár eléri az érintett szervezet költségvetésének 10%-át b) a kiesés 1–10 emberévvel állítható helyre c) társadalmi-politikai hatás: bizalomvesztés az ORFK felső vezetésében, a középvezetésen belül személyi konzekvenciák d) több súlyos személyi sérülés vagy tömeges könnyű sérülés e) nagy értékű üzleti titok bizalmassága, sértetlensége vagy rendelkezésre állása sérül f) nagy tömegű különleges személyes adat bizalmassága, sértetlensége vagy rendelkezésre állása sérül „5. osztály”: kiemelkedően nagy kár a) a közvetlen és anyagi kár eléri az érintett szervezet költségvetésének 15%-át b) a kiesés több mint 10 emberévvel állítható helyre c) társadalmi-politikai hatás: súlyos bizalomvesztés az ORFK felső vezetésével szemben, személyi konzekvenciák, alapvető emberi vagy a társadalom működése szempontjából kiemelt jogok sérülhetnek d) egy-két személy halála vagy tömeges sérülések e) különösen nagy tömegű különleges adat bizalmassága, sértetlensége vagy rendelkezésre állása sérül f) a nemzeti adatvagyon helyreállíthatatlanul megsérülhet g) az ország, a társadalom működőképességének fenntartását biztosító létfontosságú információs rendszer rendelkezésre állása nem biztosított h) nagy értékű üzleti titok bizalmassága, sértetlensége vagy rendelkezésre állása tömegesen vagy jelentősen sérül 1 A 41/2015. (VII. 15.) BM rendelet alapján. A fentiek alapján a(z) <információs rendszer>t bizalmasság szempontjából a ……, sértetlenség szempontjából a …… és rendelkezésre állás szempontjából a …… biztonsági osztályba sorolom. Keltezés …………………………………… név, beosztás szakmai adatgazda Kitöltési útmutató A táblázat kitöltése: a) a táblázatban a bizalmasság, a sértetlenség és a rendelkezésre állás oszlopban az adott biztonsági osztálynak megfelelő szekcióban „X” jelet kell tenni minden, az elektronikus információs rendszerre vonatkozó „igaz” feltételnél; b) a bizalmasság, sértetlenség és rendelkezésre állás szintje egymástól eltérhet; c) amennyiben a bizalmasság vagy sértetlenség vagy rendelkezésre állásra vonatkozó feltételek több biztonsági osztályra is vonatkoztathatók, akkor csak a legmagasabb biztonsági osztály megfelelő cellájába kell „X” jelet tenni."
+    },
+    {
+      "provision_ref": "s2mellklet",
+      "section": "2. melléklet",
+      "title": "2. melléklet",
+      "content": "2. melléklet a 18/2018. (V. 31.) ORFK utasításhoz RENDSZERBIZTONSÁGI TERV KÖTELEZŐ TARTALMI ELEMEI Változáskövetés Véleményezők Jóváhagyók Publikált Secube Rendszerben történő rögzítés (az ORFK által elfogadott és erre a célra rendszeresített irányítás-, kockázat- és megfelelésmenedzsment rendszer) A(z) <információs rendszer> sérülékenységének vizsgálata/auditja (belső/külső/független) 1. Az információs rendszer (Alkalmazás): a) megnevezése, verziószáma, szabvány szerinti minősítése, b) funkcionális leírása, milyen értéket ad az ORFK működéséhez, BC (Businness Case), c) hatóköre, kiterjedtsége (országos, regionális, lokális), d) alapfeladatai, szolgáltatásai, e) Internet felőli elérhetőség, f) információbiztonság szempontjából kritikus elemei, g) kapcsolódó EU-s fenntartási kötelezettség, évszám, h) egyedi fejlesztés/dobozos/mix, i) garanciális időszak, lejárati dátum, j) az alkalmazás életciklusa, jövőképe, illeszkedése az IT/üzleti stratégiához, k) felhasználószám, Internet felől elérők száma. 2. Az információs rendszer (Alkalmazás) szakmai besorolása/működési időszak/SLA: a) szakrendszer: rendvédelem, bűnügy, egyéb…,/támogató, adatklasszifikáció, b) az adatklasszifikációért felelős szakmai adatgazda, c) a rendszer működési időszaka, amikor a felhasználók elérik a rendszert, d) a szakmai felelős területtel egyeztetett vállalt SLA. 3. Az információs rendszer (Alkalmazás) biztonsági besorolása: a) biztonsági osztályba sorolási szintje (2013. évi L. törvény szerint), b) a besorolás időpontja, a besorolást végző/jóváhagyó szakmai adatgazda, c) a rendszerre vonatkozó OVI mátrix sorok (biztonsági követelmények) státusza, d) a követelményeknek megfelelő aktuális és tervezett védelmi intézkedések listája, e) nemzeti adatvagyon körébe tartozó állami nyilvántartó rendszer (38/2011. Korm. rend.), f) létfontosságú rendszerként kijelölésre került (a 2012. évi CLXVI. törvény szerint), g) az információs rendszer és működési környezete publikálható-e, látogatható-e. 4. Az információs rendszer (Alkalmazás) adatainak tárolási követelményei: a) az adatmegőrzés törvényben meghatározott ideje (év), mikor törölhető véglegesen, b) helyben/központilag/felhőben/vegyesen tárolt adatok. 5. Az információs rendszer (Alkalmazás) licenc követelményei: a) licenc kategóriája (szerver és kliens operációs rendszer, adatbázis, cal), b) licenc típusa (open source, mennyiségi, egyedi), formátuma, darabszáma, érvényességi ideje, c) a licencelés alapja (processzor mag, munkaállomáshoz kötött, használat alapú), d) licenc támogatás (support) lejáratának ideje, reagálási idő, e) helyi/felhő/mix alapú licenc, függőségek, maradványkockázatok, intézkedési terv, f) a szükséges/vásárolt licencek/tanúsítványok ellenőrzésének, nyilvántartásának eszköze, felülete. 6. Az információs rendszer (Alkalmazás) környezet rövid leírása: a) vékony/vastag kliens alkalmazás, b) kliens oldal: operációs rendszer igény, verziószám, c) szerver oldal: fizikai/virtualizált környezet: Host név, Cluster név, d) Host operációs rendszer típusa, verziója, e) szerver VPN kapcsolatok, IP tartomány, f) szükséges technikai felhasználók/technikai e-mail-címek (indoklással!), g) szükséges tűzfal portok (pl. távfelügyeleti port) (indoklással!), h) helye a hálózati rendszerben: topológia, felhő érintettség (mit ad a szolgáltató?), i) belső/külső rendszerkapcsolatok, adatkapcsolatok, kiemelten a személyes adatokra. A(z) <információs rendszer> üzembe helyezése Környezet Alkalmazás verziószáma Szervezet Felelős Időpont Telephely/Gépterem Éles Tartalék Teszt Oktatói Integrációs 7. Az információs rendszert (Alkalmazást) futtató környezet, felelősségek, elérhetőségek: (Az Éles-, Tartalék-, Teszt-, Fejlesztő-, Oktatói, Integrációs környezetre is.) a) kiterjedése (központi/helyi/felhő), b) tartalék rendszer leírása (aktív-passzív, aktív-aktív), c) telephely, gépterem/szerverszoba/külső gépterem megnevezése, d) a gépterem/szerverszoba IT felügyelete, értesítendők elérhetőséggel, e) a gépterem/szerverszoba önálló beléptetőrendszere, a beléptetés folyamata, naplózása, f) naplók ellenőrzési ciklusa, g) a kommunikációs hálózati kapcsolat rendundanciája, fizikai védelme, nyomvonala, h) hálózati hiba esetén értesítendők listája elérhetőséggel, i) az elektromos hálózati betáp redundanciája, nyomvonala, a vészkikapcsolás folyamata, j) túlfeszültség-, érintés- és villámvédelem, értesítendők elérhetőséggel, k) hűtőrendszer leírása, felügyelete, értesítendők elérhetőséggel, l) szünetmentes elektromos hálózat leírása, felügyelete, értesítendők elérhetőséggel, m) UPS/Aggregátor jog, leírással, n) tűzvédelem, oltórendszer, szellőztetőrendszer, értesítendők elérhetőségekkel, o) vészhelyzetek esetére kidolgozott tervek a BCP részeként, p) a működési környezettel kapcsolatos technikai/humán kockázatok tulajdonosai, q) maradványkockázatok, korrektív kontrollok, r) fejlesztési lehetőségek, s) az intézkedési tervbe került tételek. 8. Az információs rendszert (Alkalmazást) futtató hardver elemek, függőségek: (Az Éles-, Tartalék-, Teszt-, Fejlesztő-, Oktatói, Integrációs környezetre is.) a) jóváhagyott rendszerterv, formátuma, elérhetősége, b) cluster megvalósítása (aktív-aktív, passzív-passzív), c) a futtató hardverelemek: fajta, típus, rack szekrénybe szerelhetőség, méret, d) a futtató hardverelemek egyéb rendeltetése, erőforrások megoszlása, kihasználtsága, e) gyártási év, garancia, gyári szám, leltári szám, rack szekrény megnevezése/száma, f) a rack szekrényben futó további információs rendszerek megnevezése, függőségek, g) függőségek esetén a további információs rendszerek üzemeltetője, elérhetőségek, h) hálózati csatlakozások száma, sebessége, i) fizikai védelmi elemek, j) szükséges UPS áthidalási idő, garancia, eseti/rendszeres karbantartási szerződés, k) elvárt/előírt üzemi hőmérséklet és páratartalom intervalluma, l) hűtési rendszer (klíma) redundanciája, garancia, karbantartás, elérhetőségek, m) UPS akkupakk életciklus, üzemeltető, riasztás, átjelzés, ügyelet elérhetőségek, n) a függőségekkel kapcsolatos technikai/humán kockázatok, a kockázatok tulajdonosai, o) maradványkockázatok, korrektív kontrollok, p) fejlesztési lehetőségek, q) az intézkedési tervbe került tételek. 9. Az információs rendszer (Alkalmazás) üzemeltetése: a) az alkalmazásüzemeltetés jellege (saját/külsős), felelős elérhetőséggel, b) rendszergazda szintű üzemeltető szervezet, üzemeltető neve, elérhetőségei, c) hozzáférést (jogosultságot) engedélyező szakmai felelős szervezeti egység (szakmai adatgazda), (az Éles-, Tartalék-, Teszt-, Fejlesztő-, Oktatói, Integrációs környezetre is) d) üzemeltetői utasítás, kiadás dátuma, érvényesség státusza, e) az alkalmazásüzemeltetéssel kapcsolatos technikai/humán kockázatok (milyen kockázatot jelent, ha az üzemeltetőtől meg kell válni?), f) a kockázatok tulajdonosai, maradványkockázatok, korrektív kontrollok, g) fejlesztési lehetőségek, h) az intézkedési tervbe került tételek. 10. Az üzletmenet-/üzemmenet-/informatikai szolgáltatás folytonossági terv (BCP) alapján: a) szolgáltatás kimaradásának lehetséges időablaka (pl. konfigurációkezelés, frissítés), b) a teljes rendszer helyreállítási ideje, figyelembe véve a tartalékrendszert is, c) vállalt adathelyreállítási idő, vállalt visszaállítási pont, d) függőségek dokumentálása, figyelembevétele, e) a biztonságiesemény-kezelés folyamata, f) a változáskezelés folyamatai, végfelhasználói/terheléses/regressziós tesztek, g) verziófrissítés folyamata, patch folyamatok, h) DR terv készítésének ideje, a DR terv auditálási érvényessége (év), DR tesztek, i) a forráskód elérhetősége (letét/szabadon hozzáférhető), dokumentáció, kapcsolat, j) a forráskód tárolásának lejárati ideje, a forráskód védelme, verzió kontrollja, felelős, k) a fennálló technikai/humán kockázatok kiemelése, a kockázatok tulajdonosai, l) maradványkockázatok, korrektív kontrollok, m) fejlesztési lehetőségek, n) az intézkedési tervbe került tételek. 11. Az információs rendszer (Alkalmazás) karbantartása, hibajelzés, hibajavítás: a) eseti és rendszeres karbantartást végző szervezet (külső/belső), elérhetőségekkel, b) garanciális időszak alatt elérhető gyártói/fejlesztői támogatás, elérhetőségekkel, SLA, c) támogatási (support) szerződés időtartama, lejárati ideje, SLA, reagálási idő, d) az eseti (pl. konfiguráció, licenc) és rendszeres karbantartás folyamatai, időablakai, e) a hibajelzés, tesztelés, hibajavítás folyamatai, időablakai, f) rendszeres ellenőrzést végző szervezet és személy, elérhetőséggel, g) a hibajavítást, tesztelést végző szervezet és személy, elérhetőséggel, h) ellenőrzési- és karbantartási ütemezés, i) technikai kapcsolattartó és elérhetőségei, j) az automatizált hibaátjelzés lehetősége a szállító/fejlesztő Ticketing rendszere felé, k) a karbantartás során használandó eszközök (szoftverek) listája, verziója, eredete, l) a hibaelhárítás során használandó eszközök (szoftverek) listája, verziója, eredete, m) a tesztelések során használandó eszközök (szoftverek) listája, verziója, eredete, n) automatizált hibaelhárítási eszközök (szoftverek) listája, verziója, eredete, o) kártékony kódoktól mentes diagnosztikai- és teszt programok tekintetében nyilatkozat, p) a távoli diagnosztikai- és karbantartási környezet biztonsági szintje, nyilatkozat (nem lehet alacsonyabb biztonsági szintbe sorolva, mint a karbantartandó rendszer!), q) a távoli karbantartás indokának, lehetőségének, folyamatának és naplózásának leírása, r) távoli segítségnyújtás lehetőségének, technikai feltételeinek és folyamatának leírása, s) távoli segítségnyújtáskor felhasználói hozzájárulás lehetőségének naplózott biztosítása, t) távoli elérés esetén a szükséges kétfaktoros hitelesítés megvalósításának leírása, u) távoli diagnosztika és karbantartás engedélyeztetése a Ticketing rendszerben, v) távoli diagnosztikai és karbantartási tevékenységek rögzítése a Ticketing rendszerben, w) távoli diagnosztika és karbantartás eredményének rögzítése a Ticketing rendszerben, hibakódok a Ticketing rendszerben, x) a karbantartás hiányából adódó kockázatok kiemelése, a kockázatok tulajdonosai, y) a tesztelések hiányából adódó kockázatok kiemelése, a kockázatok tulajdonosai, z) a hibaelhárítás hiányából adódó kockázatok kiemelése, a kockázatok tulajdonosai, aa) technikai/humán maradványkockázatok, korrektív kontrollok, bb) fejlesztési lehetőségek, cc) az intézkedési tervbe került tételek. 12. Az információs rendszer (Alkalmazás, adatbázis, konfiguráció) mentése, visszaállítása: (Az Éles-, Tartalék-, Teszt-, Fejlesztő-, Oktatói, Integrációs környezetre is.) a) a mentett tartalomra és a tartalom elérésére vonatkozó szakmai elvárások, b) a mentés helyszíne: telephely/gépterem/szerverszoba/külső (távoli) gépterem, c) távoli mentés esetén a kommunikációs csatorna védettsége (kriptográfiai/fizikai), d) a mentés helye: belső/külső adattáróló, e) a biztonságos adattárolási helyszín megnevezése, elérhetőségek (el kell különülni az elsődleges tárolás helyszínétől), f) a használt mentési eszköz (szoftver) típusa, gyártója, verziója, támogatása, g) a használt mentési eszköz (szoftver) működéséhez szükséges licenc és lejárata, h) a használt mentési eszköz (hardver) típusa, gyártója, verziója, támogatása, i) mentési szolgáltatás leírása, szolgáltatója, támogatása, folyamata, elérhetőségek, j) a mentés eszközeinek (sw, hw) rögzítése a Secube rendszerben, k) alkalmazás és környezet mentési terv: mentési időszak: napi/heti/havi, l) alkalmazás és környezet: mentendő adat formátuma: file/image/egyéb, m) alkalmazás konfigurációjának mentési terve: mentési időszak: napi/heti/havi, n) alkalmazás konfigurációja: mentendő adat formátuma: file/adatbázis/image/egyéb, o) alkalmazás licenc: mentési időszak: napi/heti/havi, elérhetősége, p) alkalmazás licenc: mentendő adat formátuma: file/egyéb, q) adatbázis mentési terv: mentési időszak: napi/heti/havi, r) adatbázis mentési terv: mentési eljárás: teljes/inkrementális/differenciális, s) adatbázis: mentendő adat formátuma: file/adatbázis/image/egyéb, t) az alkalmazás, a környezet, a konfiguráció teljes dokumentációjának mentése, u) tervezett leállítás és újraindítás függőségeinek dokumentálása, v) a függőségek dokumentálása a Secube rendszerben, w) dokumentációk: mentendő adat formátuma: file/adatbázis/image/egyéb, x) a mentési, a visszaállítási, a leállítási és az indítási tervek mentése, elérhetősége, y) a mentési, a visszaállítási, a leállítási és az indítási tervek dokumentációja, z) tervek: mentendő adat formátuma: file/adatbázis/image/egyéb, aa) a mentést, visszaállítást, dokumentálást végző szervezet: üzemeltető/külső, bb) a mentést, visszaállítást, a leállítást és az indítást végző üzemeltető, cc) a mentési, a visszaállítási, a leállítási és az indítási tervek papíralapú elérhetősége, dd) a mentési, visszaállítási, a leállítási és az indítási tervek papíros elérhetősége, ee) a mentésekből történő visszaállítási tesztek folyamata, felelős megnevezése, ff) a mentések hiányából adódó kockázatok kiemelése, a kockázatok tulajdonosai, gg) technikai/humán maradványkockázatok, korrektív kontrollok, hh) fejlesztési lehetőségek, ii) az intézkedési tervbe került tételek. 13. Az információs rendszer (Alkalmazás) archiválása: (Éles alkalmazás, környezet, adatbázis, konfiguráció, licenc és dokumentáció) a) az archív tartalomra vonatkozó szakmai elvárások/jogszabályi előírások, hivatkozás, b) az archivált adatok eléréséhez kapcsolódó szakmai követelmények, c) az archiválás helyszíne: telephely/gépterem/szerverszoba/külső (távoli) gépterem, d) az archiválás helyszínének rögzítése a Secube rendszerben, e) távoli archiválás esetén a kommunikációs csatorna védettsége (kriptográfiai/fizikai), f) a biztonságos adattárolási helyszín megnevezése, elérhetőségek (el kell különülni az elsődleges tárolás helyszínétől), g) a használt archiválási eszköz (hardver) típusa, gyártója, verziója, támogatása, h) a használt archiválási adattároló típusa, gyártója, verziója, támogatása (el kell különülni az információs rendszer adattárolójától), i) archiválási szolgáltatás leírása, szolgáltatója, támogatása, folyamata, elérhetőségek, j) az archív állományok szállításának módja, védelme, folyamata, feltétele, elérhetőség, k) az archiválás eszközeinek (sw, hw) rögzítése a Secube rendszerben, l) archiválási terv: archiválás időszak: heti/havi/negyedév/félév/egyéb, m) archiválási terv: visszaállítások ütemezett tesztelése: félév/év/egyéb, n) az archív állomány tartalma: információs rendszer, környezet, verzió, dokumentáció, o) az archív állomány tartalma: konfiguráció-, licenc dokumentáció, p) az archív állomány tartalma: adatbázis, dokumentáció (környezet, verzió, licenc), q) az archív állomány tartalma: teljes telepítési dokumentáció (újraépítés), r) az archív állomány tartalma: üzemeltetési és felhasználói dokumentáció, s) az archív állomány tartalma: Rendszerbiztonsági Terv aktuális verziója, t) az archív állomány tartalma: a mentett állományok dátuma, az archiválás időpontja, u) az archív állomány formátuma: file/image/egyéb, v) az archiválás hiányából adódó kockázatok kiemelése, a kockázatok tulajdonosai, w) technikai/humán maradványkockázatok, korrektív kontrollok, x) fejlesztési lehetőségek, y) az intézkedési tervbe került tételek. 14. Az információs rendszer (Alkalmazás) üzemeltetői, felhasználói képzése: a) a képzés szükségességének (pl. új felhasználó/új verzió) és módszertanának leírása, b) üzemeltetői elméleti képzés: ideje, ismétlődése, tematikája, oktató, elérhetőség, c) üzemeltetői gyakorlati képzés: ideje, ismétlődése, tematikája, oktató, elérhetőség, d) kulcsfelhasználói elméleti képzés: ideje, ismétlődése, tematikája, oktató, elérhetőség, e) kulcsfelhasználói gyakorlati képzés: ideje, ismétlődése, tematikája, oktató, elérhetőség, f) mentori képzés: ismétlődése, tematikája, oktató, elérhetőség, g) felhasználói elméleti képzés: ideje, ismétlődése, tematikája, oktató, elérhetőség, h) felhasználói gyakorlati képzés: ideje, ismétlődése, tematikája, oktató, elérhetőség, i) vizsgáztatás módja, dokumentáció, j) kapcsolódó e-learning oktatóanyag tematikája, elérhetősége, fejlesztője, elérhetőség, k) kapcsolódó e-learning vizsgaanyag tematikája, elérhetősége, fejlesztője, elérhetőség, l) információbiztonsági tudatosítást fokozó képzési elemek (információmegosztás), m) a képzések hiányából adódó kockázatok kiemelése, a kockázatok tulajdonosai, n) technikai/humán maradványkockázatok, korrektív kontrollok, o) fejlesztési lehetőségek, p) az intézkedési tervbe került tételek, q) az információs rendszer használata (érintett folyamatok hol vannak szabályozva?). 15. Hozzáférés az információs rendszerhez (Alkalmazáshoz, adatbázishoz), jogosultságok: (Az Éles-, Tartalék-, Teszt-, Fejlesztő-, Oktatói, Integrációs környezetre is.) a) szerepkör alapú jogosultságmátrix minden környezetre, verzió, frissítés módja, b) egyedi azonosítás és a legszűkebb jogosultság elvének érvényesítése, c) hozzáférési jogosultságok az adathordozókhoz, dokumentáció, d) a jogosultságok tekintetében (kiadás/korlátozás/megszüntetés) felelős (adatgazda), e) a hozzáférés-kezelés folyamata (igénylés/módosítás/kiadás/korlátozás/törlés), f) a távoli hozzáférés-kezelés folyamata (igénylés/módosítás/kiadás/korlátozás/törlés), g) a vezeték nélküli (mobil eszköz) hozzáférés és hozzáférés-kezelés folyamata, h) a hozzáférés-kezelés folyamatának lépései rögzítésre kerülnek a Ticketing rendszerben!, i) szükséges külső (távoli) hozzáférések indoklása, technikai leírása, dokumentáció, j) a szükséges külső hozzáférések esetén titoktartási nyilatkozat, dokumentáció, k) az információs rendszerhez kapcsolódó rendszeradminisztrátorok száma, l) az információs rendszerhez kapcsolódó felhasználók száma, m) az információs rendszerhez kapcsolódó távoli felhasználók száma, n) az információs rendszerhez kapcsolódó külső felhasználók száma, o) az Internetre kiajánlott alkalmazáshasználók száma, p) a jogosultságigénylést megelőző regisztrációs folyamat, q) a jogosultságot igénylő felhasználókkal szembeni elvárások leírása, r) a jogosultságot igénylő felhasználókra vonatkozó szabályok megfogalmazása, s) a jogosultságot igénylő felhasználók felelősségének pontos leírása, t) a jogosultságot igénylő felhasználók kötelező tevékenységei, u) a jogosultságot igénylő felhasználók tiltott tevékenységei, v) a jogosultsággal rendelkező felhasználókkal szembeni elvárások leírása, w) a jogosultsággal rendelkező felhasználókra vonatkozó szabályok megfogalmazása, x) a jogosultsággal rendelkező felhasználók felelősségének pontos leírása, y) a jogosultsággal rendelkező felhasználók kötelező tevékenységei, z) a jogosultsággal rendelkező felhasználók tiltott tevékenységei, aa) hozzájárulási nyilatkozat a felhasználói tevékenység monitorozásához, elemzéséhez, bb) hozzájárulási nyilatkozat az rendszeradminisztrátori tevékenység monitorozásához, cc) annak dokumentált igazolása, hogy a rendszernek csak egyedi felhasználói lehetnek, dd) igazolás, hogy azonosítás és hitelesítés nélkül lehetetlen a rendszerben dolgozni, ee) azonosítás és hitelesítés nélkül Tilos a rendszerben dolgozni, ff) központi hitelesítés (pl. AD, Novell) lehetősége az információs rendszerben, gg) technológiai lehetőségek egy központi hitelesítési rendszerhez, hh) többfaktoros hitelesítés lehetősége és módja az információs rendszerben, ii) birtoklás alapú (token) hitelesítés lehetősége és módja az információs rendszerben, jj) tulajdonság alapú hitelesítés lehetősége és módja az információs rendszerben, kk) kriptográfiai modulhoz történő hitelesítés megnevezése, ll) a hitelesítő eszköz igénylést/átvételt megelőző regisztrációs folyamat, mm) hitelesítésszolgáltató szükségessége, elérhetőség, nn) hitelesítésszolgáltató által kibocsátott tanúsítványok, lejárati idő, megújítási folyamat, oo) jelszóval kapcsolatos elvárások, a központi irányelvek érvényesülése, pp) a hitelesítés mechanizmus lokális/távoli hozzáféréshez, qq) visszajátszás elleni védelmet biztosító hitelesítési mechanizmus biztosítása (Csak 5-ös biztonsági osztály esetén elvárás!), rr) a jogosultsági tábla tárolásának helye, módja, ss) a hozzáférések ellenőrzésének módja, naplózása, a naplók megőrzésének ideje, helye, tt) a hozzáférések naplójának ellenőrzése, monitorozása, elemzése, ütemezések, uu) incidenskezelés és kommunikáció folyamata a hozzáférések tekintetében, vv) incidenskezelés és kommunikáció folyamata a tiltott/szokatlan tevékenység esetén, ww) automatizált sértetlenségkezelő eszköz a szoftver/információ tekintetében, xx) automatizált incidenskezelés, riasztás, átjelzés, folyamat, felelős, yy) incidensek, események rögzítése, folyamat, felelős, zz) jelszóemlékeztető funkció leírása, a működés folyamata, aaa) az információs rendszer használati feltételeinek kijelzése a hozzáférést megelőzően, bbb) az információs rendszer használatát segítő felhasználói útmutató/súgó elérhetősége, ccc) a munkaszakasz zárolásának/feloldásának folyamata, paraméterei, ddd) a munkaszakasz lezárásának folyamata, paraméterei, eee) a felhasználói információmegosztás lehetőségei, feltételei, fff) a rendszeradminisztrátori információmegosztás lehetőségei, feltételei, ggg) az információmegosztás automatizált kontroll és védelmi elemei, hhh) információmegosztási folyamat, ha a rendszer biztosít nyilvánosan elérhető tartalmat, iii) a hozzáférésekkel, információmegosztással kapcsolatos kockázatok kiemelése, jjj) a kockázatok tulajdonosai, kkk) technikai/humán maradványkockázatok, korrektív kontrollok, lll) fejlesztési lehetőségek, mmm) az intézkedési tervbe került tételek. nnn) alkalmazásprogramozási interfész (a továbbiakban: API) security checklist, ooo) API kulcsok tárolása. 16. Biztonsággal kapcsolatos védelmek (Alkalmazás, adatbázis, adatátvitel): (Az információs rendszer Éles-, Tartalék-, Teszt-, Fejlesztő-, Oktatói, Integrációs környezete) a) a frissítések kiadása, telepítések módja, reagálási idő, b) az ismert sérülékenységek javítási határideje, biztonsági tesztek leírása, c) technikai együttműködés a rendszeresített és elfogadott vírusvédelmi rendszerrel, d) a rendszernapló tárolási helye, a naplótárhely figyelése, naplóelemzés, e) biztonsági rendszernapló tárolási helye, a naplótárhely figyelése, naplóelemzés, f) biztonsági rendszernapló automatizált védelme, mentések, g) a rendszernapló automatizált védelme, mentések, h) biztonsági funkciók elkülönítése, információmaradványok automatizált törlése, i) automatizált alkalmazás és adatbázis kontroll (pl. túlterhelés ellen, memóriavédelem), j) a továbbított információk tekintetében a bizalmasság és a sértetlenség biztosítása, k) az információ továbbítása során alkalmazott védelmi mechanizmusok (titkosítás), l) böngészőben megjelenő felület esetén a futtatható kódok korlátozásának lehetőségei, m) office alkalmazásba épülő modul esetén a futtatható kódok korlátozásának lehetőségei, n) a frissítésekkel, sérülékenységekkel, naplózással kapcsolatos kockázatok kiemelése, o) monitorozott elemek, monitorozó eszközök, incidensek, kapcsolódó folyamatok, p) riportban szereplő elemek, a riportolás eszközei, a riportok felhasználói köre, q) a kockázatok tulajdonosai, r) technikai/humán maradványkockázatok, korrektív kontrollok, s) fejlesztési lehetőségek, t) az intézkedési tervbe került tételek. 17. Gyártói/szállítói/támogatói függőségek, visszajelzések, értékelések, jövőkép: a) gyártói/szállítói/támogatói függőségek (minősítések), b) gyártói/szállítói/támogatói visszajelzések, c) gyártói/szállítói/támogatói értékelések, d) gyártói/szállítói/támogatói jövőkép, e) gyártói/szállítói/támogatói kockázatok feltárása, f) maradványkockázatok, korrektív kontrollok, g) fejlesztési lehetőségek, h) az intézkedési tervbe került tételek. 18. Audit/tanúsítási terv, terület, cél, szervezet, auditori/tanúsítói jelentések, értékelések: a) auditálási terv, terület, cél (belső/külső/független/előaudit/felülvizsgálati audit), b) tanúsítási audit terv, terület, cél (belső/külső/független/előaudit/tanúsító audit), c) auditori jelentések, értékelések (előaudit/felülvizsgálati audit), dokumentáció, d) tanúsítói jelentések, értékelések (tanúsító audit), dokumentáció, elérhetőség, e) az audit jelentések eredményeképpen az intézkedési tervbe került tételek. 19. Az információs rendszer (Alkalmazás) által kiváltott papíralapú folyamatok: megvalósított folyamatok, folyamatgazdák, illeszkedés a vállalati folyamatokhoz, BCP 20. Az információs rendszerben (/által) kezelt személyes és különleges adatok (GDPR): a) személyes/különleges adatok kezelésének dokumentált, naplózott folyamata, b) fejlesztői nyilatkozat: az adatkezelést folytató személy azonosítása folyamatos és zárt, c) személyes/különleges adatok tárolási helye (adatbázis és rekord szinten), d) személyes/különleges adatok tárolási ideje, e) adatmodell, táblatér/oszlopszintű titkosítás, exportálási lehetőségek, f) kulcs menedzsment, a kulcsok tárolásának módja, helye, g) adatbázis életciklus menedzsment, SQL forgalom titkosítás magvalósítása, h) privilegizált felhasználók (DBA) kontrollja, i) adatbázis biztonsági kontrollok, audit trail naplózás, j) adattörlési folyamatok az információs rendszerben, az adattörlések indokai, k) ha a személyes/különleges adatok adattörlés nem lehetséges, annak indokai, l) gyártói/fejlesztői nyilatkozat arról, hogy milyen adatok kerülnek ki hozzá, m) adattulajdonos felhőben történő adattárolás esetén, n) hozzáférés az adatokhoz a felhős adattárolás megszűnése esetén, o) SQL utasítás-elemzés aktivitása (adatbázis oldali tűzfal), p) adatbázis használatának monitorozása, q) az adatbázis mentésének licence igénye, felelős, kapcsolat, r) adatbáziskezelő frissítésének folyamata, kontrollok, s) adatszivárgás elleni védelem megvalósítása az adatklasszifikáció alapján, t) adatkezelési kockázatok, maradványkockázatok, korrektív kontrollok, u) fejlesztési lehetőségek, v) az intézkedési tervbe került tételek. A(z) <információs rendszer> fejlesztése/üzemeltetése során megfogalmazott maradványkockázatok: Maradványkockázatok Korrektív kontrollok A(z) <információs rendszer> kapcsán az Intézkedési tervbe rögzített tételek: Elvégzendő feladat Vállalt határidő Szervezet Felelős Státusz Az Intézkedési terv szerinti projektek/beszerzések: Elvégzendő feladat Projekt/Beszerzés Szervezet PM/Felelős Státusz"
+    },
+    {
+      "provision_ref": "s3mellklet",
+      "section": "3. melléklet",
+      "title": "3. melléklet",
+      "content": "3. melléklet a 18/2018. (V. 31.) ORFK utasításhoz HÁLÓZATBIZTONSÁGI TERV KÖTELEZŐ TARTALMI ELEMEI Véleményezők Jóváhagyók Publikált Secube Rendszerben történő rögzítés (az ORFK által elfogadott és erre a célra rendszeresített irányítás-, kockázat- és megfelelésmenedzsment rendszer) A hálózati aktív elemek, telefonközpont sérülékenységének vizsgálata/auditja (belső/külső/független) 1. Az informatikai hálózat és telefonközpontok: a) topológiája, b) típusa, strukturáltság, összetettség, c) hatóköre, kiterjedtsége, szolgáltatásai, d) logikai felépítése, zónák, biztonsági határok, e) aktív hálózati elemei (switch, router, proxy, tűzfal, WiFi AP, IPS, IDS, DNS, Honeypot, Adatdióda), f) vásárolt hálózati szolgáltatások (Open DNS, SysLog, APN, MDM, végpontvédelem), g) Internet irányú kapcsolatai, az Internet felöl látszódó IP címek, tartományok, h) felhasználószámok [vezetékes, vezeték nélküli (WiFi, APN, egyéb…)], i) információbiztonság szempontjából kritikus elemei (külső/belső határvédelem), j) információbiztonság szempontjából redundáns elemei (eszköz, nyomvonal), k) a telefonközpontok kapcsolatai, felhasználószámok, l) kapcsolódó EU-s fenntartási kötelezettség, évszám. m) security policy management eszköz. 2. Az informatikai hálózat és telefonközpontok/működési időszakai/SLA: a) a rendszer működési időszaka, amikor a felhasználók használhatják a hálózatot, b) a telefonközpontok működési időszakai, SLA-k. 3. Az informatikai hálózat, aktív elemek, telefonközpontok kockázati besorolása: a) a hálózat kockázati besorolása: alacsony/közepes/magas, b) a WiFi hálózat kockázati besorolása: alacsony/közepes/magas, (Besorolásnál kötelezően megadandó a VPN vagy az internet szegmens, hogy a megfelelő besorolás és kezelés lehetővé váljon), c) a hálózat aktív elemeinek biztonsági besorolása: alacsony/közepes/magas, d) a WiFi hálózat aktív elemeinek biztonsági besorolása: alacsony/közepes/magas, e) telefonközpontok biztonsági besorolása: alacsony/közepes/magas. 4. Az informatikai hálózat aktív elemeinek licenc követelményei: a) licenc típusa aktív eszköztípusonként, formátuma, darabszáma, érvényességi ideje, b) az egyes licencek támogatása (support) lejáratának ideje, c) helyi/felhő/mix alapú licenc, függőségek, d) a szükséges/vásárolt licencek/tanúsítványok ellenőrzésének, nyilvántartásának eszköze, felülete, e) a szükséges licencek/tanúsítványok hiányának kockázatai, kockázatok tulajdonosai, f) maradványkockázatok, korrektív kontrollok, g) fejlesztési lehetőségek, h) az intézkedési tervbe került tételek. 5. A WiFi hálózat aktív elemeinek (AP) és management eszközeinek licenc követelményei: a) licenc típusa aktív eszköztípusonként, formátuma, darabszáma, érvényességi ideje, b) az egyes licencek támogatása (support) lejáratának ideje, c) helyi/felhő/mix alapú licenc, függőségek, d) a szükséges/vásárolt licencek/tanúsítványok ellenőrzésének, nyilvántartásának eszköze, felülete, a tanúsítványalapú hitelesítés leírása, e) a szükséges licencek/tanúsítványok hiányának kockázatai, kockázatok tulajdonosai, f) maradványkockázatok, korrektív kontrollok, g) fejlesztési lehetőségek, h) az intézkedési tervbe került tételek. 6. A telefonközpontok licenc követelményei: a) licenc típusa telefonközpontonként, formátuma, darabszáma, érvényességi ideje, b) az egyes licencek támogatása (support) lejáratának ideje, c) helyi/felhő/mix alapú licenc, függőségek, d) a szükséges/vásárolt licencek/tanúsítványok ellenőrzésének, nyilvántartásának eszköze, felülete, e) hangátviteli (VoIP) szolgáltatások, korlátozások, SLA, f) a szükséges licencek/tanúsítványok hiányának kockázatai, kockázatok tulajdonosai, g) maradványkockázatok, korrektív kontrollok, h) fejlesztési lehetőségek, i) az intézkedési tervbe került tételek. 7. Az informatikai hálózati környezet rövid leírása: a) belső/külső rendszerkapcsolatok, b) hozzáférési lehetőségek globális kiberbiztonsági adatbázisokhoz, c) valós idejű, felhő alapú kapcsolatok, d) WiFi rendszer helye az informatikai hálózatban, e) a telefonközpont helye az informatikai hálózatban, f) logikai felépítés zónák, határok, kapcsolatok, irányokat, folyamatokat is tartalmazó rajz. Az informatikai hálózat aktív eszközeinek üzembe helyezése Hálózati szegmens Aktív eszköz IP/Mac Szervezet Felelős Időpont A WiFi hálózat aktív eszközeinek (AP) üzembe helyezése Hálózati szegmens Eszköz IP/Mac Szervezet Felelős Időpont A telefonközpont aktív hálózati eszközeinek üzembe helyezése Hálózati szegmens Telefonközpont IP/Mac Szervezet Felelős Időpont 8. Az informatikai hálózat, telefonközpontok környezete, felelősségek, elérhetőségek: a) a hálózat kiterjedése: telephelyek, telephelyi strukturáltság/telephelyi rendezők, b) a WiFi hálózat kiterjedése: telephelyek, telephelyi strukturáltság/telephelyi rendezők, c) a telefonközpontok: telephely, gépterem, telephelyi strukturáltság/telephelyi rendezők, d) gépterem/rendezők felügyelete, értesítendők elérhetőséggel, e) gépterem/rendezők beléptetőrendszere, a beléptetés folyamata, naplózása, f) naplók ellenőrzési ciklusa, g) a hálózati eszközök, hálózati nyomvonalak redundanciája, fizikai védelme, h) a WiFi hálózati eszközök, hálózati nyomvonalak redundanciája, fizikai védelme, i) telefonközpontok, hálózati nyomvonalainak redundanciája, fizikai védelme, j) hálózati hiba esetén értesítendők listája elérhetőséggel, k) WiFi hálózati hiba esetén értesítendők listája elérhetőséggel, l) telefonközponti hiba esetén értesítendők listája elérhetőséggel, m) az elektromos hálózati betáp redundanciája, nyomvonala, értesítendők elérhetőséggel, n) hűtőrendszer leírása, felügyelete, értesítendők elérhetőséggel, o) szünetmentes elektromos hálózat leírása, felügyelete, értesítendők elérhetőséggel, p) UPS/Aggregátor jog, leírással, q) felelősségi zónák logikai határai, elemek besorolása, r) vészhelyzetek esetére kidolgozott tervek a BCP részeként, s) működési környezeti kockázatok, kockázatok tulajdonosai, t) maradványkockázatok, korrektív kontrollok, u) fejlesztési lehetőségek, v) az intézkedési tervbe került tételek. 9. Az informatikai hálózat (vezetékes és WiFi) aktív elemei, telefonközpontok, függőségek: a) jóváhagyott rendszertervek (WiFi rendszerterv is), formátuma, elérhetősége, b) az ORFK biztonsági architektúrájának megfelelő aktív hálózati elemek alkalmazása, c) aktív hálózati elemek: fajta, típus, rack szekrénybe szerelhetőség, méret, d) aktív hálózati elemek automatizált azonosítása a hálózatban, e) a futtató hardverelemek egyéb rendeltetése, erőforrások megoszlása, kihasználtsága, f) gyártási év, garancia, gyári szám, leltári szám, rack szekrény megnevezése/száma, g) a rack szekrényben futó további információs rendszerek megnevezése, függőségek, h) függőségek esetén a további információs rendszerek üzemeltetője, elérhetőségek, i) az összetartozó elemek zónákba, csoportokba rendezése, j) hálózati csatlakozások száma, sebessége, k) fizikai védelmi elemek, l) szükséges UPS áthidalási idő, garancia, eseti/rendszeres karbantartási szerződés, m) UPS akkupakk életciklus, üzemeltető, riasztás, átjelzés, ügyelet elérhetőségek, n) elvárt/előírt üzemi hőmérséklet intervalluma, o) hűtési rendszer (klíma) redundanciája, garancia, karbantartás, elérhetőségek, p) a hűtési rendszer riasztásai, átjelzései, ügyelet elérhetőségek, q) függőségi kockázatok, kockázatok tulajdonosai, r) maradványkockázatok, korrektív kontrollok, s) fejlesztési lehetőségek, t) az intézkedési tervbe került tételek. 10. Az informatikai hálózat üzemeltetése: a) az üzemeltetés jellege (saját/külsős), felelős elérhetőséggel, b) hozzáférést (jogosultságot) engedélyező szakmai felelős szervezeti egység, c) üzemeltetői utasítás, kiadás dátuma, érvényesség státusza, d) engedélyezett szolgáltatást nyújtó és használó eszköztípusok listája, e) az ORFK biztonsági architektúrájának megfelelő aktív hálózati elemek alkalmazása, f) a listák elérhetősége. 11. A WiFi hálózat üzemeltetése: a) az üzemeltetés jellege (saját/külsős), felelős elérhetőséggel, b) hozzáférést (jogosultságot) engedélyező szakmai felelős szervezeti egység, c) üzemeltetői utasítás, kiadás dátuma, érvényesség státusza, d) engedélyezett szolgáltatást nyújtó és használó eszköztípusok listája, e) az ORFK biztonsági architektúrájának megfelelő aktív hálózati elemek alkalmazása, f) a listák elérhetősége. 12. A telefonközpontok üzemeltetése: a) az üzemeltetés jellege (saját/külsős), felelős elérhetőséggel, b) hozzáférést (jogosultságot) engedélyező szakmai felelős szervezeti egység, c) üzemeltetői utasítás, kiadás dátuma, érvényesség státusza, d) engedélyezett szolgáltatást nyújtó és használó eszköztípusok listája, e) az ORFK biztonsági architektúrájának megfelelő aktív hálózati elemek alkalmazása, f) a listák elérhetősége. 13. Az üzletmenet-/üzemmenet-/informatikai szolgáltatás folytonossági terv (BCP) alapján: (Minden hálózati aktív elemre (WiFi is), szegmensenként, minden telefonközpontra!) a) szolgáltatás kimaradásának lehetséges időablaka (pl. konfigurációkezelés, frissítés), b) a teljes rendszer helyreállítási ideje, figyelembe véve a tartalékrendszert is, c) függőségek dokumentálása, figyelembevétele, d) zónákba, illetve logikai csoportokba, alcsoportokba rendezés, e) DR terv készítésének ideje, a DR terv auditálási érvényessége (év), f) a fennálló kockázatok kiemelése, kockázatok tulajdonosai, g) maradványkockázatok, korrektív kontrollok, h) fejlesztési lehetőségek, i) az intézkedési tervbe került tételek. 14. Az informatikai hálózat karbantartása, hibajelzés, hibajavítás: a) eseti és rendszeres karbantartást végző szervezet (külső/belső), elérhetőségekkel, b) garanciális időszak alatt elérhető gyártói/fejlesztői támogatás, elérhetőségekkel, SLA, c) támogatási (support) szerződés időtartama, lejárati ideje, SLA, d) az eseti (pl. konfiguráció, licenc) és rendszeres karbantartás folyamatai, időablakai, e) a hibajelzés, tesztelés, hibajavítás folyamatai, időablakai, f) rendszeres ellenőrzést végző szervezet és személy, elérhetőséggel, g) a hibajavítást, tesztelést végző szervezet és személy, elérhetőséggel, h) ellenőrzési és karbantartási ütemezés, i) technikai kapcsolattartó és elérhetőségei, j) az automatizált hibaátjelzés lehetősége a szállító/fejlesztő Ticketing rendszere felé, k) a karbantartás során használandó eszközök (szoftverek) listája, verziója, eredete, l) a hibaelhárítás során használandó eszközök (szoftverek) listája, verziója, eredete, m) a tesztelések során használandó eszközök (szoftverek) listája, verziója, eredete, n) automatizált hibaelhárítási eszközök (szoftverek) listája, verziója, eredete, o) kártékony kódoktól mentes diagnosztikai és tesztprogramok tekintetében nyilatkozat, p) a távoli diagnosztikai és karbantartási környezet biztonsági szintje, nyilatkozat, q) a távoli karbantartás indokának, lehetőségének, folyamatának és naplózásának leírása, r) távoli segítségnyújtás lehetőségének, technikai feltételeinek és folyamatának leírása, s) a karbantartás hiányából adódó kockázatok kiemelése, kockázatok tulajdonosai, t) a tesztelések hiányából adódó kockázatok kiemelése, kockázatok tulajdonosai, u) a hibaelhárítás hiányából adódó kockázatok kiemelése, kockázatok tulajdonosai, v) maradványkockázatok, korrektív kontrollok, w) fejlesztési lehetőségek, x) az intézkedési tervbe került tételek. y) az aktív eszközök frissítéséhez szükséges internetkapcsolat adatdiódán keresztül történő egyirányú biztosítása. 15. WiFi hálózat karbantartása, hibajelzés, hibajavítás: a) eseti és rendszeres karbantartást végző szervezet (külső/belső), elérhetőségekkel, b) garanciális időszak alatt elérhető gyártói/fejlesztői támogatás, elérhetőségekkel, SLA, c) támogatási (support) szerződés időtartama, lejárati ideje, SLA, d) az eseti (pl. konfiguráció, licenc) és rendszeres karbantartás folyamatai, időablakai, e) a hibajelzés, tesztelés, hibajavítás folyamatai, időablakai, f) rendszeres ellenőrzést végző szervezet és személy, elérhetőséggel, g) a hibajavítást, tesztelést végző szervezet és személy, elérhetőséggel, h) ellenőrzési és karbantartási ütemezés, i) technikai kapcsolattartó és elérhetőségei, j) az automatizált hibaátjelzés lehetősége a szállító/fejlesztő Ticketing rendszere felé, k) a karbantartás során használandó eszközök (szoftverek) listája, verziója, eredete, l) a hibaelhárítás során használandó eszközök (szoftverek) listája, verziója, eredete, m) a tesztelések során használandó eszközök (szoftverek) listája, verziója, eredete, n) automatizált hibaelhárítási eszközök (szoftverek) listája, verziója, eredete, o) kártékony kódoktól mentes diagnosztikai és tesztprogramok tekintetében nyilatkozat, p) a távoli diagnosztikai és karbantartási környezet biztonsági szintje, nyilatkozat, q) a távoli karbantartás indokának, lehetőségének, folyamatának és naplózásának leírása, r) távoli segítségnyújtás lehetőségének, technikai feltételeinek és folyamatának leírása, s) a karbantartás hiányából adódó kockázatok kiemelése, kockázatok tulajdonosai, t) a tesztelések hiányából adódó kockázatok kiemelése, kockázatok tulajdonosai, u) a hibaelhárítás hiányából adódó kockázatok kiemelése, kockázatok tulajdonosai, v) biztonsági zónahatár, leválasztási pont, w) maradványkockázatok, korrektív kontrollok, x) fejlesztési lehetőségek, y) az intézkedési tervbe került tételek. z) WiFi bejelentkezési portál dokumentációja (pl. forráskód letölthetősége). 16. A telefonközpontok karbantartása, hibajelzés, hibajavítás: a) eseti és rendszeres karbantartást végző szervezet (külső/belső), elérhetőségekkel, b) garanciális időszak alatt elérhető gyártói/fejlesztői támogatás, elérhetőségekkel, SLA, c) támogatási (support) szerződés időtartama, lejárati ideje, SLA, d) az eseti (pl. konfiguráció, licenc) és rendszeres karbantartás folyamatai, időablakai, e) a hibajelzés, tesztelés, hibajavítás folyamatai, időablakai, f) rendszeres ellenőrzést végző szervezet és személy, elérhetőséggel, g) a hibajavítást, tesztelést végző szervezet és személy, elérhetőséggel, h) ellenőrzési és karbantartási ütemezés, i) technikai kapcsolattartó és elérhetőségei, j) az automatizált hibaátjelzés lehetősége a szállító/fejlesztő Ticketing rendszere felé, k) a karbantartás során használandó eszközök (szoftverek) listája, verziója, eredete, l) a hibaelhárítás során használandó eszközök (szoftverek) listája, verziója, eredete, m) a tesztelések során használandó eszközök (szoftverek) listája, verziója, eredete, n) automatizált hibaelhárítási eszközök (szoftverek) listája, verziója, eredete, o) kártékony kódoktól mentes diagnosztikai és tesztprogramok tekintetében nyilatkozat, p) a távoli diagnosztikai és karbantartási környezet biztonsági szintje, nyilatkozat, q) a távoli karbantartás indokának, lehetőségének, folyamatának és naplózásának leírása, r) távoli segítségnyújtás lehetőségének, technikai feltételeinek és folyamatának leírása, s) a karbantartás hiányából adódó kockázatok kiemelése, kockázatok tulajdonosai, t) a tesztelések hiányából adódó kockázatok kiemelése, kockázatok tulajdonosai, u) a hibaelhárítás hiányából adódó kockázatok kiemelése, kockázatok tulajdonosai, v) maradványkockázatok, korrektív kontrollok, w) fejlesztési lehetőségek, x) az intézkedési tervbe került tételek. 17. Az informatikai hálózat aktív elemei konfigurációjának mentése, visszaállítása: a) a mentett tartalomra és a tartalom elérésére vonatkozó szakmai elvárások, b) teljes logikai rendszerterv, zónákkal, határokkal, többszintű alábontással, fizikai eszköz hozzárendeléssel, c) a mentés helyszíne: telephely/gépterem/szerverszoba/külső (távoli) gépterem, d) távoli mentés esetén a kommunikációs csatorna védettsége (kriptográfiai/fizikai), e) a mentés helye: belső/külső adattáróló, f) a használt mentési eszköz (szoftver) típusa, gyártója, verziója, támogatása, g) a használt mentési eszköz (szoftver) működéséhez szükséges licenc és lejárata, h) a használt mentési eszköz (hardver) típusa, gyártója, verziója, támogatása, i) mentési szolgáltatás leírása, szolgáltatója, támogatása, folyamata, elérhetőségek, j) a mentés eszközeinek (sw, hw) rögzítése a Secube rendszerben, k) a konfiguráció: mentendő adat formátuma: file/adatbázis/image/egyéb, l) a licenc: mentési időszak: napi/heti/havi, elérhetősége, m) a licenc: mentendő adat formátuma: file/egyéb, n) a konfiguráció és a teljes hálózat dokumentációjának mentése, o) a függőségek dokumentálása a Secube rendszerben, p) a konfiguráció mentés, visszaállítás, dokumentálást végző szervezet: üzemeltető/külső, q) a mentést, visszaállítást, a leállítást és az indítást végző üzemeltető, r) a mentési, a visszaállítási, a leállítási és az indítási tervek papíralapú elérhetősége, s) a mentési, visszaállítási, a leállítási és az indítási tervek papíros elérhetősége, t) a mentésekből történő visszaállítási tesztek folyamata, felelős megnevezése, u) a mentések hiányából adódó kockázatok kiemelése, kockázatok tulajdonosai, v) maradványkockázatok, korrektív kontrollok, w) fejlesztési lehetőségek, x) az intézkedési tervbe került tételek. y) a gyári beállítások (default értékek) kötelező megváltoztatásának dokumentálása. 18. A WiFi hálózat aktív elemei konfigurációjának mentése, visszaállítása: a) a mentett tartalomra és a tartalom elérésére vonatkozó szakmai elvárások, b) a mentés helyszíne: telephely/gépterem/szerverszoba/külső (távoli) gépterem, c) távoli mentés esetén a kommunikációs csatorna védettsége (kriptográfiai/fizikai), d) a mentés helye: belső/külső adattáróló, e) a használt mentési eszköz (szoftver) típusa, gyártója, verziója, támogatása, f) a használt mentési eszköz (szoftver) működéséhez szükséges licenc és lejárata, g) a használt mentési eszköz (hardver) típusa, gyártója, verziója, támogatása, h) mentési szolgáltatás leírása, szolgáltatója, támogatása, folyamata, elérhetőségek, i) a mentés eszközeinek (sw, hw) rögzítése a Secube rendszerben, j) a konfiguráció: mentendő adat formátuma: file/adatbázis/image/egyéb, k) a licenc: mentési időszak: napi/heti/havi, elérhetősége, l) a licenc: mentendő adat formátuma: file/egyéb, m) a konfiguráció és a teljes hálózat dokumentációjának mentése, n) a függőségek dokumentálása a Secube rendszerben, o) a konfiguráció mentés, visszaállítás, dokumentálást végző szervezet: üzemeltető/külső, p) a mentést, visszaállítást, a leállítást és az indítást végző üzemeltető, q) a mentési, a visszaállítási, a leállítási és az indítási tervek papíralapú elérhetősége, r) a mentési, visszaállítási, a leállítási és az indítási tervek papíros elérhetősége, s) a mentésekből történő visszaállítási tesztek folyamata, felelős megnevezése, t) a mentések hiányából adódó kockázatok kiemelése, kockázatok tulajdonosai, u) maradványkockázatok, korrektív kontrollok, v) fejlesztési lehetőségek, w) az intézkedési tervbe került tételek. x) a gyári beállítások (default értékek) kötelező megváltoztatásának dokumentálása. 19. A telefonközpontok konfigurációjának mentése, visszaállítása: a) a mentett tartalomra és a tartalom elérésére vonatkozó szakmai elvárások, SLA, b) a mentés helyszíne: telephely/gépterem/szerverszoba/külső (távoli) gépterem, c) távoli mentés esetén a kommunikációs csatorna védettsége (kriptográfiai/fizikai), d) a mentés helye: belső/külső adattáróló, e) a használt mentési eszköz (szoftver) típusa, gyártója, verziója, támogatása, f) a használt mentési eszköz (szoftver) működéséhez szükséges licenc és lejárata, g) a használt mentési eszköz (hardver) típusa, gyártója, verziója, támogatása, h) mentési szolgáltatás leírása, szolgáltatója, támogatása, folyamata, elérhetőségek, i) a mentés eszközeinek (sw, hw) rögzítése a Secube rendszerben, j) a konfiguráció: mentendő adat formátuma: file/adatbázis/image/egyéb, k) a licenc: mentési időszak: napi/heti/havi, elérhetősége, l) a licenc: mentendő adat formátuma: file/egyéb, m) a konfiguráció és a teljes hálózat dokumentációjának mentése, n) a függőségek dokumentálása a Secube rendszerben, o) a konfiguráció mentés, visszaállítás, dokumentálást végző szervezet: üzemeltető/külső, p) a mentést, visszaállítást, a leállítást és az indítást végző üzemeltető, q) a mentési, a visszaállítási, a leállítási és az indítási tervek papíralapú elérhetősége, r) a mentési, visszaállítási, a leállítási és az indítási tervek papíros elérhetősége, s) a mentésekből történő visszaállítási tesztek folyamata, felelős megnevezése, t) a mentések hiányából adódó kockázatok kiemelése, a kockázatok tulajdonosai, u) maradványkockázatok, korrektív kontrollok, v) fejlesztési lehetőségek, w) az intézkedési tervbe került tételek. 20. Az informatikai hálózat (vezetékes és WiFi), üzemeltetői, felhasználói képzése: a) a képzés szükségességének (pl. új üzemeltető/WiFi) és módszertanának leírása, b) üzemeltetői elméleti képzés: ideje, ismétlődése, tematikája, oktató, elérhetőség, c) üzemeltetői gyakorlati képzés: ideje, ismétlődése, tematikája, oktató, elérhetőség, d) felhasználói elméleti képzés: ideje, ismétlődése, tematikája, oktató, elérhetőség, e) felhasználói gyakorlati képzés: ideje, ismétlődése, tematikája, oktató, elérhetőség, f) vizsgáztatás módja, dokumentáció, g) kapcsolódó e-learning oktatóanyag tematikája, elérhetősége, fejlesztője, elérhetőség, h) kapcsolódó e-learning vizsgaanyag tematikája, elérhetősége, fejlesztője, elérhetőség, i) információbiztonsági tudatosítást fokozó képzési elemek, j) a képzések hiányából adódó kockázatok kiemelése, a kockázatok tulajdonosai, k) maradványkockázatok, korrektív kontrollok, l) fejlesztési lehetőségek, m) az intézkedési tervbe került tételek. 21. A telefonközpontok üzemeltetői, felhasználói képzése: a) a képzés szükségességének és módszertanának leírása, b) üzemeltetői elméleti képzés: ideje, ismétlődése, tematikája, oktató, elérhetőség, c) üzemeltetői gyakorlati képzés: ideje, ismétlődése, tematikája, oktató, elérhetőség, d) felhasználói elméleti képzés: ideje, ismétlődése, tematikája, oktató, elérhetőség, e) felhasználói gyakorlati képzés: ideje, ismétlődése, tematikája, oktató, elérhetőség, f) vizsgáztatás módja, dokumentáció, g) kapcsolódó e-learning oktatóanyag tematikája, elérhetősége, fejlesztője, elérhetőség, h) kapcsolódó e-learning vizsgaanyag tematikája, elérhetősége, fejlesztője, elérhetőség, i) információbiztonsági tudatosítást fokozó képzési elemek, j) a képzések hiányából adódó kockázatok kiemelése, a kockázatok tulajdonosai, k) maradványkockázatok, korrektív kontrollok, l) fejlesztési lehetőségek, m) az intézkedési tervbe került tételek. 22. Hozzáférés az informatikai hálózathoz, jogosultságok (APN is): a) szerepkör alapú jogosultságmátrix minden releváns aktív eszközre, frissítés módja (személyzeti rendszerrel és címtárral összekapcsolás minden erre alkalmas elemnél), b) egyedi azonosítás és a legszűkebb jogosultság elvének érvényesítése, c) a jogosultságok tekintetében (kiadás/korlátozás/megszűntetés) felelős (adatgazda), d) a hozzáférés-kezelés folyamata (igénylés/módosítás/kiadás/korlátozás/törlés), e) a távoli hozzáférés-kezelés folyamata (igénylés/módosítás/kiadás/korlátozás/törlés), f) a vezeték nélküli (mobil eszköz) APN hozzáférés és hozzáférés-kezelés folyamata, g) a hozzáférés-kezelés folyamatának lépései rögzítésre kerülnek a Ticketing rendszerben, h) szükséges külső (távoli) hozzáférések indoklása, technikai leírása, dokumentáció, i) a szükséges külső hozzáférések esetén titoktartási nyilatkozat, dokumentáció, j) az informatikai hálózathoz kapcsolódó rendszeradminisztrátorok száma, k) az informatikai hálózathoz kapcsolódó felhasználók száma, l) az informatikai hálózathoz kapcsolódó külső felhasználók száma, m) a jogosultságigénylést megelőző regisztrációs folyamat, n) a jogosultságot igénylő felhasználókkal szembeni elvárások leírása, o) a jogosultságot igénylő felhasználókra vonatkozó szabályok megfogalmazása, p) a jogosultságot igénylő felhasználók felelősségének pontos leírása, q) a jogosultságot igénylő felhasználók kötelező tevékenységei, r) a jogosultságot igénylő felhasználók tiltott tevékenységei, s) a jogosultsággal rendelkező felhasználókkal szembeni elvárások leírása, t) a jogosultsággal rendelkező felhasználókra vonatkozó szabályok megfogalmazása, u) a jogosultsággal rendelkező felhasználók felelősségének pontos leírása, v) a jogosultsággal rendelkező felhasználók kötelező tevékenységei, w) a jogosultsággal rendelkező felhasználók tiltott tevékenységei, x) hozzájárulási nyilatkozat a felhasználói tevékenység monitorozásához, elemzéséhez, y) hozzájárulási nyilatkozat az rendszeradminisztrátori tevékenység monitorozásához, z) igazolás, hogy azonosítás és hitelesítés nélkül lehetetlen a rendszerben dolgozni, aa) azonosítás és hitelesítés nélkül Tilos a rendszerben dolgozni, bb) a jogosultsági tábla tárolásának helye, módja, cc) a hozzáférések ellenőrzésének módja, naplózása, a naplók megőrzésének ideje, helye, dd) a hozzáférések naplójának ellenőrzése, monitorozása, elemzése, ütemezések, ee) incidenskezelés és kommunikáció folyamata a hozzáférések tekintetében, ff) incidenskezelés és kommunikáció folyamata a tiltott/szokatlan tevékenység esetén, gg) automatizált sértetlenségkezelő eszköz alkalmazása a szoftver tekintetében, hh) automatizált incidenskezelés, riasztás, átjelzés, folyamat, felelős, ii) jelszóemlékeztető funkció leírása, a működés folyamata, jj) a rendszeradminisztrátori információmegosztás lehetőségei, feltételei, kk) az információmegosztás automatizált kontroll és védelmi elemei, ll) információmegosztási folyamat, ha a rendszer biztosít nyilvánosan elérhető tartalmat, mm) a hozzáféréssekkel, információmegosztással kapcsolatos kockázatok kiemelése, nn) maradványkockázatok, korrektív kontrollok, oo) fejlesztési lehetőségek, pp) az intézkedési tervbe került tételek. 23. WiFi hozzáférés management, jogosultságok: a) szerepkör alapú jogosultságmátrix a WiFi hálózatokhoz, b) központi és címtár alapú azonosítás, c) külsős (vendég) WiFi hálózat ideiglenes használatának kialakíthatósága, d) egyedi azonosítás és a legszűkebb jogosultság elvének érvényesítése, e) a jogosultságok tekintetében (kiadás/korlátozás/megszüntetés) felelős (adatgazda), f) a hozzáférés-kezelés folyamata (igénylés/módosítás/kiadás/korlátozás/törlés), g) a távoli hozzáférés-kezelés folyamata (igénylés/módosítás/kiadás/korlátozás/törlés), h) a hozzáférés-kezelés folyamatának lépései rögzítésre kerülnek a Ticketing rendszerben, i) szükséges külsős (vendég) hozzáférések indoklása, technikai leírása, dokumentáció, j) a szükséges külsős hozzáférések esetén titoktartási nyilatkozat, dokumentáció, k) a WiFi hálózathoz kapcsolódó rendszeradminisztrátorok száma, l) a WiFi hálózathoz kapcsolódó felhasználók száma, m) a WiFi hálózathoz kapcsolódó külső felhasználók száma, n) a WiFi jogosultság igénylést megelőző regisztrációs folyamat, o) a WiFi jogosultságot igénylő felhasználókkal szembeni elvárások leírása, p) a WiFi jogosultságot igénylő felhasználókra vonatkozó szabályok megfogalmazása, q) a WiFi jogosultságot igénylő felhasználók felelősségének pontos leírása, r) a WiFi jogosultságot igénylő felhasználók kötelező tevékenységei, s) a WiFi jogosultságot igénylő felhasználók tiltott tevékenységei, t) a WiFi jogosultsággal rendelkező felhasználókkal szembeni elvárások leírása, u) a WiFi jogosultsággal rendelkező felhasználókra vonatkozó szabályok, v) a WiFi jogosultsággal rendelkező felhasználók felelősségének pontos leírása, w) a WiFi jogosultsággal rendelkező felhasználók kötelező tevékenységei, x) a WiFi jogosultsággal rendelkező felhasználók tiltott tevékenységei, y) hozzájárulási nyilatkozat a felhasználói tevékenység monitorozásához, elemzéséhez, z) hozzájárulási nyilatkozat az rendszeradminisztrátori tevékenység monitorozásához, aa) igazolás, hogy azonosítás és hitelesítés nélkül lehetetlen a rendszerben dolgozni, bb) azonosítás és hitelesítés nélkül tilos a rendszerben dolgozni, cc) megvalósított mac address szürés, dd) a WiFi jogosultsági tábla tárolásának helye, módja, ee) a WiFi hozzáférések ellenőrzésének módja, naplózása, a naplók megőrzésének ideje, helye, ff) a WiFi hozzáférések naplójának ellenőrzése, monitorozása, elemzése, ütemezések, gg) incidenskezelés és kommunikáció folyamata a WiFi hozzáférések tekintetében, hh) incidenskezelés és kommunikáció folyamata a tiltott/szokatlan tevékenység esetén, ii) automatizált sértetlenségkezelő eszköz alkalmazása a szoftver/információ tekintetében, jj) automatizált incidenskezelés, riasztás, átjelzés, folyamat, felelős, kk) jelszóemlékeztető funkció leírása, a működés folyamata, ll) a rendszeradminisztrátori információmegosztás lehetőségei, feltételei, mm) az információmegosztás automatizált kontroll és védelmi elemei, nn) információmegosztási folyamat, ha a rendszer biztosít nyilvánosan elérhető tartalmat, oo) a hozzáféréssekkel, információmegosztással kapcsolatos kockázatok kiemelése, pp) maradványkockázatok, korrektív kontrollok, qq) fejlesztési lehetőségek, rr) az intézkedési tervbe került tételek. 24. Hozzáférés a telefonközpontokhoz, jogosultságok: a) szerepkör alapú jogosultságmátrix minden releváns aktív eszközre, frissítés módja, b) (amely eszköznél lehetséges címtár integráció és központi jogosultság kezelés), c) egyedi azonosítás és a legszűkebb jogosultság elvének érvényesítése, d) a jogosultságok tekintetében (kiadás/korlátozás/megszűntetés) felelős (adatgazda), e) a hozzáférés-kezelés folyamata (igénylés/módosítás/kiadás/korlátozás/törlés), f) a távoli hozzáférés-kezelés folyamata (igénylés/módosítás/kiadás/korlátozás/törlés), g) a vezeték nélküli (mobil eszköz) hozzáférés és hozzáférés-kezelés folyamata, h) a hozzáférés-kezelés folyamatának lépései rögzítésre kerülnek a Ticketing rendszerben, i) szükséges külső (távoli) hozzáférések indoklása, technikai leírása, dokumentáció, j) a szükséges külső hozzáférések esetén titoktartási nyilatkozat, dokumentáció, k) az informatikai hálózathoz kapcsolódó rendszeradminisztrátorok száma, l) az informatikai hálózathoz kapcsolódó felhasználók száma, m) az informatikai hálózathoz kapcsolódó külső felhasználók száma, n) a jogosultságigénylést megelőző regisztrációs folyamat, o) a jogosultságot igénylő felhasználókkal szembeni elvárások leírása, p) a jogosultságot igénylő felhasználókra vonatkozó szabályok megfogalmazása, q) a jogosultságot igénylő felhasználók felelősségének pontos leírása, r) a jogosultságot igénylő felhasználók kötelező tevékenységei, s) a jogosultságot igénylő felhasználók tiltott tevékenységei, t) a jogosultsággal rendelkező felhasználókkal szembeni elvárások leírása, u) a jogosultsággal rendelkező felhasználókra vonatkozó szabályok megfogalmazása, v) a jogosultsággal rendelkező felhasználók felelősségének pontos leírása, w) a jogosultsággal rendelkező felhasználók kötelező tevékenységei, x) a jogosultsággal rendelkező felhasználók tiltott tevékenységei, y) hozzájárulási nyilatkozat a felhasználói tevékenység monitorozásához, elemzéséhez, z) hozzájárulási nyilatkozat az rendszeradminisztrátori tevékenység monitorozásához, aa) igazolás, hogy azonosítás és hitelesítés nélkül lehetetlen a rendszerben dolgozni, bb) azonosítás és hitelesítés nélkül tilos a management rendszerben dolgozni, cc) a jogosultsági tábla tárolásának helye, módja, dd) a hozzáférések ellenőrzésének módja, naplózása, a naplók megőrzésének ideje, helye, ee) a hozzáférések naplójának ellenőrzése, monitorozása, elemzése, ütemezések, ff) incidenskezelés és kommunikáció folyamata a hozzáférések tekintetében, gg) incidenskezelés és kommunikáció folyamata a tiltott/szokatlan tevékenység esetén, hh) automatizált sértetlenségkezelő eszköz alkalmazása a szoftver tekintetében, ii) automatizált incidenskezelés, riasztás, átjelzés, folyamat, felelős, jj) jelszóemlékeztető funkció leírása, a működés folyamata, kk) a rendszeradminisztrátori információmegosztás lehetőségei, feltételei, ll) az információmegosztás automatizált kontroll és védelmi elemei, mm) információmegosztási folyamat, ha a rendszer biztosít nyilvánosan elérhető tartalmat, nn) az igénybe vett VOIP szolgáltatásnál meghatározott SLA elemek, oo) a hozzáférésekkel, információmegosztással kapcsolatos kockázatok kiemelése, pp) maradványkockázatok, korrektív kontrollok, qq) fejlesztési lehetőségek, rr) az intézkedési tervbe került tételek. 25. Biztonsággal kapcsolatos védelmek (informatikai hálózat aktív és management eszközei): a) a frissítések kiadása, telepítések módja, reagálási idő, b) az ismert sérülékenységek javítási határideje, c) a eseménykezelő központ által jelzett hálózatbiztonsági események, sérülékenységek figyelése, d) valós idejű védelem: hozzáférési lehetőségek globális kiberbiztonsági adatbázisokhoz, e) technikai együttműködés a rendszeresített és elfogadott vírusvédelmi rendszerrel, f) a rendszernapló tárolási helye, a naplótárhely figyelése, naplóelemzés, g) biztonsági rendszernapló tárolási helye, a naplótárhely figyelése, naplóelemzés, h) biztonsági rendszernapló automatizált védelme, mentések, i) a rendszernapló automatizált védelme, mentések, j) határvédelmi, túlterhelés elleni védelmi eszközök és eljárások (IDS, IPS, DDos), k) végpontvédelemi eszközök (vírus, spam…), lehetőségek, frissítések, l) a továbbított információk tekintetében a bizalmasság és a sértetlenség biztosítása, m) az információ továbbítása során alkalmazott védelmi mechanizmusok (titkosítás), n) forgalmi statisztikai adatok automatizált elemzésének lehetősége, o) szokatlan felhasználói tevékenységek automatizált elemzési, riasztási lehetőségei, p) szokatlan adatforgalom automatizált elemzési, riasztási lehetőségei, q) hálózati határvédelmi adatkommunikáció automatizált elemzési, riasztási lehetőségei, r) hálózati határvédelmi szabályok és kivételek dokumentációja, eljárások, s) hálózati forgalomáramlási szabályok és kivételek dokumentációja, eljárások, t) a hálózat jogosulatlan használatának azonosítása, naplózása, elemzése, riasztás, u) URL- és tűzfal szabályrendszerek, portok rendszeres felülvizsgálata, dokumentáció, v) nyilatkozat a tűzfal gyártójától, hogy a terméke milyen adatokat küld ki a hálózaton a gyártó felé, w) port management dokumentálása a Ticketing rendszerben, x) redundanciák alkalmazásának lehetőségei szolgáltatói, nyomvonal és eszköz szinten, y) redundanciák alkalmazása szolgáltatói, nyomvonal és eszköz szinten, z) monitorozó, felügyeleti és naplóelemző eszközök, automatizált megoldások, aa) központi felügyeleti (management) rendszerhez illesztés lehetőségei, bb) központi naplógyűjtés és elemzés lehetőségei, cc) a kiváltó ok elemzésének lehetőségei (root cause analysis), dd) naplózható és naplózandó események, felülvizsgálat rendszeressége, ee) riportolási lehetőségek, eszközök, automatizált megoldások, ff) riportok gyakorisága, érintett és informálandó személyek, szerepkörök, gg) automatizált támadás előre jelzési lehetőségek, kommunikációs folyamatok, hh) viselkedésfigyelés: a fertőzés terjedésének, megállításának eszközei, lehetőségei, ii) nyilvánosan hozzáférhető rendszerelemek fizikai védelme, jj) nyilvánosan hozzáférhető szolgáltatások logikai védelme, kk) a frissítésekkel, sérülékenységekkel, naplózással kapcsolatos kockázatok kiemelése, ll) maradványkockázatok, korrektív kontrollok, mm) fejlesztési lehetőségek, nn) az intézkedési tervbe került tételek. oo) az eseti vizsgálatokra fenntartott szabad fizikai portok listája. 26. A WiFi szolgáltatás biztonságával kapcsolatos védelmek (AP és management eszközök): a) kapcsolati határ, biztonsági zónák, logikai rajz, b) a frissítések kiadása, telepítések módja, reagálási idő, c) az ismert sérülékenységek javítási határideje, d) a eseménykezelő központ által jelzett hálózatbiztonsági események, sérülékenységek figyelése, e) technikai együttműködés a rendszeresített és elfogadott vírusvédelmi rendszerrel, f) a rendszernapló tárolási helye, a naplótárhely figyelése, naplóelemzés, g) biztonsági rendszernapló tárolási helye, a naplótárhely figyelése, naplóelemzés, h) biztonsági rendszernapló automatizált védelme, mentések, i) a rendszernapló automatizált védelme, mentések, j) hálózati határvédelmi, túlterhelés elleni védelmi eszközök és eljárások, k) hálózati határvédelmi szabályok és kivételek dokumentációja, eljárások, l) hálózati forgalomáramlási szabályok és kivételek dokumentációja, eljárások, m) végpontvédelemi eszközök (vírus, spam…), lehetőségek, frissítések, n) a továbbított információk tekintetében a bizalmasság és a sértetlenség biztosítása, o) az információ továbbítása során alkalmazott védelmi mechanizmusok (titkosítás), p) az információ továbbítása során alkalmazott fizikai védelmi mechanizmusok, q) a frissítésekkel, sérülékenységekkel, naplózással kapcsolatos kockázatok kiemelése, r) külsős személy (vendég) által használható hálózati szegmens paraméterei, s) külsős személy (vendég) által használható hálózati sebesség- és időkorlátok, t) lefedettségi és WiFi „roaming” paraméterek, u) forgalmi statisztikai adatok automatizált elemzésének lehetősége, v) szokatlan felhasználói tevékenységek automatizált elemzési, riasztási lehetőségei, w) szokatlan adatforgalom automatizált elemzési, riasztási lehetőségei, x) határvédelmi adatkommunikáció automatizált elemzési, riasztási lehetőségei, y) a WiFi rendszer jogosulatlan használatának azonosítása, naplózása, elemzése, riasztás, z) monitorozó, felügyeleti és naplóelemző eszközök, automatizált megoldások, aa) központi felügyeleti (management) rendszerhez illesztés lehetőségei, bb) központi naplógyűjtés és elemzés lehetőségei, cc) a kiváltó ok elemzésének lehetőségei (root cause analysis), dd) naplózható és naplózandó események, felülvizsgálat rendszeressége, ee) riportolási lehetőségek, eszközök, automatizált megoldások, ff) riportok gyakorisága, érintett és informálandó személyek, szerepkörök, gg) redundanciák alkalmazásának lehetőségei szolgáltatói, nyomvonal és eszköz szinten, hh) redundanciák alkalmazása szolgáltatói, nyomvonal és eszköz szinten, ii) automatizált támadás előre jelzési lehetőségek, kommunikációs folyamatok, jj) nyilvánosan hozzáférhető rendszerelemek fizikai védelme, kk) nyilvánosan hozzáférhető szolgáltatások logikai védelme, ll) az AP eszközök elhelyezése láthatóság szempontjából, mm) maradványkockázatok, korrektív kontrollok, nn) fejlesztési lehetőségek, oo) az intézkedési tervbe került tételek. 27. Biztonsággal kapcsolatos védelmek (telefonközpontok és management eszközök): a) a frissítések kiadása, telepítések módja, reagálási idő, SLA, b) az ismert sérülékenységek javítási határideje, c) a eseménykezelő központ által jelzett biztonsági események, sérülékenységek figyelése, d) technikai együttműködés a rendszeresített és elfogadott vírusvédelmi rendszerrel, e) a rendszernapló tárolási helye, a naplótárhely figyelése, naplóelemzés, f) biztonsági rendszernapló tárolási helye, a naplótárhely figyelése, naplóelemzés, g) biztonsági rendszernapló automatizált védelme, mentések, h) a rendszernapló automatizált védelme, mentések, i) túlterhelés elleni védelmi eljárások alkalmazás és adatbázis szinten, j) a továbbított információk tekintetében a bizalmasság és a sértetlenség biztosítása, k) az információ továbbítása során alkalmazott védelmi mechanizmusok (titkosítás), l) az információ továbbítása során alkalmazott fizikai védelmi mechanizmusok, m) monitorozó, felügyeleti és naplóelemző eszközök, automatizált megoldások, n) központi felügyeleti (management) rendszerhez illesztés lehetőségei, o) központi naplógyűjtés és elemzés lehetőségei, p) a kiváltó ok elemzésének lehetőségei (root cause analysis), q) naplózható és naplózandó események, felülvizsgálat rendszeressége, r) riportolási lehetőségek, eszközök, automatizált megoldások, s) riportok gyakorisága, érintett és informálandó személyek, szerepkörök, t) redundanciák alkalmazásának lehetőségei szolgáltatói, nyomvonal és eszköz szinten, u) redundanciák alkalmazása szolgáltatói, nyomvonal és eszköz szinten, v) automatizált támadás előre jelzési lehetőségek, kommunikációs folyamatok, w) hangátviteli (VoIP) szolgáltatások kontroll lehetőségei, x) a frissítésekkel, sérülékenységekkel, naplózással kapcsolatos kockázatok kiemelése, y) maradványkockázatok, korrektív kontrollok, z) fejlesztési lehetőségek, aa) az intézkedési tervbe került tételek. A hálózat üzemeltetése során megfogalmazott maradványkockázatok: Maradványkockázatok Korrektív kontrollok A hálózat üzemeltetése kapcsán az Intézkedési tervbe rögzített tételek: Elvégzendő feladat Vállalt határidő Szervezet Felelős Státusz Az Intézkedési terv szerinti projektek/beszerzések: Elvégzendő feladat Projekt/Beszerzés Szervezet PM/Felelős Státusz"
+    },
+    {
+      "provision_ref": "s4mellklet",
+      "section": "4. melléklet",
+      "title": "4. melléklet",
+      "content": "4. melléklet a 18/2018. (V. 31.) ORFK utasításhoz 1 Az utasítást a 12/2025. (IV. 30.) ORFK utasítás 210. pontja hatályon kívül helyezte 2025. május 1. napjával. 2 Az 1. pont b) alpontja a 40/2022. (XII. 30.) ORFK utasítás 144. pontja szerint módosított szöveg. 3 A 3. pont kk) alpontját a 21/2021. (IX. 30.) ORFK utasítás 1. pontja iktatta be. 4 A 3. pont y) alpont a 37/2019. (X. 14.) ORFK utasítás 26. pont a) alpontja szerint módosított szöveg. 5 A 3. pont dd) alpontja a 37/2019. (X. 14.) ORFK utasítás 1. pontjával megállapított szöveg. 6 A 3. pont ii) alpontját a 37/2019. (X. 14.) ORFK utasítás 2. pontja iktatta be. 7 A 3. pont jj) alpontját a 37/2019. (X. 14.) ORFK utasítás 2. pontja iktatta be. 8 A 9. pont a 37/2019. (X. 14.) ORFK utasítás 26. pont b) alpontja szerint módosított szöveg. 9 A 14. pont a 37/2019. (X. 14.) ORFK utasítás 26. pont c) alpontja szerint módosított szöveg. 10 A 16. pont a 37/2019. (X. 14.) ORFK utasítás 26. pont d) alpontja szerint módosított szöveg. 11 A 18/A. pontot a 21/2021. (IX. 30.) ORFK utasítás 2. pontja iktatta be. 12 A 23/A. pontot a 21/2021. (IX. 30.) ORFK utasítás 3. pontja iktatta be. 13 A 10. alcím címe a 21/2021. (IX. 30.) ORFK utasítás 13. pont a) alpontja szerint módosított szöveg. 14 A 39. pont c) alpontját a 21/2021. (IX. 30.) ORFK utasítás 14. pont a) alpontja hatályon kívül helyezte. 15 A 40. pont a 21/2021. (IX. 30.) ORFK utasítás 4. pontjával megállapított szöveg. 16 A 42. pont a 21/2021. (IX. 30.) ORFK utasítás 5. pontjával megállapított szöveg. 17 A 43. pont a 21/2021. (IX. 30.) ORFK utasítás 5. pontjával megállapított szöveg. 18 A 47. pontját a 21/2021. (IX. 30.) ORFK utasítás 14. pont b) alpontja hatályon kívül helyezte. 19 A 48. pont a 21/2021. (IX. 30.) ORFK utasítás 14. pont c) alpontja szerint módosított szöveg. 20 A 49. pontját a 21/2021. (IX. 30.) ORFK utasítás 14. pont d) alpontja hatályon kívül helyezte. 21 Az 50/A. pontot a 21/2021. (IX. 30.) ORFK utasítás 6. pontja iktatta be. 22 Az 51. pont a 37/2019. (X. 14.) ORFK utasítás 26. pont f) alpontja szerint módosított szöveg. 23 Az 52. pont a 37/2019. (X. 14.) ORFK utasítás 26. pont g) alpontja szerint módosított szöveg. 24 Az 53. pont a 21/2021. (IX. 30.) ORFK utasítás 13. pont b) alpontja szerint módosított szöveg. 25 Az 54. pont f) alpontját a 37/2019. (X. 14.) ORFK utasítás 3. pontja iktatta be. 26 Az 54. pont g) alpontját a 37/2019. (X. 14.) ORFK utasítás 3. pontja iktatta be. 27 Az 54. pont h) alpontját a 37/2019. (X. 14.) ORFK utasítás 3. pontja iktatta be. 28 Az 54/A. pontot a 37/2019. (X. 14.) ORFK utasítás 4. pontja iktatta be. 29 Az 55/A. pontot a 21/2021. (IX. 30.) ORFK utasítás 7. pontja iktatta be. 30 Az 59. pont a 21/2021. (IX. 30.) ORFK utasítás 8. pontjával megállapított szöveg. 31 A 60. pont a 21/2021. (IX. 30.) ORFK utasítás 8. pontjával megállapított szöveg. 32 A 68/A. pontot a 21/2021. (IX. 30.) ORFK utasítás 9. pontja iktatta be. 33 A 74. pont a 37/2019. (X. 14.) ORFK utasítás 26. pont h) alpontja szerint módosított szöveg. 34 A 100. pont a 37/2019. (X. 14.) ORFK utasítás 5. pontjával megállapított szöveg. 35 A 118. pont a 37/2019. (X. 14.) ORFK utasítás 6. pontjával megállapított szöveg. 36 A 131. pont i) alpontját a 37/2019. (X. 14.) ORFK utasítás 7. pontja iktatta be. 37 A 147. pont a 37/2019. (X. 14.) ORFK utasítás 8. pontjával megállapított szöveg. 38 A 148. pont a 37/2019. (X. 14.) ORFK utasítás 26. pont g) alpontja szerint módosított szöveg. 39 A 155. pont a 37/2019. (X. 14.) ORFK utasítás 26. pont g) alpontja szerint módosított szöveg. 40 A 161. pont a 37/2019. (X. 14.) ORFK utasítás 9. pontjával megállapított szöveg. 41 A 169. pont a 37/2019. (X. 14.) ORFK utasítás 10. pontjával megállapított szöveg. 42 A 171. pont a 37/2019. (X. 14.) ORFK utasítás 11. pontjával megállapított szöveg. 43 A 179. pont a 37/2019. (X. 14.) ORFK utasítás 26. pont i) alpontja szerint módosított szöveg. 44 A 184. pont a 37/2019. (X. 14.) ORFK utasítás 12. pontjával megállapított szöveg. 45 A 186. pont a 37/2019. (X. 14.) ORFK utasítás 13. pontjával megállapított szöveg. 46 A 194. pont a 37/2019. (X. 14.) ORFK utasítás 26. pont g) alpontja szerint módosított szöveg. 47 A 195. pont a 37/2019. (X. 14.) ORFK utasítás 26. pont j) alpontja szerint módosított szöveg. 48 A 195/A. pontot a 37/2019. (X. 14.) ORFK utasítás 14. pontja iktatta be. 49 A 205. pont a 37/2019. (X. 14.) ORFK utasítás 15. pontjával megállapított szöveg. 50 A 219/A. pontot a 21/2021. (IX. 30.) ORFK utasítás 10. pontja iktatta be. 51 A 220. pont a 37/2019. (X. 14.) ORFK utasítás 16. pontjával megállapított szöveg. 52 A 222. pont a 37/2019. (X. 14.) ORFK utasítás 26. pont k) alpontja szerint módosított szöveg. 53 A 223/A. pontot a 21/2021. (IX. 30.) ORFK utasítás 11. pontja iktatta be. 54 A 230. pont a 21/2021. (IX. 30.) ORFK utasítás 14. pont e) alpontja szerint módosított szöveg. 55 A 231. pont a 21/2021. (IX. 30.) ORFK utasítás 13. pont c) alpontja szerint módosított szöveg. 56 A 232. pont a 21/2021. (IX. 30.) ORFK utasítás 13. pont d) alpontja szerint módosított szöveg. 57 A 233. pont a 21/2021. (IX. 30.) ORFK utasítás 12. pontjával megállapított szöveg. 58 A 235. pont a 21/2021. (IX. 30.) ORFK utasítás 13. pont e) alpontja szerint módosított szöveg. 59 A 236. pont a 21/2021. (IX. 30.) ORFK utasítás 13. pont d) alpontja szerint módosított szöveg. 60 A 243. pontját a 21/2021. (IX. 30.) ORFK utasítás 14. pont f) alpontja hatályon kívül helyezte. 61 A 244. pontját a 21/2021. (IX. 30.) ORFK utasítás 14. pont f) alpontja hatályon kívül helyezte. 62 A 245. pontját a 21/2021. (IX. 30.) ORFK utasítás 14. pont f) alpontja hatályon kívül helyezte. 63 A 246. pontját a 21/2021. (IX. 30.) ORFK utasítás 14. pont f) alpontja hatályon kívül helyezte. 64 A 247. pontját a 21/2021. (IX. 30.) ORFK utasítás 14. pont f) alpontja hatályon kívül helyezte. 65 A 248. pontját a 21/2021. (IX. 30.) ORFK utasítás 14. pont f) alpontja hatályon kívül helyezte. 66 A 249. pont a 2010: CXXX. törvény 12. § (2) bekezdése alapján hatályát vesztette. 67 A 2. melléklet a 37/2019. (X. 14.) ORFK utasítás 17. pontja és 26. pont l)–m) alpontja szerint módosított szöveg. 68 A 3. melléklet a 37/2019. (X. 14.) ORFK utasítás 18–25. pontja és 26. pont n)–p) alpontja, a 21/2021. (IX. 30.) ORFK utasítás 13. pont f) alpontja szerint módosított szöveg. 69 A 4. mellékletet a 21/2021. (IX. 30.) ORFK utasítás 14. pont g) alpontja hatályon kívül helyezte."
+    }
+  ]
+}
