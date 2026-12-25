@@ -2,6 +2,7 @@ package main
 
 import (
 	"bytes"
+	"context"
 	"database/sql"
 	"encoding/json"
 	"errors"
@@ -15,6 +16,8 @@ import (
 	"strings"
 	"testing"
 	"time"
+
+	"github.com/ryzen3100/magyar-jogszabaly-mcp/v2/internal/ingest"
 )
 
 func TestDaysSince(t *testing.T) {
@@ -208,7 +211,7 @@ func writeCheckDB(t *testing.T, builtAt string, docs, provisions int) string {
 	defer db.Close()
 	for _, ddl := range []string{
 		`CREATE TABLE db_metadata (key TEXT PRIMARY KEY, value TEXT)`,
-		`CREATE TABLE legal_documents (id TEXT)`,
+		`CREATE TABLE legal_documents (id TEXT, url TEXT)`,
 		`CREATE TABLE legal_provisions (id TEXT)`,
 	} {
 		if _, err := db.Exec(ddl); err != nil {
@@ -221,7 +224,8 @@ func writeCheckDB(t *testing.T, builtAt string, docs, provisions int) string {
 		}
 	}
 	for i := range docs {
-		if _, err := db.Exec(`INSERT INTO legal_documents VALUES (?)`, fmt.Sprintf("doc-%d", i)); err != nil {
+		if _, err := db.Exec(`INSERT INTO legal_documents VALUES (?, ?)`,
+			fmt.Sprintf("doc-%d", i), fmt.Sprintf("https://njt.hu/jogszabaly/2020-%d-00-00", i)); err != nil {
 			t.Fatal(err)
 		}
 	}
@@ -248,6 +252,10 @@ func (t stubTransport) RoundTrip(*http.Request) (*http.Response, error) {
 
 type deadTransport struct{}
 
+func noChanges(context.Context, time.Time, time.Time) ([]ingest.DiscoveredLaw, error) {
+	return nil, nil
+}
+
 func (deadTransport) RoundTrip(*http.Request) (*http.Response, error) {
 	return nil, errors.New("connection refused")
 }
@@ -264,7 +272,7 @@ func TestRunClassification(t *testing.T) {
 	deadPortal := &http.Client{Transport: deadTransport{}}
 	dir := t.TempDir()
 	currentCensus := filepath.Join(dir, "census.json")
-	if err := os.WriteFile(currentCensus, []byte(`{"total_laws":1,"total_provisions":1}`), 0o644); err != nil {
+	if err := os.WriteFile(currentCensus, []byte(`{"total_laws":1,"total_provisions":1,"generated":"2026-08-20"}`), 0o644); err != nil {
 		t.Fatal(err)
 	}
 	censusMissing := filepath.Join(dir, "absent.json")
@@ -351,7 +359,7 @@ func TestRunClassification(t *testing.T) {
 	for _, tt := range tests {
 		t.Run(tt.name, func(t *testing.T) {
 			var stdout, stderr bytes.Buffer
-			got := run(tt.db(t), tt.census, func() time.Time { return now }, tt.portal, &stdout, &stderr)
+			got := run(tt.db(t), tt.census, func() time.Time { return now }, tt.portal, noChanges, &stdout, &stderr)
 			if got != tt.want {
 				t.Fatalf("run() = %d, want %d\nstdout:\n%s\nstderr:\n%s", got, tt.want, stdout.String(), stderr.String())
 			}
@@ -364,6 +372,56 @@ func TestRunClassification(t *testing.T) {
 			// Stream discipline: ERROR lines never on stdout.
 			if strings.Contains(stdout.String(), "ERROR:") {
 				t.Errorf("stdout carries ERROR lines:\n%s", stdout.String())
+			}
+		})
+	}
+}
+
+// TestRunComparesUpstream pins that a freshly built database is still
+// reported as outdated when the seed corpus behind it is old, and that a
+// failed comparison is an error rather than "current".
+func TestRunComparesUpstream(t *testing.T) {
+	now := time.Date(2026, 12, 25, 12, 0, 0, 0, time.UTC)
+	okPortal := &http.Client{Transport: stubTransport{http.StatusOK}}
+	// doc-0 is 2020-0-00-00, so one of these is known and one is new.
+	twoChanges := []ingest.DiscoveredLaw{{DocumentID: "2020-0-00-00"}, {DocumentID: "2026-1-00-00"}}
+
+	tests := []struct {
+		name, synced   string
+		laws           []ingest.DiscoveredLaw
+		err            error
+		want           int
+		wantTo         string // last compared day, "" when no comparison runs
+		stdout, stderr string
+	}{
+		{"old corpus with changes", "2026-08-30", twoChanges, nil, 1, "2026-09-28", "has at least 1 new and 1 changed laws", ""},
+		{"window reaches today", "2026-12-01", twoChanges, nil, 1, "2026-12-25", "has 1 new and 1 changed laws", ""},
+		{"old corpus without changes", "2026-12-01", nil, nil, 0, "2026-12-25", "No upstream changes", ""},
+		{"recently synced", "2026-12-20", twoChanges, nil, 0, "", "Corpus synced 5 days ago", ""},
+		{"comparison fails", "2026-12-01", nil, errors.New("layout changed"), 2, "2026-12-25", "", "layout changed"},
+		{"no sync date", "", nil, nil, 2, "", "", "no valid generated date"},
+	}
+	for _, tt := range tests {
+		t.Run(tt.name, func(t *testing.T) {
+			census := filepath.Join(t.TempDir(), "census.json")
+			if err := os.WriteFile(census, fmt.Appendf(nil, `{"total_laws":1,"generated":%q}`, tt.synced), 0o644); err != nil {
+				t.Fatal(err)
+			}
+			gotTo := ""
+			changes := func(_ context.Context, from, to time.Time) ([]ingest.DiscoveredLaw, error) {
+				if from.Format(time.DateOnly) != tt.synced {
+					t.Errorf("from = %s", from)
+				}
+				gotTo = to.Format(time.DateOnly)
+				return tt.laws, tt.err
+			}
+			var stdout, stderr bytes.Buffer
+			db := writeCheckDB(t, now.Format(time.RFC3339), 1, 1)
+			got := run(db, census, func() time.Time { return now }, okPortal, changes, &stdout, &stderr)
+			if got != tt.want || gotTo != tt.wantTo ||
+				!strings.Contains(stdout.String(), tt.stdout) || !strings.Contains(stderr.String(), tt.stderr) {
+				t.Errorf("run() = %d (want %d), compared to %q (want %q)\nstdout:\n%s\nstderr:\n%s",
+					got, tt.want, gotTo, tt.wantTo, stdout.String(), stderr.String())
 			}
 		})
 	}

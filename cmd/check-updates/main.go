@@ -1,6 +1,8 @@
-// Command check-updates is the Go port of scripts/check-updates.ts: it
-// reports whether the local law database is stale or missing expected
-// legislation, so CI and developers can decide when to re-run ingestion.
+// Command check-updates reports whether the local law database is out of date,
+// so CI and developers can decide when to re-run ingestion. It started as a
+// port of scripts/check-updates.ts and additionally compares the database with
+// njt.hu's per-day change listings: a database built today from old seed files
+// is still old.
 //
 // Exit codes (same contract as the TypeScript original):
 //
@@ -23,6 +25,7 @@ import (
 	"strings"
 	"time"
 
+	"github.com/ryzen3100/magyar-jogszabaly-mcp/v2/internal/ingest"
 	"github.com/ryzen3100/magyar-jogszabaly-mcp/v2/internal/store"
 )
 
@@ -34,9 +37,15 @@ const (
 	censusPath = "data/census.json"
 
 	maxDBAgeDays = 90
-	portalURL    = "https://njt.hu"
-	portalName   = "Nemzeti Jogszabalytár (National Legislation Database)"
-	portalAgent  = "@ansvar/hungarian-law-mcp/1.0 (data-freshness-check)"
+	// maxCorpusLagDays is how long upstream changes may stay unimported.
+	// njt.hu changes almost daily, so any smaller lag is normal operation.
+	maxCorpusLagDays = 14
+	// maxCompareDays bounds the change listings read per check (two requests
+	// a day at the ingest rate limit); older corpora get a lower bound.
+	maxCompareDays = 30
+	portalURL      = "https://njt.hu"
+	portalName     = "Nemzeti Jogszabalytár (National Legislation Database)"
+	portalAgent    = "@ansvar/hungarian-law-mcp/1.0 (data-freshness-check)"
 )
 
 // censusData mirrors the TS CensusData interface; pointers distinguish absent
@@ -44,10 +53,20 @@ const (
 type censusData struct {
 	TotalLaws       *int `json:"total_laws"`
 	TotalProvisions *int `json:"total_provisions"`
+	// Generated is the day (YYYY-MM-DD) the seed corpus was last synced
+	// with njt.hu.
+	Generated string `json:"generated"`
+}
+
+// changesFunc lists the laws that changed upstream between two days.
+type changesFunc func(ctx context.Context, from, to time.Time) ([]ingest.DiscoveredLaw, error)
+
+func upstreamChanges(ctx context.Context, from, to time.Time) ([]ingest.DiscoveredLaw, error) {
+	return ingest.NewPipeline("", "").DiscoverChanges(ctx, from, to, to)
 }
 
 func main() {
-	os.Exit(run(dbPath, censusPath, time.Now, portalClient(), os.Stdout, os.Stderr))
+	os.Exit(run(dbPath, censusPath, time.Now, portalClient(), upstreamChanges, os.Stdout, os.Stderr))
 }
 
 // run executes the freshness check and returns the process exit code:
@@ -55,7 +74,7 @@ func main() {
 // TypeScript original). Progress lines go to stdout, "ERROR:" lines to
 // stderr, so CI summaries stay on stdout. The clock, portal HTTP client and
 // output streams are parameters so the classification is testable offline.
-func run(dbPath, censusPath string, now func() time.Time, portal *http.Client, stdout, stderr io.Writer) int {
+func run(dbPath, censusPath string, now func() time.Time, portal *http.Client, changes changesFunc, stdout, stderr io.Writer) int {
 	fmt.Fprintln(stdout, "Hungarian Law MCP — Data Freshness Check")
 	fmt.Fprintf(stdout, "Portal: %s (%s)\n", portalName, portalURL)
 	fmt.Fprintln(stdout)
@@ -157,7 +176,7 @@ func run(dbPath, censusPath string, now func() time.Time, portal *http.Client, s
 		}
 	}
 
-	_ = db.Close()
+	defer db.Close()
 
 	// --- 4. Source portal reachability ---
 	fmt.Fprintln(stdout)
@@ -167,6 +186,16 @@ func run(dbPath, censusPath string, now func() time.Time, portal *http.Client, s
 		fmt.Fprintf(stderr, "ERROR: %s is unreachable: %v\n", portalName, err)
 	} else {
 		fmt.Fprintf(stdout, "OK: %s is reachable\n", portalName)
+
+		// --- 5. Comparison with upstream changes ---
+		if censusErr == nil {
+			stale, err := compareUpstream(ctx, db, census.Generated, now(), changes, stdout)
+			if err != nil {
+				checkError = true
+				fmt.Fprintln(stderr, "ERROR: Cannot compare with upstream:", err)
+			}
+			updatesNeeded = updatesNeeded || stale
+		}
 	}
 
 	// --- Result ---
@@ -181,6 +210,65 @@ func run(dbPath, censusPath string, now func() time.Time, portal *http.Client, s
 	}
 	fmt.Fprintln(stdout, "RESULT: Database appears current — no updates needed")
 	return 0
+}
+
+// compareUpstream reports whether laws changed upstream since the corpus was
+// last synced (syncedOn) and that sync is more than maxCorpusLagDays old.
+func compareUpstream(ctx context.Context, db *sql.DB, syncedOn string, now time.Time, changes changesFunc, stdout io.Writer) (bool, error) {
+	from, err := time.Parse(time.DateOnly, syncedOn)
+	if err != nil {
+		return false, fmt.Errorf("census.json has no valid generated date: %w", err)
+	}
+	today := now.UTC().Truncate(24 * time.Hour)
+	lag := int(today.Sub(from).Hours() / 24)
+	if lag <= maxCorpusLagDays {
+		fmt.Fprintf(stdout, "OK: Corpus synced %d days ago (threshold: %d days)\n", lag, maxCorpusLagDays)
+		return false, nil
+	}
+
+	to, bound := today, ""
+	if limit := from.AddDate(0, 0, maxCompareDays-1); limit.Before(today) {
+		to, bound = limit, "at least "
+	}
+	laws, err := changes(ctx, from, to)
+	if err != nil {
+		return false, err
+	}
+	known, err := knownDocumentIDs(ctx, db)
+	if err != nil {
+		return false, err
+	}
+	missing := 0
+	for _, law := range laws {
+		if !known[law.DocumentID] {
+			missing++
+		}
+	}
+	if len(laws) == 0 {
+		fmt.Fprintf(stdout, "OK: No upstream changes since %s\n", syncedOn)
+		return false, nil
+	}
+	fmt.Fprintf(stdout, "OUTDATED: Corpus synced %d days ago; since %s njt.hu has %s%d new and %d changed laws\n",
+		lag, syncedOn, bound, missing, len(laws)-missing)
+	return true, nil
+}
+
+// knownDocumentIDs returns the njt.hu ids of every law in the database.
+func knownDocumentIDs(ctx context.Context, db *sql.DB) (map[string]bool, error) {
+	rows, err := db.QueryContext(ctx, "SELECT url FROM legal_documents WHERE url IS NOT NULL")
+	if err != nil {
+		return nil, err
+	}
+	defer rows.Close()
+	known := map[string]bool{}
+	for rows.Next() {
+		var url string
+		if err := rows.Scan(&url); err != nil {
+			return nil, err
+		}
+		known[ingest.ExtractNjtDocumentID(url)] = true
+	}
+	return known, rows.Err()
 }
 
 // readBuiltAt ports the TS "SELECT value FROM db_metadata WHERE key =

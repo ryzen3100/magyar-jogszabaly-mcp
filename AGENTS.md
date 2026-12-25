@@ -46,7 +46,8 @@ Single binary, four commands under `cmd/`:
   Writes a temp file and atomically renames over the DB on success. Treat the database as
   generated, never hand-edited.
 - `ingest` — networked, rate-limited scraper for `njt.hu` (see Data updates below).
-- `check-updates` — freshness check; needs a local DB and network. Exit codes:
+- `check-updates` — freshness check; needs a local DB and network. Compares the DB with
+  njt.hu's per-day change listings since `generated` in `data/census.json`. Exit codes:
   `0` current, `1` updates detected, `2` check failed.
 
 Shared logic in `internal/` (no `src/`):
@@ -70,14 +71,18 @@ Data inputs: `data/seed/*.json` (one JSON per statute, from njt.hu HTML),
 
 ## Data updates
 
-- `go run ./cmd/ingest` scrapes official njt.hu data. Flags: `-full` (discover the whole
+- `go run ./cmd/ingest` scrapes official njt.hu data. Routine updates use
+  `-since YYYY-MM-DD` (re-fetch only laws changed since that day; add `-resume` to continue
+  an interrupted run). `-full` fails for types with over 1,000 laws, because njt.hu search
+  stops there. Flags: `-full` (discover the whole
   corpus instead of curated acts), `-resume` (reuse existing seed files),
   `-refresh-discovery` (bypass the discovery cache), `-skip-fetch` (reuse cached HTML in
   `data/source`), `-discover-only`, `-in-force-only`, `-base-url`, `-data-dir`.
 - Run ingestion only on a dedicated data-update branch (e.g. `data/update-YYYY-MM-DD`),
   inspect `data/seed`, `data/census.json`, and `sources.yml`, then run
   `go run ./cmd/build-db`, `go vet ./...`, `go test ./...`, and `go run ./cmd/check-updates`.
-  Ingestion does not update the census or source metadata automatically — review and edit
+  Set `generated` in the census to the day the update started; the freshness check relies
+  on it. Ingestion does not update the census or source metadata automatically — review and edit
   them by hand. Never fabricate statute text when the source is metadata-only (a few
   legacy acts are stored as metadata-only records by design).
 - Do not run ingestion from the production container or through MCP tools.

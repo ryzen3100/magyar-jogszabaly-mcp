@@ -10,6 +10,8 @@
 //	ingest -full -discover-only             # discover all laws metadata only
 //	ingest -full -resume                    # skip already-generated seed files
 //	ingest -full -author-types 2220         # discovery scoped to Korm. rendeletek
+//	ingest -since 2026-08-30                # update: laws changed since that day
+//	ingest -since 2026-08-30 -resume        # continue an interrupted update
 //	ingest -skip-fetch                      # reuse locally cached HTML where available
 package main
 
@@ -34,6 +36,7 @@ func main() {
 		skipFetch        = flag.Bool("skip-fetch", false, "reuse locally cached HTML where available")
 		discoverOnly     = flag.Bool("discover-only", false, "discover laws metadata only, without fetching acts")
 		inForceOnly      = flag.Bool("in-force-only", false, "restrict full discovery to in-force laws")
+		since            = flag.String("since", "", "update an existing corpus: re-fetch only laws changed on or after this day (YYYY-MM-DD)")
 		authorTypes      = flag.String("author-types", strings.Join(ingest.DefaultAuthorTypes, ","),
 			"comma-separated njt.hu jogszabálytípus codes for discovery (0000 = törvény, 2220 = Korm. rendelet; empty = all types)")
 		baseURL = flag.String("base-url", ingest.DefaultBaseURL,
@@ -61,6 +64,7 @@ func main() {
 		SkipFetch:        *skipFetch,
 		DiscoverOnly:     *discoverOnly,
 		InForceOnly:      *inForceOnly,
+		Since:            *since,
 		AuthorTypes:      strings.Split(*authorTypes, ","),
 	})
 	if err != nil {

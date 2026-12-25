@@ -236,13 +236,16 @@ A szolgáltatás futás közben nem tölt le új adatokat az njt.hu-ról. A fris
 
 ```bash
 git switch -c data/update-YYYY-MM-DD
-go run ./cmd/ingest -full -refresh-discovery
+# a dátum a data/census.json "generated" mezőjének értéke
+go run ./cmd/ingest -since YYYY-MM-DD
 go run ./cmd/build-db
 
 go vet ./...
 go test ./...
 go run ./cmd/check-updates
 ```
+
+A `-since` csak a megadott nap óta hatályba lépett, módosult vagy hatályát vesztett jogszabályokat tölti le újra. Megszakadt futás a `-resume` kapcsolóval folytatható. A frissítés után a `generated` mezőbe a letöltés kezdőnapját írd.
 
 Az `ingest` szkript a hivatalos `njt.hu` oldalról frissíti a seed-fájlokat. A `data/census.json` és a `sources.yml` fájlokat nem módosítja automatikusan; a frissítés eredménye alapján nézd át, és szükség esetén kézzel módosítsd őket:
 
@@ -267,7 +270,7 @@ docker compose up -d
 docker compose ps
 ```
 
-A `go run ./cmd/check-updates` csak a helyi adatbázis korát, rekordszámát és az `njt.hu` elérhetőségét ellenőrzi; nem helyettesíti a teljes NJT-adatállomány újbóli betöltését. Az adatbetöltést ne az éles konténer shelljéből és ne MCP-eszközön keresztül futtasd.
+A `go run ./cmd/check-updates` a helyi adatbázis korát és rekordszámát ellenőrzi, és az `njt.hu` napi változáslistái alapján jelzi, ha az adatállomány elavult; magát a frissítést nem végzi el. Az adatbetöltést ne az éles konténer shelljéből és ne MCP-eszközön keresztül futtasd.
 
 ---
 
