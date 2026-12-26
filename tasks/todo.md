@@ -7,7 +7,7 @@ Plan: [`plan.md`](plan.md). Every task starts with a failing test and ends with 
   - Verify: `compare.py` with this binary twice prints the state described in the plan
   - Files: none
 
-- [ ] **Task 1: A cited decree finds itself** (S, depends on 0) (D1, D2)
+- [x] **Task 1: A cited decree finds itself** (S, depends on 0) (D1, D2)
   - Acceptance: `45/2014. (II. 26.) Korm. rendelet` and `87/2007. (IV. 25.) Korm. rendelet` find themselves; `6/2017.` never finds `206/2017.`
   - Acceptance: with two titles of the same start, the exact title wins, otherwise nothing is found
   - Acceptance: all 67,579 identifiers find a document whose title starts with them, except the 3 shared ones; a lookup is not slower than before

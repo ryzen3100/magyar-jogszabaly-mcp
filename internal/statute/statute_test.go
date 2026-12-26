@@ -224,6 +224,78 @@ func TestResolveTitleNamingAnotherLaw(t *testing.T) {
 	}
 }
 
+// A cited decree finds itself, not a document that mentions it.
+func TestResolveIdentifier(t *testing.T) {
+	t.Parallel()
+	db := newTestDB(t)
+	const shared = "6/2017. (XII. 20.) KKB határozat"
+	const amending = "1084/2014. (II. 26.) Korm. határozat a 45/2014. (II. 26.) Korm. rendelet végrehajtásáról"
+	const joint = "9/2013. (III. 29.) BM–KIM együttes utasítás a 2012. évi I. törvény alkalmazásáról"
+	// Rows come back in this order, so the wrong documents are first.
+	for _, doc := range [][2]string{
+		{"mentions-45", amending},
+		{"rendelet-206", "206/2017. (VII. 1.) Korm. rendelet a vizekről"},
+		{"rendelet-245", "245/2014. (II. 26.) Korm. rendelet az erdőkről"},
+		{"rendelet-45", "45/2014. (II. 26.) Korm. rendelet a hulladékról"},
+		{"kkb-206", shared + " az előterjesztés elfogadásáról"},
+		{"kkb-6", shared + " Az előterjesztés elfogadásáról"},
+		{"short-title", "10/2012. (III. 1.) KüM közlemény"},
+		{"long-title", "10/2012. (III. 1.) KüM közlemény egy szerződésről"},
+		{"mentions-fm", "8/2015. (I. 5.) FM utasítás a 3/2010. Korm. rendelet végrehajtásáról"},
+		{"fvm", "7/2009. (I. 9.) FVM rendelet a borokról"},
+		{"no-dot", "1787/2016 (XII. 17.) Korm. határozat az átcsoportosításról"},
+		{"joint", joint},
+		{"statement", "1/1997. (VII. 17.) OGY politikai nyilatkozat az árvízről"},
+	} {
+		if _, err := db.Exec(`INSERT INTO legal_documents (id, title) VALUES (?, ?)`, doc[0], doc[1]); err != nil {
+			t.Fatal(err)
+		}
+	}
+	tests := []struct {
+		name, input, want string
+	}{
+		{"decree mentioned by an earlier document", "45/2014. (II. 26.) Korm. rendelet", "rendelet-45"},
+		{"its full title", "45/2014. (II. 26.) Korm. rendelet a hulladékról", "rendelet-45"},
+		{"without the date", "45/2014. Korm. rendelet", "rendelet-45"},
+		{"without the date, with the title", "45/2014. Korm. rendelet a hulladékról", "rendelet-45"},
+		{"other case and spaces", "45/2014. (ii. 26.)  KORM. RENDELET", "rendelet-45"},
+		{"trailing full stop", "45/2014. (II. 26.) Korm. rendelet.", "rendelet-45"},
+		{"the mentioning document", amending, "mentions-45"},
+		{"resolution without the date", "1084/2014. Korm. határozat", "mentions-45"},
+		{"known decree, text that is not its title", "45/2014. (II. 26.) Korm. rendelet végrehajtásáról", ""},
+		{"known decree, unread annex", "45/2014. (II. 26.) Korm. rendelet 1. melléklet", ""},
+		{"instruction", "9/2013. (III. 29.) BM–KIM együttes utasítás", "joint"},
+		{"title start that names a law", joint[:len(joint)-len(" alkalmazásáról")], "joint"},
+		{"statement", "1/1997. (VII. 17.) OGY politikai nyilatkozat", "statement"},
+		{"title without a full stop after the year", "1787/2016. (XII. 17.) Korm. határozat", "no-dot"},
+
+		{"longer number, bare", "5/2014.", ""},
+		{"longer number with type", "6/2017. Korm. rendelet", ""},
+		{"longer number with date", "6/2017. (VII. 1.) Korm. rendelet", ""},
+		{"only mentioned, as before", "3/2010. Korm. rendelet", "mentions-fm"},
+		{"type found only later in the title", "8/2015. Korm. rendelet", ""},
+		{"end of another ministry's name", "7/2009. VM rendelet", ""},
+
+		{"shared identifier", shared, ""},
+		{"shared identifier, exact title", shared + " Az előterjesztés elfogadásáról", "kkb-6"},
+		{"shared identifier, other exact title", shared + " az előterjesztés elfogadásáról", "kkb-206"},
+		{"one title is the start of the other", "10/2012. (III. 1.) KüM közlemény", "short-title"},
+		{"the longer one", "10/2012. (III. 1.) KüM közlemény egy", "long-title"},
+		{"bare number shared by two types", "1/2017.", ""},
+	}
+	for _, tt := range tests {
+		t.Run(tt.name, func(t *testing.T) {
+			got, err := ResolveDocumentID(t.Context(), db, tt.input)
+			if err != nil {
+				t.Fatal(err)
+			}
+			if got != tt.want {
+				t.Errorf("ResolveDocumentID(%q) = %q, want %q", tt.input, got, tt.want)
+			}
+		})
+	}
+}
+
 func TestResolveFundamentalLaw(t *testing.T) {
 	t.Parallel()
 	db := newTestDB(t)

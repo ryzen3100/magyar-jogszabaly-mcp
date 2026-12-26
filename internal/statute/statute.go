@@ -33,6 +33,9 @@ var huLawPrefixRe = regexp.MustCompile(`^(hu-law-\d{4}-\d+-\d{2}-\d{2})`)
 // wildcards turn a title search into a corpus-wide scan).
 var likeWildcards = strings.NewReplacer(`\`, `\\`, `%`, `\%`, `_`, `\_`)
 
+// The same for GLOB, where a wildcard is escaped as a character class.
+var globWildcards = strings.NewReplacer(`*`, `[*]`, `?`, `[?]`, `[`, `[[]`)
+
 var romanValues = map[byte]int{'I': 1, 'V': 5, 'X': 10, 'L': 50, 'C': 100, 'D': 500, 'M': 1000}
 
 // RomanToArabic converts a Roman numeral string to an Arabic number.
@@ -73,6 +76,7 @@ func ParseHungarianReference(input string) string {
 // - Hungarian formal format (e.g., "2012. évi I. törvény")
 // - Title match (e.g., "Infotörvény", "Data Protection Act")
 // - Short name/abbreviation match (e.g., "Ptk.", "Btk.")
+// - Identifier at the start of the title (e.g., "210/2009. Korm. rendelet")
 // - Fuzzy title substring match
 //
 // Returns "" (TS null equivalent) with a nil error when nothing matches.
@@ -80,6 +84,14 @@ func ResolveDocumentID(ctx context.Context, db *sql.DB, input string) (string, e
 	trimmed := strings.TrimSpace(input)
 	if trimmed == "" {
 		return "", nil
+	}
+
+	number := identifierNumberRe.FindString(trimmed)
+	if number != "" {
+		id, known, err := resolveIdentifier(ctx, db, trimmed)
+		if err != nil || known {
+			return id, err
+		}
 	}
 
 	// Exact-ID candidates in priority order: trimmed input, Hungarian formal
@@ -120,64 +132,104 @@ func ResolveDocumentID(ctx context.Context, db *sql.DB, input string) (string, e
 	// Title/short_name substring match — single case-insensitive pass
 	// (LOWER() is a superset of plain LIKE: it folds ASCII case like LIKE does).
 	// ESCAPE '\' + likeWildcards keep user % and _ literal instead of letting
-	// them widen the scan.
+	// them widen the scan. A number must not be the end of a longer one:
+	// "6/2017." is also part of "206/2017.".
 	pattern := "%" + likeWildcards.Replace(trimmed) + "%"
+	wholeNumber := "*"
+	if number != "" {
+		wholeNumber = "*[^0-9]" + globWildcards.Replace(trimmed) + "*"
+	}
 	var id string
 	err := db.QueryRowContext(ctx, `
 		SELECT id FROM legal_documents
-		WHERE LOWER(title) LIKE LOWER(?) ESCAPE '\'
-		   OR LOWER(short_name) LIKE LOWER(?) ESCAPE '\'
-		   OR LOWER(title_en) LIKE LOWER(?) ESCAPE '\'
+		WHERE (LOWER(title) LIKE LOWER(?1) ESCAPE '\'
+		   OR LOWER(short_name) LIKE LOWER(?1) ESCAPE '\'
+		   OR LOWER(title_en) LIKE LOWER(?1) ESCAPE '\')
+		  AND LOWER(CONCAT_WS(' ', '', title, short_name, title_en)) GLOB LOWER(?2)
 		LIMIT 1`,
 		pattern,
-		pattern,
-		pattern,
+		wholeNumber,
 	).Scan(&id)
 	if errors.Is(err, sql.ErrNoRows) {
-		return resolveDecreeRef(ctx, db, trimmed)
-	}
-	if err != nil {
-		return "", err
-	}
-	return id, nil
-}
-
-// resolveDecreeRef resolves the decree identifier shorthand (see decreeRefRe)
-// after the ordinary substring pass missed. Exactly one hit resolves; two or
-// more mean the year/number pair is shared (ministry rendeletek renumber per
-// ministry), and the shorthand is treated as not-found instead of guessing.
-func resolveDecreeRef(ctx context.Context, db *sql.DB, input string) (string, error) {
-	m := decreeRefRe.FindStringSubmatch(input)
-	if m == nil {
 		return "", nil
 	}
-	// Anchored at the title start: njt titles always open with the
-	// identifier, and amendment decrees CITE other identifiers mid-title
-	// ("457/2017. … a … 210/2009. (IX. 29.) Korm. rendelet
-	// módosításáról") — an unanchored pattern would flag those as
-	// ambiguous second hits. A typed date must match the title verbatim
-	// (LOWER() folds the case; LIKE wildcards in the typed date stay
-	// escaped literal).
-	pattern := likeWildcards.Replace(m[1]) + "." + likeWildcards.Replace(m[2]) + "%" + likeWildcards.Replace(m[3]) + "%"
-	rows, err := db.QueryContext(ctx,
-		`SELECT id FROM legal_documents WHERE LOWER(title) LIKE LOWER(?) ESCAPE '\' LIMIT 2`, pattern)
+	return id, err
+}
+
+// Identifier of a decree, resolution, instruction or notice: number and year,
+// date, then issuer and type. "210/2009. (IX. 29.) Korm. rendelet"
+var (
+	identifierNumberRe = regexp.MustCompile(`^\d+/\d{4}\b`)
+	identifierRe       = regexp.MustCompile(`^(\d+/\d{4})\b\.?\s*(\([^)]*\))?\s*(.*)$`)
+	issuerAndTypeRe    = regexp.MustCompile(`^.{1,60}?\s(?:rendelet|határozat|utasítás|közlemény)`)
+)
+
+// identifier is a title or a citation split up for comparison: white space and
+// letter case are evened out.
+type identifier struct {
+	number, date string
+	rest         string // issuer, type and what follows
+}
+
+func parseIdentifier(s string) identifier {
+	m := identifierRe.FindStringSubmatch(strings.ToLower(strings.Join(strings.Fields(s), " ")))
+	if m == nil {
+		return identifier{}
+	}
+	return identifier{number: m[1], date: m[2], rest: m[3]}
+}
+
+// resolveIdentifier finds the document whose title starts with input, which
+// starts with a number and year. The date can be left out, but a typed date
+// must be the one in the title.
+//
+// If several titles start with input, only an exact title resolves. Ministries
+// number their decrees separately, so "1/2017." alone names many documents.
+//
+// known reports that the identifier belongs to a document, even if none was
+// chosen: id is "" when input fits several titles, or goes on differently than
+// the title. A document that only mentions the identifier is wrong then.
+func resolveIdentifier(ctx context.Context, db *sql.DB, input string) (id string, known bool, err error) {
+	typed := parseIdentifier(input)
+	typed.rest = strings.TrimSuffix(typed.rest, ".")
+	issuerAndType := issuerAndTypeRe.FindString(typed.rest)
+
+	// The number has digits and a slash only, so there is nothing to escape.
+	rows, err := db.QueryContext(ctx, `SELECT id, title FROM legal_documents WHERE title LIKE ? || '%'`, typed.number)
 	if err != nil {
-		return "", err
+		return "", false, err
 	}
 	defer rows.Close()
-	var id string
+	var fits, exact []string
 	for rows.Next() {
-		if id != "" {
-			return "", nil // ambiguous year/number pair
+		var docID, title string
+		if err := rows.Scan(&docID, &title); err != nil {
+			return "", false, err
 		}
-		if err := rows.Scan(&id); err != nil {
-			return "", err
+		doc := parseIdentifier(title)
+		if doc.number != typed.number || typed.date != "" && doc.date != typed.date {
+			continue
+		}
+		if issuerAndType != "" && strings.HasPrefix(doc.rest, issuerAndType) {
+			known = true
+		}
+		if strings.HasPrefix(doc.rest, typed.rest) {
+			fits = append(fits, docID)
+		}
+		if title == input {
+			exact = append(exact, docID)
 		}
 	}
 	if err := rows.Err(); err != nil {
-		return "", err
+		return "", false, err
 	}
-	return id, nil
+	switch {
+	case len(exact) == 1:
+		return exact[0], true, nil
+	case len(fits) == 1:
+		return fits[0], true, nil
+	}
+	return "", known || len(fits) > 0, nil
 }
 
 // Section-ref grammar after punctuation stripping: plain ("3"),
@@ -218,17 +270,6 @@ const articleSuffix = ". cikk"
 // Collapses annex refs to the parser's provision_ref shape ("s" + lowercased
 // ASCII alnum, i.e. the toProvisionRef form: "4. melléklet" → "s4mellklet").
 var annexRefCompactRe = regexp.MustCompile(`[^0-9A-Za-z]`)
-
-// Decree identifier shorthand: "210/2009. Korm. rendelet",
-// "210/2009. (IX. 29.) Korm. rendelet". Corpus titles insert the promulgation
-// date ("210/2009. (IX. 29.) Korm. rendelet a kereskedelmi …"), so the plain
-// substring pass misses; the year/number identifier and the rendelet type are
-// matched as two ordered substrings — both must appear verbatim, keeping the
-// exact-form contract (no fuzzy widening). A typed promulgation date is
-// captured too: several decrees share a year/number with different dates is
-// impossible, but the typed date can be WRONG ("73/2016. (XII. 2.)" vs the
-// existing "73/2016. (III. 31.)"), and a mismatched date must not resolve.
-var decreeRefRe = regexp.MustCompile(`(?i)^(\d{1,4}/\d{4})\.?(\s*\([^)]{1,60}\))?\s+(.{1,60}rendelet)\.?$`)
 
 // Matches a trailing subsection marker: "3. § (2)" → "3. §".
 var trailingSubsectionRe = regexp.MustCompile(`^(.+?)\s*\(\d+\)$`)
