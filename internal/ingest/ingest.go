@@ -3,6 +3,7 @@ package ingest
 import (
 	"context"
 	"encoding/json"
+	"errors"
 	"fmt"
 	"io"
 	"net/http"
@@ -620,6 +621,42 @@ func missingBlocks(page, loaded string) (missing, total int) {
 	return missing, total
 }
 
+// fetchBlocks loads the given slices of an act. Slices full of embedded images
+// can exceed the response limit together, so such a request is split.
+func (p *Pipeline) fetchBlocks(ctx context.Context, documentID string, ranges []blockRange) (string, error) {
+	payload, err := json.Marshal(blockRequestBody{DocumentID: documentID, Data: ranges})
+	if err != nil {
+		return "", err
+	}
+	resp, err := p.Fetcher.Fetch(ctx, p.resolveURL(p.BaseURL+ajaxBlockPath), &RequestOptions{
+		Method: http.MethodPost,
+		Body:   string(payload),
+		Headers: map[string]string{
+			"Accept":       "text/html,application/json,*/*",
+			"Content-Type": "application/json; charset=utf-8",
+		},
+	})
+	if errors.Is(err, errBodyTooLarge) && len(ranges) > 1 {
+		half := len(ranges) / 2
+		first, err := p.fetchBlocks(ctx, documentID, ranges[:half])
+		if err != nil {
+			return "", err
+		}
+		second, err := p.fetchBlocks(ctx, documentID, ranges[half:])
+		if err != nil {
+			return "", err
+		}
+		return first + "\n" + second, nil
+	}
+	if err != nil {
+		return "", err
+	}
+	if resp.Status != 200 {
+		return "", fmt.Errorf("HTTP %d", resp.Status)
+	}
+	return resp.Body, nil
+}
+
 type blockRequestBody struct {
 	DocumentID string       `json:"documentId"`
 	Data       []blockRange `json:"data"`
@@ -650,28 +687,13 @@ func (p *Pipeline) HydrateDeferredBlocks(
 	for i := 0; i < len(ranges); i += deferredBlockChunkSize {
 		end := min(i+deferredBlockChunkSize, len(ranges))
 
-		payload, err := json.Marshal(blockRequestBody{DocumentID: documentID, Data: ranges[i:end]})
+		body, err := p.fetchBlocks(ctx, documentID, ranges[i:end])
 		if err != nil {
-			return "", err
-		}
-
-		resp, err := p.Fetcher.Fetch(ctx, p.resolveURL(p.BaseURL+ajaxBlockPath), &RequestOptions{
-			Method: http.MethodPost,
-			Body:   string(payload),
-			Headers: map[string]string{
-				"Accept":       "text/html,application/json,*/*",
-				"Content-Type": "application/json; charset=utf-8",
-			},
-		})
-		if err != nil {
-			return "", err
-		}
-		if resp.Status != 200 {
-			return "", fmt.Errorf("deferred block fetch failed for %s (HTTP %d)", act.ID, resp.Status)
+			return "", fmt.Errorf("deferred blocks of %s: %w", act.ID, err)
 		}
 
 		appended.WriteString("\n")
-		appended.WriteString(resp.Body)
+		appended.WriteString(body)
 	}
 
 	// ranges is never empty here: no ranges returned early above.
