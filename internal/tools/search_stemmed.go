@@ -12,23 +12,34 @@ import (
 	"math"
 	"slices"
 	"strings"
+	"sync"
 
 	"github.com/ryzen3100/magyar-jogszabaly-mcp/v2/internal/fts"
 	"github.com/ryzen3100/magyar-jogszabaly-mcp/v2/internal/store"
 )
 
 const (
-	// stemmedPoolLimit is how many provisions the index query returns for
+	// stemmedPoolLimit is how many provisions are kept for
 	// re-ranking by law.
 	stemmedPoolLimit = 500
 
 	// maxMatchedRows bounds the provisions one query scores, and so its time.
 	// Terms are added rarest first until their document counts add up to it;
 	// what is left out ("nap", "év") hardly tells provisions apart.
-	maxMatchedRows = 40_000
+	maxMatchedRows = 70_000
 
 	// minTerms is how many terms are used even above maxMatchedRows.
 	minTerms = 2
+
+	// formWeight is the weight of the other forms of a word.
+	formWeight = 0.9
+
+	// otherTermsShare is how much the terms for the same word count besides the
+	// best matching one.
+	otherTermsShare = 0.3
+
+	// termQueries is how many terms of one search are looked up at a time.
+	termQueries = 3
 
 	// lawWeight is the weight of a provision's law in its score: the mean of
 	// the law's lawTop best provisions. A law that answers the question tends
@@ -42,9 +53,8 @@ const (
 
 	// The bm25 weights are for the columns law, chapter and content.
 	stemmedRankSQL = `
-      SELECT r.provision_id, r.law, r.prior - bm25(provisions_stem_fts, 0.3, 0.5, 1.0) AS score
+      SELECT rowid, -bm25(provisions_stem_fts, 0.3, 0.5, 1.0)
       FROM provisions_stem_fts
-      JOIN provision_rank r ON r.provision_id = provisions_stem_fts.rowid
       WHERE provisions_stem_fts MATCH ?`
 
 	stemmedAmendedSQL = ` AND provisions_stem_fts.rowid IN (
@@ -74,17 +84,18 @@ func useStemmedSearch(ctx context.Context, db *sql.DB, args searchArgs) bool {
 // their excerpts. No rows and no error means the exact index should try.
 func searchStemmed(ctx context.Context, db *sql.DB, args searchArgs, documentID string, limit int) ([]rankedRow, error) {
 	stemmer := fts.NewStemmer()
-	terms, weights, err := selectTerms(ctx, db, fts.SearchTerms(stemmer, *args.Query), documentID != "")
+	counts := stemCounter{ctx: ctx, db: db, counts: map[string]int{}}
+	question, err := fts.ParseQuery(stemmer, *args.Query, counts.count)
+	if err != nil {
+		return nil, err
+	}
+	terms, err := weighTerms(&counts, question, documentID != "")
 	if err != nil || len(terms) == 0 {
 		return nil, err
 	}
 
-	matches := make([]string, len(terms))
-	for i, t := range terms {
-		matches[i] = t.Match()
-	}
-	query := stemmedRankSQL
-	params := []any{strings.Join(matches, " OR ")}
+	filter := ""
+	var params []any
 	if documentID != "" {
 		// The provisions of a document have consecutive ids.
 		var first, last sql.Null[int64]
@@ -92,17 +103,18 @@ func searchStemmed(ctx context.Context, db *sql.DB, args searchArgs, documentID 
 			documentID).Scan(&first, &last); err != nil {
 			return nil, fmt.Errorf("find document provisions: %w", err)
 		}
-		query += " AND provisions_stem_fts.rowid BETWEEN ? AND ?"
+		filter += " AND provisions_stem_fts.rowid BETWEEN ? AND ?"
 		params = append(params, first.V, last.V)
 	}
 	if args.Status != nil && *args.Status == "amended" {
-		query += stemmedAmendedSQL
+		filter += stemmedAmendedSQL
 	}
-	pool, err := queryStemmedPool(ctx, db, query+" ORDER BY score DESC LIMIT ?", append(params, stemmedPoolLimit))
+	pool, err := scoreTerms(ctx, db, terms, filter, params)
 	if err != nil {
 		return nil, err
 	}
 	addLawScores(pool)
+	weights := counts.weights(terms)
 
 	// Read more rows than needed: duplicates and filtered rows drop out.
 	var out []rankedRow
@@ -133,54 +145,122 @@ func statusMatches(filter, status string) bool {
 	return filter == "" || filter == status || filter == "in_force" && status == "amended"
 }
 
-// selectTerms drops terms that match nothing and, unless the search is
-// limited to one document, terms too common to be worth their time. weights
-// holds how telling each stem is, for the excerpts.
-func selectTerms(ctx context.Context, db *sql.DB, terms []fts.Term, all bool) ([]fts.Term, map[string]float64, error) {
-	total := store.CachedCount(ctx, db, "SELECT COUNT(*) FROM provision_rank")
-	counted := map[string]int{}
-	type countedTerm struct {
-		term  fts.Term
-		count int // for a phrase: of its rarest word
+// stemCounter counts and remembers how many provisions hold a stem.
+type stemCounter struct {
+	ctx    context.Context
+	db     *sql.DB
+	counts map[string]int
+}
+
+func (c *stemCounter) count(stem string) (int, error) {
+	stem = fts.Fold(stem)
+	if n, ok := c.counts[stem]; ok {
+		return n, nil
 	}
-	var found []countedTerm
+	var n int
+	err := c.db.QueryRowContext(c.ctx, `SELECT doc FROM provisions_stem_vocab WHERE term = ?`, stem).Scan(&n)
+	if err != nil && !errors.Is(err, sql.ErrNoRows) {
+		return 0, fmt.Errorf("count stem: %w", err)
+	}
+	c.counts[stem] = n
+	return n, nil
+}
+
+// weights returns how telling each stem of the terms is, for the excerpts.
+func (c *stemCounter) weights(terms []weightedTerm) map[string]float64 {
+	total := store.CachedCount(c.ctx, c.db, "SELECT COUNT(*) FROM provision_rank")
+	weights := map[string]float64{}
 	for _, t := range terms {
+		for _, stem := range t.term.Stems {
+			weights[stem] = math.Log(1 + float64(total)/float64(max(c.counts[fts.Fold(stem)], 1)))
+		}
+	}
+	return weights
+}
+
+// phraseGroup is the group of the phrase of a query, which is no word.
+const phraseGroup = -1
+
+// weightedTerm is a term to search, the word it stands for, and the factor for
+// its bm25 score.
+type weightedTerm struct {
+	term   fts.Term
+	group  int
+	weight float64
+	count  int // for a phrase: of its rarest word
+}
+
+// weighTerms drops terms that match nothing and, unless all are wanted, terms
+// too common to be worth their time. The forms of a word are weighed by how
+// often all of them occur: a rare form says no more than a common one.
+func weighTerms(counts *stemCounter, q fts.Query, all bool) ([]weightedTerm, error) {
+	total := store.CachedCount(counts.ctx, counts.db, "SELECT COUNT(*) FROM provision_rank")
+	var found []weightedTerm
+	add := func(t fts.Term, group int, weight float64) error {
 		rarest := math.MaxInt
 		for _, stem := range t.Stems {
-			n, ok := counted[stem]
-			if !ok {
-				err := db.QueryRowContext(ctx, `SELECT doc FROM provisions_stem_vocab WHERE term = ?`,
-					fts.Fold(stem)).Scan(&n)
-				if err != nil && !errors.Is(err, sql.ErrNoRows) {
-					return nil, nil, fmt.Errorf("count stem: %w", err)
-				}
-				counted[stem] = n
+			n, err := counts.count(stem)
+			if err != nil {
+				return err
 			}
 			rarest = min(rarest, n)
 		}
 		if rarest > 0 {
-			found = append(found, countedTerm{t, rarest})
+			found = append(found, weightedTerm{t, group, weight, rarest})
+		}
+		return nil
+	}
+	for i, g := range q.Groups {
+		first, union := len(found), 0
+		for j, t := range g.Forms {
+			weight := 1.0
+			if j > 0 {
+				weight = formWeight
+			}
+			if err := add(t, i, weight); err != nil {
+				return nil, err
+			}
+		}
+		for _, t := range found[first:] {
+			union += t.count
+		}
+		for j := first; j < len(found); j++ {
+			found[j].weight *= bm25IDF(total, union) / bm25IDF(total, found[j].count)
+		}
+		for _, t := range g.Legal {
+			if err := add(t, i, 1); err != nil {
+				return nil, err
+			}
 		}
 	}
-	slices.SortStableFunc(found, func(a, b countedTerm) int { return cmp.Compare(a.count, b.count) })
+	if len(q.Phrase.Stems) > 0 {
+		if err := add(q.Phrase, phraseGroup, 1); err != nil {
+			return nil, err
+		}
+	}
+	slices.SortStableFunc(found, func(a, b weightedTerm) int { return cmp.Compare(a.count, b.count) })
+	if all {
+		return found, nil
+	}
 
-	var kept []fts.Term
-	weights := map[string]float64{}
+	kept := found[:0]
 	words, matched := 0, 0
-	for _, f := range found {
-		if len(f.term.Stems) == 1 {
-			if !all && words >= minTerms && matched+f.count > maxMatchedRows {
+	for _, t := range found {
+		if len(t.term.Stems) == 1 {
+			if words >= minTerms && matched+t.count > maxMatchedRows {
 				continue
 			}
 			words++
-			matched += f.count
+			matched += t.count
 		}
-		kept = append(kept, f.term)
-		for _, stem := range f.term.Stems {
-			weights[stem] = math.Log(1 + float64(total)/float64(counted[stem]))
-		}
+		kept = append(kept, t)
 	}
-	return kept, weights, nil
+	return kept, nil
+}
+
+// bm25IDF is the inverse document frequency as FTS5 computes it.
+func bm25IDF(total, count int) float64 {
+	return max(math.Log((float64(total-count)+0.5)/(float64(count)+0.5)), 1e-6)
 }
 
 type stemmedHit struct {
@@ -188,24 +268,142 @@ type stemmedHit struct {
 	score            float64
 }
 
-func queryStemmedPool(ctx context.Context, db *sql.DB, query string, params []any) ([]stemmedHit, error) {
+// provisionRank is a row of the provision_rank table.
+type provisionRank struct {
+	law   int32
+	prior float32
+}
+
+// rankTables holds the provision_rank table of every open database, indexed by
+// provision id: 8 bytes for each. Every search needs tens of thousands of its
+// rows, which takes longer to read than to score.
+var rankTables sync.Map // *sql.DB → *rankTable
+
+type rankTable struct {
+	mu    sync.Mutex
+	ranks []provisionRank
+}
+
+func loadRanks(ctx context.Context, db *sql.DB) ([]provisionRank, error) {
+	entry, _ := rankTables.LoadOrStore(db, &rankTable{})
+	table := entry.(*rankTable)
+	table.mu.Lock()
+	defer table.mu.Unlock()
+	if table.ranks != nil {
+		return table.ranks, nil
+	}
+	var last sql.Null[int64]
+	if err := db.QueryRowContext(ctx, `SELECT max(provision_id) FROM provision_rank`).Scan(&last); err != nil {
+		return nil, fmt.Errorf("read ranks: %w", err)
+	}
+	rows, err := db.QueryContext(ctx, `SELECT provision_id, law, prior FROM provision_rank`)
+	if err != nil {
+		return nil, fmt.Errorf("read ranks: %w", err)
+	}
+	defer rows.Close()
+	ranks := make([]provisionRank, last.V+1)
+	for rows.Next() {
+		var id int64
+		var r provisionRank
+		if err := rows.Scan(&id, &r.law, &r.prior); err != nil {
+			return nil, fmt.Errorf("scan rank: %w", err)
+		}
+		ranks[id] = r
+	}
+	if err := rows.Err(); err != nil {
+		return nil, fmt.Errorf("read ranks: %w", err)
+	}
+	table.ranks = ranks
+	return ranks, nil
+}
+
+// termMatch is a provision that holds a term, with its bm25 score.
+type termMatch struct {
+	provisionID int64
+	score       float64
+}
+
+func matchTerm(ctx context.Context, db *sql.DB, query string, params []any) ([]termMatch, error) {
 	rows, err := db.QueryContext(ctx, query, params...)
 	if err != nil {
 		return nil, fmt.Errorf("query stemmed index: %w", err)
 	}
 	defer rows.Close()
-	var pool []stemmedHit
+	var matches []termMatch
 	for rows.Next() {
-		var h stemmedHit
-		if err := rows.Scan(&h.provisionID, &h.law, &h.score); err != nil {
+		var m termMatch
+		if err := rows.Scan(&m.provisionID, &m.score); err != nil {
 			return nil, fmt.Errorf("scan stemmed hit: %w", err)
 		}
-		pool = append(pool, h)
+		matches = append(matches, m)
 	}
 	if err := rows.Err(); err != nil {
 		return nil, fmt.Errorf("query stemmed index: %w", err)
 	}
-	return pool, nil
+	return matches, nil
+}
+
+// scoreTerms returns the best provisions for the terms, best first. For each
+// word of the query a provision gets the score of its best matching term and
+// otherTermsShare of the others.
+func scoreTerms(ctx context.Context, db *sql.DB, terms []weightedTerm, filter string, params []any) ([]stemmedHit, error) {
+	ranks, err := loadRanks(ctx, db)
+	if err != nil {
+		return nil, err
+	}
+	matches := make([][]termMatch, len(terms))
+	errs := make([]error, len(terms))
+	slots := make(chan struct{}, termQueries)
+	var wg sync.WaitGroup
+	for i, t := range terms {
+		wg.Go(func() {
+			slots <- struct{}{}
+			defer func() { <-slots }()
+			matches[i], errs[i] = matchTerm(ctx, db, stemmedRankSQL+filter, append([]any{t.term.Match()}, params...))
+		})
+	}
+	wg.Wait()
+	if err := errors.Join(errs...); err != nil {
+		return nil, err
+	}
+
+	type candidate struct {
+		score       float64 // finished groups
+		best, total float64 // of the current group
+		group       int
+	}
+	found := map[int64]candidate{}
+	finish := func(c candidate) float64 { return c.score + c.best + otherTermsShare*(c.total-c.best) }
+	order := make([]int, len(terms))
+	for i := range order {
+		order[i] = i
+	}
+	slices.SortStableFunc(order, func(a, b int) int { return cmp.Compare(terms[a].group, terms[b].group) })
+	for _, i := range order {
+		for _, m := range matches[i] {
+			c := found[m.provisionID]
+			if c.group != terms[i].group {
+				c = candidate{score: finish(c), group: terms[i].group}
+			}
+			score := m.score * terms[i].weight
+			c.best = max(c.best, score)
+			c.total += score
+			found[m.provisionID] = c
+		}
+	}
+	pool := make([]stemmedHit, 0, len(found))
+	for id, c := range found {
+		if id < int64(len(ranks)) {
+			pool = append(pool, stemmedHit{id, int64(ranks[id].law), finish(c) + float64(ranks[id].prior)})
+		}
+	}
+	slices.SortFunc(pool, compareHits)
+	return pool[:min(len(pool), stemmedPoolLimit)], nil
+}
+
+// compareHits orders hits best first, and equal ones by position.
+func compareHits(a, b stemmedHit) int {
+	return cmp.Or(cmp.Compare(b.score, a.score), cmp.Compare(a.provisionID, b.provisionID))
 }
 
 // addLawScores adds the law's share to every score and sorts the pool, which
@@ -221,7 +419,7 @@ func addLawScores(pool []stemmedHit) {
 	for i := range pool {
 		pool[i].score += lawWeight * sums[pool[i].law] / lawTop
 	}
-	slices.SortStableFunc(pool, func(a, b stemmedHit) int { return cmp.Compare(b.score, a.score) })
+	slices.SortFunc(pool, compareHits)
 }
 
 // loadProvisionRows reads the rows of the hits, in the order of the hits.
