@@ -2,6 +2,7 @@ package tools
 
 import (
 	"database/sql"
+	"strings"
 	"testing"
 
 	"github.com/ryzen3100/magyar-jogszabaly-mcp/v2/internal/store"
@@ -94,5 +95,46 @@ func TestEverySectionFindsItselfRealDb(t *testing.T) {
 				t.Errorf("%s %q found %q", doc, s, got)
 			}
 		}
+	}
+}
+
+// Every article of the Fundamental Law is found and validated by its own name.
+func TestFundamentalLawArticlesRealDb(t *testing.T) {
+	if !storetest.RealDBAvailable() {
+		dbSkippedTests++
+		t.Skip("real database not available")
+	}
+	db, err := store.OpenReadOnly(storetest.RealDBPath())
+	if err != nil {
+		t.Fatal(err)
+	}
+	defer db.Close()
+
+	articles := map[string]string{"I. cikk": "si", "XXXI. cikk": "sxxxi", "56. cikk": "s56"}
+	for letter := 'A'; letter <= 'U'; letter++ {
+		articles[string(letter)+") cikk"] = "s" + strings.ToLower(string(letter)) + "betu"
+	}
+	for article, ref := range articles {
+		got, _, err := GetProvision(t.Context(), db, map[string]any{"document_id": "Alaptörvény", "section": article})
+		if err != nil {
+			t.Fatal(err)
+		}
+		rows := got.([]ProvisionResult)
+		if len(rows) != 1 || rows[0].ProvisionRef != ref || !strings.HasPrefix(rows[0].Content, article) {
+			t.Errorf("get_provision %q: %+v, want %s", article, rows, ref)
+		}
+		if r := validate(t, db, "Alaptörvény "+article); !r.Valid || r.ProvisionRef != ref {
+			t.Errorf("validate_citation %q: %+v, want %s", article, r, ref)
+		}
+	}
+	if sectionOf(t, db, "Alaptörvény", "V) cikk") != "" || validate(t, db, "Alaptörvény V) cikk").Valid {
+		t.Error("article V) does not exist, only V.")
+	}
+	got, _, err := GetProvision(t.Context(), db, map[string]any{"document_id": "Alaptörvény", "section": "I) cikk"})
+	if err != nil {
+		t.Fatal(err)
+	}
+	if !strings.Contains(got.([]ProvisionResult)[0].Content, "Magyarország címere") {
+		t.Error("article I) is not the coat of arms")
 	}
 }
