@@ -248,6 +248,17 @@ HOST=127.0.0.1 PORT=3000 hungarian-law-mcp serve   # Streamable HTTP a 3000-es p
 
 A `PORT` alapértelmezett értéke `3000`, a `HOST`-é `127.0.0.1` (loopback). Az adatbázis helye alapértelmezés szerint `data/database.db`, a futtatható állományhoz képest feloldva — mivel a `go run` ideiglenes könyvtárba fordít, fejlesztési futtatáshoz állítsd be a `HUNGARIAN_LAW_DB_PATH` környezeti változót, pl. `HUNGARIAN_LAW_DB_PATH=data/database.db go run ./cmd/hungarian-law-mcp`.
 
+### Keresési napló (opcionális)
+
+A szerver alapból nem naplózza a kérdéseket. Ha látni szeretnéd, mely kérdésekhez kell sok keresés, add meg a napló könyvtárát:
+
+```bash
+HUNGARIAN_LAW_QUERY_LOG_DIR=~/jogszabaly-naplo hungarian-law-mcp serve
+go run ./tools/query-report ~/jogszabaly-naplo
+```
+
+A napló a teljes kérdéseket tartalmazza, a gépeden marad, és a 30 napnál régebbi fájlokat a szerver törli. Részletek: [PRIVACY.md](PRIVACY.md).
+
 ### Adatbázis-kezelés
 
 ```bash

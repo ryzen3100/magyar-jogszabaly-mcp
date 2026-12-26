@@ -168,6 +168,22 @@ var sectionRefGrammarRe = regexp.MustCompile(`^(?:[Pp]tk)?\d+(?::\d+)*(?:/[A-Za-
 // provisions under (section "<n>. melléklet").
 var annexRefRe = regexp.MustCompile(`(?i)^(\d+(?:/[A-Za-z])?)\s*\.?\s*(?:számú\s+)?melléklet\.?$`)
 
+// Article refs of treaties and of the Fundamental Law: "3. cikk", "XX. cikk",
+// "s3cikk". The database builder stores an article as section "3. cikk" where
+// the document also has a 3. § of its own.
+var articleRefRe = regexp.MustCompile(`(?i)^(\d+(?:/[A-Z])?|[IVXLCDM]+|[A-Z])[.)]*\s*cikk(?:ely)?\.?$`)
+
+// ArticleSection returns the section label of an article that shares its
+// number with a section of the same document.
+func ArticleSection(number string) string { return number + articleSuffix }
+
+// ArticleNumber returns the number in an ArticleSection label.
+func ArticleNumber(section string) (number string, ok bool) {
+	return strings.CutSuffix(section, articleSuffix)
+}
+
+const articleSuffix = ". cikk"
+
 // Collapses annex refs to the parser's provision_ref shape ("s" + lowercased
 // ASCII alnum, i.e. the toProvisionRef form: "4. melléklet" → "s4mellklet").
 var annexRefCompactRe = regexp.MustCompile(`[^0-9A-Za-z]`)
@@ -214,10 +230,16 @@ func SectionRefCandidates(input string) []string {
 	if clean == "" {
 		return nil
 	}
+	if m := articleRefRe.FindStringSubmatch(clean); m != nil {
+		return articleCandidates(m[1])
+	}
 	// Typed as a provision ref: strip the leading "s" marker ("s13" → "13").
 	base := clean
 	if len(base) >= 2 && (base[0] == 's' || base[0] == 'S') {
 		base = strings.Trim(base[1:], sectionRefPunctuation)
+	}
+	if m := articleRefRe.FindStringSubmatch(base); m != nil {
+		return articleCandidates(m[1])
 	}
 	// Annex ref: emit the stored section label ("<n>. melléklet") and the
 	// parser's provision_ref shape so either column resolves ("4. melléklet"
@@ -250,6 +272,11 @@ func SectionRefCandidates(input string) []string {
 		candidates = append(candidates, dropped, "s"+compactSectionRe.Replace(strings.ToLower(dropped)))
 	}
 	return dedupe(candidates)
+}
+
+func articleCandidates(number string) []string {
+	number = strings.ToUpper(number)
+	return []string{ArticleSection(number), "s" + compactSectionRe.Replace(strings.ToLower(number)) + "cikk"}
 }
 
 // dedupe removes duplicates preserving first-seen order (candidate lists are

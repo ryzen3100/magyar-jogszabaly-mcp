@@ -7,10 +7,12 @@ import (
 	"fmt"
 	"os"
 	"path/filepath"
+	"slices"
 	"strings"
 	"time"
 
 	"github.com/ryzen3100/magyar-jogszabaly-mcp/v2/internal/seed"
+	"github.com/ryzen3100/magyar-jogszabaly-mcp/v2/internal/statute"
 	_ "modernc.org/sqlite" // registers the "sqlite" driver
 )
 
@@ -190,7 +192,8 @@ func Build(outPath, seedDir, euMappingsPath string, logf func(format string, arg
 
 		cites := map[string]bool{}
 		countCitations := currentLaw(s.Status) && !isNoiseTitle(strings.ToLower(s.Title))
-		for _, p := range dedupeProvisions(s.Provisions) {
+		provisions, movedArticles := separateArticles(s.Provisions)
+		for _, p := range dedupeProvisions(provisions) {
 			if countCitations {
 				collectCitations(p.Content, cites)
 			}
@@ -277,6 +280,9 @@ func Build(outPath, seedDir, euMappingsPath string, logf func(format string, arg
 		}
 
 		for _, d := range s.Definitions {
+			if article, ok := movedArticles[d.SourceProvision]; ok && strings.Contains(article.Content, d.Definition) {
+				d.SourceProvision = article.ProvisionRef
+			}
 			if _, err := insertDefinition.Exec(s.ID, d.Term, nil, d.Definition, nullIfEmpty(d.SourceProvision)); err != nil {
 				return fmt.Errorf("insert definition %s:%s: %w", s.ID, d.Term, err)
 			}
@@ -518,6 +524,31 @@ func listSeedFiles(dir string) ([]string, error) {
 		}
 	}
 	return names, nil
+}
+
+// separateArticles renames the treaty articles that share a provision_ref with
+// a section of the law promulgating the treaty ("3. cikk" and "3. §" are both
+// "s3" in the seed files), so that the database keeps both: the section stays
+// "s3", the article becomes "s3cikk". moved maps the shared ref to the article.
+func separateArticles(provisions []seed.ProvisionSeed) (out []seed.ProvisionSeed, moved map[string]seed.ProvisionSeed) {
+	sections := map[string]bool{}
+	for _, p := range provisions {
+		if strings.HasSuffix(p.Title, "§") {
+			sections[strings.TrimSpace(p.ProvisionRef)] = true
+		}
+	}
+	out = slices.Clone(provisions)
+	moved = map[string]seed.ProvisionSeed{}
+	for i := range out {
+		p := &out[i]
+		ref := strings.TrimSpace(p.ProvisionRef)
+		if sections[ref] && strings.HasSuffix(strings.ToLower(p.Title), ". cikk") {
+			p.ProvisionRef = ref + "cikk"
+			p.Section = statute.ArticleSection(p.Section)
+			moved[ref] = *p
+		}
+	}
+	return out, moved
 }
 
 // dedupeProvisions collapses duplicate provision_refs (after trimming),
