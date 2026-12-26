@@ -104,6 +104,7 @@ func toolDefs() []toolDef {
 				"the status of the law, and a relevance score (lower is better). " +
 				"Laws in force are searched; pass status \"repealed\" for repealed ones. " +
 				"If you know which law applies, pass its document_id: this finds the right section fastest. " +
+				"If a result is from the right law but the wrong section, search again with its document_id. " +
 				"Quoted phrases (\"exact match\"), AND, OR, NOT and term* search the exact words instead. " +
 				"Default limit is 10 results. " +
 				"Do NOT use this for retrieving a known provision — use get_provision instead.",

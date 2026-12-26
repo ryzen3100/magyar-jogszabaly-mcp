@@ -27,7 +27,8 @@ Full-text search across all Hungarian statutes and regulations.
   `internal/fts/legal_terms.txt`.
 - Results are ranked by how well the provision matches, how well its law
   matches elsewhere, and how often other laws cite that law.
-- When you know the law, pass `document_id`.
+- When you know the law, pass `document_id`. Do the same when a result is from the right
+  law but the wrong section.
 - Only laws that are not repealed are searched. Repealed laws are searched with
   `status: "repealed"`, with the `document_id` of a repealed law, or when
   nothing else matches.
