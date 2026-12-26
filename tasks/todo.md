@@ -51,10 +51,10 @@ Plan: [`plan.md`](plan.md). Every task starts with a failing test and ends with 
 
 ## Phase 3: the articles
 
-- [ ] **Task 5: The parser recognizes lettered articles** (S, depends on nothing) (R1, R2)
+- [x] **Task 5: The parser recognizes lettered articles** (S, depends on nothing) (R1, R2)
   - Acceptance: an excerpt of the page gives `I)` / `sibetu` / `I) Cikk` and, separately, `I` / `si` / `I. Cikk`
   - Acceptance: a block starting with `B) cikk` without the class `cikkBetu` starts no article
-  - Acceptance: old and new parser differ in one of the 74,489 pages only
+  - Acceptance: old and new parser differ in one of the 74,486 pages only
   - Verify: `go test ./internal/ingest`; corpus comparison
   - Files: `internal/ingest/parser.go`, `internal/ingest/parser_test.go`
 

@@ -2,6 +2,7 @@ package ingest
 
 import (
 	"os"
+	"slices"
 	"strings"
 	"testing"
 	"unicode/utf8"
@@ -901,4 +902,33 @@ func TestExtractDefinitions_TSLookaheadEquivalence(t *testing.T) {
 		}
 	}
 	t.Logf("equivalence verified on %d generated contents", cases)
+}
+
+// Lettered articles of the Fundamental Law carry the class cikkBetu. "I)" and
+// "I." are different articles.
+func TestParseHungarianHTML_LetteredArticles(t *testing.T) {
+	t.Parallel()
+	html := `<span class="jhId" id="PR"></span><div class="szoveg"><p>Isten, áldd meg a magyart!</p></div>` +
+		`<span class="jhId" id="CBA"></span><div id="a" class="cikkBetu">A) cikk</div><!--n--><div class="bekezdesNyito"><p>HAZÁNK neve Magyarország.</p></div>` +
+		`<span class="jhId" id="CBI"></span><div id="b" class="cikkBetu">I) cikk<sup class="fnSup">7</sup> </div>` +
+		`<span class="jhId" id="CBI@BE1"></span><div class="bekezdesNyito"><p><span class="jel"> (1)</span> Magyarország címere.</p></div>` +
+		`<span class="jhId" id="CRI"></span><div id="c" class="cikkRomai">I. cikk</div>` +
+		`<span class="jhId" id="CRI@BE1"></span><div class="bekezdesNyito"><p><span class="jel"> (1)</span> AZ EMBER jogai.</p></div>` +
+		// An amendment quoting an article: part of the text, not an article.
+		`<span class="jhId" id="23"></span><div class="szelet">B) cikk „(1) Idézet.”</div>`
+
+	doc := ParseHungarianHTML(html, ActIndexEntry{ID: "x"})
+	type row struct{ ref, section, title, content string }
+	var got []row
+	for _, p := range doc.Provisions {
+		got = append(got, row{p.ProvisionRef, p.Section, p.Title, p.Content})
+	}
+	want := []row{
+		{"sabetu", "A)", "A) Cikk", "A) cikk HAZÁNK neve Magyarország."},
+		{"sibetu", "I)", "I) Cikk", "I) cikk (1) Magyarország címere."},
+		{"si", "I", "I. Cikk", "I. cikk (1) AZ EMBER jogai. B) cikk „(1) Idézet.”"},
+	}
+	if !slices.Equal(got, want) {
+		t.Errorf("got  %q\nwant %q", got, want)
+	}
 }
