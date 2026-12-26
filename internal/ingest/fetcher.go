@@ -144,6 +144,9 @@ func retryAfter(h string) time.Duration {
 // Upgrade path: stream to disk if a legitimate page ever outgrows this.
 const maxBodyBytes = 100 << 20
 
+// errBodyTooLarge reports a response over maxBodyBytes.
+var errBodyTooLarge = errors.New("response body too large")
+
 // Fetch fetches a URL with rate limiting and retries on transient failures.
 // The User-Agent is applied unless overridden via opt.Headers.
 func (f *Fetcher) Fetch(ctx context.Context, rawURL string, opt *RequestOptions) (FetchResult, error) {
@@ -192,7 +195,7 @@ func (f *Fetcher) Fetch(ctx context.Context, rawURL string, opt *RequestOptions)
 			return FetchResult{}, fmt.Errorf("read response body from %s: %w", rawURL, readErr)
 		}
 		if len(body) > maxBodyBytes {
-			return FetchResult{}, fmt.Errorf("response body from %s exceeds the %d MB limit", rawURL, maxBodyBytes>>20)
+			return FetchResult{}, fmt.Errorf("%w: %s exceeds the %d MB limit", errBodyTooLarge, rawURL, maxBodyBytes>>20)
 		}
 
 		if (resp.StatusCode == http.StatusTooManyRequests || resp.StatusCode >= 500) && attempt < f.MaxRetries {

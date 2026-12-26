@@ -6023,426 +6023,636 @@
       "provision_ref": "s1003",
       "section": "1003",
       "title": "1003",
-      "content": "(A felhasználó szervezeti vezetője tölti ki)"
+      "content": "Felhasználóregisztrációs lap"
     },
     {
       "provision_ref": "s1004",
       "section": "1004",
       "title": "1004",
-      "content": "Belépő felhasználó neve Beosztása Felettes Szervezeti egység neve Irodai telefonszám"
+      "content": "(A felhasználó szervezeti vezetője tölti ki)"
     },
     {
       "provision_ref": "s1005",
       "section": "1005",
       "title": "1005",
-      "content": "Felhasználói hozzáférés kérése:"
+      "content": "Belépő felhasználó neve Beosztása Felettes Szervezeti egység neve Irodai telefonszám"
     },
     {
       "provision_ref": "s1006",
       "section": "1006",
       "title": "1006",
-      "content": "A belépő felhasználó szervezeti vezetőjének soron kívüli kérései:"
+      "content": "Felhasználói hozzáférés kérése:"
     },
     {
       "provision_ref": "s1007",
       "section": "1007",
       "title": "1007",
-      "content": "(Az Informatikai Osztály tölti ki)"
+      "content": "A belépő felhasználó szervezeti vezetőjének soron kívüli kérései:"
     },
     {
       "provision_ref": "s1008",
       "section": "1008",
       "title": "1008",
-      "content": "A felhasználó operációs rendszer szintű azonosítójának aktiválása"
+      "content": "(Az Informatikai Osztály tölti ki)"
     },
     {
       "provision_ref": "s1009",
       "section": "1009",
       "title": "1009",
-      "content": "A felhasználó alkalmazás szintű azonosítójának aktiválása:"
+      "content": "A felhasználó operációs rendszer szintű azonosítójának aktiválása"
     },
     {
       "provision_ref": "s1010",
       "section": "1010",
       "title": "1010",
-      "content": "RAS-hozzáférés engedélyezése:"
+      "content": "Felhasználóazonosító (tartomány\\felhasználó) Aktiválás időpontja Aktiválást végző személy aláírása"
     },
     {
       "provision_ref": "s1011",
       "section": "1011",
       "title": "1011",
-      "content": "Felhasználói csoporttagság regisztráció:"
+      "content": "A felhasználó alkalmazás szintű azonosítójának aktiválása:"
     },
     {
       "provision_ref": "s1012",
       "section": "1012",
       "title": "1012",
-      "content": "Hálózati meghajtó hozzáférés regisztráció:"
+      "content": "Felhasználóazonosító Alkalmazás adatai Abszolút elérési út, programnév Aktiválás időpontja Aktiválást végző személy aláírása"
     },
     {
       "provision_ref": "s1013",
       "section": "1013",
       "title": "1013",
-      "content": "Kulcskezelési adatok:"
+      "content": "RAS-hozzáférés engedélyezése:"
     },
     {
       "provision_ref": "s1014",
       "section": "1014",
       "title": "1014",
-      "content": "A szerveren lévő felhasználói könyvtár adatai:"
+      "content": "RAS-azonosító Aktiválás időpontja Hívószám Visszahívási szám Engedélyező vezető aláírása Beállítást végző személy aláírása"
     },
     {
       "provision_ref": "s1015",
       "section": "1015",
       "title": "1015",
-      "content": "A felhasználó postafiókjának létrehozása:"
+      "content": "Felhasználói csoporttagság regisztráció:"
     },
     {
       "provision_ref": "s1016",
       "section": "1016",
       "title": "1016",
-      "content": "Telefonrendszer-hozzáférés, hangpostakód aktiválása:"
+      "content": "Csoportazonosító Engedélyező szervezeti vezető aláírása"
     },
     {
       "provision_ref": "s1017",
       "section": "1017",
       "title": "1017",
-      "content": "Az informatikai osztályvezető egyéb észrevételei a beléptetési folyamattal kapcsolatban"
+      "content": "Hálózati meghajtó hozzáférés regisztráció:"
     },
     {
       "provision_ref": "s1018",
       "section": "1018",
       "title": "1018",
-      "content": "A felhasználó tudomásul veszi, hogy:"
+      "content": "Hálózati meghajtó elérési út, könyvtár vagy fájlnév Hozzáférési jog (Read, vagy Change) Jogok igénylése az alkönyvtárakban is (igen/nem)"
     },
     {
       "provision_ref": "s1019",
       "section": "1019",
       "title": "1019",
-      "content": "– a rábízott adatokért és jogosultságokért személyes felelősséget vállal,"
+      "content": "Kulcskezelési adatok:"
     },
     {
       "provision_ref": "s1020",
       "section": "1020",
       "title": "1020",
-      "content": "– felhasználói azonosítóját és jelszavát nem szolgáltathatja ki más személynek,"
+      "content": "Felhasználóazonosító kulcsok Aktiválás időpontja Aktiválást végző személy aláírása"
     },
     {
       "provision_ref": "s1021",
       "section": "1021",
       "title": "1021",
-      "content": "– a saját számítógépén és a hozzá kapcsolódó rendszerekben létrehozott és kezelt állományok – beleértve az elektronikus levelezést is –, az Önkormányzati Minisztérium tulajdonát képezik, ezért az Önkormányzati Minisztérium szabályzatokban és utasításokban feljogosított ellenőrző szerveinek ezekhez az állományokhoz, a vizsgálathoz szükséges mértékig betekintési joga van."
+      "content": "Azonosító Kulcsok biztonsági mentésének helye, médiaazonosító Mentés időpontja Mentés lejáratának időpontja Mentést végző személy aláírása"
     },
     {
       "provision_ref": "s1022",
       "section": "1022",
       "title": "1022",
-      "content": "FELHASZNÁLÓ KILÉPTETŐ LAP MINTA Felhasználó kiléptető lap (A felhasználó szervezeti vezetője tölti ki) A kilépő felhasználó neve Felhasználóazonosító (domain/username) Beosztása Felettes Szervezeti egység neve Irodai telefonszám Céges mobiltelefonszám"
+      "content": "A szerveren lévő felhasználói könyvtár adatai:"
     },
     {
       "provision_ref": "s1023",
       "section": "1023",
       "title": "1023",
-      "content": "1. A felhasználó operációs rendszer szintű azonosítójának letiltása Felhasználóazonosító Letiltás időpontja Letiltást végző személy aláírása"
+      "content": "Felhasználói könyvtár elérési útja Könyvtár jogosultsági beállításai Aktiválásért felelős személy neve, aláírása"
     },
     {
       "provision_ref": "s1024",
       "section": "1024",
       "title": "1024",
-      "content": "2. A felhasználó alkalmazás szintű azonosítójának letiltása: Felhasználóazonosító Letiltás időpontja Letiltást végző személy aláírása"
+      "content": "A felhasználó postafiókjának létrehozása:"
     },
     {
       "provision_ref": "s1025",
       "section": "1025",
       "title": "1025",
-      "content": "3. RAS-hozzáférés letiltása: RAS-azonosító Deaktiválás időpontja Deaktiválást végző személy aláírása"
+      "content": "Postafiók Aktiválás időpontja Aktiválást végző személy aláírása"
     },
     {
       "provision_ref": "s1026",
       "section": "1026",
       "title": "1026",
-      "content": "4. Kulcskezelési adatok: Felhasználóazonosító kulcsok Visszavonás időpontja Letiltást végző személy aláírása"
+      "content": "Telefonrendszer-hozzáférés, hangpostakód aktiválása:"
     },
     {
       "provision_ref": "s1027",
       "section": "1027",
       "title": "1027",
-      "content": "5. Munkaállomás adatainak mentése (amennyiben szükséges): Munkaállomás-azonosító Mentési útvonal vagy médiaazonosító Mentés időpontja Mentés lejáratának időpontja Mentést végző személy aláírása"
+      "content": "Aktiválásért felelős személy neve Aláírása"
     },
     {
       "provision_ref": "s1028",
       "section": "1028",
       "title": "1028",
-      "content": "6. A szerveren lévő felhasználói könyvtár archiválása: Felhasználói könyvtár Mentési útvonal vagy médiaazonosító Mentés időpontja Mentés lejáratának időpontja Mentést végző személy aláírása"
+      "content": "Az informatikai osztályvezető egyéb észrevételei a beléptetési folyamattal kapcsolatban"
     },
     {
       "provision_ref": "s1029",
       "section": "1029",
       "title": "1029",
-      "content": "7. A felhasználó postafiókjának mentése: Postafiók Mentési útvonal vagy médiaazonosító Mentés időpontja Mentés lejáratának időpontja Mentést végző személy aláírása"
+      "content": "A felhasználó tudomásul veszi, hogy:"
     },
     {
       "provision_ref": "s1030",
       "section": "1030",
       "title": "1030",
-      "content": "8. Telefonrendszer-hozzáférés, hangpostakód visszavonása Visszavonásért felelős személy neve Aláírás"
+      "content": "– a rábízott adatokért és jogosultságokért személyes felelősséget vállal,"
     },
     {
       "provision_ref": "s1031",
       "section": "1031",
       "title": "1031",
-      "content": "9. Az informatikai osztályvezető egyéb észrevételei a kiléptetési folyamattal kapcsolatban Dátum: …………………………… …………………………… informatikai vezető"
+      "content": "– felhasználói azonosítóját és jelszavát nem szolgáltathatja ki más személynek,"
     },
     {
       "provision_ref": "s1032",
       "section": "1032",
       "title": "1032",
-      "content": "HÁLÓZATI JOGOSULTSÁG IGÉNYLŐ LAP"
+      "content": "– a saját számítógépén és a hozzá kapcsolódó rendszerekben létrehozott és kezelt állományok – beleértve az elektronikus levelezést is –, az Önkormányzati Minisztérium tulajdonát képezik, ezért az Önkormányzati Minisztérium szabályzatokban és utasításokban feljogosított ellenőrző szerveinek ezekhez az állományokhoz, a vizsgálathoz szükséges mértékig betekintési joga van."
     },
     {
       "provision_ref": "s1033",
       "section": "1033",
       "title": "1033",
-      "content": "MINTA"
+      "content": "Dátum: ………………….…………… ………………..…………………… felhasználó Dátum: ………………….…………… ………………..…………………… szervezeti egység vezetője Dátum: ………………….…………… ………………..…………………… informatikai osztályvezető"
     },
     {
       "provision_ref": "s1034",
       "section": "1034",
       "title": "1034",
-      "content": "(A felhasználó szervezeti vezetője tölti ki)"
+      "content": "FELHASZNÁLÓ KILÉPTETŐ LAP MINTA Felhasználó kiléptető lap (A felhasználó szervezeti vezetője tölti ki) A kilépő felhasználó neve Felhasználóazonosító (domain/username) Beosztása Felettes Szervezeti egység neve Irodai telefonszám Céges mobiltelefonszám"
     },
     {
       "provision_ref": "s1035",
       "section": "1035",
       "title": "1035",
-      "content": "A kilépő felhasználó neve Felhasználóazonosító (domain/username) Beosztása Felettes Szervezeti egység neve"
+      "content": "1. A felhasználó operációs rendszer szintű azonosítójának letiltása Felhasználóazonosító Letiltás időpontja Letiltást végző személy aláírása"
     },
     {
       "provision_ref": "s1036",
       "section": "1036",
       "title": "1036",
-      "content": "RAS-hozzáférés kérése:"
+      "content": "2. A felhasználó alkalmazás szintű azonosítójának letiltása: Felhasználóazonosító Letiltás időpontja Letiltást végző személy aláírása"
     },
     {
       "provision_ref": "s1037",
       "section": "1037",
       "title": "1037",
-      "content": "Hálózati hozzáférés kérése:"
+      "content": "3. RAS-hozzáférés letiltása: RAS-azonosító Deaktiválás időpontja Deaktiválást végző személy aláírása"
     },
     {
       "provision_ref": "s1038",
       "section": "1038",
       "title": "1038",
-      "content": "Felhasználói csoporttagság, illetve új csoport létrehozásának kérése:"
+      "content": "4. Kulcskezelési adatok: Felhasználóazonosító kulcsok Visszavonás időpontja Letiltást végző személy aláírása"
     },
     {
       "provision_ref": "s1039",
       "section": "1039",
       "title": "1039",
-      "content": "(Egyeztetés alapján a rendszergazda tölti ki.)"
+      "content": "5. Munkaállomás adatainak mentése (amennyiben szükséges): Munkaállomás-azonosító Mentési útvonal vagy médiaazonosító Mentés időpontja Mentés lejáratának időpontja Mentést végző személy aláírása"
     },
     {
       "provision_ref": "s1040",
       "section": "1040",
       "title": "1040",
-      "content": "A felhasználó alkalmazás szintű azonosítójának kérése:"
+      "content": "6. A szerveren lévő felhasználói könyvtár archiválása: Felhasználói könyvtár Mentési útvonal vagy médiaazonosító Mentés időpontja Mentés lejáratának időpontja Mentést végző személy aláírása"
     },
     {
       "provision_ref": "s1041",
       "section": "1041",
       "title": "1041",
-      "content": "A felhasználó tudomásul veszi, hogy:"
+      "content": "7. A felhasználó postafiókjának mentése: Postafiók Mentési útvonal vagy médiaazonosító Mentés időpontja Mentés lejáratának időpontja Mentést végző személy aláírása"
     },
     {
       "provision_ref": "s1042",
       "section": "1042",
       "title": "1042",
-      "content": "– a rábízott adatokért és jogosultságokért személyes felelősséget vállal,"
+      "content": "8. Telefonrendszer-hozzáférés, hangpostakód visszavonása Visszavonásért felelős személy neve Aláírás"
     },
     {
       "provision_ref": "s1043",
       "section": "1043",
       "title": "1043",
-      "content": "– felhasználói azonosítóját és jelszavát nem szolgáltathatja ki más személynek,"
+      "content": "9. Az informatikai osztályvezető egyéb észrevételei a kiléptetési folyamattal kapcsolatban Dátum: …………………………… …………………………… informatikai vezető"
     },
     {
       "provision_ref": "s1044",
       "section": "1044",
       "title": "1044",
-      "content": "– a saját számítógépén és a hozzá kapcsolódó rendszerekben létrehozott és kezelt állományok – beleértve az elektronikus levelezést is –, az Önkormányzati Minisztérium tulajdonát képezik, ezért az Önkormányzati Minisztérium szabályzatokban és utasításokban feljogosított ellenőrző szerveinek ezekhez az állományokhoz, a vizsgálathoz szükséges mértékig betekintési joga van."
+      "content": "HÁLÓZATI JOGOSULTSÁG IGÉNYLŐ LAP"
     },
     {
       "provision_ref": "s1045",
       "section": "1045",
       "title": "1045",
-      "content": "A jogosultság beállítását végző személy olvasható aláírása: ……………………………."
+      "content": "MINTA"
     },
     {
       "provision_ref": "s1046",
       "section": "1046",
       "title": "1046",
-      "content": "HÁLÓZATI HOZZÁFÉRÉSI ENGEDÉLY (KÜLSŐ SZEMÉLY RÉSZÉRE)"
+      "content": "Hálózati jogosultság igénylő lap"
     },
     {
       "provision_ref": "s1047",
       "section": "1047",
       "title": "1047",
-      "content": "MINTA"
+      "content": "(A felhasználó szervezeti vezetője tölti ki)"
     },
     {
       "provision_ref": "s1048",
       "section": "1048",
       "title": "1048",
-      "content": "(A felhasználó szervezeti vezetője tölti ki)"
+      "content": "A kilépő felhasználó neve Felhasználóazonosító (domain/username) Beosztása Felettes Szervezeti egység neve"
     },
     {
       "provision_ref": "s1049",
       "section": "1049",
       "title": "1049",
-      "content": "A felhasználó neve Lakcím Vállalkozás neve Címe Felhasználóazonosító (domain/username) Engedélyt kérő szervezeti egység"
+      "content": "RAS-hozzáférés kérése:"
     },
     {
       "provision_ref": "s1050",
       "section": "1050",
       "title": "1050",
-      "content": "Hálózati hozzáférés kérésének indoklása"
+      "content": "RAS-azonosító Aktiválás időpontja Hívószám Visszahívási szám Engedélyező vezető aláírása Aktiválást végző személy neve, aláírása"
     },
     {
       "provision_ref": "s1051",
       "section": "1051",
       "title": "1051",
-      "content": "A harmadik személyt alkalmazó vezető soron kívüli kérései az engedélyezéssel kapcsolatban"
+      "content": "Hálózati hozzáférés kérése:"
     },
     {
       "provision_ref": "s1052",
       "section": "1052",
       "title": "1052",
-      "content": "Engedélyező rendelkezése a hozzáféréssel kapcsolatban"
+      "content": "Hálózati meghajtó, elérési út, könyvtár vagy file-név Hozzáférési jog (Read vagy Change) Jogok igénylése az alkönyvtárakban is (igen/nem)"
     },
     {
       "provision_ref": "s1053",
       "section": "1053",
       "title": "1053",
-      "content": "(Nem kívánt rész áthúzandó!)"
+      "content": "Felhasználói csoporttagság, illetve új csoport létrehozásának kérése:"
     },
     {
       "provision_ref": "s1054",
       "section": "1054",
       "title": "1054",
-      "content": "(Az informatikai osztály tölti ki:)"
+      "content": "(Egyeztetés alapján a rendszergazda tölti ki.)"
     },
     {
       "provision_ref": "s1055",
       "section": "1055",
       "title": "1055",
-      "content": "A felhasználó operációs rendszer szintű azonosítójának aktiválása:"
+      "content": "Csoportazonosító Engedélyező vezető aláírása"
     },
     {
       "provision_ref": "s1056",
       "section": "1056",
       "title": "1056",
-      "content": "A felhasználó alkalmazás szintű azonosítójának aktiválása:"
+      "content": "A felhasználó alkalmazás szintű azonosítójának kérése:"
     },
     {
       "provision_ref": "s1057",
       "section": "1057",
       "title": "1057",
-      "content": "Felhasználói csoporttagság regisztráció:"
+      "content": "Felhasználóazonosító Alkalmazás neve Aktiválást végző személy aláírása"
     },
     {
       "provision_ref": "s1058",
       "section": "1058",
       "title": "1058",
-      "content": "Hálózati meghajtó hozzáférés regisztráció:"
+      "content": "A felhasználó tudomásul veszi, hogy:"
     },
     {
       "provision_ref": "s1059",
       "section": "1059",
       "title": "1059",
-      "content": "Kulcskezelési adatok:"
+      "content": "– a rábízott adatokért és jogosultságokért személyes felelősséget vállal,"
     },
     {
       "provision_ref": "s1060",
       "section": "1060",
       "title": "1060",
-      "content": "Az informatikai vezető egyéb észrevételei az engedélyezési folyamattal kapcsolatban"
+      "content": "– felhasználói azonosítóját és jelszavát nem szolgáltathatja ki más személynek,"
     },
     {
       "provision_ref": "s1061",
       "section": "1061",
       "title": "1061",
-      "content": "Hozzáférés visszavonásának adatai"
+      "content": "– a saját számítógépén és a hozzá kapcsolódó rendszerekben létrehozott és kezelt állományok – beleértve az elektronikus levelezést is –, az Önkormányzati Minisztérium tulajdonát képezik, ezért az Önkormányzati Minisztérium szabályzatokban és utasításokban feljogosított ellenőrző szerveinek ezekhez az állományokhoz, a vizsgálathoz szükséges mértékig betekintési joga van."
     },
     {
       "provision_ref": "s1062",
       "section": "1062",
       "title": "1062",
-      "content": "A felhasználó operációs rendszerszintű azonosítójának letiltása:"
+      "content": "………………..……………. ………………..……………. ………………..……………. felhasználó aláírása szervezeti egység vezetője informatikai osztályvezető"
     },
     {
       "provision_ref": "s1063",
       "section": "1063",
       "title": "1063",
-      "content": "A felhasználó alkalmazás szintű azonosítójának letiltása:"
+      "content": "A jogosultság beállítását végző személy olvasható aláírása: ……………………………."
     },
     {
       "provision_ref": "s1064",
       "section": "1064",
       "title": "1064",
-      "content": "Kulcskezelési adatok:"
+      "content": "HÁLÓZATI HOZZÁFÉRÉSI ENGEDÉLY (KÜLSŐ SZEMÉLY RÉSZÉRE)"
     },
     {
       "provision_ref": "s1065",
       "section": "1065",
       "title": "1065",
-      "content": "Munkaállomás adatainak mentése (amennyiben szükséges):"
+      "content": "MINTA"
     },
     {
       "provision_ref": "s1066",
       "section": "1066",
       "title": "1066",
-      "content": "A szerveren lévő felhasználói könyvtár archiválása:"
+      "content": "Hálózati hozzáférési engedély (külső személy részére)"
     },
     {
       "provision_ref": "s1067",
       "section": "1067",
       "title": "1067",
-      "content": "Az informatikai osztályvezető egyéb észrevételei a visszavonási folyamattal kapcsolatban"
+      "content": "(A felhasználó szervezeti vezetője tölti ki)"
     },
     {
       "provision_ref": "s1068",
       "section": "1068",
       "title": "1068",
-      "content": "Miért kell az informatikai biztonság, ki és mi fenyeget?"
+      "content": "A felhasználó neve Lakcím Vállalkozás neve Címe Felhasználóazonosító (domain/username) Engedélyt kérő szervezeti egység"
     },
     {
       "provision_ref": "s1069",
       "section": "1069",
       "title": "1069",
-      "content": "1. Az informatikai biztonság elméleti alapjai, szükségessége, kialakulása, fogalma, rendszerszemléletű megközelítése."
+      "content": "Hálózati hozzáférés kérésének indoklása"
     },
     {
       "provision_ref": "s1070",
       "section": "1070",
       "title": "1070",
-      "content": "2. Információbiztonsági jogi ismeretek – a személyes adatok védelme, – az államtitok és a szolgálati titok védelme, – az üzleti titok, a banktitok, az értékpapírtitok stb. védelme, – az elektronikus aláírás jogi szabályozása, – az elektronikus szolgáltatások (e-közigazgatás) szabályozása, – az internetjog, – szerzői jogok, – felhasználóvédelem (fogyasztóvédelem), – az állam szerepe az informatikai rendszerek biztonságában."
+      "content": "Hozzáférést kérő szervezeti vezető neve Aláírása"
     },
     {
       "provision_ref": "s1071",
       "section": "1071",
       "title": "1071",
-      "content": "3. A jelen IBSZ-felhasználókra vonatkozó előírásai (részletesen, magyarázattal)."
+      "content": "A harmadik személyt alkalmazó vezető soron kívüli kérései az engedélyezéssel kapcsolatban"
     },
     {
       "provision_ref": "s1072",
       "section": "1072",
       "title": "1072",
-      "content": "4. Fizikai és környezeti biztonság A fizikai és környezeti biztonság megteremtése, illetve fenntartása érdekében a vonatkozó jogszabályok, biztonsági és tűzvédelmi szabványok, valamint a helyi szabályzatok, rendelkezések előírásainak maradéktalanul meg kell felelni. A betartatásért felelősek: SZMSZ által meghatározott vezetők."
+      "content": "Engedélyező rendelkezése a hozzáféréssel kapcsolatban"
     },
     {
       "provision_ref": "s1073",
       "section": "1073",
       "title": "1073",
+      "content": "Titoktartási nyilatkozat: Szükséges, mellékelve Nem szükséges"
+    },
+    {
+      "provision_ref": "s1074",
+      "section": "1074",
+      "title": "1074",
+      "content": "(Nem kívánt rész áthúzandó!)"
+    },
+    {
+      "provision_ref": "s1075",
+      "section": "1075",
+      "title": "1075",
+      "content": "(Az informatikai osztály tölti ki:)"
+    },
+    {
+      "provision_ref": "s1076",
+      "section": "1076",
+      "title": "1076",
+      "content": "A felhasználó operációs rendszer szintű azonosítójának aktiválása:"
+    },
+    {
+      "provision_ref": "s1077",
+      "section": "1077",
+      "title": "1077",
+      "content": "Felhasználóazonosító Aktiválás időpontja Aktiválást végző személy aláírása"
+    },
+    {
+      "provision_ref": "s1078",
+      "section": "1078",
+      "title": "1078",
+      "content": "A felhasználó alkalmazás szintű azonosítójának aktiválása:"
+    },
+    {
+      "provision_ref": "s1079",
+      "section": "1079",
+      "title": "1079",
+      "content": "Felhasználóazonosító Aktiválás időpontja Aktiválást végző személy aláírása"
+    },
+    {
+      "provision_ref": "s1080",
+      "section": "1080",
+      "title": "1080",
+      "content": "Felhasználói csoporttagság regisztráció:"
+    },
+    {
+      "provision_ref": "s1081",
+      "section": "1081",
+      "title": "1081",
+      "content": "Csoportazonosító Engedélyező vezető neve, aláírása"
+    },
+    {
+      "provision_ref": "s1082",
+      "section": "1082",
+      "title": "1082",
+      "content": "Hálózati meghajtó hozzáférés regisztráció:"
+    },
+    {
+      "provision_ref": "s1083",
+      "section": "1083",
+      "title": "1083",
+      "content": "Hálózati meghajtó elérési út, könyvtár- vagy fájlnév Hozzáférési jog (Read vagy Change) Jogok igénylése az alkönyvtárakban is (igen/nem)"
+    },
+    {
+      "provision_ref": "s1084",
+      "section": "1084",
+      "title": "1084",
+      "content": "Kulcskezelési adatok:"
+    },
+    {
+      "provision_ref": "s1085",
+      "section": "1085",
+      "title": "1085",
+      "content": "Felhasználóazonosító kulcsok Aktiválás időpontja Aktiválást végző személy aláírása"
+    },
+    {
+      "provision_ref": "s1086",
+      "section": "1086",
+      "title": "1086",
+      "content": "Azonosító Kulcsok biztonsági mentésének helye, médiaazonosító Mentés időpontja Mentés lejáratának időpontja Mentésért felelős személy neve, aláírása"
+    },
+    {
+      "provision_ref": "s1087",
+      "section": "1087",
+      "title": "1087",
+      "content": "Az informatikai vezető egyéb észrevételei az engedélyezési folyamattal kapcsolatban"
+    },
+    {
+      "provision_ref": "s1088",
+      "section": "1088",
+      "title": "1088",
+      "content": "Dátum: ………………….…………… ………………………………………… informatikai vezető"
+    },
+    {
+      "provision_ref": "s1089",
+      "section": "1089",
+      "title": "1089",
+      "content": "Hozzáférés visszavonásának adatai"
+    },
+    {
+      "provision_ref": "s1090",
+      "section": "1090",
+      "title": "1090",
+      "content": "A felhasználó operációs rendszerszintű azonosítójának letiltása:"
+    },
+    {
+      "provision_ref": "s1091",
+      "section": "1091",
+      "title": "1091",
+      "content": "Felhasználóazonosító Letiltás időpontja Letiltást végző személy aláírása"
+    },
+    {
+      "provision_ref": "s1092",
+      "section": "1092",
+      "title": "1092",
+      "content": "A felhasználó alkalmazás szintű azonosítójának letiltása:"
+    },
+    {
+      "provision_ref": "s1093",
+      "section": "1093",
+      "title": "1093",
+      "content": "Felhasználóazonosító Letiltás időpontja Letiltást végző személy aláírása"
+    },
+    {
+      "provision_ref": "s1094",
+      "section": "1094",
+      "title": "1094",
+      "content": "Kulcskezelési adatok:"
+    },
+    {
+      "provision_ref": "s1095",
+      "section": "1095",
+      "title": "1095",
+      "content": "Felhasználóazonosító kulcsok Visszavonás időpontja Letiltást végző személy aláírása"
+    },
+    {
+      "provision_ref": "s1096",
+      "section": "1096",
+      "title": "1096",
+      "content": "Munkaállomás adatainak mentése (amennyiben szükséges):"
+    },
+    {
+      "provision_ref": "s1097",
+      "section": "1097",
+      "title": "1097",
+      "content": "Munkaállomás-azonosító Mentési útvonal vagy médiaazonosító Mentés időpontja Mentés lejáratának időpontja Mentést végző személy aláírása"
+    },
+    {
+      "provision_ref": "s1098",
+      "section": "1098",
+      "title": "1098",
+      "content": "A szerveren lévő felhasználói könyvtár archiválása:"
+    },
+    {
+      "provision_ref": "s1099",
+      "section": "1099",
+      "title": "1099",
+      "content": "Felhasználói könyvtár Mentési útvonal vagy médiaazonosító Mentés időpontja Mentés lejáratának időpontja Mentést végző személy aláírása"
+    },
+    {
+      "provision_ref": "s1100",
+      "section": "1100",
+      "title": "1100",
+      "content": "Az informatikai osztályvezető egyéb észrevételei a visszavonási folyamattal kapcsolatban"
+    },
+    {
+      "provision_ref": "s1101",
+      "section": "1101",
+      "title": "1101",
+      "content": "Dátum: ………………….…………… ………………………………………… informatikai vezető"
+    },
+    {
+      "provision_ref": "s1102",
+      "section": "1102",
+      "title": "1102",
+      "content": "Miért kell az informatikai biztonság, ki és mi fenyeget?"
+    },
+    {
+      "provision_ref": "s1103",
+      "section": "1103",
+      "title": "1103",
+      "content": "1. Az informatikai biztonság elméleti alapjai, szükségessége, kialakulása, fogalma, rendszerszemléletű megközelítése."
+    },
+    {
+      "provision_ref": "s1104",
+      "section": "1104",
+      "title": "1104",
+      "content": "2. Információbiztonsági jogi ismeretek – a személyes adatok védelme, – az államtitok és a szolgálati titok védelme, – az üzleti titok, a banktitok, az értékpapírtitok stb. védelme, – az elektronikus aláírás jogi szabályozása, – az elektronikus szolgáltatások (e-közigazgatás) szabályozása, – az internetjog, – szerzői jogok, – felhasználóvédelem (fogyasztóvédelem), – az állam szerepe az informatikai rendszerek biztonságában."
+    },
+    {
+      "provision_ref": "s1105",
+      "section": "1105",
+      "title": "1105",
+      "content": "3. A jelen IBSZ-felhasználókra vonatkozó előírásai (részletesen, magyarázattal)."
+    },
+    {
+      "provision_ref": "s1106",
+      "section": "1106",
+      "title": "1106",
+      "content": "4. Fizikai és környezeti biztonság A fizikai és környezeti biztonság megteremtése, illetve fenntartása érdekében a vonatkozó jogszabályok, biztonsági és tűzvédelmi szabványok, valamint a helyi szabályzatok, rendelkezések előírásainak maradéktalanul meg kell felelni. A betartatásért felelősek: SZMSZ által meghatározott vezetők."
+    },
+    {
+      "provision_ref": "s1107",
+      "section": "1107",
+      "title": "1107",
+      "content": "Késztermék Fejlesztett termék Szállítási dokumentáció, minőségi bizonyítvány Architektúra és konfiguráció szintű dokumentáció Rendszerelemek, egységek dokumentációi Modul szintű dokumentáció Teljes rendszerdokumentáció Teljes rendszerdokumentáció Rendszerteszt-dokumentáció Tesztkövetelmények és -eljárások dokumentációja modul szinten Üzemeltetési dokumentáció (normál üzemeltetés, hibaelhárítás, újraindítás) Tesztkövetelmények és -eljárások dokumentációja rendszer szinten Felhasználói dokumentáció Felhasználói dokumentáció Átadás-átvételi dokumentáció Biztonsági rendszer dokumentációja Üzemeltetési dokumentáció (normál üzemeltetés, hibaelhárítás, újraindítás) Biztonsági rendszer dokumentációja"
+    },
+    {
+      "provision_ref": "s1108",
+      "section": "1108",
+      "title": "1108",
       "content": "Elem Fenyegetések, veszélyek, sebezhetőségek Védelem Végponti állomás Érzékeny adatok ellopása, adatfájlok törlése, ellopása, módosítása. Hozzáférés-védelem beállítása. Rosszindulatú program (vírus, trójai faló stb.) bejuttatása a rendszerbe. Vírusvédelmi rendszer alkalmazása. Vírus, trójai faló, féreg aktiválódása, pl. e-mail-csatolmány megnyitásakor. Vírusvédelmi rendszer alkalmazása. Végrehajtható programok, scriptek (Java Applet, JavaScript, VB Script, CGI stb.) letöltése, pl. az állomás DoS-támadásra való felhasználására a felhasználó tudtán kívül. Böngésző biztonsági beállítása. Web és alkalmazásba csomagolt ActiveX objektumok, amelyek a programozó szándékától függően a legkülönbözőbb károkat (gépleállítás, konfiguráció feltérképezés, monitor/billetyűzet elvétel stb.) okozhatják. Böngésző biztonsági beállítása. Ismeretlen forrásból érkező e-mail-ek és azok csatolmányainak megnyitása. Vírusvédelmi rendszer alkalmazása, felhasználó oktatása. Az internetböngészőkben meglévő biztonsági lyukak „betömésére” szolgáló javító programok letöltésének elmulasztása. A biztonsági lyukak kihasználásával elérhetők a végponti felhasználó érzékeny adatai (jelszó, az állomás konfigurációja, fájl nevek, fájlstruktúra, a meglátogatott weblapok címei stb.). Legújabb verziók, frissítések telepítése. A munkaállomásra letöltött adatlapok (kérdőív, adatszolgáltató formanyomtatvány stb.) programhibái. A szolgáltatott adatok rejtjelzés nélküli elküldése. Csak megbízható forrásból származó program használata. Vírusvédelmi program frissítésének elmulasztása. Rendszeres, automatikus frissítés. Az igénybe vett szolgáltatás letagadása. Naplózás. Digitális aláíráshoz, rejtjelzéshez használt privát kulcs nem biztonságos kezelése, tárolása. Kulcskezelés szabályozása, felhasználó oktatása. A végponti állomás ellopása. Követelményrendszer szerinti fizikai biztonság kialakítása. Internet A felhasználó login adatainak (felhasználói azonosító, jelszó) lehallgatása, ezek segítségével a felhasználó megszemélyesítése. Rejtjelezett adatátviteli csatorna használata. Érzékeny adatok lehallgatása. Rejtjelezett adatátviteli csatorna használata. Adatok „leszívása” és továbbítása megváltoztatott tartalommal. Hozzáférés-vezérlés kialakítása. Rejtjelezett adatátviteli csatorna. Egyszer használatos jelszó. E-mail-ek, elektronikus dokumentumok eltérítése. Hozzáférés-vezérlés kialakítása. Tűzfal Tűzfal-biztonságpolitika hiánya vagy hiányos volta. Tűzfal-biztonságpolitika elkészítése, vagy aktualizálása. Ad hoc vagy nem a biztonságpolitikának megfelelő biztonsági beállítás, vagy üzemeltetés. Biztonsági beállítások rendszeres ellenőrzése, naplózás, riasztás. Portok letapogatása. Tűzfal biztonsági beállítása. IP-cím megszemélyesítése, a támadó a védett hálózaton működő számítógép (pl. szerver) IP-címét megszerezve egy belső munkaállomást „szimulálva” a tűzfalon keresztül fér hozzá a szerveren levő adatállományokhoz. Megfelelő hálózati biztonságpolitika, architektúraterv kialakítása. Visszaélés forrásútvonal-választással. A támadó a védett belső hálózat felépítésének ismeretében a saját gépében meghatározott útvonallal és belső IP-címmel belső gépet „játszik el” és fér hozzá az útvonal végén levő belső géphez. Megfelelő hálózati biztonságpolitika, architektúraterv kialakítása. Hálózati végpont IP-címhez, MAC-címhez kötése. Szervertípus (Windows NT, UNIX, Linux) specifikus biztonsági lyukak az operációs rendszerben. Az aktuális javító- és szervizcsomagok telepítésének elmulasztása. Operációs rendszerek biztonsági frissítéseinek folyamatos figyelése, végrehajtása. A tűzfal távoli, pl. interneten keresztül történő adminisztrálása. Tűzfal adminisztrálása csak védett hálózatból vagy konzolról. Vírusvédelmi programok frissítésének elmulasztása. Vírusvédelmi rendszer folyamatos frissítése. Hiányos biztonsági naplózás. A biztonsági naplók értékelésének elmulasztása vagy rendszertelensége. Minden jelentős biztonsági esemény naplózása, naplózott események folyamatos értékelése. Hiányos fizikai biztonság. Követelményrendszer szerinti fizikai biztonság kialakítása. Webszerver Webszerver biztonságpolitika hiánya vagy hiányos volta. Webszerver-biztonságpolitika elkészítése vagy aktualizálása. Ad hoc vagy nem a biztonságpolitikának megfelelő biztonsági beállítás, vagy üzemeltetés. Biztonsági beállítások rendszeres ellenőrzése, beállítások tényének naplózása. Biztonsági szempontból helytelenül konfigurált szerver. Követelményeknek megfelelő konfigurálás. Weblapeltérítés. Ismert oldal tartalmának lemásolása, a hivatkozási név eltérítésével ezen oldal nyújtotta szolgáltatások saját célra való felhasználása (pl. bankkártya hozzáférési kódjainak megismerése, átutalások eltérítése); illetve a hivatkozás mögé az eredeti tartalommal nem megegyező oldal (pl. pornó) felvétele. Webszerver megfelelő biztonsági beállítása. DoS-támadás. Webszerver megfelelő biztonsági beállítása. Rosszindulatú programok, scriptek. Konfiguráció, fájlstruktúra-letapogatás. Webszerver megfelelő biztonsági beállítása. Illetéktelen adathozzáférés megszemélyesítéssel. Azonosítás, hitelesítés adminisztratív szabályozása, rendszeres ellenőrzése. Szervertípus (Windows NT, UNIX) specifikus biztonsági lyukak az operációs rendszerben. Az aktuális javító- és szervizcsomagok telepítésének elmulasztása. Operációs rendszerek biztonsági frissítéseinek folyamatos figyelése, végrehajtása. Hiányos fizikai biztonság. Követelményrendszer szerinti fizikai biztonság kialakítása. Hosszabb ideje inaktív felhasználók biztonsági táblái törlésének elmulasztása. Adminisztrátori feladatok végrehajtásának rendszeres ellenőrzése. A nem használt vagy a biztonságpolitika által nem megengedett programok, utasítások (ftp, tftp, sendmail, gopher, finger, stb.), interpreterek hatástalanításának elmulasztása. Pl. mailszerver esetén az ftp, http szolgáltatások nem kerülnek letiltásra. Adminisztrátori feladatok végrehajtásának rendszeres ellenőrzése. Vállalati adatbázis, alkalmazások Alkalmazás-, adatbázisszerver-biztonságpolitika hiánya vagy hiányos volta. Alkalmazás-, adatbázis szerver-biztonságpolitika elkészítése. Ad hoc, vagy nem a biztonságpolitikának megfelelő biztonsági beállítás vagy üzemeltetés. Biztonsági beállítások rendszeres ellenőrzése, beállítások tényének naplózása. Biztonsági szempontból helytelenül konfigurált szerver. Biztonsági beállítások véglegesítése előtti tesztelése. Illetéktelen adathozzáférés megszemélyesítéssel. Azonosítás, hitelesítés adminisztratív szabályozása, rendszeres ellenőrzés. Rosszindulatú programok, scriptek. Konfiguráció, fájlstruktúra-letapogatás. Hozzáférés-vezérlés, jogosultságok beállítása. Hiányos fizikai biztonság. Követelményrendszer szerinti fizikai biztonság kialakítása."
     }
   ]

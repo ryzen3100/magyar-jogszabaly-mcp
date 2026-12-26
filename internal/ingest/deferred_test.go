@@ -2,6 +2,7 @@ package ingest
 
 import (
 	"encoding/json"
+	"fmt"
 	"net/http"
 	"net/http/httptest"
 	"os"
@@ -91,5 +92,32 @@ func TestHydrateRejectsMissingBlocks(t *testing.T) {
 	act := ActIndexEntry{ID: "x", URL: ts.URL + "/jogszabaly/2013-5-00-00"}
 	if _, err := p.HydrateDeferredBlocks(t.Context(), html, act, false); err == nil || !strings.Contains(err.Error(), "1 of 1 deferred blocks missing") {
 		t.Errorf("err = %v", err)
+	}
+}
+
+func TestHydrateSplitsOversizedRequests(t *testing.T) {
+	var sizes []int
+	ts := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+		var req blockRequestBody
+		if err := json.NewDecoder(r.Body).Decode(&req); err != nil {
+			t.Error(err)
+		}
+		sizes = append(sizes, len(req.Data))
+		if len(req.Data) > 1 {
+			w.Write(make([]byte, maxBodyBytes+1))
+			return
+		}
+		fmt.Fprintf(w, "[%d]", req.Data[0].Start)
+	}))
+	defer ts.Close()
+	p := newFastPipeline(t.TempDir(), t.TempDir())
+	p.BaseURL = ts.URL
+	html := `<div class="pH borderStart" data-show-order="60"><div class="pH borderStart" data-show-order="120">`
+	got, err := p.HydrateDeferredBlocks(t.Context(), html, ActIndexEntry{ID: "x", URL: ts.URL + "/jogszabaly/2010-11-20-2X"}, false)
+	if err != nil {
+		t.Fatal(err)
+	}
+	if !strings.HasSuffix(got, "[60]\n[120]") || len(sizes) != 3 {
+		t.Errorf("tail = %q, request sizes = %v", got[len(got)-20:], sizes)
 	}
 }

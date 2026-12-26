@@ -551,37 +551,37 @@
       "provision_ref": "s1mellklet",
       "section": "1. melléklet",
       "title": "1. melléklet",
-      "content": "1. melléklet a 19/2010. (V. 7.) NFGM utasításhoz Az SZFB tagjai Az SZFB-t a szolgáltatásfolytonossági menedzser hívja össze szolgáltatásfolytonossági veszélyhelyzet kialakulása vagy annak potenciális lehetősége miatt, a szolgáltatásfolytonossági intézkedések felülvizsgálata, módosítása vagy tesztelése céljából. A bizottsági ülés formáját, helyszínét, egyéb adatait a szolgáltatásfolytonossági menedzser jelöli ki. * A szolgáltatásfolytonossági menedzser a szolgáltatásfolytonossági veszélyhelyzetnek megfelelően hívja meg esetileg azokat az illetékes személyeket és szakembereket, akik a fenti listában nem szerepelnek, de az adott szolgáltatásfolytonossági veszélyhelyzet kezelésében érintettek."
+      "content": "1. melléklet a 19/2010. (V. 7.) NFGM utasításhoz Az SZFB tagjai Az SZFB-t a szolgáltatásfolytonossági menedzser hívja össze szolgáltatásfolytonossági veszélyhelyzet kialakulása vagy annak potenciális lehetősége miatt, a szolgáltatásfolytonossági intézkedések felülvizsgálata, módosítása vagy tesztelése céljából. A bizottsági ülés formáját, helyszínét, egyéb adatait a szolgáltatásfolytonossági menedzser jelöli ki. Szerepkör Személy Megjegyzés Szolgáltatásfolytonossági menedzser IFO együttműködési portál (a továbbiakban: E-min) publikus oldalán közzétett munkatárs A bizottság vezetője*, állandó résztvevő Szolgáltatásfolytonossági koordinátor IFO E-min publikus oldalán közzétett munkatárs állandó résztvevő Információbiztonsági igazgató IFO E-min publikus oldalán közzétett munkatárs résztvevő Információbiztonsági megbízott IFO E-min publikus oldalán közzétett munkatárs állandó résztvevő KSZF-kapcsolattartó IFO E-min publikus oldalán közzétett munkatárs állandó résztvevő VIR-alkalmazásgazda IFO E-min publikus oldalán közzétett munkatárs KIR3-alkalmazásgazda IFO E-min publikus oldalán közzétett munkatárs E-MIN-alkalmazásgazda IFO E-min publikus oldalán közzétett munkatárs * A szolgáltatásfolytonossági menedzser a szolgáltatásfolytonossági veszélyhelyzetnek megfelelően hívja meg esetileg azokat az illetékes személyeket és szakembereket, akik a fenti listában nem szerepelnek, de az adott szolgáltatásfolytonossági veszélyhelyzet kezelésében érintettek."
     },
     {
       "provision_ref": "s2mellklet",
       "section": "2. melléklet",
       "title": "2. melléklet",
-      "content": "2. melléklet a 19/2010. (V. 7.) NFGM utasításhoz Veszélyek és kockázatok besorolása"
+      "content": "2. melléklet a 19/2010. (V. 7.) NFGM utasításhoz Veszélyek és kockázatok besorolása Veszély Szolgáltatás vagy infrastruktúraelem Valószínűség Hatás Kockázatkategória Infrastrukturális kár, megsemmisülés NFGM-telephely, részleges vagy teljes Közepes Magas 2 Telephely megközelíthetetlensége Egy vagy több NFGM-telephely Közepes Közepes 2 KSZF folytonossági helyzet – részleges Egy vagy több KSZF-szolgáltatás Közepes Magas 2 KSZF folytonossági helyzet – teljes Minden KSZF-szolgáltatás Alacsony Magas 2 Egyéb szállítói folytonossági helyzet Kritikus alkalmazás (KIR3, E-MIN, VIR, Intranet/Internetportál) Közepes Magas 2 Humán folytonossági helyzet Kritikus alkalmazás (KIR3, E-MIN, VIR, Intranet/Internetportál) Közepes Közepes 2"
     },
     {
       "provision_ref": "s3mellklet",
       "section": "3. melléklet",
       "title": "3. melléklet",
-      "content": "3. melléklet a 19/2010. (V. 7.) NFGM utasításhoz Szolgáltatásfolytonosság szempontjából kritikus alkalmazások"
+      "content": "3. melléklet a 19/2010. (V. 7.) NFGM utasításhoz Szolgáltatásfolytonosság szempontjából kritikus alkalmazások Szolgáltatás megnevezése Kritikus kiesés Megjegyzés VIR-alkalmazásszolgáltatás 24 óra Tervezési időszakban 4 óra KIR3-alkalmazásszolgáltatás 2 óra E-MIN-szolgáltatások 1–5 óra Funkcionális portálonként eltérő lehet Intranet/Internetportál-szolgáltatás 2 óra Outlookszolgáltatás 2 óra"
     },
     {
       "provision_ref": "s4mellklet",
       "section": "4. melléklet",
       "title": "4. melléklet",
-      "content": "4. melléklet a 19/2010. (V. 7.) NFGM utasításhoz Proaktív és reaktív intézkedések, alkalmazásaik"
+      "content": "4. melléklet a 19/2010. (V. 7.) NFGM utasításhoz Proaktív és reaktív intézkedések, alkalmazásaik Intézkedések (proaktív szakasz) Leírás Alkalmazás (reaktív szakasz) NFGM-kapcsolódás Infrastruktúrák beszerzése, tartalékolás Jellemzően távoli vagy mobil tartalék infrastruktúrával, pl. alternatív gépterem vagy mobil megoldások, továbbá rendelkezésre állást növelő megoldások (raid, cluster, tartalék hálózati kapcsolat) – Tartalék infrastruktúra alkalmazása, átállás – Visszaállás tartalék infrastruktúráról normál működésre – Tartalék infrastruktúra állapotának visszaállítása KSZF-hatáskör Tartalék telephely kiépítése munkatársak számára Tartalék telephely kiépítése munkatársak számára – IT-személyzet elhelyezése tartalék telephelyen, irodai infrastruktúra előzetes kiépítésével (bútor, irodai berendezések, hálózati kapcsolat, szociális helyiségek, fizikai biztonsági berendezések, beléptetés) – Tartalék telephely használatba vétele – Visszatérés normál telephelyre – Tartalék telephely állapotának visszaállítása NFGM-épületekben szabad, használaton felüli munkaállomások kiépítése Rendelkezésre állást biztosító szerződések, SLA-k Rendelkezésre állást biztosító szerződések melyek alapján egy szállító a vészjelzésre meghatározott (rövid) időn belül biztosítja a megállapodás tárgyát képező infrastruktúra vagy szolgáltatás használatát – Szállító riasztása – Tartalék infrastruktúra vagy szolgáltatás igénybevétele – Visszaállás tartalék erőforrásról normál működésre – Tartalék infrastruktúrák visszaadása NFGM és szállítói között megkötött informatikai szerződések Bunker módszer Alternatív telephely és erőforrások kiépítése nélkül az elsődleges erőforrások megerősítése és védelme minden elérhető eszközzel (fizikai védelem, saját energiaforrás stb.) KSZF-hatáskör"
     },
     {
       "provision_ref": "s5mellklet",
       "section": "5. melléklet",
       "title": "5. melléklet",
-      "content": "5. melléklet a 19/2010. (V. 7.) NFGM utasításhoz NFGM IFO IT folytonossági tartalékintézkedések"
+      "content": "5. melléklet a 19/2010. (V. 7.) NFGM utasításhoz NFGM IFO IT folytonossági tartalékintézkedések Veszély Szolgáltatás vagy infrastruktúra-elem Válaszintézkedés Megjegyzés Infrastrukturális kár, megsemmisülés NFGM telephely, részleges vagy teljes Helyreállítás, pótlás Telephely megközelíthetetlensége Egy vagy több NFGM-telephely Alternatív telephely, otthoni munkavégzés KSZF folytonossági helyzet – részleges Egy vagy több KSZF-szolgáltatás Alternatív hálózati kapcsolat KSZF folytonossági helyzet – teljes Minden KSZF-szolgáltatás Alternatív hálózati kapcsolat Egyéb szállítói folytonossági helyzet Kritikus alkalmazás (KIR3, E-MIN, VIR, Intranet/Internetportál) Rendelkezésre álláshoz szükséges infrastruktúrák, szolgáltatások igénybevétele Humán folytonossági helyzet Kritikus alkalmazás (KIR3, E-MIN, VIR, Intranet/Internetportál) Helyettesek igénybevétele"
     },
     {
       "provision_ref": "s6mellklet",
       "section": "6. melléklet",
       "title": "6. melléklet",
-      "content": "6. melléklet a 19/2010. (V. 7.) NFGM utasításhoz Az informatikai szolgáltatásfolytonosság folyamata Az informatikai szolgáltatásfolytonosság kezelésének folyamatát a következő ábra szemlélteti. 1. ábra – Az NFGM informatikai szolgáltatásfolytonosság kezelésének modellje 1 Az utasítást a 18/2014. (VII. 4.) NGM utasítás 2. § 1. pontja hatályon kívül helyezte 2014. július 5. napjával. 2 A 3.2. pontot a 3.4. pont hatályon kívül helyezte."
+      "content": "6. melléklet a 19/2010. (V. 7.) NFGM utasításhoz Az informatikai szolgáltatásfolytonosság folyamata Az informatikai szolgáltatásfolytonosság kezelésének folyamatát a következő ábra szemlélteti. 1. ábra – Az NFGM informatikai szolgáltatásfolytonosság kezelésének modellje"
     }
   ]
 }
