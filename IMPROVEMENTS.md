@@ -1,10 +1,38 @@
 # Possible improvements
 
-Ideas that were looked at and put off, with what is known about them. Remove an entry once it is done.
+What is open and what is done, as of 2026-12-26. Open tasks have a section below with what is known about them. When one is done, tick it, add the pull request, and delete its section.
+
+## Open
+
+Most useful first:
+
+- [ ] [Semantic search](#semantic-search): planned for its own session
+- [ ] [Missing articles of the Fundamental Law](#missing-articles-of-the-fundamental-law): A) to U) cannot be found at all
+- [ ] [Tests that need the database](#tests-that-need-the-database): run them in CI, so that a wrong section or ranking is caught before a release
+- [ ] [Conversations with 25 search rounds](#conversations-with-25-search-rounds): waits for a query log from daily use
+- [ ] [Searches in repealed laws](#searches-in-repealed-laws): still use the older search
+- [ ] [Sections that share a reference](#sections-that-share-a-reference): 7 pairs left
+- [ ] [Size of the Docker image](#size-of-the-docker-image): the second copy of the database first (2.4 GB for little work)
+- [ ] [Speed](#speed): load the ranking table at startup, fewer index queries
+- [ ] [Headings of older laws](#headings-of-older-laws)
+- [ ] [Laws stored twice](#laws-stored-twice): needs a decision about the old IDs
+
+## Done
+
+- [x] Search with word stems and an everyday → legal word list (#31)
+- [x] Treaty articles no longer replace sections with the same number: 6,903 provisions restored (#34)
+- [x] Opt-in query log, `query-report` and `answer-eval` (#34)
+- [x] 200 tuning questions and a checker for question files (#36)
+- [x] Other verb forms, missing accents and a much longer word list in the search (#37)
+- [x] 675 hidden control questions on 20 topics (#38, #40)
+- [x] Clients are told to search inside a law when the law is right but the section is not (#40)
+- [x] Right chapters, and the headings above the sections (#41)
+- [x] `get_provision` and `validate_citation` no longer confuse sections of the Civil Code: 699 of 1,602 were affected (#42)
+- [x] Better section ranking with keywords: tried, see [Search ideas that did not help](#search-ideas-that-did-not-help)
 
 ## Semantic search
 
-**Status:** the next big step, planned for its own session. Keyword search is close to its limit (see "Search ideas that did not help").
+The next big step. Keyword search is close to its limit (see [Search ideas that did not help](#search-ideas-that-did-not-help)).
 
 Search matches word stems plus a hand-written list of everyday → legal terms. It misses a question whose words are neither in the law nor on the list. Embeddings would match by meaning.
 
@@ -77,6 +105,15 @@ The user reported AI clients that searched up to 25 times for one answer. This w
 
 - A search takes about 0.45 s alone on the development machine, up from 0.2 s before the word forms and the longer word list. Most of it is one index query for each term (`scoreTerms`), up to 70,000 rows. `maxMatchedRows = 40_000` saves a fifth and costs a few hits.
 - The first search after a start also loads the ranking table and takes 1 to 2 s longer. The server could load it at startup.
+
+## Size of the Docker image
+
+Measured on 2026-12-26. Docker lists the image with 3.31 GB: 2.45 GB unpacked, of which the database is 2.42 GB, and 0.86 GB for the compressed download it keeps beside it. The server itself is 13 MB and Alpine 19 MB, so only the database matters.
+
+1. **No second copy of the database: saves 2.42 GB on disk for each container.** On its first start `docker-entrypoint.sh` copies the bundled database to `/data`, although the server only reads it. A container started with `--user mcp` and `HUNGARIAN_LAW_DB_PATH=/app/dist/data/database.db` passed the smoke test and used 0 B of its own. Setting only the path is not enough: `chown -R` in the entrypoint makes Docker copy the file anyway. To do: use the bundled file by default, `chown` only what has another owner, and keep `/data` for the query log. Existing `law-data` volumes keep their old copy until they are removed. The image itself does not get smaller.
+2. **Compressed law text: the database shrinks from 2.42 GB to an estimated 1.4 GB.** The text takes 1.35 GB. In a sample of 12,000 provisions, zstd with a shared dictionary cut it to 24 % (level 12), and to 35 % without a dictionary. To do: compress `content` when building, unpack it when reading, and change what reads the column inside SQLite: `snippet()` of the exact index, the `LIKE` fallback and the excerpts. The download shrinks little, because it is compressed already. Speed has not been measured.
+3. **An image without repealed laws: 34,000 of 74,000 laws, 0.79 GB of the text** and their share of the exact index. They could no longer be looked up or validated, so this can only be a second, smaller image.
+4. **Smaller indexes.** The exact index (`provisions_fts`) takes 0.40 GB and serves only quoted, boolean and repealed searches and fallbacks; the stemmed one takes 0.24 GB. `idx_provisions_chapter` (46 MB) looks unused.
 
 ## Searches in repealed laws
 
