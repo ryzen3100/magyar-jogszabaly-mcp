@@ -461,3 +461,104 @@ func TestValidateCitationUnreadSection(t *testing.T) {
 		}
 	}
 }
+
+// annexFixtures adds annexes to the laws of citationFixtures, and titles that
+// mention an annex of another law.
+func annexFixtures(t *testing.T, db *sql.DB) {
+	t.Helper()
+	citationFixtures(t, db)
+	mustInsert(t, db, `INSERT INTO legal_documents (id, type, title, status) VALUES
+		('hu-law-2020-9-00-00', 'statute', '2020. évi IX. törvény a 2012. évi I. törvény 1. melléklete (díjak) módosításáról', 'in_force'),
+		('hu-law-1959-4-00-00', 'statute', '1959. IV. TÖRVÉNY a Polgári Törvénykönyvről', 'in_force'),
+		('hu-law-1995-7-20-2e', 'statute', '7/1995. (II. 1.) FM rendelet a borokról', 'in_force'),
+		('hu-law-2001-8-20-22', 'statute', '8/2001. (I. 5.) Korm. rendelet az Egyezmény 1. melléklete hatálybalépéséről', 'in_force'),
+		('hu-law-2002-9-20-22', 'statute', '9/2002. (I. 5.) Korm. rendelet a 3/1990. (I. 1.) MT rendelet módosításáról', 'in_force'),
+		('shared-1', 'statute', '6/2017. (XII. 20.) BM rendelet az 1. melléklet közzétételéről', 'in_force'),
+		('shared-2', 'statute', '6/2017. (XII. 20.) BM rendelet Az 1. melléklet közzétételéről', 'in_force')`)
+	mustInsert(t, db, `INSERT INTO legal_provisions (document_id, provision_ref, section, title, content) VALUES
+		('hu-law-2012-1-00-00', 's1mellklet', '1. melléklet', '1. melléklet', 'x'),
+		('hu-law-2012-1-00-00', 's3amellklet', '3/A. melléklet', '3/A. melléklet', 'x'),
+		('hu-law-2020-9-00-00', 's1mellklet', '1. melléklet', '1. melléklet', 'x'),
+		('hu-law-2020-9-00-00', 's2mellklet', '2. melléklet', '2. melléklet', 'x'),
+		('hu-law-1959-4-00-00', 's1mellklet', '1. melléklet', '1. melléklet', 'x'),
+		('hu-law-1995-7-20-2e', 's3amellklet', '3A. melléklet', '3A. melléklet', 'x'),
+		('hu-law-2001-8-20-22', 's1mellklet', '1. melléklet', '1. melléklet', 'x'),
+		('hu-law-2001-8-20-22', 's2mellklet', '2. melléklet', '2. melléklet', 'x'),
+		('hu-law-2002-9-20-22', 's1mellklet', '1. melléklet', '1. melléklet', 'x')`)
+}
+
+func TestValidateCitationAnnex(t *testing.T) {
+	t.Parallel()
+	db := storetest.NewTestDb(t)
+	annexFixtures(t, db)
+
+	// Every way to write an annex, after every way to name its document.
+	const mt, wine = "hu-law-2012-1-00-00", "hu-law-1995-7-20-2e"
+	for _, law := range []struct{ name, doc, number, ref string }{
+		{"2012. évi I. törvény", mt, "1", "s1mellklet"},
+		{"2012. évi I. törvény", mt, "3/A", "s3amellklet"},
+		{"2012. évi I. törvény,", mt, "3/a", "s3amellklet"},
+		{"2012. évi I. törvény a munka törvénykönyvéről", mt, "1", "s1mellklet"},
+		{"2012. évi I. törvény (Mt.)", mt, "1", "s1mellklet"},
+		{mt, mt, "1", "s1mellklet"},
+		{"7/1995. FM rendelet", wine, "3/A", "s3amellklet"},
+		{"7/1995. (II. 1.) FM rendelet", wine, "3A", "s3amellklet"},
+		{"7/1995. (II. 1.) FM rendelet a borokról", wine, "3/A", "s3amellklet"},
+		{wine, wine, "3/A", "s3amellklet"},
+	} {
+		for _, form := range []string{
+			". melléklet", ". számú melléklet", ". melléklete", ". számú melléklete", " melléklet", ". MELLÉKLET",
+			". melléklet 2. pont", ". melléklete, 3. §", ". melléklet 2. pontja és 99. melléklet",
+		} {
+			citation := law.name + " " + law.number + form
+			if r := validate(t, db, citation); !r.Valid || r.DocumentID != law.doc || r.ProvisionRef != law.ref {
+				t.Errorf("%q: %+v, want %s %s", citation, r, law.doc, law.ref)
+			}
+			citation = law.name + " 98" + form
+			if r := validate(t, db, citation); r.Valid || r.DocumentID != law.doc ||
+				len(r.Warnings) != 1 || !strings.Contains(r.Warnings[0], `"98. melléklet" not found`) {
+				t.Errorf("%q: %+v, want no such annex in %s", citation, r, law.doc)
+			}
+		}
+	}
+
+	const amending = "2020. évi IX. törvény a 2012. évi I. törvény 1. melléklete (díjak) módosításáról"
+	const treaty = "8/2001. (I. 5.) Korm. rendelet az Egyezmény 1. melléklete hatálybalépéséről"
+	for _, tt := range []struct {
+		citation, doc, ref string
+		valid              bool
+	}{
+		// The annex in a title is not the cited one.
+		{amending, "hu-law-2020-9-00-00", "", true},
+		{"2020. évi IX. törvény a 2012. évi I. törvény 1. melléklete módosításáról", "hu-law-2020-9-00-00", "", true},
+		{amending + " 2. melléklet", "hu-law-2020-9-00-00", "s2mellklet", true},
+		{amending + " 2. melléklet 1. pont és 5. melléklet", "hu-law-2020-9-00-00", "s2mellklet", true},
+		{"2020. évi IX. törvény 1. melléklet", "hu-law-2020-9-00-00", "s1mellklet", true},
+		{treaty, "hu-law-2001-8-20-22", "", true},
+		{"8/2001. Korm. rendelet az Egyezmény 1. melléklete hatálybalépéséről", "hu-law-2001-8-20-22", "", true},
+		{treaty + " 2. melléklet", "hu-law-2001-8-20-22", "s2mellklet", true},
+		{treaty + " 9. melléklet", "hu-law-2001-8-20-22", "", false},
+		{treaty + " szóló", "", "", false},
+		{"6/2017. (XII. 20.) BM rendelet Az 1. melléklet közzétételéről", "shared-2", "", true},
+
+		// The number finds the law, although the title writes it differently.
+		{"1959. évi IV. törvény 1. melléklet", "hu-law-1959-4-00-00", "s1mellklet", true},
+		{"1959. évi IV. törvény 9. melléklet", "hu-law-1959-4-00-00", "", false},
+
+		// The section right after the law comes first.
+		{"2012. évi I. törvény 116. § és 1. melléklet", mt, "s116", true},
+		// Not an annex of the document that mentions the decree.
+		{"3/1990. (I. 1.) MT rendelet 1. melléklet", "", "", false},
+		{"73/2016. (XII. 2.) Korm. rendelet 1. melléklet", "", "", false},
+		{"2099. évi I. törvény 1. melléklet", "", "", false},
+	} {
+		if r := validate(t, db, tt.citation); r.Valid != tt.valid || r.DocumentID != tt.doc || r.ProvisionRef != tt.ref {
+			t.Errorf("%q: %+v, want %v %s %q", tt.citation, r, tt.valid, tt.doc, tt.ref)
+		}
+	}
+
+	const want = "2012. évi I. törvény a munka törvénykönyvéről 1. melléklet (Annex 1)"
+	if r := validate(t, db, "2012. évi I. törvény 1. számú melléklete"); r.Normalized != want {
+		t.Errorf("normalized = %q, want %q", r.Normalized, want)
+	}
+}

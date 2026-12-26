@@ -237,10 +237,10 @@ func resolveIdentifier(ctx context.Context, db *sql.DB, input string) (id string
 // ranges ("1–290"), and the Ptk structure prefix ("Ptk4:1").
 var sectionRefGrammarRe = regexp.MustCompile(`^(?:[Pp]tk)?\d+(?::\d+)*(?:/[A-Za-z])?(?:[–-]\d+(?::\d+)*)*$`)
 
-// Annex refs: "4. melléklet", "4 melléklet", "3/A. melléklet",
+// Annex refs: "4. melléklet", "4 melléklet", "3/A. melléklet", "3A. melléklet",
 // "6. számú melléklet" (old layout) — the forms the parser stores annex
 // provisions under (section "<n>. melléklet").
-var annexRefRe = regexp.MustCompile(`(?i)^(\d+(?:/[A-Za-z])?)\s*\.?\s*(?:számú\s+)?melléklet\.?$`)
+var annexRefRe = regexp.MustCompile(`(?i)^(\d+(?:/?[A-Za-z])?)\s*\.?\s*(?:számú\s+)?melléklet\.?$`)
 
 // Article refs of treaties and of the Fundamental Law: "3. cikk", "XX. cikk",
 // "s3cikk". The database builder stores an article as section "3. cikk" where

@@ -14,7 +14,7 @@ Plan: [`plan.md`](plan.md). Every task starts with a failing test and ends with 
   - Verify: `go test ./internal/statute ./internal/tools`; `compare.py`: no `decree-ref` or `title` wrong
   - Files: `internal/statute/statute.go`, `internal/statute/statute_test.go`
 
-- [ ] **Task 2: Annexes are read** (M, depends on 1) (D3)
+- [x] **Task 2: Annexes are read** (M, depends on 1) (D3)
   - Acceptance: every form in D3 is valid for an annex that exists, and not for one that does not, after a law, a title, a short name, a decree and an ID
   - Acceptance: `normalized` reads `… 1. melléklet (Annex 1)`, and `format_citation` writes `1. melléklet` without `§`
   - Verify: `go test ./internal/tools`; `compare.py`: all annex kinds right

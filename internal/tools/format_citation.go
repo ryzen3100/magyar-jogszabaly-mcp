@@ -48,7 +48,10 @@ func FormatCitation(ctx context.Context, db *sql.DB, args map[string]any) (any, 
 	}
 	trimmed := strings.TrimSpace(*parsed.Citation)
 
-	parsedCitation := ParseCitation(trimmed)
+	parsedCitation, err := readCitation(ctx, db, trimmed)
+	if err != nil {
+		return nil, ResponseMetadata{}, err
+	}
 
 	var section string
 	var act string

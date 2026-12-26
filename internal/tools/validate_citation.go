@@ -1,6 +1,5 @@
 // validate_citation — Validate an Hungarian legal citation against the
-// database. Port of src/tools/validate-citation.ts. ParseCitation is exported
-// and reused by format_citation, exactly like in TypeScript.
+// database. Port of src/tools/validate-citation.ts.
 
 package tools
 
@@ -69,7 +68,7 @@ var (
 	sectionLastRe  = regexp.MustCompile(`(?i)^(.+?)\s*[,;]?\s+(?:s\.?\s+|Section\s+)(\d+[A-Za-z]*(?:\(\d+\))?)$`)
 
 	// The laws whose sections and articles are read in the forms below.
-	lawRefRe = regexp.MustCompile(`(?i)^(\d{4}\.\s*évi\s+[IVXLCDM]+\.\s*törvény(?:-?cz?ikk)?|hu-law-\d{4}-\d+-\d{2}-\d{2})([\s,;].*)$`)
+	lawRefRe = regexp.MustCompile(`(?i)^(\d{4}\.\s*évi\s+[IVXLCDM]+\.\s*törvény(?:-?cz?ikk)?|hu-law-\d{4}-\d+-[0-9a-z]{2}-[0-9a-z]{2})([\s,;].*)$`)
 	// It has articles only, so "Alaptörvény 5. §" is not read as article 5.
 	fundamentalLawArticleRe = regexp.MustCompile(`(?i)^(` + statute.FundamentalLawNames + `)[,;]?\s+` + articlePattern + `(?:\P{L}.*)?$`)
 	// "116 §", "I. cikk", "B) cikk (2) bekezdés" right after the law.
@@ -157,14 +156,15 @@ func typedSection(number, kind string) string {
 
 // sectionLabel writes a SectionRef the way it is cited.
 func sectionLabel(ref string) string {
-	if _, ok := statute.ArticleNumber(ref); ok || strings.HasSuffix(ref, letteredArticleSuffix) {
+	if _, ok := statute.ArticleNumber(ref); ok || strings.HasSuffix(ref, letteredArticleSuffix) || strings.HasSuffix(ref, annexSuffix) {
 		return ref
 	}
 	return ref + ". §"
 }
 
 // ParseCitation parses an Hungarian legal citation. Returns nil only for an
-// empty/whitespace string (the TS null).
+// empty/whitespace string (the TS null). It does not read annexes; readCitation
+// does.
 func ParseCitation(citation string) *ParsedCitation {
 	trimmed := strings.TrimSpace(citation)
 	if trimmed == "" {
@@ -232,7 +232,10 @@ func ValidateCitation(ctx context.Context, db *sql.DB, args map[string]any) (any
 	}
 
 	warnings := []string{}
-	parsedCitation := ParseCitation(*parsed.Citation)
+	parsedCitation, err := readCitation(ctx, db, *parsed.Citation)
+	if err != nil {
+		return nil, ResponseMetadata{}, err
+	}
 	if parsedCitation == nil {
 		return ValidateCitationResult{
 			Valid:    false,
@@ -315,6 +318,8 @@ func ValidateCitation(ctx context.Context, db *sql.DB, args map[string]any) (any
 			english = "Article " + number
 		} else if letter, ok := strings.CutSuffix(parsedCitation.SectionRef, letteredArticleSuffix); ok {
 			english = "Article " + letter
+		} else if number, ok := strings.CutSuffix(parsedCitation.SectionRef, annexSuffix); ok {
+			english = "Annex " + number
 		}
 		return ValidateCitationResult{
 			Valid:         true,

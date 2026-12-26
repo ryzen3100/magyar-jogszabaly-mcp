@@ -144,3 +144,27 @@ func TestFormatCitationNamedLawAndLetteredArticle(t *testing.T) {
 		}
 	}
 }
+
+func TestFormatCitationAnnex(t *testing.T) {
+	t.Parallel()
+	db := storetest.NewTestDb(t)
+	annexFixtures(t, db)
+	const amending = "2020. évi IX. törvény a 2012. évi I. törvény 1. melléklete (díjak) módosításáról"
+	for _, tt := range []struct{ citation, format, want string }{
+		{"2012. évi I. törvény 1. számú melléklete", "full", "2012. évi I. törvény a munka törvénykönyvéről 1. melléklet"},
+		{"2012. évi I. törvény 3/A. melléklet 2. pont", "pinpoint", "3/A. melléklet"},
+		{"7/1995. FM rendelet 1. melléklet", "full", "7/1995. (II. 1.) FM rendelet a borokról 1. melléklet"},
+		{amending, "full", amending},
+		{amending, "pinpoint", amending},
+		{"2099. évi I. törvény (X.) 1. számú melléklet", "full", "2099. évi I. törvény (X.) 1. melléklet"}, // unknown law
+		{"73/2016. Korm. rendelet 1. melléklet", "pinpoint", "1. melléklet"},                               // unknown decree
+	} {
+		got, _, err := FormatCitation(t.Context(), db, map[string]any{"citation": tt.citation, "format": tt.format})
+		if err != nil {
+			t.Fatal(err)
+		}
+		if r := got.(FormatCitationResult); r.Formatted != tt.want {
+			t.Errorf("%q (%s) = %q, want %q", tt.citation, tt.format, r.Formatted, tt.want)
+		}
+	}
+}
