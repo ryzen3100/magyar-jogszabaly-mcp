@@ -2,7 +2,7 @@
 
 Plan: [`plan.md`](plan.md). Every task starts with a failing test and ends with `go build ./... && go vet ./... && go test ./...`, no database test skipped, and one commit.
 
-- [ ] **Task 0: Keep a build of the old server** (XS, depends on nothing)
+- [x] **Task 0: Keep a build of the old server** (XS, depends on nothing)
   - Acceptance: a binary built before any change lies outside the repository
   - Verify: `compare.py` with this binary twice prints the state described in the plan
   - Files: none
