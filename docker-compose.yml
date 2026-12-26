@@ -14,6 +14,8 @@ services:
       HOST: "0.0.0.0"
       PORT: "3000"
       HUNGARIAN_LAW_DB_PATH: "/data/database.db"
+      # Opt-in log of all questions, kept for 30 days; see PRIVACY.md.
+      # HUNGARIAN_LAW_QUERY_LOG_DIR: "/data/query-log"
     volumes:
       - law-data:/data
 
