@@ -1,10 +1,37 @@
 # Possible improvements
 
-Ideas that were looked at and put off, with what is known about them. Remove an entry once it is done.
+What is open and what is done, as of 2026-12-26. Open tasks have a section below with what is known about them. When one is done, tick it, add the pull request, and delete its section.
+
+## Open
+
+Most useful first:
+
+- [ ] [Semantic search](#semantic-search): planned for its own session
+- [ ] [Missing articles of the Fundamental Law](#missing-articles-of-the-fundamental-law): A) to U) cannot be found at all
+- [ ] [Tests that need the database](#tests-that-need-the-database): run them in CI, so that a wrong section or ranking is caught before a release
+- [ ] [Conversations with 25 search rounds](#conversations-with-25-search-rounds): waits for a query log from daily use
+- [ ] [Searches in repealed laws](#searches-in-repealed-laws): still use the older search
+- [ ] [Sections that share a reference](#sections-that-share-a-reference): 7 pairs left
+- [ ] [Speed](#speed): load the ranking table at startup, fewer index queries
+- [ ] [Headings of older laws](#headings-of-older-laws)
+- [ ] [Laws stored twice](#laws-stored-twice): needs a decision about the old IDs
+
+## Done
+
+- [x] Search with word stems and an everyday → legal word list (#31)
+- [x] Treaty articles no longer replace sections with the same number: 6,903 provisions restored (#34)
+- [x] Opt-in query log, `query-report` and `answer-eval` (#34)
+- [x] 200 tuning questions and a checker for question files (#36)
+- [x] Other verb forms, missing accents and a much longer word list in the search (#37)
+- [x] 675 hidden control questions on 20 topics (#38, #40)
+- [x] Clients are told to search inside a law when the law is right but the section is not (#40)
+- [x] Right chapters, and the headings above the sections (#41)
+- [x] `get_provision` and `validate_citation` no longer confuse sections of the Civil Code: 699 of 1,602 were affected (#42)
+- [x] Better section ranking with keywords: tried, see [Search ideas that did not help](#search-ideas-that-did-not-help)
 
 ## Semantic search
 
-**Status:** the next big step, planned for its own session. Keyword search is close to its limit (see "Search ideas that did not help").
+The next big step. Keyword search is close to its limit (see [Search ideas that did not help](#search-ideas-that-did-not-help)).
 
 Search matches word stems plus a hand-written list of everyday → legal terms. It misses a question whose words are neither in the law nor on the list. Embeddings would match by meaning.
 
