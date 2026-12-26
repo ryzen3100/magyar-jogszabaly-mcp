@@ -70,7 +70,7 @@ func NewFetcher() *Fetcher {
 
 // defaultHTTPClient stands in for http.DefaultClient (which has no Timeout)
 // so a stalled njt.hu connection cannot hang ingestion forever.
-var defaultHTTPClient = &http.Client{Timeout: 60 * time.Second}
+var defaultHTTPClient = &http.Client{Timeout: 180 * time.Second}
 
 func (f *Fetcher) client() *http.Client {
 	if f.Client != nil {
