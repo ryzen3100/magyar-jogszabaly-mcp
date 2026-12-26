@@ -49,7 +49,10 @@ func collapseSpace(s string) string {
 // whole-text in order, sharing one dedupe key space, exactly like the
 // sequential JS exec loops.
 func ExtractEUReferences(text string) []EURef {
-	if strings.TrimSpace(text) == "" {
+	// Every pattern needs one of these English words, which few Hungarian
+	// provisions contain; running the regexes on all of them took half of the
+	// corpus build.
+	if lower := strings.ToLower(text); !strings.Contains(lower, "regulation") && !strings.Contains(lower, "directive") {
 		return nil
 	}
 
