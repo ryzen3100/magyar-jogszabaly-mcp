@@ -129,7 +129,8 @@ Data inputs: `data/seed/*.json` (one JSON per statute, from njt.hu HTML),
   declares a JSON-Schema `inputSchema` with field descriptions. Keep SQL parameterized;
   reuse the existing FTS/query and document-ID helpers in `internal/fts` and `internal/statute`
   rather than constructing ad-hoc search or identifier parsing.
-- Ideas that were put off, with what is known about them, are in `IMPROVEMENTS.md`.
+- Open and finished improvements, with what is known about the open ones, are in
+  `IMPROVEMENTS.md`. Tick a task there when it is done.
 - Audit/review docs live at repo root (`AUDIT_GOLANG_SKILLS.md`); check it before
   re-doing a known review.
 
