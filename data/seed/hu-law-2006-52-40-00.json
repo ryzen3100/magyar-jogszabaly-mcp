@@ -23,12 +23,18 @@
       "provision_ref": "s3",
       "section": "3",
       "title": "3",
-      "content": "”"
+      "content": "KN-kód Megnevezés Kivételek 8513 10 00 Lámpa Hordozható elektromos lámpa saját energiaforrással 8539 31 90 Elektromos gázkisüléses fényforrás Csak az egyvégén fejelt (kompakt) fénycsövek 8539 31 10 Elektromos gázkisüléses fényforrás Csak a két végén fejelt fénycsövek Germicid- és szolárium fénycsövek"
     },
     {
       "provision_ref": "s4",
       "section": "4",
       "title": "4",
+      "content": "”"
+    },
+    {
+      "provision_ref": "s5",
+      "section": "5",
+      "title": "5",
       "content": "(Kézirathiba)"
     }
   ]

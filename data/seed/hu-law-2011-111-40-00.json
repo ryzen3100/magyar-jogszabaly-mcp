@@ -41,24 +41,30 @@
       "provision_ref": "s6",
       "section": "6",
       "title": "6",
-      "content": "”"
+      "content": "00 nemzetközi előtét (NE) 06 belföldi előtét (BE)"
     },
     {
       "provision_ref": "s7",
       "section": "7",
       "title": "7",
-      "content": "a 28699. oldalon:"
+      "content": "”"
     },
     {
       "provision_ref": "s8",
       "section": "8",
       "title": "8",
-      "content": "[3.7.2. Előtétek]"
+      "content": "a 28699. oldalon:"
     },
     {
       "provision_ref": "s9",
       "section": "9",
       "title": "9",
+      "content": "[3.7.2. Előtétek]"
+    },
+    {
+      "provision_ref": "s10",
+      "section": "10",
+      "title": "10",
       "content": "„131 hívószám kijelzés hívásonkénti letiltása (KTE)”"
     }
   ]

@@ -2,7 +2,7 @@
   "id": "hu-law-2026-2-20-5z",
   "type": "statute",
   "title": "2/2026. (II. 12.) MEKH rendelet a közép- és nagyfeszültségű hálózaton elérhető szabad kapacitások kiosztására irányuló pályázati eljárás során fizetendő pályázati díjról",
-  "status": "amended",
+  "status": "in_force",
   "in_force_date": "2026-02-15",
   "url": "https://njt.jog.gov.hu/jogszabaly/2026-2-20-5Z",
   "description": "a közép- és nagyfeszültségű hálózaton elérhető szabad kapacitások kiosztására irányuló pályázati eljárás során fizetendő pályázati díjról",
@@ -23,7 +23,7 @@
       "provision_ref": "s3",
       "section": "3",
       "title": "3. §",
-      "content": "3. § (1) A pályázati eljárás során a pályázó a (2)–(4) bekezdésben meghatározottak szerint pályázati díjat fizet – a 11/2025. (IV. 10.) EM rendelet szerinti hirdetményben meghatározott módon és határidőben – a Hivatal részére. (2) A pályázó a pályázati kiírás ellenértékeként pályázati dokumentációs díjat fizet, azzal, hogy amennyiben a pályázó egy vagy több, különböző hálózati csomópontra vonatkozóan több pályázatot is benyújt, a pályázati dokumentációs díjat egyszer kell megfizetni a dokumentáció első alkalommal történő átvétele előtt. (3) A pályázó pályázati eljárásban való részvételének feltétele a részvételi díj teljes összegének megfizetése, azzal, hogy ha a pályázó különböző hálózati csomópontra több pályázatot is benyújt, a részvételi díjat minden benyújtott pályázat után meg kell fizetni. (4) A pályázó az általa a pályázatában igényelt betáplálási kapacitás alapján fizeti meg az 1. melléklet 2. pontjában foglalt táblázat szerint meghatározott mértékű részvételi díjat. (5) A Hivatal a befizetések teljesítésének tanúsítására szolgáló igazolást állít ki, melyet a pályázó részére kézbesít."
+      "content": "3. § (1) A pályázati eljárás során a pályázó a (2)–(4) bekezdésben meghatározottak szerint pályázati díjat fizet – a 11/2025. (IV. 10.) EM rendelet szerinti hirdetményben meghatározott módon és határidőben – a Hivatal részére. (2) A pályázó a pályázati kiírás átvételéért pályázati dokumentációs díjat nem fizet, a pályázati kiírás díjmentesen elérhető. (3) A pályázó pályázati eljárásban való részvételének feltétele a részvételi díj teljes összegének megfizetése, azzal, hogy ha a pályázó több pályázatot is benyújt, a részvételi díjat minden benyújtott pályázat után meg kell fizetni. (4) A pályázó az általa a pályázatában igényelt betáplálási kapacitás alapján fizeti meg az 1. melléklet 2. pontjában foglalt táblázat szerint meghatározott mértékű részvételi díjat. (5) A Hivatal a befizetések teljesítésének tanúsítására szolgáló igazolást állít ki, melyet a pályázó részére kézbesít."
     },
     {
       "provision_ref": "s4",
@@ -44,10 +44,16 @@
       "content": "6. § Ez a rendelet a kihirdetését követő 3. napon lép hatályba."
     },
     {
+      "provision_ref": "s7",
+      "section": "7",
+      "title": "7. §",
+      "content": "7. § E rendeletnek a közép- és nagyfeszültségű hálózaton elérhető szabad kapacitások kiosztására irányuló pályázati eljárás során fizetendő pályázati díjról szóló 2/2026. (II. 12.) MEKH rendelet módosításáról szóló 9/2026. (VIII. 28.) MEKH rendelettel módosított 3. § (2) és (3) bekezdését, valamint 1. mellékletét első alkalommal a 2026. augusztus 31-ig kiírt szélerőmű vagy szélerőműpark hálózati csatlakozását szolgáló pályázati eljárás során kell alkalmazni."
+    },
+    {
       "provision_ref": "s1mellklet",
       "section": "1. melléklet",
       "title": "1. melléklet",
-      "content": "1. melléklet a 2/2026. (II. 12.) MEKH rendelethez A közép- és nagyfeszültségű hálózaton elérhető szabad kapacitások kiosztására irányuló pályázati eljárás során fizetendő pályázati díj 1. A dokumentáció átvételéért fizetendő díj A B 1 A pályázati díj elem megnevezése Pályázati díj elem mértéke (Ft) 2 pályázati dokumentációs díj 200 000 2. Az igényelt betáplálási kapacitástól függő részvételi díj A B C 1 A pályázati díj elemmegnevezése Igényelt betáplálási kapacitás (MVA) Pályázati díj elem mértéke (Ft) 2 részvételi díj 1 MVA alatt 1 000 000 1 MVA vagy annál nagyobb 2 000 000"
+      "content": "1. melléklet a 2/2026. (II. 12.) MEKH rendelethez A közép- és nagyfeszültségű hálózaton elérhető szabad kapacitások kiosztására irányuló pályázati eljárás során fizetendő pályázati díj 1. A dokumentáció átvételéért fizetendő díj A B 1 A pályázati díj elem megnevezése Pályázati díj elem mértéke (Ft) 2 pályázati dokumentációs díj 0 2. Az igényelt betáplálási kapacitástól függő részvételi díj A B C 1 A pályázati díj elem megnevezése Igényelt betáplálási kapacitás (MVA) Pályázati díj elem mértéke (Ft) 2 részvételi díj 1 MVA alatt 1 000 000 1 MVA vagy annál nagyobb, de 14 MVA-nál kisebb 2 000 000 14 MVA vagy annál nagyobb 3 000 000"
     }
   ],
   "definitions": [

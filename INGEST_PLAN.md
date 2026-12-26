@@ -390,3 +390,27 @@ offline shortcut.
   boilerplate) and map the semantic classes (`szakasz-jel`, `fejezetCim`) to
   headings; no server "print view" exists (it's client-side DOM cloning), so
   offline extraction of the already-scraped HTML is the only path.
+
+## Update 2026-12-25
+
+Changed laws came from njt.hu's per-day listings (`ingest -since`): 1,564 new
+and 1,716 changed. Validation against the previous seeds uncovered importer
+defects, so the rest of the corpus was corrected as well:
+
+- 545 laws imported in August were cut off after the first page slice, because
+  njt.hu had changed the markup of its deferred blocks. They were fetched again,
+  and an act now fails when a promised block is missing.
+- 42,743 August seeds were re-parsed offline: standalone tables had been
+  dropped and the portal's footnotes stored in the last provision. Words were
+  only lost where they came from footnotes.
+- 3,973 acts still dated from 2026-02-21 and carried footnotes, repeated
+  paragraphs and website menus. All were fetched again.
+
+Open follow-ups:
+
+- An act and the treaty it promulgates can share section numbers. `build-db`
+  keeps only the longer one, which drops 6,910 provisions in 1,879 laws.
+- 10 provisions have a wrong section number because of irregular source markup.
+- `ingest -full` stops for types with over 1,000 laws; a rebuild from scratch
+  would need the search split into smaller queries.
+- A cold search takes several seconds on a host with little free memory.
