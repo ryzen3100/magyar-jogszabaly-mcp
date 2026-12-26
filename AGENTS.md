@@ -75,6 +75,10 @@ Data inputs: `data/seed/*.json` (one JSON per statute, from njt.hu HTML),
 `data/census.json` (corpus census), `data/eu-mappings.json` (EU cross-references),
 `sources.yml` (provenance metadata served by `list_sources`).
 
+`skills/` holds the Hungarian SME legal skills (MIT, see `skills/LICENSE`), installed with
+`npx skills add ryzen3100/magyar-jogszabaly-mcp`. The domain skills refer to files in
+`skills/kkv-jogi-router/references/`. Verify statute references in them against the DB.
+
 ## Data updates
 
 - `go run ./cmd/ingest` scrapes official njt.hu data. Routine updates use
