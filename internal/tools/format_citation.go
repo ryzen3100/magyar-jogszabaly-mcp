@@ -68,11 +68,13 @@ func FormatCitation(ctx context.Context, db *sql.DB, args map[string]any) (any, 
 					act = parsedCitation.DocumentRef
 				} else if err != nil {
 					return nil, ResponseMetadata{}, fmt.Errorf("query document title: %w", err)
+				} else if !lawNameFits(parsedCitation.LawName, title) {
+					act, parsedCitation.SectionRef = trimmed, "" // a section of some other law
 				} else {
 					act = title
 				}
 			} else {
-				act = parsedCitation.DocumentRef
+				act = strings.TrimSpace(parsedCitation.DocumentRef + " " + parsedCitation.LawName)
 			}
 		} else {
 			act = parsedCitation.DocumentRef

@@ -5,6 +5,7 @@ import (
 	"strings"
 	"testing"
 
+	"github.com/ryzen3100/magyar-jogszabaly-mcp/v2/internal/statute"
 	"github.com/ryzen3100/magyar-jogszabaly-mcp/v2/internal/store/storetest"
 )
 
@@ -322,5 +323,141 @@ func TestValidateCitationDecreeSection(t *testing.T) {
 				t.Errorf("document_id = %q", res.DocumentID)
 			}
 		})
+	}
+}
+
+// citationFixtures adds a law whose title cites a section, an amending law, a
+// treaty with Roman articles and the Fundamental Law.
+func citationFixtures(t *testing.T, db *sql.DB) {
+	t.Helper()
+	decreeTestFixtures(t, db)
+	for _, q := range []string{
+		`INSERT INTO legal_documents (id, type, title, status) VALUES
+			('hu-law-2012-1-00-00', 'statute', '2012. évi I. törvény a munka törvénykönyvéről', 'in_force'),
+			('hu-law-2013-5-00-00', 'statute', '2013. évi V. törvény a Polgári Törvénykönyvről', 'in_force'),
+			('hu-law-2019-7-00-00', 'statute', '2019. évi VII. törvény a 2012. évi I. törvény 3. §-ának módosításáról', 'in_force'),
+			('hu-law-2006-75-00-00', 'statute', '2006. évi LXXV. törvény az ENSZ Szervezete (FAO) keretében kelt egyezményről', 'in_force'),
+			('hu-law-1876-2-00-00', 'statute', '1876. évi II. törvénycikk a méter-mérték ügyében', 'in_force'),
+			('hu-law-2011-4301-02-00', 'statute', 'Magyarország Alaptörvénye (2011. április 25.)', 'in_force')`,
+		`INSERT INTO legal_provisions (document_id, provision_ref, section, title, content) VALUES
+			('hu-law-2012-1-00-00', 's116', '116', '116. §', 'x'),
+			('hu-law-2013-5-00-00', 's622', '6:22', '6:22. §', 'x'),
+			('hu-law-2019-7-00-00', 's5', '5', '5. §', 'x'),
+			('hu-law-2006-75-00-00', 's1', '1', '1. §', 'x'),
+			('hu-law-1876-2-00-00', 'si', 'I', 'I. Cikk', 'x'),
+			('hu-law-1876-2-00-00', 's2', '2', '2. §', 'x'),
+			('hu-law-2011-4301-02-00', 'sibetu', 'I)', 'I) Cikk', 'x'),
+			('hu-law-2011-4301-02-00', 'sbbetu', 'B)', 'B) Cikk', 'x'),
+			('hu-law-2011-4301-02-00', 'si', 'I', 'I. Cikk', 'x'),
+			('hu-law-2011-4301-02-00', 's5', '5', '5. Cikk', 'x')`,
+	} {
+		if _, err := db.Exec(q); err != nil {
+			t.Fatal(err)
+		}
+	}
+}
+
+func validate(t *testing.T, db *sql.DB, citation string) ValidateCitationResult {
+	t.Helper()
+	got, _, err := ValidateCitation(t.Context(), db, map[string]any{"citation": citation})
+	if err != nil {
+		t.Fatal(err)
+	}
+	return got.(ValidateCitationResult)
+}
+
+func TestValidateCitationForms(t *testing.T) {
+	t.Parallel()
+	db := storetest.NewTestDb(t)
+	citationFixtures(t, db)
+	for _, tt := range []struct{ citation, doc, ref string }{ // ref "" = not valid
+		// Read before this change; must stay the same.
+		{"2012. évi I. törvény 116. §", "hu-law-2012-1-00-00", "s116"},
+		{"2012. évi I. törvény 116. § (2) bekezdés a) pont", "hu-law-2012-1-00-00", "s116"},
+		{"2012. évi I. törvény 116.§-a szerint", "hu-law-2012-1-00-00", "s116"},
+		{"2012. évi I. törvény 999. §", "hu-law-2012-1-00-00", ""},
+		{"hu-law-2012-1-00-00 s116", "hu-law-2012-1-00-00", "s116"},
+		{"hu-law-2013-5-00-00 6:22", "hu-law-2013-5-00-00", "s622"},
+
+		{"2012. évi I. törvény a munka törvénykönyvéről 116. §", "hu-law-2012-1-00-00", "s116"},
+		{"2012. évi I. törvény a munka törvénykönyvéről 116. § (2) bekezdés a) pontja", "hu-law-2012-1-00-00", "s116"},
+		{"2012. évi I. törvény a munka törvénykönyvéről 999. §", "hu-law-2012-1-00-00", ""},
+		{"2012. évi I. törvény (Mt.) 116. §", "hu-law-2012-1-00-00", "s116"},
+		{"2012. évi I. törvény (Mt.) 116. §-ának (1)-(3) bekezdése", "hu-law-2012-1-00-00", "s116"},
+		{"2012. évi I. törvény 116 §", "hu-law-2012-1-00-00", "s116"},
+		{"2012. évi I. törvény 999 §", "hu-law-2012-1-00-00", ""},
+		{"hu-law-2012-1-00-00 116. §", "hu-law-2012-1-00-00", "s116"},
+		{"hu-law-2012-1-00-00 999. §", "hu-law-2012-1-00-00", ""},
+		{"2013. évi V. törvény a Polgári Törvénykönyvről 6:22. §", "hu-law-2013-5-00-00", "s622"},
+		{"1876. évi II. törvény I. cikk", "hu-law-1876-2-00-00", "si"},
+		{"1876. évi II. törvénycikk I. cikk", "hu-law-1876-2-00-00", "si"},
+		{"1876. évi II. törvénycikk 2. §", "hu-law-1876-2-00-00", "s2"},
+		{"1876. évi II. törvény-czikk 2. §", "hu-law-1876-2-00-00", "s2"},
+		{"1876. évi II. törvény V. cikk", "hu-law-1876-2-00-00", ""},
+		{"210/2009. Korm. rendelet 1. § (2) bekezdés", "hu-law-2009-210-20-22", "s1"},
+		{"210/2009. Korm. rendelet 99. § (2) bekezdés", "hu-law-2009-210-20-22", ""},
+
+		// A title that cites another law, and the section after it.
+		{"2019. évi VII. törvény a 2012. évi I. törvény 3. §-ának módosításáról 5. §", "hu-law-2019-7-00-00", "s5"},
+		{"2019. évi VII. törvény a 2012. évi I. törvény 3. §-ának módosításáról 9. §", "hu-law-2019-7-00-00", ""},
+
+		{"2006. évi LXXV. törvény az ENSZ Szervezete (FAO) keretében kelt egyezményről 1. §", "hu-law-2006-75-00-00", "s1"},
+		{"2006. évi LXXV. törvény az ENSZ Szervezete keretében kelt egyezményről 1. §", "hu-law-2006-75-00-00", "s1"},
+
+		{"Alaptörvény B) cikk", statute.FundamentalLawID, "sbbetu"},
+		{"Az Alaptörvény I) cikke", statute.FundamentalLawID, "sibetu"},
+		{"Alaptörvény I. cikk (1) bekezdés", statute.FundamentalLawID, "si"},
+		{"alaptörvény, i. cikk", statute.FundamentalLawID, "si"},
+		{"Magyarország Alaptörvénye (2011. április 25.) 5. cikk", statute.FundamentalLawID, "s5"},
+		{"hu-law-2011-4301-02-00 B) cikk", statute.FundamentalLawID, "sbbetu"},
+		{"hu-law-2011-4301-02-00 I. cikk", statute.FundamentalLawID, "si"},
+		{"hu-law-2011-4301-02-00 999. cikk", statute.FundamentalLawID, ""},
+		{"Alaptörvény Z) cikk", statute.FundamentalLawID, ""},
+		{"Alaptörvény B. cikk", statute.FundamentalLawID, ""},
+		{"Alaptörvény 999. cikk", statute.FundamentalLawID, ""},
+		{"Alaptörvény 5. §", "", ""}, // it has articles, no sections
+	} {
+		r := validate(t, db, tt.citation)
+		if r.Valid != (tt.ref != "") || r.ProvisionRef != tt.ref || r.DocumentID != tt.doc {
+			t.Errorf("%q: %+v, want %s %q", tt.citation, r, tt.doc, tt.ref)
+		}
+	}
+	const want = "Magyarország Alaptörvénye (2011. április 25.) B) cikk (Article B)"
+	if r := validate(t, db, "Alaptörvény B) cikk"); r.Normalized != want {
+		t.Errorf("normalized = %q, want %q", r.Normalized, want)
+	}
+}
+
+// A citation is never "valid" for the law alone when it names a section that
+// was not understood.
+func TestValidateCitationUnreadSection(t *testing.T) {
+	t.Parallel()
+	db := storetest.NewTestDb(t)
+	citationFixtures(t, db)
+	for _, citation := range []string{
+		"2012. évi I. törvény 116-118. §",
+		"2012. évi I. törvény §",
+		"hu-law-2012-1-00-00 116-118. §",
+		"hu-law-2011-4301-02-00 cikk",
+		// 6:22 is cited from the second law, not from the first.
+		"2012. évi I. törvény és a 2013. évi V. törvény 6:22. §",
+		"2012. évi I. törvény 116-118. § és 116. §",
+		"2012. évi I. törvény és a Ptk. 116. §",
+		"2012. évi I. törvény a Polgári Törvénykönyvről 116. §", // not its title
+	} {
+		r := validate(t, db, citation)
+		if r.Valid || len(r.Warnings) != 1 || !strings.Contains(r.Warnings[0], "could not be read") {
+			t.Errorf("%q: %+v, want not valid with a warning", citation, r)
+		}
+	}
+	for citation, doc := range map[string]string{
+		"2012. évi I. törvény": "hu-law-2012-1-00-00",
+		"2019. évi VII. törvény a 2012. évi I. törvény 3. §-ának módosításáról":  "hu-law-2019-7-00-00",
+		"2019. évi VII. törvény  a 2012. ÉVI I. törvény 3. §-ának módosításáról": "hu-law-2019-7-00-00",
+		"1876. évi II. törvénycikk": "hu-law-1876-2-00-00",
+	} {
+		if r := validate(t, db, citation); !r.Valid || r.DocumentID != doc || r.ProvisionRef != "" {
+			t.Errorf("%q: %+v, want %s to be valid", citation, r, doc)
+		}
 	}
 }

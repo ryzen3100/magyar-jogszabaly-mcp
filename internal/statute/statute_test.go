@@ -204,6 +204,26 @@ func TestResolveDocumentIDCaseInsensitiveTitleFallback(t *testing.T) {
 	}
 }
 
+// The title of a decision can name a law; it is still the decision.
+func TestResolveTitleNamingAnotherLaw(t *testing.T) {
+	t.Parallel()
+	db := newTestDB(t)
+	const title = "3/2021. (I. 7.) AB határozat a 2012. évi I. törvény 3. §-áról"
+	if _, err := db.Exec(`INSERT INTO legal_documents (id, title) VALUES ('hu-law-2021-3-30-75', ?)`, title); err != nil {
+		t.Fatal(err)
+	}
+	for input, want := range map[string]string{
+		title:                         "hu-law-2021-3-30-75",
+		"a 2012. évi I. törvény":      "hu-law-2012-1-00-00", // part of that title, but means the law
+		"lásd: 2012. évi I. törvény.": "hu-law-2012-1-00-00",
+	} {
+		got, err := ResolveDocumentID(t.Context(), db, input)
+		if err != nil || got != want {
+			t.Errorf("ResolveDocumentID(%q) = %q, %v, want %q", input, got, err, want)
+		}
+	}
+}
+
 func TestResolveFundamentalLaw(t *testing.T) {
 	t.Parallel()
 	db := newTestDB(t)

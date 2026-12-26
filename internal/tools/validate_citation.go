@@ -43,9 +43,14 @@ type ParsedCitation struct {
 	// Structured is true when DocumentRef is a formal Hungarian reference or
 	// a database ID.
 	Structured bool
+	// LawName is the text between the reference of the law and the section,
+	// such as "(Mt.)" or the title. The section belongs to the law only if
+	// lawNameFits accepts it.
+	LawName string
 }
 
-// Citation grammars, ported regex for regex from validate-citation.ts.
+// Citation grammars, ported regex for regex from validate-citation.ts,
+// except those from lawRefRe on.
 // All are RE2-safe; (?i) matches the JS /i flag.
 var (
 	hungarianFullRe = regexp.MustCompile(`(?i)^(\d{4}\.\s*évi\s+[IVXLCDM]+\.\s*törvény)\s+` +
@@ -62,7 +67,85 @@ var (
 	dbIDOnlyRe     = regexp.MustCompile(`^(hu-law-\d{4}-\d+-\d{2}-\d{2})$`)
 	sectionFirstRe = regexp.MustCompile(`(?i)^Section\s+(\d+[A-Za-z]*(?:\(\d+\))?)\s*[,;]?\s+(.+)$`)
 	sectionLastRe  = regexp.MustCompile(`(?i)^(.+?)\s*[,;]?\s+(?:s\.?\s+|Section\s+)(\d+[A-Za-z]*(?:\(\d+\))?)$`)
+
+	// The laws whose sections and articles are read in the forms below.
+	lawRefRe = regexp.MustCompile(`(?i)^(\d{4}\.\s*évi\s+[IVXLCDM]+\.\s*törvény(?:-?cz?ikk)?|hu-law-\d{4}-\d+-\d{2}-\d{2})([\s,;].*)$`)
+	// It has articles only, so "Alaptörvény 5. §" is not read as article 5.
+	fundamentalLawArticleRe = regexp.MustCompile(`(?i)^(` + statute.FundamentalLawNames + `)[,;]?\s+` + articlePattern + `(?:\P{L}.*)?$`)
+	// "116 §", "I. cikk", "B) cikk (2) bekezdés" right after the law.
+	sectionNextRe = regexp.MustCompile(`(?i)^[,;]?\s+(?:` + sectionPattern + `|` + articlePattern + `(?:\P{L}.*)?$)`)
+	// "a munka törvénykönyvéről 116. §", "(Mt.) 116. § (2) bekezdés". The
+	// section ends the citation: titles also cite sections ("… 3. §-ának
+	// módosításáról").
+	sectionAfterNameRe = regexp.MustCompile(`(?i)^[,;]?\s+(\S.*?)[,;]?\s+(?:` + sectionPattern + suffixPattern + `|` + articlePattern + `)` + subsectionPattern + `$`)
+	// "210/2009. Korm. rendelet 1. § (2) bekezdés"
+	decreeSubsectionRe = regexp.MustCompile(`(?i)^(\d{1,4}/\d{4}\.?.*rendelet.*\s\d+(?::\d+)?(?:/[A-Za-z])?\s*\.?\s*(?:§|cikk))` + subsectionPattern + `$`)
+
+	// A section or an article is mentioned. "törvénycikk" is a kind of law.
+	sectionMarkRe = regexp.MustCompile(`(?i)§|(?:^|\P{L})cikk`)
+	parenthesisRe = regexp.MustCompile(`\([^()\d§]*\)`)
 )
+
+const (
+	sectionPattern = `(\d+(?::\d+)?(?:/[A-Za-z])?)\s*\.?\s*§`
+	suffixPattern  = `(?:-\p{L}+)?`
+	// Three groups: a letter, a number, a Roman numeral.
+	articlePattern = `(?:([A-Z])\)|(\d+(?:/[A-Z])?)\s*\.?|([IVXLCDM]+|[A-Z])\s*\.)\s*cikke?`
+	// "(2) bekezdés a) pontja", "(1)-(3) bekezdése"
+	subsectionPattern = `(?:\s*\(\d+[a-z]?\)(?:\s*[–-]\s*\(\d+[a-z]?\))?)?(?:\s*bek(?:ezdés\p{L}*|\.))?(?:\s*\p{L}{1,3}\))?(?:\s*(?:al)?pont\p{L}*)?\.?`
+)
+
+// typedArticle is the SectionRef for the three groups of articlePattern.
+func typedArticle(letter, number, roman string) string {
+	if letter != "" {
+		return strings.ToUpper(letter) + letteredArticleSuffix
+	}
+	return statute.ArticleSection(strings.ToUpper(number + roman))
+}
+
+const letteredArticleSuffix = ") cikk"
+
+// parseLawSection reads the section or article cited after a law, in the forms
+// that the older patterns leave out. It returns nil when there is none.
+func parseLawSection(citation string) *ParsedCitation {
+	if m := fundamentalLawArticleRe.FindStringSubmatch(citation); m != nil {
+		return &ParsedCitation{DocumentRef: m[1], SectionRef: typedArticle(m[2], m[3], m[4]), Structured: true}
+	}
+	if m := decreeSubsectionRe.FindStringSubmatch(citation); m != nil {
+		return ParseCitation(m[1])
+	}
+	law := lawRefRe.FindStringSubmatch(citation)
+	if law == nil {
+		return nil
+	}
+	name := ""
+	m := sectionNextRe.FindStringSubmatch(law[2])
+	if m == nil {
+		if m = sectionAfterNameRe.FindStringSubmatch(law[2]); m == nil {
+			return nil
+		}
+		name, m = m[1], m[1:]
+	}
+	section := m[1]
+	if section == "" {
+		section = typedArticle(m[2], m[3], m[4])
+	}
+	return &ParsedCitation{DocumentRef: law[1], SectionRef: section, Structured: true, LawName: name}
+}
+
+// lawNameFits reports whether the text between a law and a section names that
+// law: its title, or part of it, and short names in parentheses. In "2012. évi
+// I. törvény és a Ptk. 6:22. §" the section is one of another law.
+func lawNameFits(name, title string) bool {
+	plain := func(s string) string { return strings.Trim(parenthesisRe.ReplaceAllString(s, " "), " ,;") }
+	return containsFold(title, name) || containsFold(plain(title), plain(name))
+}
+
+// containsFold ignores letter case and the amount of white space.
+func containsFold(s, part string) bool {
+	fold := func(s string) string { return strings.ToLower(strings.Join(strings.Fields(s), " ")) }
+	return strings.Contains(fold(s), fold(part))
+}
 
 // typedSection is the SectionRef for a number cited with "§" or "cikk".
 func typedSection(number, kind string) string {
@@ -74,7 +157,7 @@ func typedSection(number, kind string) string {
 
 // sectionLabel writes a SectionRef the way it is cited.
 func sectionLabel(ref string) string {
-	if _, ok := statute.ArticleNumber(ref); ok {
+	if _, ok := statute.ArticleNumber(ref); ok || strings.HasSuffix(ref, letteredArticleSuffix) {
 		return ref
 	}
 	return ref + ". §"
@@ -112,6 +195,10 @@ func ParseCitation(citation string) *ParsedCitation {
 	// Database ID only: "hu-law-2012-1-00-00"
 	if m := dbIDOnlyRe.FindStringSubmatch(trimmed); m != nil {
 		return &ParsedCitation{DocumentRef: m[1], Structured: true}
+	}
+
+	if parsed := parseLawSection(trimmed); parsed != nil {
+		return parsed
 	}
 
 	// "Section N <Act>" or "Section N, <Act>"
@@ -180,6 +267,24 @@ func ValidateCitation(ctx context.Context, db *sql.DB, args map[string]any) (any
 		warnings = append(warnings, "Note: This statute has been amended. Verify you are referencing the current version.")
 	}
 
+	// A section that was not understood must not pass as a citation of the law.
+	// Titles can mention sections too.
+	unread := sectionMarkRe.MatchString(parsedCitation.DocumentRef) && !containsFold(title, parsedCitation.DocumentRef)
+	if parsedCitation.SectionRef != "" {
+		unread = !lawNameFits(parsedCitation.LawName, title)
+	}
+	if unread {
+		warnings = append(warnings, fmt.Sprintf(
+			"The section could not be read, so only the law was found: %s. Cite one section, e.g. \"2012. évi I. törvény 116. §\".", title))
+		return ValidateCitationResult{
+			Valid:         false,
+			Citation:      *parsed.Citation,
+			DocumentID:    docID,
+			DocumentTitle: title,
+			Warnings:      warnings,
+		}, GenerateResponseMetadata(ctx, db), nil
+	}
+
 	if parsedCitation.SectionRef != "" {
 		// Same normalized exact-match candidates as get_provision (shared
 		// tolerance — audit E5): "6:272" → section "6:272"/"6272",
@@ -208,6 +313,8 @@ func ValidateCitation(ctx context.Context, db *sql.DB, args map[string]any) (any
 		english := "Section " + parsedCitation.SectionRef
 		if number, ok := statute.ArticleNumber(parsedCitation.SectionRef); ok {
 			english = "Article " + number
+		} else if letter, ok := strings.CutSuffix(parsedCitation.SectionRef, letteredArticleSuffix); ok {
+			english = "Article " + letter
 		}
 		return ValidateCitationResult{
 			Valid:         true,

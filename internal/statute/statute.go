@@ -17,10 +17,11 @@ import (
 // FundamentalLawID is the database ID of the Fundamental Law.
 const FundamentalLawID = "hu-law-2011-4301-02-00"
 
-// The names the Fundamental Law is cited by. It has no formal reference like
+// FundamentalLawNames is the pattern of the names the Fundamental Law is cited by. It has no formal reference like
 // "2012. évi I. törvény", and its name also stands in the titles of decrees.
-var fundamentalLawRe = regexp.MustCompile(
-	`(?i)^(?:az\s+)?(?:Magyarország\s+Alaptörvénye|Alaptörvény)(?:\s*\(2011\.\s*április\s*25\.\))?$`)
+const FundamentalLawNames = `(?:az\s+)?(?:Magyarország\s+Alaptörvénye|Alaptörvény)(?:\s*\(2011\.\s*április\s*25\.\))?`
+
+var fundamentalLawRe = regexp.MustCompile(`(?i)^` + FundamentalLawNames + `$`)
 
 var hungarianRefRe = regexp.MustCompile(`(?i)(\d{4})\.\s*évi\s+([IVXLCDM]+)\.\s*törvény`)
 
@@ -85,6 +86,16 @@ func ResolveDocumentID(ctx context.Context, db *sql.DB, input string) (string, e
 	// reference ("2012. évi I. törvény" → "hu-law-2012-1-00-00"), hu-law
 	// prefix with trailing extra characters stripped.
 	candidates := []string{trimmed}
+	// Titles of decrees and decisions often name a law ("… a 2012. évi I.
+	// törvény 3. §-áról"). They mean themselves, not that law.
+	if loc := hungarianRefRe.FindStringIndex(trimmed); loc != nil && loc[0] > 0 {
+		var id string
+		err := db.QueryRowContext(ctx,
+			`SELECT id FROM legal_documents WHERE LOWER(title) = LOWER(?) LIMIT 1`, trimmed).Scan(&id)
+		if !errors.Is(err, sql.ErrNoRows) {
+			return id, err
+		}
+	}
 	if hungarianID := ParseHungarianReference(trimmed); hungarianID != "" {
 		candidates = append(candidates, hungarianID)
 	}

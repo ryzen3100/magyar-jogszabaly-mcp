@@ -29,14 +29,14 @@ Plan: [`plan.md`](plan.md). Every task starts with a failing test and ends with 
 
 ## Phase 2: honest citations
 
-- [ ] **Task 3: Read the usual citation forms** (M, depends on 1 and 2) (R5, R7)
+- [x] **Task 3: Read the usual citation forms** (M, depends on 1 and 2) (R5, R7)
   - Acceptance: a test first records what today's supported forms return; those results do not change
   - Acceptance: every form in R5 and R7 is valid for a section that exists, and not for one that does not
   - Acceptance: `normalized` reads as in R5 for lettered articles
   - Verify: `go test ./internal/tools`; short run of `FuzzParseCitation`
   - Files: `internal/tools/validate_citation.go`, `internal/tools/validate_citation_test.go`; `internal/tools/format_citation_test.go`, because `format_citation` uses the same parser
 
-- [ ] **Task 4: An unread section is never "valid"** (S, depends on 3) (R6)
+- [x] **Task 4: An unread section is never "valid"** (S, depends on 3) (R6)
   - Acceptance: `2012. évi I. törvény 116-118. §` gives `valid: false` and a warning that the section could not be read
   - Acceptance: a citation that is only a title stays valid, also when the title contains `§` or `cikk`
   - Verify: `go test ./internal/tools`
@@ -44,9 +44,10 @@ Plan: [`plan.md`](plan.md). Every task starts with a failing test and ends with 
 
 ### Checkpoint B
 
-- [ ] All tests pass, none skipped
-- [ ] On the real database: a sample of sections from many laws, cited by formal reference and by full title, is valid; the same laws with an invented section are not
-- [ ] On the real database: the 1,402 titles with `§` or `cikk` give the same result as before
+- [x] All tests pass, none skipped
+- [x] On the real database: a sample of sections from many laws, cited by formal reference and by full title, is valid; the same laws with an invented section are not
+- [x] On the real database: the 1,402 titles with `§` or `cikk` give the same result as before
+- Result: 657 laws by formal reference, title, short name and ID: every existing section valid, every invented one not. Of the titles, 756 that were "valid" for another law now find themselves; 53 are longer than the 512 characters allowed, as before.
 
 ## Phase 3: the articles
 
