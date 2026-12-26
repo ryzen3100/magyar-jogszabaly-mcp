@@ -11,7 +11,7 @@ First find the right document, then read annexes and stored references, and only
 
 ```
 0 old build
-1 right document (D1, D2) ─→ 2 annexes (D3) ─→ 2b resolutions, instructions (D7) ─→ 3 references, strict IDs, missing laws (D4, D5, D8) ─→ 4 several sections (D6) ─→ 5 documents
+1 right document (D1, D2) ─→ 2 annexes (D3) ─→ 2b resolutions, instructions (D7) ─→ 3 references, strict IDs, missing documents (D4, D5, D8) ─→ 3b § or point (D9) ─→ 4 several sections (D6) ─→ 5 documents
 ```
 
 ## Where things are

@@ -30,10 +30,17 @@ Plan: [`plan.md`](plan.md). Every task starts with a failing test and ends with 
   - Acceptance: `hu-law-2012-1-00-00 s11a` and `hu-law-2009-210-20-22 s1mellklet` are valid; `hu-law-2012-1-00-00 s9999a` and `hu-law-2012-1-00-00 anything` are not
   - Acceptance: an annex that could not be read makes the citation not valid; the 322 titles with `melléklet` give the same result as before or find themselves
   - Acceptance: `1992. évi I. törvény` and `1992. évi I. törvény 1. §` are "not found"; `1959. évi IV. törvény` is still found
+  - Acceptance: a decree, resolution or instruction that is only mentioned in another title is "not found", with and without a section, such as `143/1991. (XI. 8.) Korm. rendelet 1. §`
   - Verify: `go test ./internal/tools`; `compare.py`: 0 answers got worse
   - Files: `internal/statute/statute.go`, `internal/tools/validate_citation.go`, `internal/tools/annex_citation.go`, their tests
 
-- [ ] **Task 4: A warning when only the first section was checked** (S, depends on 3) (D6)
+- [ ] **Task 3b: `1. §` is valid only for a §** (S, depends on 3) (D9)
+  - Acceptance: a point or an article cited as `§` is not valid, by reference, title and ID, and the warning names what is there; `hu-law-… s1` still finds it
+  - Acceptance: every stored `§` cited as `§` is still valid
+  - Verify: `go test ./internal/tools`; `compare.py`, extended with points and articles cited as `§`: 0 other answers got worse
+  - Files: `internal/tools/validate_citation.go`, `internal/tools/validate_citation_test.go`, `tools/citation-eval/compare.py`
+
+- [ ] **Task 4: A warning when only the first section was checked** (S, depends on 3b) (D6)
   - Acceptance: `2012. évi I. törvény 3. § és 9999. §` is valid for `s3` with a warning that names what was checked
   - Acceptance: no warning for `116. § (2) bekezdés a) pont` and `1. melléklet 2. pont`
   - Verify: `go test ./internal/tools`

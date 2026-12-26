@@ -43,7 +43,9 @@ Measured on 2026-12-26 on the database of #47 (74,496 documents):
 
 **D7. Resolutions and instructions are read like decrees.** Sections and annexes are read after a `határozat` or `utasítás`: `23/2006. (MK 120.) GKM utasítás 1. melléklet`, `… 1. §`. D2 to D6 apply to them too.
 
-**D8. A law that is not in the database is "not found".** `1992. évi I. törvény 1. §` is not valid for `1992. évi II. törvény`, whose title only mentions the cited law. The same holds for the law cited without a section. A law whose title writes its number differently (`1959. IV. TÖRVÉNY`) is still found.
+**D8. A document that is not in the database is "not found".** This holds for a cited law, decree, resolution or instruction. `1992. évi I. törvény 1. §` is not valid for `1992. évi II. törvény`, whose title only mentions the cited law. `143/1991. (XI. 8.) Korm. rendelet 1. §` is not valid for the document that mentions this decree. The same holds for a document cited without a section, and narrows the last step of D1. A law whose title writes its number differently (`1959. IV. TÖRVÉNY`) is still found, and so is a resolution whose title starts with the issuer.
+
+**D9. `1. §` is valid only for a §.** About 34,000 resolutions have only numbered points, stored with the title `1` instead of `1. §`; treaties have articles (`1. Cikk`). Cited as `1. §`, they are not valid, and the warning says what the document has under that number. This holds for every kind of document and for `§` after a database ID. References without `§` (`hu-law-… s1`, D4) still find points and articles.
 
 ## Success criteria
 
@@ -52,7 +54,8 @@ Measured on 2026-12-26 on the database of #47 (74,496 documents):
 - [ ] In a sample of at least 500 documents with annexes, an existing annex is valid and an invented one is not, by reference and by database ID.
 - [ ] `tools/citation-eval/compare.py`, the comparison of old and new server used for #47, shows no correct citation that became wrong.
 - [ ] In a sample of resolutions and instructions, an existing section or annex is valid and an invented one is not.
-- [ ] No citation by year and number of a law that is missing from the database is valid.
+- [ ] No citation of a law, decree, resolution or instruction that is missing from the database is valid.
+- [ ] No point or article cited as `§` is valid, and no existing `§` became not valid.
 - [ ] A lookup by identifier is not slower than today.
 - [ ] `go test ./...` passes with no database test skipped. No stored data changes, so no rebuild and no new search scores are needed.
 
@@ -75,4 +78,4 @@ Measured on 2026-12-26 on the database of #47 (74,496 documents):
 ## Decisions
 
 1. D6 warns; it does not make the citation not valid (2026-12-26).
-2. Added while building: the last sentence of D1, D7 and D8 (2026-12-26).
+2. Added while building: the last sentence of D1, and D7 to D9 (2026-12-26 and 27).
