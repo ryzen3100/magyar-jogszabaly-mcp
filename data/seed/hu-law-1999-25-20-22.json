@@ -9,24 +9,32 @@
   "provisions": [
     {
       "provision_ref": "s1",
+      "chapter": "1. RÉSZ BEVEZETŐ RENDELKEZÉSEK",
+      "heading": "A rendelet hatálya",
       "section": "1",
       "title": "1. §",
       "content": "1. § (1) Az utas és a légitársaság (a továbbiakban együtt: felek) által légi személyszállításra kötött szerződésre a Polgári Törvénykönyvnek (a továbbiakban: Ptk.) a szerződésekre vonatkozó általános, továbbá a vállalkozási szerződésre vonatkozó rendelkezéseit az e rendeletben foglalt kiegészítésekkel kell alkalmazni. (2) Abban az esetben, ha légi személyszállítás országhatáron túlra vagy országhatáron túlról történik (a továbbiakban: nemzetközi légi személyszállítás), e rendelet rendelkezéseit csak annyiban lehet alkalmazni, amennyiben nemzetközi szerződés eltérően nem rendelkezik. (3) Ha a légitársaság a légi személyszállítási szerződést a) maga teljesíti: a légi személyszállítás valamennyi szakaszára, b) közúti, vasúti, vízi közlekedési szolgáltatóval együttesen teljesíti (összetett légi személyszállítás): a felek eltérő rendelkezésének hiányában a légitársaság által végzett légi személyszállításra e rendelet előírásait kell alkalmazni."
     },
     {
       "provision_ref": "s2",
+      "chapter": "1. RÉSZ BEVEZETŐ RENDELKEZÉSEK",
+      "heading": "A légi személyszállítási szerződés",
       "section": "2",
       "title": "2. §",
       "content": "2. § (1) A légi személyszállítási szerződés alapján a légitársaság az utast és poggyászát légijárművel az indulási repülőtérről az érkezési repülőtérre szállítja. (2) E rendelet alkalmazásában utas az a személy, akit a légitársaság a légi személyszállítási szerződés alapján a légijárművön szállít."
     },
     {
       "provision_ref": "s3",
+      "chapter": "1. RÉSZ BEVEZETŐ RENDELKEZÉSEK",
+      "heading": "Az üzletszabályzat",
       "section": "3",
       "title": "3. §",
       "content": "3. § (1) A légitársaság a légi személyszállítási szerződésnek a Ptk.-ban és az e rendeletben nem szabályozott részletes feltételeit üzletszabályzatban határozza meg. Az üzletszabályzatra a Ptk.-nak az általános szerződési feltételekre vonatkozó előírásai az irányadók. (2) Az üzletszabályzatnak tartalmaznia kell a légi személyszállítási szerződésre vonatkozó jogszabályok rendelkezéseit is, külön – eltérő szedéssel is – megjelölve annak ilyen jellegét. Ha az üzletszabályzat eltérést kíván tenni a jogszabály eltérést engedő szabályától, erre az üzletszabályzatnak a jogszabályi és az üzletszabályzati rendelkezés külön megjelölésével utalnia kell. (3) A légitársaság a nem menetrend alapján közlekedő járataira külön szabályzatot (a továbbiakban: charter szabályzat) készít. A charter szabályzat az üzletszabályzat részét képezi. (4) Az üzletszabályzatot, valamint módosításait a légiközlekedési hatóság hagyja jóvá. A fuvarozó a jóváhagyás után az üzletszabályzatot, valamint módosításait a honlapján az utasok számára hozzáférhetően közzéteszi, arról tájékoztatást ad, valamint az ügyfélszolgálatai helyein – az ott elhelyezett, erről szóló tájékoztatás mellett – lehetővé teszi annak magyar és angol nyelvű változata megismerését és megvásárlását egyaránt."
     },
     {
       "provision_ref": "s4",
+      "chapter": "1. RÉSZ BEVEZETŐ RENDELKEZÉSEK",
+      "heading": "A menetrend",
       "section": "4",
       "title": "4. §",
       "content": "4. § (1) A légitársaság a rendszeresen közlekedő személyszállító járatairól menetrendet készít, amelynek tartalmaznia kell: a) a légijáratok megjelölését, útvonalát, az indulási és érkezési repülőteret, a közbenső leszállóhelyeket, valamint az indulási és érkezési időpontokat, továbbá a szállítási osztályokat; b) a légitársaság által üzemeltetett légijárművek típusait; c) a légi személyszállításhoz kapcsolódó legfontosabb kiegészítő szolgáltatásokat; d) a légitársaság más járatához való csatlakozási lehetőségeket; e) a menetrendi időszak kezdetét és végét. (2) A légitársaság az ügyfélszolgálati és utaskiszolgáló helyein, légijárművein – az ott elhelyezett, erről szóló tájékoztatás mellett – lehetővé teszi a menetrend magyar és angol nyelvű változatának megismerését és megvásárlását egyaránt."
@@ -41,6 +49,7 @@
     {
       "provision_ref": "s6",
       "chapter": "I. Fejezet A légi személyszállítási szerződés megkötése",
+      "heading": "A menetjegy",
       "section": "6",
       "title": "6. §",
       "content": "6. § (1) Az utasnak a légi személyszállítás megkezdésekor menetjeggyel kell rendelkeznie. A menetjegy igazolja a légi személyszállítási szerződés megkötését, valamint a poggyász szállításra való átvételét. A menetjegy elvesztése, szabálytalan, sérült volta a légi személyszállítási szerződés érvényességét nem érinti. (2) A menetjegy fajtáira (ideértve a személyszállításnak az elektronikus eszköz felhasználásával történő elvállalása esetén kiadott igazolószelvényt is), tartalmára, kiállítására, érvényességére, felhasználására és pótlására vonatkozó részletes feltételeket a légitársaság az üzletszabályzatban állapítja meg."
@@ -48,6 +57,7 @@
     {
       "provision_ref": "s7",
       "chapter": "I. Fejezet A légi személyszállítási szerződés megkötése",
+      "heading": "A menetjegy kiállítása",
       "section": "7",
       "title": "7. §",
       "content": "7. § (1) Magyarország területén légi személyszállításra menetjegyet abban az esetben lehet kiállítani, ha a) a légitársaság Magyarország területén képviseleti irodával rendelkezik; b) a légitársaságnak belföldi székhelyű polgári perrendtartásról szóló törvény szerinti gazdálkodó szervezettel értékesítési szerződése van. (2) Nemzetközi légi személyszállítás esetén a menetjegy kiállítása a Légiszállítók Nemzetközi Szövetsége (IATA) által meghatározott szabályok szerint történik. (3)"
@@ -55,6 +65,7 @@
     {
       "provision_ref": "s8",
       "chapter": "I. Fejezet A légi személyszállítási szerződés megkötése",
+      "heading": "Az utaslista",
       "section": "8",
       "title": "8. §",
       "content": "8. § (1) A légitársaság a légi személyszállítás megkezdése előtt a járatra felvett személyek nevével utaslistát készít, azt az adatvédelmi szabályoknak megfelelően kezeli, és a szállítás befejezésétől számított legalább 60 napig megőrzi. (2) A légiközlekedés ellenőrzésére jogosult hatóságok és a nemzetbiztonsági szolgálatok – hatáskörükön belül és az adatvédelmi szabályok betartásával – az utaslistát megtekinthetik."
@@ -62,6 +73,7 @@
     {
       "provision_ref": "s9",
       "chapter": "II. Fejezet A légi személyszállítás teljesítése",
+      "heading": "Az utasszállítás teljesítése",
       "section": "9",
       "title": "9. §",
       "content": "9. § (1) Az utas a légi személyszállítás útirányát megválaszthatja, és útmegszakításokat köthet ki. Amennyiben az utas a menetjegy kiadásáig ilyen kívánságot nem nyilvánít, az útirányt a légitársaság választja meg. (2) A légitársaság az üzletszabályzatban határozza meg a légi személyszállítás során, valamint ahhoz kapcsolódóan az utasnak nyújtott szolgáltatásait, azok igénybevételének feltételeit, a légi személyszállítás során az utasra kötelező szabályokat, különösen az utas által a légijármű fedélzetén követendő magatartási szabályokat (fedélzeti rend) – beleértve a híradástechnikai készülékek fedélzeti használatára és a dohányzási szabályokra vonatkozó rendelkezéseket – és a szabályok megszegésének következményeit, továbbá az útmegszakítással, a légi személyszállítással, valamint gyermekek, betegek, mozgáskorlátozottak és más különleges gondoskodást igénylő utasok szállításával kapcsolatos egyéb feltételeket."
@@ -69,6 +81,7 @@
     {
       "provision_ref": "s10",
       "chapter": "II. Fejezet A légi személyszállítás teljesítése",
+      "heading": "Az utasszállítás teljesítése",
       "section": "10",
       "title": "10. §",
       "content": "10. § (1) Nemzetközi légi személyszállítás esetén az utas köteles a szállítást megelőzően utasbiztonsági ellenőrzésnek alávetnie magát, és a szállítás során érintett államok által a határátlépéshez megkövetelt okmányait a légitársaság alkalmazottjának – felhívásra – bemutatni. Ha az utas az ellenőrzést megtagadja, annak nem veti alá magát, az okmányokkal nem rendelkezik vagy az okmányok szabálytalanok, a légitársaság a szerződés teljesítésének megkezdését, illetve folytatását az okmányok bemutatásáig megtagadhatja. (2) A légitársaság nem felel az utassal szemben azokért a károkért, amelyek abból keletkeztek, hogy az utas nem rendelkezett a szállítás során érintett államok által megkövetelt okmányokkal vagy azok nem voltak szabályosak. (3) Nemzetközi légi személyszállítás esetén az utas köteles a visszaszállítás és tartás költségeit megtéríteni a légitársaságnak, valamint azokat a károkat, amelyek abból keletkeztek, hogy a szükséges okmányok hiánya, szabálytalansága vagy a be- és kiutazásra vonatkozó rendelkezések megsértése miatt utas szállításának teljesítéséhez a szállítás során érintett állam hatóságai nem járultak hozzá."
@@ -76,6 +89,7 @@
     {
       "provision_ref": "s11",
       "chapter": "II. Fejezet A légi személyszállítás teljesítése",
+      "heading": "A poggyászszállítás teljesítése",
       "section": "11",
       "title": "11. §",
       "content": "11. § A légi személyszállítási szerződés alapján a légitársaság az utas poggyászát az indulási repülőtérről az érkezési repülőtérre szállítja."
@@ -83,6 +97,7 @@
     {
       "provision_ref": "s12",
       "chapter": "II. Fejezet A légi személyszállítás teljesítése",
+      "heading": "A poggyászszállítás teljesítése",
       "section": "12",
       "title": "12. §",
       "content": "12. § (1) A légitársaság az utas poggyászát feladott és kézipoggyászként szállítja. A feladott és a kézipoggyász tömeg- és mérethatárait a légitársaság az üzletszabályzatban állapítja meg. (2) A feladott poggyászt a légitársaság átveszi, a kézipoggyász a biztonsági ellenőrzést követően az utas őrizetében marad. Az utas kézipoggyászon kívül – az üzletszabályzatban meghatározott – személyes használatára szolgáló tárgyakat is vihet magával a légijármű fedélzetére. (3) A légitársaság az üzletszabályzatban meghatározott tömegű vagy méretű feladott és kézipoggyász szállításáért díjat nem számít fel. Az üzletszabályzatban meghatározott tömeget vagy méretet meghaladó feladott és kézipoggyászt a légitársaság túlsúlydíj ellenében szállítja el."
@@ -90,6 +105,7 @@
     {
       "provision_ref": "s13",
       "chapter": "II. Fejezet A légi személyszállítás teljesítése",
+      "heading": "A poggyászszállítás teljesítése",
       "section": "13",
       "title": "13. §",
       "content": "13. § A légitársaság az utazás megkezdése előtt a poggyász tömegét és darabszámát megállapítja, és a feladott poggyászra vonatkozó adatokat a menetjegyre rávezeti, és arról azonosító szelvényt ad ki."
@@ -97,6 +113,7 @@
     {
       "provision_ref": "s14",
       "chapter": "II. Fejezet A légi személyszállítás teljesítése",
+      "heading": "A poggyászszállítás teljesítése",
       "section": "14",
       "title": "14. §",
       "content": "14. § (1) A légitársaság a poggyászt általában azzal a légijárművel továbbítja, amellyel az utast szállítja; repülésbiztonsági okból azonban a légitársaság a feladott poggyászt előző vagy következő járattal vagy kerülő úton is továbbíthatja. (2) A légitársaság és az utas megállapodhat arról, hogy a légitársaság a poggyászt nem azzal a légijárművel továbbítja, amellyel az utas utazik; ebben az esetben a poggyász továbbítására a légi árufuvarozás szabályait kell alkalmazni, a poggyászt biztonsági ellenőrzés alá kell vonni, és,,RUHS'' címkével kell ellátni."
@@ -104,6 +121,7 @@
     {
       "provision_ref": "s15",
       "chapter": "II. Fejezet A légi személyszállítás teljesítése",
+      "heading": "A poggyász tartalma és csomagolása",
       "section": "15",
       "title": "15. §",
       "content": "15. § (1) Az utas poggyásza nem tartalmazhat poggyásznak nem minősülő – jogszabályban meghatározott – tárgyat (anyagot), valamint olyan tárgyat (anyagot), amely mások életét, vagyonát vagy a repülés biztonságát veszélyezteti (a továbbiakban: szállításból kizárt tárgy). A légitársaság a szállításból kizárt tárgyak körét az üzletszabályzatban határozza meg. (2) A légitársaság az üzletszabályzatban meghatározhatja azon tárgyak (anyagok) körét, amelyeket az utas poggyásza csak az előírt feltételek teljesítése esetén tartalmazhat. (3) A légitársaság az utast felszólíthatja, hogy a poggyászából a szállításból kizárt tárgyat távolítsa el. Ennek elmaradása esetén a poggyász szállítását megtagadhatja."
@@ -111,6 +129,7 @@
     {
       "provision_ref": "s16",
       "chapter": "II. Fejezet A légi személyszállítás teljesítése",
+      "heading": "A poggyász tartalma és csomagolása",
       "section": "16",
       "title": "16. §",
       "content": "16. § Az utas köteles a feladott és a kézipoggyászt úgy csomagolni, hogy azt a csomagolás megóvja, továbbá a poggyász mások személyét, vagyonát ne veszélyeztesse, azokban kárt ne tegyen. Ellenkező esetben a poggyász szállítását a légitársaság megtagadhatja."
@@ -118,6 +137,7 @@
     {
       "provision_ref": "s17",
       "chapter": "II. Fejezet A légi személyszállítás teljesítése",
+      "heading": "A poggyász tartalma és csomagolása",
       "section": "17",
       "title": "17. §",
       "content": "17. § (1) A légitársaság az utas poggyászát az utas vagy hatósági személy jelenlétében – kivéve ha jogszabály eltérően rendelkezik – ellenőrizheti, ha alaposan feltételezhető, hogy az utas a poggyász tartalmára és csomagolására vonatkozó szabályokat nem teljesítette. (2) A poggyász ellenőrzéséről a légitársaság jegyzőkönyvet készít, abban a poggyász tömegét, esetleges sérülését, a vizsgálat körülményeit, a megtett intézkedéseket feltüntetni, és a jegyzőkönyv egy példányát az utasnak átadja. (3) A légitársaság az üzletszabályzatban határozza meg a poggyász átvizsgálásának feltételeit, módját és végrehajtását."
@@ -125,6 +145,7 @@
     {
       "provision_ref": "s18",
       "chapter": "II. Fejezet A légi személyszállítás teljesítése",
+      "heading": "A feladott poggyász kiadása",
       "section": "18",
       "title": "18. §",
       "content": "18. § (1) A légitársaság köteles a feladott poggyászt annak a járatnak érkezésekor kiadni, amelyen azt szállítania kellett. (2) A feladott poggyász kiadásának részletes feltételeit a légitársaság az üzletszabályzatban határozza meg."
@@ -132,6 +153,7 @@
     {
       "provision_ref": "s19",
       "chapter": "II. Fejezet A légi személyszállítás teljesítése",
+      "heading": "Az át nem vett poggyász őrzése és értékesítése",
       "section": "19",
       "title": "19. §",
       "content": "19. § (1) A légitársaság a tőle át nem vett feladott poggyászt, a légijárművön maradt kézipoggyászt és személyes használati tárgyat a megbízás nélküli ügyvitel szabályai szerint – a gyorsan romló dolog kivételével – legfeljebb 60 napig köteles megőrizni. (2) Az őrzési idő elteltével a légitársaság a poggyászt, a légijárművön maradt kézipoggyászt és a személyes használati tárgyat értékesítheti. A tervbe vett értékesítésről és az értékesítés megtörténtéről az utast értesíteni kell."
@@ -139,6 +161,7 @@
     {
       "provision_ref": "s20",
       "chapter": "II. Fejezet A légi személyszállítás teljesítése",
+      "heading": "A diplomáciai és konzuli poggyászszállítás",
       "section": "20",
       "title": "20. §",
       "content": "20. § A diplomáciai képviselők és a konzuli tisztviselők személyes poggyászának, valamint a diplomáciai és konzuli poggyász ellenőrzése az 1965. évi 22. törvényerejű rendelettel kihirdetett, a diplomáciai kapcsolatokról Bécsben, 1961. április 18-án aláírt nemzetközi szerződés, illetőleg az 1987. évi 13. törvényerejű rendelettel kihirdetett, a konzuli kapcsolatokról Bécsben, 1963. április 24-én aláírt nemzetközi szerződésben előírt esetekben, kizárólag az utas vagy az érintett diplomáciai, illetve konzuli képviselet tagjának a jelenlétében végezhető el, és – amennyiben lehetséges – a poggyász csak az utasnak adható ki. Az át nem vett poggyász nem értékesítető."
@@ -146,6 +169,7 @@
     {
       "provision_ref": "s21",
       "chapter": "II. Fejezet A légi személyszállítás teljesítése",
+      "heading": "A diplomáciai és konzuli poggyászszállítás",
       "section": "21",
       "title": "21. §",
       "content": "21. § (1) A Külügyminisztérium diplomáciai futárpostáját a kétoldalú nemzetközi légiközlekedési szerződésben kijelölt légitársaság köteles szállítani. (2) A diplomáciai és a konzuli futárposta továbbításának részletes feltételeiről a Külügyminisztérium és a kijelölt légitársaság szerződésben állapodik meg."
@@ -174,6 +198,7 @@
     {
       "provision_ref": "s25",
       "chapter": "III. Fejezet A légi személyszállítási szerződés módosítása",
+      "heading": "A légi személyszállítási szerződés megszűnése",
       "section": "25",
       "title": "25. §",
       "content": "25. § (1) A légitársaság a légi személyszállítási szerződéstől – a viteldíj visszatérítése mellett – azonnali hatállyal elállhat, ha az utas a) betegsége vagy testi állapota miatt saját magára vagy a légijármű fedélzetén tartózkodó személyekre veszélyes lehet, továbbá szállításához a légitársaság olyan különleges támogatására lenne szükség, amelyet a légitársaság nem, vagy csak aránytalanul magas ráfordítással tudna megadni; b) a légitársaság által a menetjegyen feltüntetett vagy az üzletszabályzatban meghatározott megjelenési időpontban a repülőtéren utazásra nem jelentkezik; c) nemzetközi légi személyszállítás esetén a beszállásra való felhívásig a határ átlépésére nem kap hatósági engedélyt; d) kizárása a légi személyszállításból biztonsági, rendfenntartási, illetve a szállítás során érintett állam előírásai megsértésének elkerüléséhez szükséges; e) az útját előzetes kikötés nélkül megszakítja, vagy az üzletszabályzatban meghatározott egyéb, az utazással kapcsolatos bejelentési, tájékoztatási, visszaigazolási, megerősítési kötelezettségének nem tesz eleget; f) a repülőtéren vagy a légijármű fedélzetén olyan magatartást tanúsít, amely a repülés biztonságát vagy az utasok nyugalmát veszélyezteti; g) megtagadja, illetve nem hajlandó alávetni magát és kézipoggyászát a biztonsági ellenőrzésnek. (2) A légi személyszállítási szerződéstől az (1) bekezdés szerinti elállás esetén a légitársaság az üzletszabályzatban rendelkezik a visszatérítendő összegből levonandó – gazdaságossági szempontból indokolt, ésszerű mértékű – kezelési és egyéb költség megfizetéséről is."
@@ -181,6 +206,7 @@
     {
       "provision_ref": "s26",
       "chapter": "III. Fejezet A légi személyszállítási szerződés módosítása",
+      "heading": "A légi személyszállítási szerződés megszűnése",
       "section": "26",
       "title": "26. §",
       "content": "26. § A szállítás megkezdése előtt az utas a légi személyszállítási szerződéstől az üzletszabályzatban meghatározott határidőn belül elállhat."
@@ -195,20 +221,21 @@
     {
       "provision_ref": "s28",
       "chapter": "IV. Fejezet Elégtelen helybiztosítás",
+      "heading": "A kártérítési eljárás",
       "section": "28",
       "title": "28. §",
       "content": "28. § A légi személyszállítással összefüggő kártérítés és sérelemdíj szabályait – az Európai Parlament és a Tanács 889/2002/EK rendeletével módosított – a légifuvarozók baleset esetén fennálló felelősségéről szóló, a Tanács 2027/97/EK rendelete tartalmazza."
     },
     {
       "provision_ref": "s29",
-      "chapter": "IV. Fejezet Elégtelen helybiztosítás",
+      "chapter": "3. RÉSZ ZÁRÓ RENDELKEZÉSEK",
       "section": "29",
       "title": "29. §",
       "content": "29. § (1) Ez a rendelet 1999. május 1-jén lép hatályba, és rendelkezéseit a hatálybalépése után megkötött légi személyszállítási szerződésekre kell alkalmazni. (2)–(3)"
     },
     {
       "provision_ref": "s30",
-      "chapter": "IV. Fejezet Elégtelen helybiztosítás",
+      "chapter": "3. RÉSZ ZÁRÓ RENDELKEZÉSEK",
       "section": "30",
       "title": "30. §",
       "content": "30. § Ez a rendelet a visszautasított beszállás és légijáratok törlése vagy hosszú késése esetén az utasoknak nyújtandó kártalanítás és segítség közös szabályainak megállapításáról, és a 295/91/EGK rendelet hatályon kívül helyezéséről szóló, 2004. február 11-i 261/2004/EK európai parlamenti és tanácsi rendelet végrehajtásához szükséges rendelkezéseket állapít meg."

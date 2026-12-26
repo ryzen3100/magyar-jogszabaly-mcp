@@ -9,144 +9,168 @@
   "provisions": [
     {
       "provision_ref": "s1",
+      "heading": "Fogalommeghatározások",
       "section": "1",
       "title": "1. §",
       "content": "1. § (1) Földminősítés: az az eljárás, amelynek során az adott művelési ágú föld minőségi osztálya és kataszteri tiszta jövedelme megállapításra kerül. (2) Becslőjárás: a földminősítési rendszer olyan területi egysége, amelyben a termelési feltételek megközelítően hasonlóak. Az egyes becslőjárásokhoz művelési áganként és minőségi osztályonként különböző kataszteri tiszta jövedelmi értékek tartoznak. (3) Osztályozási vidék: ha a becslőjáráson belül a gazdálkodási vagy talajviszonyok a becslőjárás egész területére nem általánosíthatók, a becslőjárás további területegységekre, osztályozási vidékekre oszlik. Az egyes osztályozási vidékekhez művelési áganként és minőségi osztályonként különböző kataszteri tiszta jövedelmi értékek tartoznak. (4) Kataszteri tiszta jövedelem: az az aranykoronában kifejezett viszonyszám, amely az azonos művelési ágú területek termőképessége közötti különbséget fejezi ki. (5) Minőségi osztály: a becslőjáráson és az osztályozási vidéken (a továbbiakban együtt: becslőjárás) belül művelési áganként a különböző minőségű területek megkülönböztetésére egytől legfeljebb nyolcig terjedő értékszám. Az alacsonyabb számértékű minőségi osztályok a jobb, a magasabb számértékűek pedig a rosszabb talajminőséget mutatják. (6) Járási mintatér: az a terület, amely a becslőjáráson belül – a gyümölcsös, a fásított terület és a halastó művelési ág kivételével – művelési áganként és minőségi osztályonként az ott előforduló különböző minőségű földek jellemző tulajdonságainak (feltalaj vastagsága, fizikai félesége, szerkezete, színe, fekvése, vízgazdálkodása stb.) a termelés feltételeinek és természeti adottságainak szemléltetésére szolgál, s alapját képezi a községi mintaterek kijelölésének. (7) Községi mintatér: a településen belül – a halastó és a fásított terület művelési ág kivételével – művelési áganként és minőségi osztályonként az ott előforduló különböző minőségű földek jellemző tulajdonságainak szemléltetésére szolgál. A községi mintaterek a településen belül előforduló különböző művelési ágú földek részletes osztályba sorozásának alapját képezik. (8) Járási és községi mintatérjegyzék: a becslőjárásban előforduló különböző minőségű földek jellemző talajtulajdonságait, a termelés feltételeit és természeti adottságait művelési áganként és minőségi osztályonként a járási mintatérjegyzék, a településen belül előforduló különböző művelési ágú és minőségű földek jellemző talajtulajdonságainak, a termelés feltételeinek és természeti adottságainak leírását a községi mintatérjegyzék tartalmazza."
     },
     {
       "provision_ref": "s2",
+      "heading": "Fogalommeghatározások",
       "section": "2",
       "title": "2. §",
       "content": "2. § A becslőjárások és osztályozási vidékek felsorolását, a rendelet 1. számú melléklete, a települések becslőjárások, illetve a osztályozási vidékek szerinti besorolását pedig a 2. számú melléklete tartalmazza."
     },
     {
       "provision_ref": "s3",
+      "heading": "Osztályba sorozás",
       "section": "3",
       "title": "3. §",
       "content": "3. § (1) Az osztályba sorozás helyszíni földminősítési eljárás. A mező- és erdőgazdasági művelés alatt álló vagy arra alkalmas, illetve alkalmassá tett föld minőségi osztályát és kataszteri tiszta jövedelmét, aranykoronaértékét osztályba sorozással kell megállapítani. Az osztályba sorozás célja a külön jogszabályban meghatározott művelési ágakban hasznosított különböző minőségű termőföldek egytől nyolcig terjedő minőségi osztályának megállapítása. (2) Az osztályba sorozás alkalmával a minőségi osztályt a vizsgált földterület jellemző talajtulajdonságainak, a termelés feltételeinek és természeti adottságainak a községi mintatérjegyzékben feltüntetett adatokkal történő összehasonlításával kell meghatározni. Az összehasonlításnak ki kell terjednie a talaj termőképességét befolyásoló következő adatokra: a) a talaj felső rétegének (feltalaj) vastagságára, színére, fizikai féleségére (szövetére), szerkezetére, a szervesanyag jelenlétére, a vízgazdálkodási tulajdonságokra, a terület domborzati adottságaira; b) az altalaj jellemző talajtulajdonságaira és hidrológiai viszonyaira; c) a különböző művelési ágakban hasznosított területek növénykultúrájára kedvező vagy kedvezőtlen hatással bíró talaj, domborzati, éghajlati, vízgazdálkodási és agrotechnikai adottságokra. (3) A talajt a minőségi osztályra jellemző mélységig, legfeljebb száz centiméterig kell megvizsgálni. (4) Az egy művelési ágba tartozó földterületen belül előforduló eltérő minőségi földek (a továbbiakban: talajfoltok) természetbeni elhelyezkedését, kiterjedésének határvonalát a (2) bekezdésben foglaltak szerint egyszerű méréssel vagy becsléssel kell megállapítani."
     },
     {
       "provision_ref": "s4",
+      "heading": "Osztályba sorozás",
       "section": "4",
       "title": "4. §",
       "content": "4. § (1) Osztályba sorozást kell végrehajtani: a) a település külterületére új állami földmérési alaptérkép készítése, b) a különböző becslőjárásba tartozó települések közigazgatási határának egymás közötti megváltoztatása, c) a földrészlet, alrészlet (a továbbiakban együtt: földrészlet) határvonalának vagy művelési ágának megváltoztatása, d) a más célra hasznosított föld mező- vagy erdőgazdasági művelésbe vonása, újrahasznosítása, e) a becslőjárás, illetve a település területén új művelési ág megállapítása, f) a járási, illetve községi mintatérjegyzékben nem szereplő minőségi osztály megállapítása, g) a település belterületén egy hektárt meg nem haladó területű beépítetlen ingatlanok összevonása útján egy hektárt meghaladó kiterjedésű ingatlan keletkezése, h) a termőföld minőségének megváltozása (talajjavulás, talajromlás), i) az ingatlan-nyilvántartás átalakítása esetén. (2) Nem kell helyszíni földminősítési eljárást végrehajtani a földrészlet határvonalának megváltoztatása esetén, ha a település külterületének osztályba sorozása már korábban megtörtént, és a földminősítési térkép a minőségi osztályok határvonalát tartalmazza."
     },
     {
       "provision_ref": "s5",
+      "heading": "Földminősítési térkép",
       "section": "5",
       "title": "5. §",
       "content": "5. § (1) Az osztályba sorozás eredményét az eljárás során földminősítési térképen (a továbbiakban: munkatérkép) kell feltüntetni. Munkatérkép céljára a külön jogszabályban meghatározott ingatlan-nyilvántartási térkép egy másolati példánya szolgál. (2) A munkatérképen – a földrészletek határvonalára tekintet nélkül – az 5000 m2-t elérő vagy azt meghaladó talajfoltok határvonalát a rendelet 6. §-ának (1)–(2) bekezdésben foglaltak kivételével fel kell tüntetni. (3) Az eltérő minőségű területeket a természetbeni elhelyezkedésüknek és alakjuknak megfelelően – a munkatérkép méretarányának figyelembevételével – szabadkézzel húzott szaggatott vonallal kell egymástól elhatárolni. Az elhatároló vonal mindkét oldalán a talajfoltok minőségi osztályát fel kell tüntetni. (4) A munkatérképen a természetbeni helyüknek megfelelően a járási és községi mintatereket és az általuk képviselt minőségi osztályt jelölni kell."
     },
     {
       "provision_ref": "s6",
+      "heading": "Földminősítési térkép",
       "section": "6",
       "title": "6. §",
       "content": "6. § (1) Több minőségi osztályba tartozó, külön jogszabály szerint erdő művelési ágú földrészletek esetében a minőségi osztályok elhatároló vonalait nem kell a munkatérképen feltüntetni. Az egyes minőségi osztályok területét és kataszteri tiszta jövedelmét, ha területe nem változott, az ingatlan-nyilvántartásba bejegyzett adatokkal egyezően kell megállapítani. Ha az erdő területe megváltozott, az egyes minőségi osztályok területét és kataszteri tiszta jövedelmét a területváltozás arányával egyezően kell megváltoztatni. (2) A külön jogszabály szerint telepítés folytán erdő művelési ágban nyilvántartandó földterület minőségi osztályát és kataszteri tiszta jövedelmét a mintatérjegyzékben foglalt adatok alapján kell megállapítani. Ha a földterület több minőségi osztályba tartozik, az egyes minőségi osztályok területét a földterület összterületéhez viszonyítva kell megállapítani. (3) A fásított terület művelési ágba felvételre kerülő, valamint a nádas művelési ágban nyilvántartott földterületek esetében a minőségi osztály és a kataszteri tiszta jövedelem megállapítása során a (1)–(2) bekezdésben foglaltak szerint kell eljárni."
     },
     {
       "provision_ref": "s7",
+      "heading": "Földminősítési térkép",
       "section": "7",
       "title": "7. §",
       "content": "7. § (1) Az osztályba sorozás eredményét az ingatlan-nyilvántartásban fel kell tüntetni. A különböző minőségi osztályokba tartozó földrészletek minőségi osztályának és kataszteri tiszta jövedelmének megállapítása során az egyes minőségi osztályokba tartozó területek közül azokat, amelyeknek a területe a földrészleten belül a 400 m2-t nem éri el, a mellette lévő nagyobb területű minőségi osztály területénél kell figyelembe venni. (2) Ha az ingatlan-nyilvántartási térkép számítógépen kezelhető formában áll rendelkezésre, a talajfoltok határvonalát, valamint a földminősítési mintatereket – a rendelet 6. §-ának (1)–(2) bekezdésben foglaltak kivételével – a munkatérkép alapján kell az adatbázisban nyilvántartani."
     },
     {
       "provision_ref": "s8",
+      "heading": "A földminősítési adatokban bekövetkezett változások vezetése",
       "section": "8",
       "title": "8. §",
       "content": "8. § (1) A járási, illetve községi mintatér (a továbbiakban együtt: mintatér) megszüntetésével, új mintatér kijelölésével, a földterület művelési ágával, a föld minőségével, a földrészlet, valamint a minőségi osztály határvonalával kapcsolatos változást a munkatérképen érvényesíteni kell. (2) Az ingatlan földminősítési adataiban bekövetkezett változásról a külön jogszabály rendelkezései szerint a földminősítési hatósági hatáskörében eljáró járási hivatal, a fővárosban a Budapest Főváros Kormányhivatala XI. és XIV. Kerületi Hivatala (a továbbiakban: járási hivatal) külön jogszabályok rendelkezései szerint bejelentés alapján, ellenőrzése során vagy hivatalból szerez tudomást."
     },
     {
       "provision_ref": "s9",
+      "heading": "A földminősítési adatokban bekövetkezett változások vezetése",
       "section": "9",
       "title": "9. §",
       "content": "9. § (1) Ha a művelési ág, a földrészlet területe vagy határvonala, a föld minősége, valamint a minőségi osztály határvonalának változása miatt a mintatér megszűnik, akkor helyette helyszíni eljárással (osztályba sorozással) új mintateret kell kijelölni, és a változást a mintatér jegyzéken át kell vezetni. (2)"
     },
     {
       "provision_ref": "s10",
+      "heading": "A földminősítési adatokban bekövetkezett változások vezetése",
       "section": "10",
       "title": "10. §",
       "content": "10. § A földterület nyilvántartott művelési ágának más művelési ágra változtatása, illetve az eddig más célra szolgáló földterület mező- és erdőgazdasági művelésre alkalmassá tétele esetében a természetbeni állapottal egyező új művelési ág minőségi osztályát és kataszteri tiszta jövedelmét osztályba sorozással kell megállapítani."
     },
     {
       "provision_ref": "s11",
+      "heading": "A földminősítési adatokban bekövetkezett változások vezetése",
       "section": "11",
       "title": "11. §",
       "content": "11. § (1) A földminőség változást abban az esetben kell az ingatlan-nyilvántartásban érvényesíteni, ha a korábbi állapothoz képest a jellemző talajtulajdonságokban beállott tartós változás alapján a földterület új besorolása legalább két minőségi osztállyal, vagy egy minőségi osztállyal és hektáronként legalább nyolc aranykoronával tér el. (2) Az (1) bekezdésben foglalt korlátozás a település külterületének egészére kiterjedő osztályba sorozás alkalmával figyelmen kívül hagyható."
     },
     {
       "provision_ref": "s12",
+      "heading": "A földminősítési adatokban bekövetkezett változások vezetése",
       "section": "12",
       "title": "12. §",
       "content": "12. § (1) A különböző minőségi osztályokba tartozó földrészlet határvonalának megváltozásával együttjáró területváltozás esetében, ha a település munkatérképe a minőségi osztályok határvonalait nem tartalmazza, a természetbeni állapottal egyező földminősítési adatokat osztályba sorozással kell megállapítani. (2) Abban az esetben, ha a különböző minőségi osztályokba tartozó földrészlet területének változását nem a határvonal megváltozása idézte elő, hanem a hagyományos adathordozón megjelenő földmérési és térképi adatok számítógéppel kezelhető formában történő feldolgozása, akkor a terület növekedése esetében az egyes minőségi osztályok területét és kataszteri tiszta jövedelmét a területváltozás arányának figyelembevételével kell megváltoztatni. (3) Ha a területváltozás csökkenéssel jár, a minőségi osztályok területének és kataszteri tiszta jövedelmének megállapítása során a (2) bekezdésben foglaltakat kell alkalmazni."
     },
     {
       "provision_ref": "s13",
+      "heading": "A földminősítési adatokban bekövetkezett változások vezetése",
       "section": "13",
       "title": "13. §",
       "content": "13. § (1) A települések közötti közigazgatási határváltozás esetében, ha a növekvő és a csökkenő település azonos becslőjárásba tartozik, a földek minőségi osztályát – ha azok a természetbeni állapottal egyezőek – nem lehet megváltoztatni. (2)"
     },
     {
       "provision_ref": "s14",
+      "heading": "A földminősítési adatokban bekövetkezett változások vezetése",
       "section": "14",
       "title": "14. §",
       "content": "14. § (1) A különböző becslőjárásba tartozó települések összevonása esetében a település földminősítési szempontból történő besorolása céljából a földminősítési hatósági hatáskörében eljáró fővárosi és megyei kormányhivatal (a továbbiakban: kormányhivatal) – a természeti és gazdasági adottságokra, a kataszteri tiszta jövedelemben bekövetkező változás mértékére és az összevonással járó feladatokra figyelemmel – javaslatot készít a földügyért felelős miniszter részére. (2) A besorolás megváltoztatásáról a külön jogszabály rendelkezése szerint a földügyért felelős miniszter az államháztartásért felelős miniszterrel egyetértésben határoz."
     },
     {
       "provision_ref": "s15",
+      "heading": "A földminősítési adatokban bekövetkezett változások vezetése",
       "section": "15",
       "title": "15. §",
       "content": "15. § A becslőjárásban érvényben lévő kataszteri tiszta jövedelmi fokozat megváltoztatása vagy új kataszteri tiszta jövedelmi fokozat megállapítása esetében a 13. §-ban foglaltak szerint kell eljárni."
     },
     {
       "provision_ref": "s16",
+      "heading": "A földminősítési feladatokat ellátó szakigazgatási szervezetek",
       "section": "16",
       "title": "16. §",
       "content": "16. § (1) Az ingatlan fekvése szerint illetékes járási hivatal földminősítési hatósági jogkörében ellátja: a) a földek művelési ágának megállapítását; b) a változással érintett földterületek minőségi osztályának és kataszteri tiszta jövedelmének megállapítását (osztályba sorozását); c) a település új felmérését követő osztályba sorozását; d) a községi mintaterek adataiban bekövetkezett változások vezetését, és a mintatér jegyzék őrzését; e) a földminősítési tárgyú beadványok intézését; f) az ingatlan-nyilvántartási térkép tartalmát érintő földminősítési adatoknak az ingatlan-nyilvántartásban történő érvényesítését; g) a földminősítési állami alapadatok szolgáltatását, a külön jogszabályban meghatározott igazgatási szolgáltatási díj ellenében. (2)"
     },
     {
       "provision_ref": "s17",
+      "heading": "A földminősítési feladatokat ellátó szakigazgatási szervezetek",
       "section": "17",
       "title": "17. §",
       "content": "17. §"
     },
     {
       "provision_ref": "s18",
+      "heading": "A földminősítési feladatokat ellátó szakigazgatási szervezetek",
       "section": "18",
       "title": "18. §",
       "content": "18. § (1) A járási hivatal és a kormányhivatal helyszíni földminősítési eljárása során a földminősítést végző személy – lakások és lakás céljára szolgáló helyiségek kivételével – bármely ingatlanba beléphet, illetve osztályba sorozási tevékenységet végezhet, amelyet az ingatlan tulajdonosa a termőföld védelméről szóló 2007. évi CXXIX. törvény 30. § (1) bekezdésében foglaltak alapján tűrni köteles. (2) Az osztályba sorozás során a mintaterek kijelölése, a minőségi osztály megállapítása érdekében a talajfeltárási munkákat úgy kell végezni, hogy az ne járjon az ingatlan szükségesnél nagyobb mértékű igénybevételével. (3) Az osztályba sorozás lefolytatására való jogosultságát a földminősítést végző járási hivatali, vagy kormányhivatali dolgozó a 18. §-ban meghatározott földminősítő igazolvánnyal igazolja."
     },
     {
       "provision_ref": "s19",
+      "heading": "A földminősítési feladatokat ellátó szakigazgatási szervezetek",
       "section": "19",
       "title": "19. §",
       "content": "19. § (1) Ha az eljárás kár okozásával jár és az értesített személyek nem jelennek meg, a földminősítést végző személynek jegyzőkönyvet, feljegyzést kell készíteni a helyszíni eljárásról. A jegyzőkönyv vagy feljegyzés tartalmazza a keletkezett károk megnevezését. (2) A károkozással járó földminősítési eljárással érintett ingatlan fekvése szerint illetékes járási hivatal a kár bekövetkeztéről, mértékéről és a kártalanításról határozatot hoz, amelyet a károsultnak megküld."
     },
     {
       "provision_ref": "s20",
+      "heading": "A földminősítési feladatokat ellátó szakigazgatási szervezetek",
       "section": "20",
       "title": "20. §",
       "content": "20. § (1) A járási hivatal, illetve a kormányhivatal a földminősítési eljárás időpontjáról nyolc nappal megelőzően írásban értesíti a tulajdonost. Ha a földminősítési eljárással érintett ingatlannak két tulajdonosa van, mindkettőt értesíteni kell. (2) Ha az ingatlannak kettőnél több tulajdonosa van, a tulajdonosok a földminősítési eljárás időpontjáról a helyben szokásos módon is értesíthetők. (3) A (2) bekezdésben foglaltakat kell alkalmazni abban az esetben is, ha a földminősítési eljárásra a település területének új felmérését követően kerül sor. (4) Az értesített tulajdonos távolmaradása a földminősítési eljárás lefolytatását nem akadályozza."
     },
     {
       "provision_ref": "s21",
+      "heading": "Vegyes és záró rendelkezések",
       "section": "21",
       "title": "21. §",
       "content": "21. § (1) A földminősítést végző személy a helyszíni eljárás folytatására való jogosultságát az e rendelet 3. számú melléklete szerinti arcképes földminősítő igazolvánnyal (a továbbiakban: földminősítő igazolvány) igazolja. (2) Földminősítő igazolványt a kormányhivatal, valamint a járási hivatal alkalmazásában álló azon kormánytisztviselő kaphat, aki az alábbi szakképzettségek egyikével rendelkezik: a) egyetemi vagy főiskolai szintű aa) agrármérnök, ab) agrokémikus, ac) erdőmérnök, ad) kertészmérnök, ae) tájépítész mérnök, af) tájgazdálkodási mérnök, ag) növénytermesztési mérnök, ah) növényvédelmi mérnök, ai) öntözéses meliorációs mérnök, b) felsőoktatási alapképzési szakon szerzett ba) meliorációs mérnök, bb) tájrendező és kertépítő mérnök, bc) erdőmérnök, bd) gazdasági és vidékfejlesztési agrármérnök, be) informatikus és szakigazgatási agrármérnök, bf) mezőgazdasági szakigazgatási szervező mérnök, bg) környezetgazdálkodási agrármérnök, bh) természetvédelmi mérnök, mezőgazdasági mérnök, bi) mezőgazdasági szakoktató, bj) növénytermesztő mérnök, bk) geográfus c) felsőoktatási mesterképzési szakon szerzett ca) okleveles környezetmérnök, cb) okleveles agrármérnök, cc) okleveles kertészmérnök, cd) okleveles mezőgazdasági vízgazdálkodási mérnök, ce) okleveles növényorvos, cf) okleveles növénytermesztő mérnök, cg) okleveles vidékfejlesztési agrármérnök, ch) okleveles természetvédelmi mérnök szakképzettség, ci) geográfus. (3) A földminősítő igazolványt a földügyért felelős miniszter adja ki. Elkészítéséről és nyilvántartásáról a földmérési és térinformatikai államigazgatási szerv gondoskodik. (4) A földminősítő igazolvány kiadása iránti igényt az e rendelet 4. melléklete szerinti igénylőlap kitöltésével kell előterjeszteni. A kormányhivatal közvetlenül, a járási hivatal a kormányhivatal útján továbbítja a kitöltött igénylőlapot és az (5) bekezdés szerinti mellékleteket a földmérési és térinformatikai államigazgatási szervhez. (5) Az igényléshez csatolni kell: a) 1 db igazolványképet, b) a (2) bekezdésben előírt végzettséget, szakképzettséget igazoló oklevél másolatát. (6) A földminősítő igazolvány a kiállítástól számított 10 évig hatályos. (7) Ha a kormányhivatal, illetve a járási hivatal állományába tartozó és földminősítést végző személy állami szolgálati jogviszonya megszűnik, vagy feladatkörének változása miatt földminősítési feladatokat már nem lát el, földminősítő igazolványát köteles leadni munkáltatójának. A leadott földminősítő igazolványt a nyilvántartásból való törlés érdekében a munkáltató – a (4) bekezdésben meghatározott módon – küldi meg a földmérési és térinformatikai államigazgatási szervnek. (8) A földminősítő igazolvány pótlására a (4)–(5) bekezdésben foglaltak szerint kell eljárni."
     },
     {
       "provision_ref": "s21a",
+      "heading": "Vegyes és záró rendelkezések",
       "section": "21/A",
       "title": "21/A. §",
       "content": "21/A. § Ahol e rendelet járási hivatalt említ, azon a földművelésügyi hatósági és igazgatási feladatokat ellátó szervek kijelöléséről szóló 383/2016. (XII. 2.) Korm. rendeletben megjelölt földügyi igazgatási hatáskörben eljáró járási hivatalt kell érteni."
     },
     {
       "provision_ref": "s22",
+      "heading": "Vegyes és záró rendelkezések",
       "section": "22",
       "title": "22. §",
       "content": "22. § (1) Ez a rendelet 2000. január 1-jén lép hatályba. (2)"
     },
     {
       "provision_ref": "s23",
+      "heading": "Vegyes és záró rendelkezések",
       "section": "23",
       "title": "23. §",
       "content": "23. § Az egyes földügyi tárgyú miniszteri rendeletek módosításáról szóló 57/2013. (VI. 29.) VM rendelet (a továbbiakban: Mr.) hatályba lépését megelőzően kiadott földminősítő igazolványok az Mr. hatályba lépését követő 180. napon hatályukat vesztik."

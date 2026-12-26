@@ -9,12 +9,14 @@
   "provisions": [
     {
       "provision_ref": "s1",
+      "heading": "ÁLTALÁNOS RENDELKEZÉSEK 1. A rendelet hatálya",
       "section": "1",
       "title": "1. §",
       "content": "1. § E rendelet hatálya az Európai Unió (a továbbiakban: EU) saját forrásainak beszedésében, kiszámításában, költségvetési tervezésében, pénzügyi lebonyolításában és ellenőrzésében részt vevő fejezet felügyeletét ellátó szervekre, valamint a felügyeletük alá tartozó költségvetési szervekre terjed ki."
     },
     {
       "provision_ref": "s2",
+      "heading": "2. Értelmező rendelkezések",
       "section": "2",
       "title": "2. §",
       "content": "2. § E rendelet alkalmazásában 1. A- és B-számla: a 609/2014/EU, Euratom tanácsi rendelet 6. cikke szerint, a tradicionális saját források kapcsán megállapított jogosultságokról összeállított dokumentum; 2. áfa-alapú hozzájárulás: az (EU, Euratom) 2020/2053 tanácsi határozat 2. cikk (1) bekezdés b) pontja értelmében az összes adóköteles termékértékesítés és szolgáltatásnyújtás után beszedett áfa-bevételek teljes összegére 0,30%-os egységes lehívási kulcs alkalmazása, osztva a megfelelő naptári évre számított áfa-mértékek súlyozott átlagával az 1553/89/EGK, Euratom tanácsi rendeletben foglaltaknak megfelelően; 3. áfa-alap: az 1553/89/EGK, Euratom tanácsi rendelet 3. cikkében meghatározott, minden tagállamra egységesen alkalmazott módszer alapján kiszámított áfa-alap; 4. többéves súlyozott átlagos mérték: az 1553/89/EGK, Euratom tanácsi rendelet 4. cikkében meghatározottak szerint számított mérték; 5. együttműködési megállapodás: az egyes saját forrás típusokkal összefüggő feladatok összehangolt teljesítése érdekében egymástól független szervek között kötött két- vagy többoldalú megállapodás; 6. EU saját forrásai: az (EU, Euratom) 2020/2053 tanácsi határozat 2. cikke értelmében a tradicionális saját források, az áfa-alapú hozzájárulás, a műanyag csomagolási hulladékon alapuló saját forrás és a GNI-alapú hozzájárulás; 7. GNI-alapú hozzájárulás: az (EU, Euratom) 2020/2053 tanácsi határozat 2. cikk (1) bekezdés d) pontja értelmében a tagállami bruttó nemzeti jövedelemre vetített egységes lehívási kulccsal képzett összeg; 8. műanyag csomagolási hulladékon alapuló saját forrás: az (EU, Euratom) 2020/2053 tanácsi határozat 2. cikk (1) bekezdés c) pontja értelmében az újrafeldolgozásra nem került műanyag csomagolási hulladék tömegére alkalmazott, 0,80 EUR/kilogramm összegű egységes lehívási kulcs, valamint az (EU, Euratom) 2020/2053 tanácsi határozat 2. cikk (2) bekezdésében meghatározott éves egyösszegű csökkentés figyelembevételével meghatározott összeg; 9. nemzeti hozzájárulások: az (EU, Euratom) 2020/2053 tanácsi határozat 2. cikkében felsorolt európai uniós saját források közül az áfa-alapú hozzájárulás, a műanyag csomagolási hulladékon alapuló saját forrás és a GNI-alapú hozzájárulás; 10. strukturált párbeszéd: az (EU, Euratom) 2020/2053 tanácsi határozat 5. cikke alapján a Covid19-válság következményei kezelése érdekében létrehozott európai uniós helyreállítási eszköz finanszírozásához kapcsolódó hitel tekintetében az Európai Bizottság által az (EU, Euratom) 2020/2053 tanácsi határozat 9. cikk (5) bekezdése alapján a tagállamok illetékes szerveivel folytatott egyeztetés a hitelhez kötődő kibocsátási és visszafizetési műveletekről; 11. tradicionális saját források: az (EU, Euratom) 2020/2053 tanácsi határozat 2. cikk (1) bekezdés a) pontja szerinti, az Európai Unió által a tagsággal nem rendelkező országokkal folytatott kereskedelemre megállapított vámok, egyéb vámok (a továbbiakban együtt: vámok)."
@@ -22,6 +24,7 @@
     {
       "provision_ref": "s3",
       "chapter": "II. Fejezet - INTÉZMÉNYRENDSZER",
+      "heading": "3. Az EU saját forrásokat koordináló intézmény",
       "section": "3",
       "title": "3. §",
       "content": "3. § (1) Az EU saját forrásokkal összefüggő koordinációs feladatok teljesítéséért az államháztartásért felelős miniszter (a továbbiakban: miniszter) a felelős. (2) A kormányrendeletben meghatározott intézmények adatok és információ szolgáltatásával segítik a minisztert a koordinációs feladatok ellátásában, különösen az 1553/89/EGK, Euratom tanácsi rendelet 9. cikkében és az (EU, Euratom) 2021/770 tanácsi rendelet 9. cikkében foglalt gyorsított felülvizsgálati eljárásokkal kapcsolatban."
@@ -29,6 +32,7 @@
     {
       "provision_ref": "s4",
       "chapter": "II. Fejezet - INTÉZMÉNYRENDSZER",
+      "heading": "4. A nemzeti hozzájárulásokat teljesítő intézmény",
       "section": "4",
       "title": "4. §",
       "content": "4. § A miniszter gondoskodik a nemzeti hozzájárulások összegének a 13. §-ban meghatározott számlára történő utalásáról a 609/2014/EU, Euratom rendelet 10. cikkével és az (EU, Euratom) 2021/770 tanácsi rendelet 8. cikkével összhangban."
@@ -36,6 +40,7 @@
     {
       "provision_ref": "s5",
       "chapter": "II. Fejezet - INTÉZMÉNYRENDSZER",
+      "heading": "5. A tradicionális saját források intézményei",
       "section": "5",
       "title": "5. §",
       "content": "5. § A tradicionális saját forrásokhoz kapcsolódó, e rendeletben meghatározott feladatok ellátása tekintetében a miniszter és a Nemzeti Adó- és Vámhivatal (a továbbiakban: NAV) a felelős."
@@ -43,6 +48,7 @@
     {
       "provision_ref": "s6",
       "chapter": "II. Fejezet - INTÉZMÉNYRENDSZER",
+      "heading": "5. A tradicionális saját források intézményei",
       "section": "6",
       "title": "6. §",
       "content": "6. § A NAV feladata a) a tradicionális saját források megállapítása és beszedése, b) az A- és B-számlák összeállítása és c) az A-számlán feltüntetett vámbevétel összegének a 13. §-ban meghatározott számlára történő utalása a 609/2014/EU, Euratom rendelet 10. cikkével összhangban."
@@ -50,6 +56,7 @@
     {
       "provision_ref": "s7",
       "chapter": "II. Fejezet - INTÉZMÉNYRENDSZER",
+      "heading": "6. Az áfa-alapú hozzájárulás intézményei",
       "section": "7",
       "title": "7. §",
       "content": "7. § Az áfa-alapú hozzájárulás meghatározásának alapjául szolgáló áfa-alap kiszámításával összefüggő feladatok ellátásáért a miniszter, a NAV, a Magyar Államkincstár (a továbbiakban: Kincstár) és a Központi Statisztikai Hivatal (a továbbiakban: KSH) a felelős."
@@ -57,6 +64,7 @@
     {
       "provision_ref": "s8",
       "chapter": "II. Fejezet - INTÉZMÉNYRENDSZER",
+      "heading": "6. Az áfa-alapú hozzájárulás intézményei",
       "section": "8",
       "title": "8. §",
       "content": "8. § (1) A miniszter feladata a) az áfa-alap éves tervezése, b) az áfa-alap kiszámítása és az erről szóló jelentés összeállítása és c) az áfa-alap kiszámításában alkalmazott korrekciós tételek tekintetében alkalmazható megoldásokra és a kapcsolódó módosításokra vonatkozó tájékoztatás elkészítése. (2) A tényleges áfa-alap kiszámítása tekintetében a KSH feladata a) a többéves súlyozott átlagos mérték kiszámítása, b) a korrekciós tételek kiszámításához adatok szolgáltatása a miniszter számára és c) a korrekciós tételek tekintetében alkalmazható megoldásokra és a kapcsolódó módosításokra vonatkozó tájékoztatáshoz adatok és információ szolgáltatása a miniszter számára. (3) A tényleges áfa-alap kiszámítása tekintetében a NAV feladata adatok és információ szolgáltatása a miniszter számára a) az áfa-bevételekről, b) a korrekciós tételek kiszámításához és c) a korrekciós tételek tekintetében alkalmazható megoldásokra és a kapcsolódó módosításokra vonatkozó tájékoztatáshoz. (4) A tényleges áfa-alap kiszámításához a Kincstár adatot szolgáltat az áfa pénzforgalmi bevételekről a miniszter számára."
@@ -64,6 +72,7 @@
     {
       "provision_ref": "s9",
       "chapter": "II. Fejezet - INTÉZMÉNYRENDSZER",
+      "heading": "7. A műanyag csomagolási hulladékon alapuló saját forrás intézményei",
       "section": "9",
       "title": "9. §",
       "content": "9. § (1) A műanyag csomagolási hulladékon alapuló saját forrással összefüggő feladatok ellátásáért a miniszter és a hulladékgazdálkodásért felelős miniszter a felelős. (2) A miniszter állítja össze a műanyag csomagolási hulladékon alapuló saját forrással kapcsolatos éves jelentést. (3) Az éves jelentés készítése során a hulladékgazdálkodásért felelős miniszter adatot szolgáltat a keletkezett, az újrafeldolgozásra került, valamint az újrafeldolgozásra nem került műanyag csomagolási hulladék mennyiségéről a miniszter számára. (4) Az éves jelentés készítése során a miniszter meghatározza a műanyag csomagolási hulladék alapú saját forrás címén fizetendő nemzeti hozzájárulás összegét. (5) A hulladékgazdálkodásért felelős miniszter előrejelzést készít a miniszter számára a műanyag csomagolási hulladékon alapuló saját forrás tervezése érdekében az újrafeldolgozásra nem kerülő műanyag csomagolási hulladék mennyiségéről."
@@ -71,6 +80,7 @@
     {
       "provision_ref": "s10",
       "chapter": "II. Fejezet - INTÉZMÉNYRENDSZER",
+      "heading": "8. A GNI-alapú hozzájárulás intézményei",
       "section": "10",
       "title": "10. §",
       "content": "10. § (1) A GNI-alapú hozzájárulás meghatározásának alapjául szolgáló GNI-alap számításával összefüggő feladatok ellátásáért a miniszter és a KSH felelős. (2) A GNI-alap vonatkozásában a) az előrejelzésért a miniszter, b) a tényleges GNI-alap kiszámításáért a KSH a felelős. (3) A GNI-alapú hozzájárulás keretében kell elszámolni a brit korrekció összegének aktualizálása címén az Európai Unió saját forrásainak rendszeréről szóló, 2014. május 26-i 2014/335/EU, Euratom tanácsi határozat 4–5. cikke és az irányadó számítási módszer alapján a költségvetési egyensúlytalanságok elkerülését célzó korrekciós mechanizmus utólagos frissítése alapján kiszámított összeget."
@@ -78,6 +88,7 @@
     {
       "provision_ref": "s11",
       "chapter": "II. Fejezet - INTÉZMÉNYRENDSZER",
+      "heading": "9. A strukturált párbeszéd intézményei",
       "section": "11",
       "title": "11. §",
       "content": "11. § A strukturált párbeszéd végrehajtásáért a miniszter és az Államadósság Kezelő Központ Zrt. (a továbbiakban: ÁKK Zrt.) a felelős."
@@ -85,6 +96,7 @@
     {
       "provision_ref": "s12",
       "chapter": "II. Fejezet - INTÉZMÉNYRENDSZER",
+      "heading": "10. Szakértői és bizottsági eljárásban való részvétel",
       "section": "12",
       "title": "12. §",
       "content": "12. § (1) Az (EU, Euratom) 2021/768 tanácsi rendelet 7. cikke szerinti, a saját forrásokkal foglakozó tanácsadó bizottságban (ACOR), illetve az 1553/89/EGK, Euratom tanácsi rendelet 13. cikke szerinti, a saját forrásokkal foglalkozó tanácsadó bizottságban (ACOR/VAT) a miniszter biztosítja a képviseletet. (2) Az (EU, Euratom) 2021/770 tanácsi rendelet 14. cikke szerinti bizottságban a miniszter biztosítja a képviseletet a hulladékgazdálkodásért felelős miniszter szükség szerinti bevonásával. (3) Az (EU, Euratom) 2021/770 tanácsi rendelet 13. cikke szerinti szakértői csoportban a hulladékgazdálkodásért felelős miniszter biztosítja a képviseletet."

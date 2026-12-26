@@ -9,12 +9,14 @@
   "provisions": [
     {
       "provision_ref": "s1",
+      "heading": "1. A rendelet alkalmazási köre",
       "section": "1",
       "title": "1. §",
       "content": "1. § E rendelet hatálya kiterjed a nyomástartó berendezések, rendszerek és létesítmények műszaki-biztonsági hatósági felügyeletéről szóló 213/2019. (VIII. 27.) Korm. rendelet szerinti nyomástartó berendezések, rendszerek és létesítmények, a töltő berendezések, valamint a kisteljesítményű sűrített gáztöltő berendezések műszaki biztonságára."
     },
     {
       "provision_ref": "s2",
+      "heading": "2. Értelmező rendelkezések",
       "section": "2",
       "title": "2. §",
       "content": "2. § E rendelet alkalmazásában 1. Alternatív üzemanyagok: az alternatív üzemanyagok infrastruktúrájának kiépítéséről, valamint a 2014/94/EU irányelv hatályon kívül helyezéséről szóló, 2023. szeptember 13-i (EU) 2023/1804 európai parlamenti és tanácsi rendelet 2. cikk 4. pontjában ekként meghatározott fogalom. 2. 3. 4. 5. 6. 7. Egyszerű nyomástartó edény: a nyomástartó berendezések és rendszerek biztonsági követelményeiről és megfelelőség tanúsításáról szóló miniszteri rendeletben meghatározott berendezés. 8. Elhelyezési távolságok: a) Biztonsági távolság: a nyomástartó létesítmény és a szomszédos létesítmények között szükséges vízszintes és függőleges távolság, amelynek célja a nyomástartó létesítmény védelme a környezet esetleges káros hatásaitól. b) Telepítési távolság: a nyomástartó berendezés és egyéb építmények, nyomástartó berendezések egymás között megengedett legkisebb távolsága, amely a védőtávolságnál kisebb nem lehet. c) Védőövezet (védőtávolság): a veszélyes gáz töltetű, szabadtéri nyomástartó berendezés környezetében lévő más létesítményeket védi a meghatározható, üzemzavarra jellemző kibocsátó források hatásától, melyen belül csak a nyomástartó berendezés, valamint annak egyéb technológiai elemei, készülékei helyezhetők el; a védőövezetet vízszintes és függőleges védőtávolság jellemzi, amelynek mértéke védelmi zárakkal csökkenthető. 9. 10. 11. 12. 13. 14. 15. 16. 17. 18. 19. Műszaki Biztonsági Szabályzat: a 2. melléklet szerinti, az e rendeletben meghatározott követelmények teljesítését elősegítő, az e rendelet alkalmazási körébe tartozó berendezések létesítésének, áthelyezésének, üzembe helyezésének, üzembe vételének, üzemeltetésének, átalakításának, javításának, időszakos ellenőrzésének és megszüntetésének műszaki biztonsági feltételeit, az időszakos és soron kívüli ellenőrzések műszaki biztonsági előfeltételeit és módját tartalmazó műszaki előírások gyűjteménye. 20. Nyomás: a nyomástartó berendezések és rendszerek biztonsági követelményeiről és megfelelőség tanúsításáról szóló miniszteri rendeletben meghatározott nyomás. 21. 22. 23. 24. 25. 26. Szakértő: az építésügyi és az építésüggyel összefüggő szakmagyakorlási tevékenységekről szóló kormányrendeletben meghatározott, az adott szakterületre vonatkozó szakértői jogosultsággal rendelkező személy. 27. Telepített nyomástartó berendezés: a helyhez kötötten használt nyomástartó berendezés. 28. 29. 30. Töltőlétesítmény: a töltő berendezést, annak üzemelési helyét és felszereléseit, valamint üzemi szerelvényeit magában foglaló rendszer, amelyben a) a gázt szállítható nyomástartó berendezésbe nyomástartó berendezésből töltik, a gáztároló nyomástartó berendezés és szerelvényei nem része a töltőlétesítménynek, b) a gázt a hordozható tűzoltó készülék- vagy légzőkészülék-palackba töltik, c) a gázt szállítható nyomástartó berendezésből nyomástartó berendezésbe fejtik le. 31. 32. 33. 34. 35. 36. 37. 38. 39."
@@ -183,54 +185,63 @@
     },
     {
       "provision_ref": "s30",
+      "heading": "17. Műszaki biztonsági követelmények",
       "section": "30",
       "title": "30. §",
       "content": "30. § (1) A rendelet hatálya alá tartozó berendezéseket, létesítményeket úgy kell megtervezni, létesíteni, telepíteni, üzembe helyezni, üzemeltetni és rendszeresen karbantartani, hogy az megfeleljen a Műszaki Biztonsági Szabályzatban meghatározott műszaki biztonsági követelményeknek. (2) A Műszaki Biztonsági Szabályzatban foglalt egyes műszaki előírásoktól, a hivatkozott szabványoktól a tervező eltérhet, ha a Műszaki Biztonsági Szabályzat 9. pontja alapján igazolja a Hatóság előtt, hogy a Műszaki Biztonsági Szabályzat előírásai szerint elérhető műszaki biztonsági szintet más módon is biztosítani tudja. A megfelelő műszaki biztonsági szint eléréséről, fenntartásáról a tervezőnek, a kivitelezőnek, a berendezés üzemeltetőjének a hatósági eljárás során írásban nyilatkoznia kell."
     },
     {
       "provision_ref": "s31",
+      "heading": "17. Műszaki biztonsági követelmények",
       "section": "31",
       "title": "31. §",
       "content": "31. § Amennyiben e rendelet hatálya alá tartozó berendezések, létesítmények tervezése, létesítése, telepítése, üzembe helyezése, üzemeltetetése és karbantartása megfelel a Műszaki Biztonsági Szabályzatban hivatkozott szabványoknak, akkor azt úgy kell tekinteni, hogy egyúttal eleget tesz az a Műszaki Biztonsági Szabályzatban meghatározott műszaki biztonsági követelményeknek is."
     },
     {
       "provision_ref": "s32",
+      "heading": "17. Műszaki biztonsági követelmények",
       "section": "32",
       "title": "32. §",
       "content": "32. §"
     },
     {
       "provision_ref": "s33",
+      "heading": "18. A szakági műszaki szakbizottság működése és feladatai",
       "section": "33",
       "title": "33. §",
       "content": "33. § (1) Az e rendelet hatálya alá tartozó berendezések és rendszerek létesítési és üzemeltetési tapasztalatainak figyelembevételével a műszaki biztonságot növelő alkalmazások széles körű elterjedésének elősegítése céljából az iparügyekért felelős miniszter szakági műszaki szakbizottságot (a továbbiakban: Szakbizottság) hoz létre. (2) A Szakbizottság az e rendelet hatálya alá tartozó berendezések és rendszerek tervezésével, létesítésével és üzemeltetésével kapcsolatban szakági műszaki előírások formájában a Műszaki Biztonsági Szabályzat követelményeit, az egészségvédelem magas szintjét kielégítő, valamint a műszaki-tudományos színvonallal és a gazdasági megfontolások alapján megvalósítható gyakorlattal összhangban álló műszaki megoldásokat dolgoz ki. (3) A Szakbizottságba tagot a következő szervezetek javasolhatnak: a) a műszaki biztonsági feladatkörében eljáró Budapest Főváros Kormányhivatala: 1 fő; b) Magyar Ásványolaj Szövetség: 1 fő; c) Magyar Ipari Gáz Szövetség: 1 fő; d) Magyar Mérnöki Kamara: 1 fő; e) Magyar PB Gázipari Egyesület: 1 fő; f) Magyar Tartálytechnikai és Nyomástartó Berendezés Szövetség: 2 fő; g) Magyar Hidrogén és Tüzelőanyag-cella Egyesület: 1 fő, h) Magyar Hidrogéntechnológiai Szövetség: 1 fő, i) a szakterületen működő egyéb, a miniszter által felkért civil szervezetek: 1-1 fő. (4) A Szakbizottság tagjait az iparügyekért felelős miniszter 5 év időtartamra bízza meg. (5) A Szakbizottság megalkotja a működési szabályzatát, és tagjai közül 3 év időtartamra megválasztja a Szakbizottság elnökét. (6) A Szakbizottság által elfogadott szakági műszaki előírásokat a kormányzati honlapon, valamint a termékinformációs pont honlapján közzé kell tenni. A szakági műszaki előírásokban foglalt műszaki megoldást úgy kell tekintetni, hogy az megfelel az adott kor technikai színvonalának."
     },
     {
       "provision_ref": "s34",
+      "heading": "19. A műszaki biztonsági szempontból jelentős munkakörök betöltéséhez szükséges képzések és továbbképzések képzési programjának alapkövetelményei",
       "section": "34",
       "title": "34. §",
       "content": "34. § A nyomástartó berendezés kezelője, a nyomástartó berendezés vizsgálója, a nyomástartóedény-gépész mint műszaki biztonsági szempontból jelentős munkakörök betöltéséhez szükséges képzések és a kötelező továbbképzések képzési programjára vonatkozó alapkövetelményeket a 3. melléklet tartalmazza."
     },
     {
       "provision_ref": "s35",
+      "heading": "20. Záró rendelkezések",
       "section": "35",
       "title": "35. §",
       "content": "35. § Ez a rendelet a kihirdetését követő 31. napon lép hatályba."
     },
     {
       "provision_ref": "s36",
+      "heading": "20. Záró rendelkezések",
       "section": "36",
       "title": "36. §",
       "content": "36. § (1) A Hatóságnál az e rendelet hatálybalépésekor folyamatban lévő, a nyomástartó és töltőlétesítmények műszaki-biztonsági hatósági felügyeletéről szóló 63/2004. (IV. 27.) GKM rendelet, az autógáz töltőállomás építésének és üzemeltetésének szabályairól szóló 26/2006. (V. 5.) GKM rendelet, valamint az autógáz tartályok időszakos ellenőrzéséről szóló 30/2006. (VI. 1.) GKM rendelet (a továbbiakban együtt: műszaki rendeletek) szerinti eljárások tekintetében a műszaki rendeleteknek az e rendelet hatálybalépését megelőző napon hatályos szabályait kell alkalmazni. (2) A Hatóság által e rendelet hatálybalépését megelőzően kiadott hatósági engedélyekkel megszerzett jogosultság az e rendelet szerinti engedélyezési eljárás lefolytatása nélkül gyakorolható a hatósági engedélyben meghatározott időtartamig, és a határozatlan időre szóló engedélyek tekintetében e rendelet hatálybalépését követő négy évig. Az e rendelet hatálybelépését megelőzően kiadott használatbavételi engedélyek esetében nem kell új üzembevételi engedélyezési eljárást lefolytatni. (3)"
     },
     {
       "provision_ref": "s37",
+      "heading": "20. Záró rendelkezések",
       "section": "37",
       "title": "37. §",
       "content": "37. § (1) E rendelet tervezetének a műszaki szabványok és szabályok terén történő információszolgáltatási eljárás és az információs társadalom szolgáltatásaira vonatkozó szabályok megállapításáról szóló – a 98/48/EK európai parlamenti és tanácsi irányelvvel módosított – 98/34/EK európai parlamenti és tanácsi irányelv 8–10. cikke szerinti előzetes bejelentése megtörtént. (2) Ez a rendelet az alternatív üzemanyagok infrastruktúrájának kiépítéséről, valamint a 2014/94/EU irányelv hatályon kívül helyezéséről szóló, 2023. szeptember 13-i (EU) 2023/1804 európai parlamenti és tanácsi rendelet végrehajtásához szükséges rendelkezéseket állapít meg. (3) (4)"
     },
     {
       "provision_ref": "s38",
+      "heading": "20. Záró rendelkezések",
       "section": "38",
       "title": "38. §",
       "content": "38. §"

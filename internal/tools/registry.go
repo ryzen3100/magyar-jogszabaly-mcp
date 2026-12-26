@@ -104,6 +104,7 @@ func toolDefs() []toolDef {
 				"the status of the law, and a relevance score (lower is better). " +
 				"Laws in force are searched; pass status \"repealed\" for repealed ones. " +
 				"If you know which law applies, pass its document_id: this finds the right section fastest. " +
+				"If a result is from the right law but the wrong section, search again with its document_id. " +
 				"Quoted phrases (\"exact match\"), AND, OR, NOT and term* search the exact words instead. " +
 				"Default limit is 10 results. " +
 				"Do NOT use this for retrieving a known provision — use get_provision instead.",
@@ -115,7 +116,7 @@ func toolDefs() []toolDef {
 			description: "Retrieve the full text of a specific provision (section) from an Hungarian statute. " +
 				"Specify a document_id (Act title, abbreviation, or internal ID) and optionally a section or provision_ref. " +
 				"Omit section/provision_ref to get ALL provisions in the statute (use sparingly — can be large). " +
-				"Returns provision text, chapter, section number, and metadata. " +
+				"Returns provision text, chapter, the heading above the section, section number, and metadata. " +
 				"Supports Act title references (e.g., \"2011. évi CXII. törvény\"), abbreviations, and full titles. " +
 				"Use this when you know WHICH provision you want. For discovery, use search_legislation instead.",
 			title:  "Get provision text",

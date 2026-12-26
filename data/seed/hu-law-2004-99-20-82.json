@@ -9,24 +9,32 @@
   "provisions": [
     {
       "provision_ref": "s12",
+      "chapter": "I. CÍM - ÁLTALÁNOS RENDELKEZÉSEK",
+      "heading": "A rendelet tárgya",
       "section": "12",
       "title": "12. §",
       "content": "1–2. § 12. §"
     },
     {
       "provision_ref": "s3",
+      "chapter": "I. CÍM - ÁLTALÁNOS RENDELKEZÉSEK",
+      "heading": "Fogalommeghatározások",
       "section": "3",
       "title": "3. §",
       "content": "3. §"
     },
     {
       "provision_ref": "s4",
+      "chapter": "I. CÍM - ÁLTALÁNOS RENDELKEZÉSEK",
+      "heading": "Magyarország szőlőtermesztési övezetbe sorolása",
       "section": "4",
       "title": "4. §",
       "content": "4. §"
     },
     {
       "provision_ref": "s511",
+      "chapter": "I. CÍM - ÁLTALÁNOS RENDELKEZÉSEK",
+      "heading": "A borászati termékek mintavétele",
       "section": "5–11",
       "title": "5–11. §",
       "content": "5–11. §"
@@ -34,6 +42,7 @@
     {
       "provision_ref": "s13",
       "chapter": "I. Fejezet - AZ ASZTALI BOR, TÁJBOR, M.T. MINŐSÉGI BOROK",
+      "heading": "Az asztali bor, tájbor, m.t. minőségi bor cukortartalma",
       "section": "13",
       "title": "13. §",
       "content": "13. §"
@@ -41,6 +50,7 @@
     {
       "provision_ref": "s14",
       "chapter": "I. Fejezet - AZ ASZTALI BOR, TÁJBOR, M.T. MINŐSÉGI BOROK",
+      "heading": "Asztali bor",
       "section": "14",
       "title": "14. §",
       "content": "14. §"
@@ -48,6 +58,7 @@
     {
       "provision_ref": "s1516",
       "chapter": "I. Fejezet - AZ ASZTALI BOR, TÁJBOR, M.T. MINŐSÉGI BOROK",
+      "heading": "Tájbor",
       "section": "15–16",
       "title": "15–16. §",
       "content": "15–16. §"
@@ -55,6 +66,7 @@
     {
       "provision_ref": "s1718",
       "chapter": "I. Fejezet - AZ ASZTALI BOR, TÁJBOR, M.T. MINŐSÉGI BOROK",
+      "heading": "Meghatározott termőhelyről származó minőségi bor (m.t. minőségi bor)",
       "section": "17–18",
       "title": "17–18. §",
       "content": "17–18. §"
@@ -62,6 +74,7 @@
     {
       "provision_ref": "s19",
       "chapter": "I. Fejezet - AZ ASZTALI BOR, TÁJBOR, M.T. MINŐSÉGI BOROK",
+      "heading": "Az m.t. minőségi bor visszaminősítése",
       "section": "19",
       "title": "19. §",
       "content": "19. §"
@@ -69,6 +82,7 @@
     {
       "provision_ref": "s20",
       "chapter": "I. Fejezet - AZ ASZTALI BOR, TÁJBOR, M.T. MINŐSÉGI BOROK",
+      "heading": "Az m.t. minőségi bor típusai",
       "section": "20",
       "title": "20. §",
       "content": "20. §"
@@ -111,6 +125,7 @@
     {
       "provision_ref": "s28",
       "chapter": "VI. Fejezet - TOKAJI BORKÜLÖNLEGESSÉGEK",
+      "heading": "Tokaji szamorodni",
       "section": "28",
       "title": "28. §",
       "content": "28. § (1) Cukortartalom szerint a tokaji szamorodni típusai a következők: a) száraz tokaji szamorodni: 10 g/l cukortartalomig, b) édes tokaji szamorodni: 10 g/l cukortartalom felett. (2) A tokaji szamorodni érzékszervi jellemzői a következők: a) színe: a világossárgától az aranysárgáig; b) tisztasága: tiszta, de a palackban az érlelésből származó esetleges finom porszerű kiválás megengedett; c) illata: egészséges, a tokaji borkülönlegességekre jellemző szamorodni és érlelési illat; d) íze, zamata: egészséges, harmonikus, a készítési módra, a tokaji borkülönlegességekre jellemző szamorodni és érlelési íz és zamat."
@@ -118,6 +133,7 @@
     {
       "provision_ref": "s29",
       "chapter": "VI. Fejezet - TOKAJI BORKÜLÖNLEGESSÉGEK",
+      "heading": "Tokaji máslás",
       "section": "29",
       "title": "29. §",
       "content": "29. § (1) Cukortartalom szerint a tokaji máslás típusai a következők: a) száraz tokaji máslás: legfeljebb 10 g/l cukortartalomig, b) édes tokaji máslás: 10 g/l cukortartalom felett. (2) A tokaji máslás érzékszervi jellemzői: a) színe: a világossárgától a borostyánsárgáig, b) tisztasága: tiszta, a palackban való érlelésből származó esetleges finom porszerű kiválás megengedett; c) illata: egészséges, a tokaji borkülönlegességekre jellemző máslás és érlelési illat; d) íze, zamata: egészséges, harmonikus, a készítési módra, a tokaji borkülönlegességekre jellemző máslás és érlelési íz és zamat."
@@ -125,6 +141,7 @@
     {
       "provision_ref": "s30",
       "chapter": "VI. Fejezet - TOKAJI BORKÜLÖNLEGESSÉGEK",
+      "heading": "Tokaji fordítás",
       "section": "30",
       "title": "30. §",
       "content": "30. § (1) Cukortartalom szerint a tokaji fordítás típusai a következők: a) száraz tokaji fordítás: legfeljebb 10 g/l cukortartalomig, b) édes tokaji fordítás: 10 g/l cukortartalom felett. (2) A tokaji fordítás érzékszervi jellemzői a következők: a) színe: a világossárgától az aranysárgáig; b) tisztasága: tiszta, de a palackban érlelésből származó esetleges finom porszerű kiválás megengedett; c) illata: egészséges, a tokaji borkülönlegességekre jellemző fordítás és érlelési illat; d) íze, zamata: egészséges, harmonikus, a készítési módra, a tokaji borkülönlegességekre jellemző fordítás és érlelési íz és zamat."
@@ -132,6 +149,7 @@
     {
       "provision_ref": "s31",
       "chapter": "VI. Fejezet - TOKAJI BORKÜLÖNLEGESSÉGEK",
+      "heading": "Tokaji aszú és aszúeszencia",
       "section": "31",
       "title": "31. §",
       "content": "31. § (1) A tokaji aszú puttonyszám szerint lehet: a) 3 puttonyos, amely legalább 60 g/l természetes cukrot és 25 g/l cukormentes extraktot, b) 4 puttonyos, amely legalább 90 g/l természetes cukrot és 30 g/l cukormentes extraktot, c) 5 puttonyos, amely legalább 120 g/l természetes cukrot és 35 g/l cukormentes extraktot, d) 6 puttonyos, amely legalább 150 g/l természetes cukrot és 40 g/l cukormentes extraktot tartalmaz; e) a tokaji aszúeszencia a kiemelkedő minőségű, kiválóan alkalmas területről és évjáratból származó aszúbor, amely legalább 180 g/1 természetes cukrot és 45 g/1 cukormentes extraktot tartalmaz. (2) A tokaji aszú érzékszervi jellemzői a következők: a) színe: a sárgától a mély borostyánsárgáig; b) tisztasága: tiszta, a palackban érlelésből származó esetleges finom porszerű kiválás megengedett; c) illata: egészséges, a tokaji borkülönlegességekre jellemző aszú és érlelési illat; d) íze zamata: egészséges, harmonikus, a tokaji borkülönlegességekre jellemző aszú és érlelési íz és zamat."
@@ -139,6 +157,7 @@
     {
       "provision_ref": "s32",
       "chapter": "VI. Fejezet - TOKAJI BORKÜLÖNLEGESSÉGEK",
+      "heading": "Tokaji eszencia",
       "section": "32",
       "title": "32. §",
       "content": "32. § A tokaji eszencia érzékszervi jellemzői a következők: a) színe: a sárgától a mély borostyánsárgáig; b) tisztasága: tiszta vagy természetesen zavaros; a palackban való érlelésből származó finom porszerű kiválás megengedett; c) illata: egészséges, a tokaji borkülönlegességekre jellemző eszenciaillat; d) íze, zamata: egészséges, harmonikus, a tokaji borkülönlegességekre jellemző eszencia íz és zamat."
@@ -146,6 +165,7 @@
     {
       "provision_ref": "s3334",
       "chapter": "VII. Fejezet - KÜLÖNLEGES LIKŐRBOR TÍPUSOK",
+      "heading": "Élesztőhártya alatt érlelt borkülönlegességek",
       "section": "33–34",
       "title": "33–34. §",
       "content": "33–34. §"
@@ -160,6 +180,7 @@
     {
       "provision_ref": "s36",
       "chapter": "I. Fejezet - SZŐLŐ ALAPÚ ITALOK",
+      "heading": "Alkoholmentesített bor",
       "section": "36",
       "title": "36. §",
       "content": "36. §"
@@ -167,6 +188,7 @@
     {
       "provision_ref": "s37",
       "chapter": "I. Fejezet - SZŐLŐ ALAPÚ ITALOK",
+      "heading": "Csökkentett alkoholtartalmú bor",
       "section": "37",
       "title": "37. §",
       "content": "37. §"
@@ -174,6 +196,7 @@
     {
       "provision_ref": "s38",
       "chapter": "I. Fejezet - SZŐLŐ ALAPÚ ITALOK",
+      "heading": "Alkoholmentesített borból készült habzó ital",
       "section": "38",
       "title": "38. §",
       "content": "38. §"
@@ -181,6 +204,7 @@
     {
       "provision_ref": "s39",
       "chapter": "I. Fejezet - SZŐLŐ ALAPÚ ITALOK",
+      "heading": "Csökkentett alkoholtartalmú borból készült habzó ital",
       "section": "39",
       "title": "39. §",
       "content": "39. §"
@@ -223,6 +247,7 @@
     {
       "provision_ref": "s47",
       "chapter": "II. Fejezet - ÍZESÍTETT BORALAPÚ ITAL",
+      "heading": "Az ízesített boralapú ital típusai",
       "section": "47",
       "title": "47. §",
       "content": "47. §"
@@ -237,6 +262,7 @@
     {
       "provision_ref": "s49",
       "chapter": "III. Fejezet - ÍZESÍTETT BORALAPÚ KOKTÉL",
+      "heading": "Az ízesített boralapú koktélok típusai",
       "section": "49",
       "title": "49. §",
       "content": "49. §"
@@ -251,6 +277,7 @@
     {
       "provision_ref": "s51",
       "chapter": "IV. Fejezet - AZ ÍZESÍTETT ITALOKRA VONATKOZÓ EGYÉB ELŐÍRÁSOK",
+      "heading": "Alkalmazható anyagok és eljárások",
       "section": "51",
       "title": "51. §",
       "content": "51. §"
@@ -258,41 +285,38 @@
     {
       "provision_ref": "s52",
       "chapter": "IV. Fejezet - AZ ÍZESÍTETT ITALOKRA VONATKOZÓ EGYÉB ELŐÍRÁSOK",
+      "heading": "Előállítás",
       "section": "52",
       "title": "52. §",
       "content": "52. §"
     },
     {
       "provision_ref": "s53",
-      "chapter": "IV. Fejezet - AZ ÍZESÍTETT ITALOKRA VONATKOZÓ EGYÉB ELŐÍRÁSOK",
+      "chapter": "V. CÍM - ZÁRÓ RENDELKEZÉSEK",
       "section": "53",
       "title": "53. §",
       "content": "53. § (1) Ez a rendelet a kihirdetése napján lép hatályba, egyidejűleg a szőlőtermesztésről és a borgazdálkodásról szóló 1997. §vi CXXI. törvény végrehajtásáról szóló 106/1997. (XII. 19.) FM rendelet 1–11. §-ai és 17–21. §-ai hatályukat vesztik. (2) E rendelet a következő közösségi rendeletek végrehajtásához szükséges rendelkezéseket állapítja meg: – a Tanács 1493/1999/EK rendelete a borpiac közös szervezéséről, – a Bizottság 1622/2000/EK rendelete a borpiac közös szervezéséről szóló 1493/1999/EK tanácsi rendelet alkalmazásának egyes szabályainak részletes megállapításáról, és közösségi kódex létesítéséről a borászati eljárásokra és kezelésekre. (3) Jelen rendeletben foglaltak a 2012. augusztus 1-jét megelőzően szüretelt szőlőből készült borok esetében alkalmazandók."
     },
     {
       "provision_ref": "s1mellklet",
-      "chapter": "IV. Fejezet - AZ ÍZESÍTETT ITALOKRA VONATKOZÓ EGYÉB ELŐÍRÁSOK",
       "section": "1. melléklet",
       "title": "1. melléklet",
       "content": "1. számú melléklet a 99/2004. (VI. 3.) FVM rendelethez 1–6. 7. A tokaji szamorodni kémiai jellemzői a) Tényleges alkoholtartalom, legalább 12,0% vol. b) Cukormentes extrakttartalom, legalább 23,0 g/l c) Titrálható savtartalom, legalább 5,5 g/l d) Illósav-tartalom, legfeljebb 1,5 g/l (25 milliekvivalens) e) Kénessavtartalom – összes kénessavtartalom, legfeljebb 400 mg/l – szabad kénessavtartalom, legfeljebb 60 mg/l f) Szorbinsavtartalom, legfeljebb 200 mg/l g) Szulfáttartalom (kálium-szulfátban kifejezve), legfeljebb 2,0 g/l h) Kloridtartalom (nátrium-kloridban kifejezve), legfeljebb 100 mg/l i) Nátriumtartalom legfeljebb 60 mg/l j) Vastartalom, legfeljebb 10 mg/l k) Ólomtartalom, legfeljebb 0,25 mg/l l) Réztartalom, legfeljebb 1,0 mg/l m) Cinktartalom, legfeljebb 5,0 mg/l n) Metil-alkohol-tartalom, legfeljebb 150 mg/l o) Hidrogén-cianid-tartalom, legfeljebb 0,1 mg/l p) Egyéb vegyi szennyeződés az élelmiszerek vegyi szennyezettségének megengedhető mértékéről szóló 17/1999. (VI. 16.) EüM rendeletben meghatározottaknak megfelelően. 8. A tokaji máslás kémiai jellemzői a) Tényleges alkoholtartalom 20 °C-on, legalább 9,0% vol. b) Összes alkoholtartalom 20 °C-on, legalább 12,0% vol. c) Cukormentes extrakttartalom, legalább 23,0 g/l d) Titrálható savtartalom, legalább 6,0 g/l e) Illósav-tartalom, legfeljebb 1,5 g/l (25 milliekvivalens) f) Kénessavtartalom – összes kénessavtartalom, legfeljebb 400 mg/l – szabad, kénessavtartalom legfeljebb 60 mg/l g) Szorbinsavtartalom, legfeljebb 200 mg/l h) Szulfáttartalom (kálium-szulfátban kifejezve), legfeljebb 1,5 g/l i) Kloridtartalom (nátrium-kloridban kifejezve), legfeljebb 100 mg/l j) Vastartalom, legfeljebb 10 mg/l k) Ólomtartalom, legfeljebb 0,25 mg/l l) Réztartalom, legfeljebb 1,0 mg/l m) Cinktartalom, legfeljebb 5,0 mg/l n) Metil-alkohol-tartalom, legfeljebb 150 mg/l o) Hidrogén-cianid-tartalom, legfeljebb 0,1 mg/l p) Egyéb vegyi szennyeződés az élelmiszerek vegyi szennyezettségének megengedhető mértékéről szóló 17/1999. (VI. 16.) EüM rendeletben meghatározottaknak megfelelően. 9. A tokaji fordítás kémiai jellemzői a) Tényleges alkoholtartalom 20 °C-on, legalább 9,0% vol. b) Összes alkoholtartalom 20 °C-on, legalább 12,0% vol. c) Cukormentes extrakttartalom, legalább 23,0 g/l d) Titrálható savtartalom, legalább 6,0 g/l e) Illósav-tartalom, legfeljebb 1,5g/l (25 milliekvivalens) f) Kénessavtartalom – összes kénessavtartalom, legfeljebb 400 mg/l – szabad kénessavtartalom, legfeljebb 60 mg/l g) Szorbinsavtartalom, legfeljebb 200 mg/l h) Szulfáttartalom (kálium-szulfátban kifejezve), legfeljebb 1,5 g/l i) Kloridtartalom (nátrium-kloridban kifejezve), legfeljebb 100 mg/l j) Vastartalom, legfeljebb 10 mg/l k) Ólomtartalom, legfeljebb 0,25 mg/l l) Réztartalom, legfeljebb 1,0 mg/l m) Cinktartalom, legfeljebb 5,0 mg/l n) Metil-alkohol-tartalom, legfeljebb 150 mg/l o) Hidrogén-cianid-tartalom, legfeljebb 0,1 mg/l p) Egyéb vegyi szennyeződés az élelmiszerek vegyi szennyezettségének megengedhető mértékéről szóló 17/1999. (VI. 16.) EüM rendeletben meghatározottaknak megfelelően. 10. A tokaji aszú kémiai jellemzői a) Tényleges alkoholtartalom – 3–6 puttonyosig, legalább 9,0% vol. – aszúeszencia esetén, legalább 6,0% vol. b) Titrálható savtartalom, legalább 6,0 g/l c) Illósav-tartalom, legfeljebb 2,1 g/l d) Kénessavtartalom – összes kénessavtartalom, legfeljebb 400 mg/l – szabad kénessavtartalom, legfeljebb 60 mg/l e) Szorbinsavtartalom, legfeljebb 200 mg/l f) Szulfáttartalom (kálium-szulfátban kifejezve), legfeljebb 2,0 g/l g) Kloridtartalom (nátrium-kloridban kifejezve), legfeljebb 100 mg/l h) Nátriumtartalom legfeljebb 60 mg/l i) Vastartalom, legfeljebb 10 mg/l j) Ólomtartalom, legfeljebb 0,25 mg/l k) Réztartalom, legfeljebb 1,0 mg/l l) Cinktartalom, legfeljebb 5,0 mg/l m) Metil-alkohol-tartalom, legfeljebb 150 mg/l n) Hidrogén-cianid-tartalom, legfeljebb 0,1 mg/l o) Egyéb vegyi szennyeződés az élelmiszerek vegyi szennyezettségének megengedhető mértékéről szóló 17/1999. (VI. 16.) EüM rendeletben meghatározottaknak megfelelően. 11. A tokaji eszencia kémiai jellemzői a) Tényleges alkoholtartalom 20 °C-on, 1,2–8,0% vol. b) Összes természetes cukortartalom, legalább 450 g/l c) Cukormentes extrakttartalom, legalább 50 g/l d) Titrálható savtartalom, legalább 8,0 g/l e) Illósav-tartalom, legfeljebb 2,1 g/l f) Kénessavtartalom – összes, legfeljebb 400 mg/l – szabad, legfeljebb 60 mg/l g) Szorbinsavtartalom, legfeljebb 200 mg/l h) Szulfáttartalom (kálium-szulfátban kifejezve), legfeljebb 1,5 g/l i) Kloridtartalom (nátrium-kloridban kifejezve), legfeljebb 100 mg/l j) Vastartalom, legfeljebb 10 mg/l k) Ólomtartalom, legfeljebb 0,25 mg/l l) Réztartalom, legfeljebb 5,0 mg/l m) Cinktartalom, legfeljebb 5,0 mg/l n) Metil-alkohol-tartalom, legfeljebb 150 mg/l o) Hidrogén-cianid-tartalom, legfeljebb 0,1 mg/l p) Egyéb vegyi szennyeződés az élelmiszerek vegyi szennyezettségének megengedhető mértékéről szóló 17/1999. (VI. 16.) EüM rendeletben meghatározottaknak megfelelően. 12–14."
     },
     {
       "provision_ref": "s2mellklet",
-      "chapter": "IV. Fejezet - AZ ÍZESÍTETT ITALOKRA VONATKOZÓ EGYÉB ELŐÍRÁSOK",
       "section": "2. melléklet",
       "title": "2. melléklet",
       "content": "2–3. számú melléklet a 99/2004. (VI. 3.) FVM rendelethez"
     },
     {
       "provision_ref": "s4mellklet",
-      "chapter": "IV. Fejezet - AZ ÍZESÍTETT ITALOKRA VONATKOZÓ EGYÉB ELŐÍRÁSOK",
       "section": "4. melléklet",
       "title": "4. melléklet",
       "content": "4. számú melléklet a 99/2004. (VI. 3.) FVM rendelethez BORÁSZATI ELJÁRÁSOK I–II. III. TOKAJI BORKÜLÖNLEGESSÉGEK KÉSZÍTÉSE Az aszúszőlő kezelése Az aszúszőlő válogatása A tokaji aszúszem a Tokaj-hegyaljai (Tokaji) borvidék területén termett, ajánlott és engedélyezett szőlőfajták Botrytis cinerea (nemes penésszel) hatására nemesen rothadt szőlőbogyói, amelyek külsőleg hamvas csokoládébarna, belsejükben sárgásbarna, barna színűek. Az aszúszemek töppedtek, húsállományuk Ŕzsíros” tapintású, felületük, Botrytis cinereá-val különböző mértékben fedett. Az aszúszemeket szemenkénti válogatással kell szüretelni. Az aszúszem tárolása A szemenknét válogatott aszúszőlőt a szüret idején külön edényben kell elhelyezni. A tárolás során az aszúszemek tömörítése, enyhe kénezése, hűtése, védőgáz alatt tartása megengedett. Eszencia kinyerése Az eszencia az aszúszemek saját súlya által kinyomott sűrű, nagy cukortartalmú nektárja, amelynek egy részét az aszúborok erjedésének végén vagy az érlelés során az aszúborhoz adnak hozzá, más részét pedig tokaji eszencia néven forgalomba hozzák. Aszúszem keverése musttal vagy borral 1. Aszúkészítés mértékegysége a puttony és a gönci hordó. Az aszúszőlőt (puttonyokban megadott mennyisége, gönci hordóban megadott mennyiségű) musttal, erjedő musttal (murcival) vagy azonos évjáratú borral kell összekeverni. Attól függően, hogy 3, 4, 5 vagy 6 tokaji puttonynyi mennyiségű (egy puttony 36 icce, azaz 27,2 l) aszúszőlőt kevernek össze egy gönci hordónyi (136 liter) musttal vagy borral, aszerint készíthető belőle 3, 4, 5 vagy 6 puttonyos aszú. 2. A puttony és a gönci hordó a mennyiségek kifejezésére szolgál. Az aszúszem és a must mennyiségek kimérése korszerű eszközökkel kerül megvalósításra az alábbiak szerint: Aszúminőség puttonyszám szerint Aszúszem mennyisége (kg) Áztatáshoz használt must vagy bor mennyisége (l) 3 puttonyos aszú 60 100 4 puttonyos aszú 80 100 5 puttonyos aszú 100 100 6 puttonyos aszú 120 100 Aszúeszencia 120 fölött 100 Áztatás, aszúszemek feltárása Az ép vagy feltárt aszúszemeket 12–48 órán keresztül kell áztatni, valamint időnként a keveréket fel kell kavarni. Sajtolás Áztatás után a szín aszúmustot le kell ereszteni és az aszúszemeket ki kell préselni. Az aszúmust préselése különleges eljárás, amely nagyon kíméletes, lassú extrakciót kíván meg. Aszúmust ülepítése Az aszúmust ülepítése választható eljárás. Az aszúbor készítésének további szabályai Erjesztés Az erjedés beindulhat önmagától, illetve választható eljárás a fajélesztő hozzáadása és az élesztő szaporodást elősegítő, alkoholos erjedést aktiváló anyagok adagolása, valamint az erjedési hőmérséklet szabályozása a megfelelő erjedési folyamathoz szükséges hőmérséklet biztosítása céljából. Aszúborok érlelése Az aszúborokat és az aszúeszenciát legalább három évig, ebből legalább két évig kisméretű (68–500 l) tölgyfahordóban kell érlelni. Házasítás Az egyöntetűség és a minőségjavítás érdekében végzett műveletek az V. címben meghatározott mérték szerint végezhetők. Az azonos típusú tokaji borkülönlegességek egymás között házasíthatók. Egyéb borkezelési módszerek Az egyéb borkezelés módszerek a következők: – derítés, – szűrés, – hidegkezelés. IV."
     },
     {
       "provision_ref": "s5mellklet",
-      "chapter": "IV. Fejezet - AZ ÍZESÍTETT ITALOKRA VONATKOZÓ EGYÉB ELŐÍRÁSOK",
       "section": "5. melléklet",
       "title": "5. melléklet",
       "content": "5. számú melléklet a 99/2004. (VI. 3.) FVM rendelethez Függelék"

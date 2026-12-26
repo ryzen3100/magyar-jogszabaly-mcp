@@ -7,198 +7,231 @@
   "provisions": [
     {
       "provision_ref": "s1",
+      "heading": "1. Adóigazgatási azonosításra való alkalmasság",
       "section": "1",
       "title": "1. §",
       "content": "1. § (1) E rendelet hatálya kiterjed a) a nyomtatvány felhasználásával kibocsátott nyugtára és számlára, b) a számlázó programmal előállított számlára, és c) a számítógéppel előállított nyugtára. (2) E rendelet hatálya annyiban terjed ki a pénztárgéppel és taxaméterrel kibocsátott számlára és nyugtára, amennyiben e rendelet erről kifejezetten rendelkezik. (2a) E rendelet hatálya annyiban terjed ki az e-pénztárgéppel kiállított számlára és az e-nyugtára, amennyiben e rendelet erről kifejezetten rendelkezik. (3) A nyomtatvány felhasználásával kibocsátott nyugta és számla, a számlázó programmal előállított számla, továbbá a számítógéppel előállított nyugta akkor minősül adóigazgatási azonosításra alkalmasnak, ha megfelel az e rendeletben foglalt előírásoknak. (4) Pénztárgéppel kiállított nyugta adóigazgatási azonosításra való alkalmasságának feltétele, hogy a pénztárgép megfeleljen a pénztárgépek műszaki követelményeiről, a nyugtakibocsátásra szolgáló pénztárgépek forgalmazásáról, használatáról és szervizeléséről, valamint a pénztárgéppel rögzített adatok adóhatóság felé történő szolgáltatásáról szóló rendeletben (a továbbiakban: Pénztárgép rendelet) meghatározott feltételeknek. (4a) Az e-nyugta adóigazgatási azonosításra való alkalmasságának feltétele, hogy az e-pénztárgép megfeleljen az e-pénztárgépek forgalmazásáról, üzemeltetéséről, valamint az e-pénztárgépek és az e-nyugta kiállításának követelményeiről szóló 8/2025. (III. 31.) NGM rendeletben (a továbbiakban: E-Pénztárgép rendelet) meghatározott feltételeknek. (5) A taxaméterrel kiállított nyugta adóigazgatásra való alkalmasságának feltétele, hogy a taxaméter megfeleljen a taxaméterek műszaki követelményeiről, a nyugtakibocsátásra szolgáló taxaméterek forgalmazásáról, használatáról és szervizeléséről szóló rendeletben meghatározott feltételeknek. (6) Pénztárgéppel kibocsátott számla adóigazgatási azonosításra való alkalmasságának feltétele, hogy a) a pénztárgép megfeleljen a Pénztárgép rendeletben meghatározott feltételeknek, valamint b) a pénztárgép számlázófunkciója megfeleljen a 8. § (1) bekezdés a) pontjában és a 8. § (2)–(5) bekezdésében foglaltaknak. (7) Az e-pénztárgéppel kibocsátott számla adóigazgatási azonosításra való alkalmasságának feltétele, hogy a) az e-pénztárgép megfeleljen az E-Pénztárgép rendeletben meghatározott feltételeknek, valamint b) az e-pénztárgép számlázófunkciója megfeleljen a 8. § (1) bekezdés a) pontjában és a 8. § (2)–(5) bekezdésében foglaltaknak."
     },
     {
       "provision_ref": "s1a",
+      "heading": "1. Adóigazgatási azonosításra való alkalmasság",
       "section": "1/A",
       "title": "1/A. §",
       "content": "1/A. § E rendelet hatálya a belföldön nyilvántartásba vett adóalanyra terjed ki."
     },
     {
       "provision_ref": "s2",
+      "heading": "2. Értelmező rendelkezések",
       "section": "2",
       "title": "2. §",
       "content": "2. § E rendelet alkalmazásában 1. elektronikus formában megőrzött számla és nyugta: az elektronikus adatállományként tárolt, számlázó programmal kiállított számla és számítógéppel előállított nyugta, az elektronikus számla, valamint a papír alapon kibocsátott számla és nyugta 17. § (2) bekezdés a) pontja szerinti elektronikus másolata; 2. számlázó program: számla kibocsátására alkalmas számítástechnikai program, programfunkció, programmodul, ideértve az online számlázó rendszereket is; 3. számlázó program azonosítója: valamely számlázó program készítője vagy fejlesztője által meghatározott megnevezés, elnevezés, valamint a számlázó program különböző előállított változatainak megkülönböztetésére szolgáló betű és szám karaktersorozat, mozaikszó; 4. számítógéppel előállított nyugta: elektronikus vagy papír alapon kibocsátott, számítógéppel előállított nyugta, ide nem értve az e-nyugtát; 5. adatexport: az adóalany által elektronikus adathordozón tárolt adatoknak az állami adó- és vámhatóság rendelkezésére bocsátása a 2. melléklet szerint és a 3. mellékletben meghatározott adatszerkezetben vagy a 13/A. § (1) bekezdése szerinti közleményben meghatározott adatszerkezetben."
     },
     {
       "provision_ref": "s3",
+      "heading": "3. Nyomtatvánnyal szembeni követelmények",
       "section": "3",
       "title": "3. §",
       "content": "3. § A nyomtatvány felhasználásával kibocsátott számlával, nyugtával szemben követelmény, hogy a) a nyomtatványt nyomdai úton, a 4. §-ban meghatározott követelmények szerint állítsák elő, b) a nyomtatvány beszerzője rendelkezzen a 6. § (3) bekezdés szerinti tartalommal kibocsátott számlával, továbbá c) a nyomtatványt a 7. § szerint szigorú számadású nyomtatványként kezeljék."
     },
     {
       "provision_ref": "s4",
+      "heading": "3. Nyomtatvánnyal szembeni követelmények",
       "section": "4",
       "title": "4. §",
       "content": "4. § (1) A nyomtatványt az adóhatóság által a nyomtatvány előállítója részére előre kijelölt sorszámtartományban folyamatosan, az adott sorszámtartományba illeszkedő sorszám kihagyás és ismétlés nélküli felhasználásával kell előállítani. (2) A sorszámtartományt az adóhatóság a nyomtatvány előállítójának az erre a célra rendszeresített nyomtatványon, elektronikus úton benyújtott kérelmére jelöli ki. (3) Az adóhatóság a kijelölt sorszámtartományt – a nyomtatvány fajtájának és előállítójának megjelölésével – a kijelöléstől számított 15 napon belül közzéteszi a honlapján."
     },
     {
       "provision_ref": "s5",
+      "heading": "3. Nyomtatvánnyal szembeni követelmények",
       "section": "5",
       "title": "5. §",
       "content": "5. § (1) A nyomtatvány előállítója, forgalmazója – a (2) bekezdésben meghatározott kivétellel – kizárólag a 4. § (1) bekezdésében meghatározott követelménynek megfelelő nyomtatványt értékesíthet. (2) Ha a nyugta egyúttal az abban megjelölt szolgáltatás igénybevételére is jogosítja annak bemutatóját, a nyomtatvány előállítója, forgalmazója e tekintetben mentesül a 4. § (1) bekezdésében meghatározott követelmény teljesítése alól azzal, hogy a kihagyás és ismétlés nélküli sorszámozást biztosítania kell."
     },
     {
       "provision_ref": "s6",
+      "heading": "3. Nyomtatvánnyal szembeni követelmények",
       "section": "6",
       "title": "6. §",
       "content": "6. § (1) A nyomtatvány előállítója, forgalmazója köteles az általa értékesített nyomtatványt – a nyomtatvány értékesítéséről kibocsátott számla másodpéldánya alapján – sorszám szerint nyilvántartani. (2) A nyomtatványt előállítóként, forgalmazóként értékesítő, az általános forgalmi adóról szóló 2007. évi CXXVII. törvény (a továbbiakban: Áfa tv.) 5. §-a szerinti adóalany (a továbbiakban: adóalany) a nyomtatványt kizárólag adóalanynak értékesítheti, aki vagy amely köteles adóalanyiságát az értékesítéskor előzetesen igazolni. (3) A nyomtatványt előállítóként, forgalmazóként értékesítő adóalany köteles a nyomtatvány értékesítéséről kibocsátott számlán feltüntetni a) az értékesített nyomtatvány megnevezése mellett annak sorszámtartományát is, az első sorszám és az utolsó sorszám megjelölésével, b) a nyomtatvány beszerzőjének adószámát."
     },
     {
       "provision_ref": "s7",
+      "heading": "3. Nyomtatvánnyal szembeni követelmények",
       "section": "7",
       "title": "7. §",
       "content": "7. § A nyomtatványt számla, nyugta kiállításához felhasználó adóalany a nyomtatványt a számvitelről szóló törvény szerint szigorú számadás alá vonja. Ennek keretében olyan nyilvántartást vezet, amely nyomtatványfajtánként külön-külön tartalmazza: a) a nyomtatvány sorszámtartományát, az első sorszám és az utolsó sorszám megjelölésével, b) a nyomtatvány beszerzését igazoló számla sorszámát, c) a nyomtatvány beszerzésének keltét, d) a nyomtatvány felhasználásának időtartamát, az első felhasználás keltétől az utolsó felhasználás keltéig, e) a nyomtatvány kiselejtezésének keltét."
     },
     {
       "provision_ref": "s8",
+      "heading": "4. Számlázó programmal szembeni követelmények",
       "section": "8",
       "title": "8. §",
       "content": "8. § (1) A számlázó programmal szemben követelmény, hogy a) a számlázó program – a (2)–(4) bekezdésben meghatározott eltérésekkel – kihagyás és ismétlés nélküli, folyamatos sorszámozást biztosítson, és b) c) rendelkezzen a 11/A. § szerinti, „adóhatósági ellenőrzési adatszolgáltatás” elnevezésű funkcióval, és d) biztosítsa a kiállított számla, valamint számlával egy tekintet alá eső okirat 13/A. § (1) bekezdés szerinti adatainak az állami adó- és vámhatóság részére történő, 13/A–13/B. § szerinti elektronikus úton történő továbbítását. (2) A számlázó programnak az adóalany nem magyarországi adószámán történő számla kibocsátásához a belfölditől elkülönített sorszámtartományt kell biztosítania. (3) A sorszámozás folyamatossága nem sérül, ha a) a csoportos adóalanyiságban részt vevő tagok belső, egymás közötti kapcsolataiban a számlának nem minősülő egyéb számviteli bizonylat kibocsátása, és b) a csoportos adóalanyiságban részt vevő tagok külső, harmadik személlyel szembeni kapcsolataiban a számla kibocsátása azonos sorszámtartományon belül történik. (4) A sorszámozás folyamatossága nem sérül akkor sem, ha a számla, az Áfa tv. 165. § (1) bekezdés a) pontjában meghatározott, valamint egyéb, az Áfa tv. tárgyi hatálya alá nem tartozó ügyletről kibocsátott számviteli bizonylat kibocsátása azonos sorszámtartományon belül történik. (5) Abban az esetben, ha a program egyaránt alkalmas számla és nyugta előállítására, számla és nyugta kibocsátása elkülönített sorszámtartományon is történhet. (6) A számlázó programmal előállított számla, számlával egy tekintet alá eső okirat az (1) bekezdés d) pontja alkalmazásában abban az időpontban minősül kiállítottnak, amely időponttal a számlázó program az előállított számla, számlával egy tekintet alá eső okirat adatait lezárja."
     },
     {
       "provision_ref": "s9",
+      "heading": "4. Számlázó programmal szembeni követelmények",
       "section": "9",
       "title": "9. §",
       "content": "9. § (1) A számlázó programot fejlesztőként, forgalmazóként értékesítő adóalany köteles az általa értékesített számlázó programot annak neve, azonosítója, a vevő neve és az értékesítés időpontja szerint nyilvántartani. (2) A számlázó program fejlesztője, forgalmazója a számlázó programot kizárólag adóalanynak értékesítheti, aki vagy amely köteles az értékesítést megelőzően adóalanyiságát igazolni. A számlázó program fejlesztője, forgalmazója köteles a számlázó program értékesítéséről kibocsátott számlán feltüntetni a számlázó programot beszerző adóalany adószámát."
     },
     {
       "provision_ref": "s10",
+      "heading": "4. Számlázó programmal szembeni követelmények",
       "section": "10",
       "title": "10. §",
       "content": "10. § (1) A számlázó program értékesítésekor, rendelkezésre bocsátásakor az értékesítő, rendelkezésre bocsátó köteles a vevő, felhasználó részére átadni vagy egyéb módon rendelkezésére bocsátani a számlázó program fejlesztője által készített felhasználói dokumentációt, valamint tájékoztatnia kell a vevőt, felhasználót a számlázó program nevéről és azonosítójáról. (2) Az (1) bekezdés szerinti dokumentációnak tartalmaznia kell a számlázó program működésére, használatára vonatkozó részletes leírást és a számlázó program valamennyi funkciójának ismertetését. A számlázó program kizárólag a dokumentációban szereplő funkciókat hajthatja végre. (3) A számlázó program funkcióinak módosítása esetén az értékesítő, rendelkezésre bocsátó köteles gondoskodni arról, hogy a vevő, felhasználó rendelkezésére álljon az (1) bekezdés szerinti dokumentáció funkciómódosítást leíró kiegészítése, módosítása. (4) A számlázó programot használó adóalany az (1) bekezdés szerinti dokumentációt, valamint annak (3) bekezdése szerinti valamennyi kiegészítését, módosítását az ezen számlázó programmal kibocsátott számlában áthárított adó megállapításához való jog elévüléséig köteles megőrizni. Az adóalany ezen megőrzési kötelezettségének elektronikusan is eleget tehet. (5) A (2) és a (4) bekezdésben a dokumentáció tekintetében meghatározott kötelezettségek vonatkoznak a saját fejlesztésű programot használó adóalanyra is. (6) Amennyiben az (1) bekezdés szerinti dokumentáció nem magyar, német, francia vagy angol nyelvek bármelyikén készült, annak magyar nyelven történő rendelkezésre állásáról a) a számlázó programot értékesítő, rendelkezésre bocsátó köteles gondoskodni, feltéve, hogy belföldön nyilvántartásba vett adóalany, b) egyéb, az a) pont alá nem tartozó esetben a számlázó programot használó adóalany köteles gondoskodni. (7) Az (1) bekezdés szerinti dokumentáció magyar nyelvű fordítására az ezen dokumentációra vonatkozó rendelkezéseket kell alkalmazni."
     },
     {
       "provision_ref": "s11",
+      "heading": "4. Számlázó programmal szembeni követelmények",
       "section": "11",
       "title": "11. §",
       "content": "11. §"
     },
     {
       "provision_ref": "s11a",
+      "heading": "4. Számlázó programmal szembeni követelmények",
       "section": "11/A",
       "title": "11/A. §",
       "content": "11/A. § A számlázó programnak olyan önálló, de a programba beépített, „adóhatósági ellenőrzési adatszolgáltatás” elnevezésű funkcióval kell rendelkeznie, amelynek elindításával adatexport végezhető a) a kezdő és záró dátum (év, hónap, nap) megadásával meghatározható időszakban kibocsátott, illetve b) a kezdő és a záró számlasorszám megadásával meghatározható sorszámtartományba tartozó számlákra."
     },
     {
       "provision_ref": "s12",
+      "heading": "4. Számlázó programmal szembeni követelmények",
       "section": "12",
       "title": "12. §",
       "content": "12. § Az adóhatóság jogosult a számla kiállításának folyamatát úgy is ellenőrizni, hogy felügyelete alatt a számla kiállítója – próbajelleggel – bocsát ki számlát."
     },
     {
       "provision_ref": "s13",
+      "heading": "4. Számlázó programmal szembeni követelmények",
       "section": "13",
       "title": "13. §",
       "content": "13. §"
     },
     {
       "provision_ref": "s13a",
+      "heading": "4/A. Számlázó programok adatszolgáltatása",
       "section": "13/A",
       "title": "13/A. §",
       "content": "13/A. § (1) A számlázó programnak a gép-gép interfész használatához szükséges azonosító adatok megküldése mellett a kiállított számla, számlával egy tekintet alá eső okirat legalább az Áfa tv. 10. számú melléklet 4–5/C. pontjában meghatározottak szerinti adattartalmát a számla, számlával egy tekintet alá eső okirat kiállításakor azonnal, XML-formátumban, az állami adó- és vámhatóság közleményében meghatározott módon és adatszerkezetben, elektronikus úton továbbítania kell az állami adó- és vámhatóság részére. (2) A számlázó programmal történő adatszolgáltatás megkezdésének feltétele a gép-gép interfész használatához szükséges adatoknak az adatszolgáltatásra kötelezett adóalany állami adó- és vámhatósághoz tett bejelentésén alapuló nyilvántartásba vétele. (3) A számlázó programmal történő adatszolgáltatás akkor minősül teljesítettnek, ha az (1) bekezdés szerint történt a benyújtása, és a sikeres feldolgozást az állami adó- és vámhatóság rendszere visszaigazolta. (4) Ha az állami adó- és vámhatóság visszaigazolása alapján az adatszolgáltatás nem dolgozható fel, a hiba elhárítását követően az adatszolgáltatást meg kell ismételni. (5) Amennyiben az adatszolgáltatásra kötelezett adóalany az állami adó- és vámhatóság rendszerének sikeres feldolgozásra vonatkozó visszaigazolása ellenére észleli, hogy hibás adatszolgáltatás történt, vagy a szolgáltatott adat módosítása egyéb körülmény miatt válik utólag szükségessé, az adatszolgáltatást a hiba elhárítását vagy a módosításra okot adó körülmény bekövetkezését követően meg kell ismételni. Az ismételt adatszolgáltatást az adatszolgáltatásra kötelezett adóalanynak az állami adó- és vámhatóság rendszerében jóvá kell hagynia. (6) A (4)–(5) bekezdés szerinti hibás adatszolgáltatás esetén az adatszolgáltatásra kötelezett adóalany a javított adatszolgáltatást az állami adó- és vámhatóság rendszerében a kiállított számla, számlával egy tekintet alá eső okirat legalább az Áfa tv. 10. számú melléklet 4–5/C. pontjában meghatározottak szerinti adattartalmának manuális rögzítésével is megteheti. (7) Ha a (4)–(5) bekezdés szerinti hibás adatszolgáltatás észlelésének napjától számított 3 munkanapon belül a hiba elhárítása nem történt meg, akkor az adatszolgáltatásra kötelezett adóalany az adatszolgáltatást a hiba elhárulásáig a (6) bekezdésben foglaltak szerint köteles teljesíteni. (8) Ha a számlakibocsátásra kötelezett adóalany ezen kötelezettségének meghatalmazott útján tesz eleget, és meghatalmazottként a terméket beszerző, szolgáltatást igénybe vevő olyan személy, szervezet jár el, aki (amely) belföldön nem rendelkezik székhellyel, és a meghatalmazotti minőségében történő számlakiállítás alapjául szolgáló ügylettel kapcsolatban belföldön nyilvántartásba nem vett adóalany, a meghatalmazott által számlázó programmal kiállított számláról, számlával egy tekintet alá eső okiratról az (1) bekezdés szerinti adatszolgáltatási kötelezettség teljesíthető a meghatalmazott számlázó programjától eltérő számítástechnikai rendszerből is, feltéve, hogy az gép-gép kapcsolattal, elektronikus úton valósul meg. (9) A (8) bekezdés szerinti esetben az (1) bekezdés szerinti adatszolgáltatási kötelezettséget az (1) bekezdéstől eltérően a számla, számlával egy tekintet alá eső okirat kiállítását követő 6 napon belül kell teljesíteni."
     },
     {
       "provision_ref": "s13b",
+      "heading": "4/A. Számlázó programok adatszolgáltatása",
       "section": "13/B",
       "title": "13/B. §",
       "content": "13/B. § (1) Ha a számlázó program által kiállított számla, számlával egy tekintet alá eső okirat adatait fogadó elektronikus rendszerben üzemzavar történik, az állami adó- és vámhatóság az üzemzavarról és az üzemzavar elhárítását követően annak kezdő és megszűnési időpontjáról haladéktalanul közleményt tesz közzé honlapján. (2) Az állami adó- és vámhatóság az elektronikus rendszereinek karbantartás miatti leállítását megelőzően a karbantartási igény felmerülésével egyidejűleg tájékoztatást tesz közzé a honlapján a karbantartási célú üzemszünet várható kezdeti időpontjáról és tervezett tartamáról. (3) Ha a számla, számlával egy tekintet alá eső okirat kiállításának időpontjában a számla, számlával egy tekintet alá eső okirat adatait fogadó elektronikus rendszer üzemzavar, karbantartás vagy az internetszolgáltatás elégtelensége miatt nem érhető el, a számlázó programnak a kiállított számla, számlával egy tekintet alá eső okirat legalább az Áfa tv. 10. számú melléklet 4–5/C. pontjában meghatározottak szerinti adattartalmát az üzemzavar, karbantartás vagy az internetszolgáltatás elégtelensége megszűnését követő 24 órán belül kell az állami adó- és vámhatóság részére elektronikus úton továbbítania. (4) Ha a számlázó program a számla, számlával egy tekintet alá eső okirat kiállításának időpontjában a számla, számlával egy tekintet alá eső okirat adatainak szolgáltatására kötelezett adóalany rendszerének üzemzavara vagy az internetszolgáltatás elégtelensége miatt nem továbbítja az állami adó- és vámhatóság részére, a számlázó programnak az előállított számla, számlával egy tekintet alá eső okirat legalább az Áfa tv. 10. számú melléklet 4–5/C. pontjában meghatározottak szerinti adattartalmát az üzemzavar elhárulását követő 24 órán belül kell az állami adó- és vámhatóság részére elektronikus úton továbbítania. (5) A (4) bekezdéstől eltérően az adatszolgáltatásra kötelezett adóalany rendszerének 48 órát meghaladó üzemzavara vagy az internetszolgáltatás elégtelensége esetén ezt a tényt az adatszolgáltatásra kötelezett adóalanynak az állami adó- és vámhatóság rendszerében legkésőbb a 48 órás időtartam leteltekor jeleznie kell és az adatszolgáltatást ezen időtartam leteltétől számított 24 órán belül az állami adó- és vámhatóság rendszerében a kiállított számla, számlával egy tekintet alá eső okirat legalább az Áfa tv. 10. számú melléklet 4–5/C. pontjában meghatározottak szerinti adattartalmának manuális rögzítésével köteles teljesíteni. Amennyiben ezen 24 órás időkeret alatt az üzemzavar vagy az internetszolgáltatás elégtelensége nem hárul el, az időkeret az állami adó- és vámhatóság rendszerében tett ismételt bejelentéssel újabb 24 órával meghosszabbítandó mindaddig míg az üzemzavar, internetszolgáltatás elégtelensége fennáll."
     },
     {
       "provision_ref": "s13c",
+      "heading": "4/B. Adatszolgáltatás az állami adó- és vámhatóság útján továbbított számlakibocsátással",
       "section": "13/C",
       "title": "13/C. §",
       "content": "13/C. § (1) Az adóalany az Áfa tv. 10. számú melléklet 1–5/C. pontja szerinti adatszolgáltatási kötelezettségének eleget tehet úgy is, hogy az általa teljesített termékértékesítésről, szolgáltatásnyújtásról, ennek teljesítéséhez kapott előlegről kiállított elektronikus számlát, számlával egy tekintet alá eső okiratot az állami adó- és vámhatóság által erre a célra kialakított infrastruktúrán keresztül bocsátja a terméket beszerző, szolgáltatást igénybevevő rendelkezésére. (2) Az (1) bekezdés szerinti esetben az adatszolgáltatás akkor minősül teljesítettnek, ha a számla, számlával egy tekintet alá eső okirat adattartalmát a 13/A. és 13/B. § szerint, a 13/A. § (1) bekezdésében említett közleményben erre a célra meghatározott külön jelzést is alkalmazva, technikailag érvényes hash kóddal továbbították az állami adó- és vámhatóság részére, és a sikeres feldolgozást az állami adó- és vámhatóság az erre a célra kialakított infrastruktúra segítségével visszaigazolta. (3) Az (1) bekezdés alkalmazásának feltétele, hogy az elektronikus számla, számlával egy tekintet alá eső okirat mérete ne haladja meg a 13/A. § (1) bekezdése szerinti közleményben meghatározott méretkorlátot. (4) Az (1) bekezdés nem alkalmazható, amennyiben a) a terméket beszerző, szolgáltatást igénybevevő nem adóalany természetes személy, vagy b) a számlával egy tekintet alá eső okirat olyan számla adattartalmát módosítja vagy érvényteleníti, amelyről az adatszolgáltatás nem az (1) és (2) bekezdés szerint történt. (5) Az állami adó- és vámhatóság lehetővé teszi, hogy az általa erre a célra kialakított infrastruktúrán keresztül az (1)–(4) bekezdésben foglaltaknak megfelelően továbbított számla, számlával egy tekintet alá eső okirat XML állományát az állami adó- és vámhatóság által megállapított adószámmal, csoportazonosító számmal rendelkező terméket beszerző, szolgáltatást igénybevevő személy, szervezet a feltöltéssel mindenben megegyező tartalommal és formában lekérdezze és letöltse. A számla, számlával egy tekintet alá eső okirat rendelkezésre bocsátása megtörténik a számla, számlával egy tekintet alá eső okirat XML állományának lekérdezhetővé és letölthetővé válásával. (6) Az állami adó- és vámhatóság által kialakított infrastruktúra (1)–(5) bekezdésben foglaltak szerinti használata nem érinti a számla kibocsátására kötelezett adóalanynak és a számlát befogadó személynek, szervezetnek a számlázással és annak megőrzésével kapcsolatos jogait és kötelezettségeit. A (3), (4) és (7) bekezdésben foglaltaknak történő megfelelés a számla kibocsátására kötelezett adóalany felelőssége. (7) Az (1)–(4) bekezdés alkalmazása szerinti adatszolgáltatásra a 13/A. § (5)–(7) bekezdése és a 13/B. § (4) és (5) bekezdése nem alkalmazható."
     },
     {
       "provision_ref": "s14",
+      "heading": "5. Az elektronikus adatcsererendszer használata",
       "section": "14",
       "title": "14. §",
       "content": "14. § Ha a felek az elektronikus számlát elektronikus adatcsererendszerben (a továbbiakban: EDI) elektronikus adatként kívánják létrehozni és továbbítani, az EDI alkalmazására és használatára az Áfa tv. 175. § (3) bekezdés a) pontjában előírt előzetes és írásos megállapodási kötelezettségüknek az 1. mellékletben meghatározott szerződés megkötésével is eleget tehetnek."
     },
     {
       "provision_ref": "s15",
+      "heading": "6. Számlakibocsátásra kötelezett meghatalmazottjára vonatkozó különös szabályok",
       "section": "15",
       "title": "15. §",
       "content": "15. § (1) A számlakibocsátásra kötelezett meghatalmazottjaként eljáró személy, illetve szervezet által kibocsátott számlának – az e rendeletben meghatározott egyéb feltételek teljesülése mellett – az alábbiakat kell teljesítenie: a) papír alapon kibocsátott számla esetében a meghatalmazott a számla másolatát haladéktalanul eljuttatja a számlakibocsátásra kötelezettnek, elektronikus számla esetében pedig elektronikus formában bocsátja haladéktalanul a számlakibocsátásra kötelezett rendelkezésére; b) a számlázó programmal előállított számla esetében a számlakibocsátásra kötelezett és meghatalmazottja előzetesen és írásban megállapodnak a számla előállítása során alkalmazott sorszámtartományról, amelyet a számlakibocsátásra kötelezett is köteles nyilvántartásában rögzíteni. (2) Az a személy, szervezet, aki vagy amely egyidejűleg több számlakibocsátásra kötelezett meghatalmazottjaként jár el, az (1) bekezdésben meghatározott kötelezettségeknek megbízónként elkülönített nyilvántartás vezetésével tesz eleget."
     },
     {
       "provision_ref": "s16",
+      "heading": "7. A számítógéppel előállított nyugta",
       "section": "16",
       "title": "16. §",
       "content": "16. § (1) A számítógéppel előállított nyugtával szemben követelmény, hogy a program a sorszámozást kihagyás és ismétlés nélkül biztosítsa. (2) Az (1) bekezdés szerinti program értékesítésekor az értékesítő köteles a vevő részére átadni vagy egyéb módon rendelkezésére bocsátani ezen program fejlesztője által készített felhasználói dokumentációt. (3) A (2) bekezdés szerinti dokumentációnak tartalmaznia kell a program működésére, használatára vonatkozó részletes leírást és a program valamennyi funkciójának ismertetését. A program kizárólag a dokumentációban szereplő funkciókat hajthatja végre. (4) A programot használó adóalany a (2) bekezdés szerinti dokumentációt az ezen programmal kibocsátott nyugta kibocsátását magában foglaló évtől számított ötödik év végéig köteles megőrizni. Az adóalany ezen megőrzési kötelezettségének elektronikusan is eleget tehet. (5) A (3) és (4) bekezdésben a dokumentáció tekintetében meghatározott kötelezettségek vonatkoznak a saját fejlesztésű programot használó adóalanyra is. (6) Amennyiben a (2) bekezdés szerinti dokumentáció nem magyar, német, francia vagy angol nyelvek bármelyikén készült, annak magyar nyelven történő rendelkezésre állásáról a) az (1) bekezdés szerinti programot értékesítő, rendelkezésre bocsátó köteles gondoskodni, feltéve, hogy belföldön nyilvántartásba vett adóalany, b) egyéb, az a) pont alá nem tartozó esetben az (1) bekezdés szerinti programot használó adóalany köteles gondoskodni. (7) A (2) bekezdés szerinti dokumentáció magyar nyelvű fordítására az ezen dokumentációra vonatkozó rendelkezéseket kell alkalmazni."
     },
     {
       "provision_ref": "s17",
+      "heading": "8. Másolatkészítés és megőrzés",
       "section": "17",
       "title": "17. §",
       "content": "17. § (1) A számlázó programmal előállított és papírra nyomtatott számla, valamint a számítógéppel előállított és papírra nyomtatott nyugta kibocsátónál maradó példánya – papírra nyomtatás helyett – elektronikus adatállományként is megőrizhető, feltéve, hogy a megőrzés a digitális archiválás szabályairól szóló 1/2018. (VI. 29.) ITM rendelet rendelkezései szerint történik. (2) A digitális állampolgárság egyes szabályairól szóló Korm. rendelet előírásai szerint kell eljárni a) nyomtatvány felhasználásával kibocsátott számláról és nyugtáról, továbbá papírra nyomtatott számláról és nyugtáról − ideértve a pénztárgéppel és taxaméterrel kiállított számlát és nyugtát is − történő elektronikus másolatkészítés során, valamint b) a papír alapon létrehozott, de elektronikus számlaként kibocsátott számláknak az elektronikus formátumba történő átkonvertálásánál."
     },
     {
       "provision_ref": "s18",
+      "heading": "9. Számla és nyugta ellenőrzése",
       "section": "18",
       "title": "18. §",
       "content": "18. § (1) Az elektronikus formában megőrzött számla és nyugta ellenőrzése során az adóalany köteles az adóhatóság részére a) a helyszínen biztosítani a számla és a nyugta olvashatóságához szükséges technikai eszközöket, b) rendelkezésre bocsátani az a) pontban említett eszközök használatára vonatkozó dokumentációt, továbbá c) megadni az a) pontban említett eszközök használatához szükséges felvilágosítást. (2) Az elektronikus formában megőrzött számla és nyugta ellenőrzése során az adóalany köteles az adóhatóság részére elektronikus kimenetet, és az adatok külső adathordozóra történő archiválását biztosítani."
     },
     {
       "provision_ref": "s19",
+      "heading": "9. Számla és nyugta ellenőrzése",
       "section": "19",
       "title": "19. §",
       "content": "19. § Adóhatósági ellenőrzés céljából az adóalany az xml formátumban megőrzött számla adatait a 2. melléklet szerint és a 3. mellékletben meghatározott adatszerkezetben, az egyéb elektronikus formában megőrzött számla esetében a 2. melléklet szerint és a 3. mellékletben meghatározott adatszerkezetben, vagy pdf formátumban köteles rendelkezésre bocsátani."
     },
     {
       "provision_ref": "s20",
+      "heading": "10. Záró rendelkezések",
       "section": "20",
       "title": "20. §",
       "content": "20. § (1) Ez a rendelet – a (2)–(3) bekezdésben foglalt kivétellel – 2014. július 1-jén lép hatályba. (2) A 11. §, a 13. § és a 21. § 2014. október 1-jén lép hatályba. (3) A 18. § (2) bekezdése, a 19. §, a 22. §, 26. § valamint a 2. és a 3. melléklet 2015. július 1-jén lép hatályba."
     },
     {
       "provision_ref": "s21",
+      "heading": "10. Záró rendelkezések",
       "section": "21",
       "title": "21. §",
       "content": "21. §"
     },
     {
       "provision_ref": "s22",
+      "heading": "10. Záró rendelkezések",
       "section": "22",
       "title": "22. §",
       "content": "22. § Az elektronikus számlával kapcsolatos egyes rendelkezésekről szóló 46/2007. (XII. 29.) PM rendelet 2015. június 30-án hatályos rendelkezéseit a 2015. június 30-ig kibocsátott elektronikus számlák tekintetében is alkalmazni kell."
     },
     {
       "provision_ref": "s23",
+      "heading": "10. Záró rendelkezések",
       "section": "23",
       "title": "23. §",
       "content": "23. § A 14. § és az 1. melléklet az elektronikus adatcsere jogi vonatkozásairól szóló 1994. október 19-i 1994/820/EK bizottsági ajánlásnak való megfelelést szolgálja."
     },
     {
       "provision_ref": "s24",
+      "heading": "10. Záró rendelkezések",
       "section": "24",
       "title": "24. §",
       "content": "24. § A rendelet tervezetének a műszaki szabványok és szabályok terén történő információszolgáltatási eljárás és az információs társadalom szolgáltatásaira vonatkozó szabályok megállapításáról szóló, 1998. június 22-i 98/34/EK európai parlamenti és tanácsi irányelv 8–10. cikke szerinti előzetes bejelentése megtörtént."
     },
     {
       "provision_ref": "s25",
+      "heading": "10. Záró rendelkezések",
       "section": "25",
       "title": "25. §",
       "content": "25. §"
     },
     {
       "provision_ref": "s26",
+      "heading": "10. Záró rendelkezések",
       "section": "26",
       "title": "26. §",
       "content": "26. §"
     },
     {
       "provision_ref": "s27",
+      "heading": "10. Záró rendelkezések",
       "section": "27",
       "title": "27. §",
       "content": "27. § E rendeletnek az egyes közvetett adózási tárgyú PM és NGM rendeletek módosításáról szóló 45/2014. (XII. 30.) NGM rendelettel (a továbbiakban: Mód. rendelet) módosított 10. § (1) bekezdését és 16. § (2) bekezdését, valamint a Mód. rendelettel megállapított 10. § (6) és (7) bekezdését, 16. § (6) és (7) bekezdését ezen rendelkezések hatálybalépése előtt értékesített, használatba vett programok esetében is alkalmazni lehet."
     },
     {
       "provision_ref": "s28",
+      "heading": "10. Záró rendelkezések",
       "section": "28",
       "title": "28. §",
       "content": "28. § A 2028. június 30-áig pénztárgéppel kibocsátott nyugták esetén a megőrzési kötelezettség az adóügyi ellenőrző egység 2033. június 30-ig történő megőrzésével teljesíthető."

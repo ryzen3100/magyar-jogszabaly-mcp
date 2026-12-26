@@ -24,6 +24,7 @@ type DocumentSeed struct {
 type ProvisionSeed struct {
 	ProvisionRef string         `json:"provision_ref"`
 	Chapter      string         `json:"chapter,omitempty"`
+	Heading      string         `json:"heading,omitempty"` // the headings right above the section
 	Section      string         `json:"section"`
 	Title        string         `json:"title,omitempty"`
 	Content      string         `json:"content"`

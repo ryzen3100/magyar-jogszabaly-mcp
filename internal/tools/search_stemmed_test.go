@@ -17,6 +17,7 @@ func newStemmedDB(t *testing.T) func(args string) ([]SearchLegislationResult, Re
 	t.Helper()
 	type provision struct {
 		Ref     string `json:"provision_ref"`
+		Heading string `json:"heading"`
 		Section string `json:"section"`
 		Content string `json:"content"`
 	}
@@ -26,15 +27,16 @@ func newStemmedDB(t *testing.T) func(args string) ([]SearchLegislationResult, Re
 		provisions    []provision
 	}{
 		"mt": {"2012. évi I. törvény a munka törvénykönyvéről", "in_force", []provision{
-			{"s1", "1", "1. § E törvény a munkavégzés szabályait állapítja meg."},
-			{"s107", "107", "107. § " + strings.Repeat("Bevezető rendelkezés. ", 40) + "Rendkívüli munkaidő a munkaidő-beosztástól eltérő munkaidő."},
-			{"s1mellklet", "1. melléklet", "Rendkívüli munkaidő, rendkívüli munkaidő, rendkívüli munkaidő."},
+			{"s1", "", "1", "1. § E törvény a munkavégzés szabályait állapítja meg."},
+			{"s107", "", "107", "107. § " + strings.Repeat("Bevezető rendelkezés. ", 40) + "Rendkívüli munkaidő a munkaidő-beosztástól eltérő munkaidő."},
+			{"s117", "58. Az alapszabadság", "117", "117. § A munkavállalónak évente húsz munkanap jár."},
+			{"s1mellklet", "", "1. melléklet", "Rendkívüli munkaidő, rendkívüli munkaidő, rendkívüli munkaidő."},
 		}},
 		"szja": {"1995. évi CXVII. törvény a személyi jövedelemadóról", "amended", []provision{
-			{"s8", "8", "8. § Az adó mértéke az adóalap 15 százaléka."},
+			{"s8", "", "8", "8. § Az adó mértéke az adóalap 15 százaléka."},
 		}},
 		"regi": {"1992. évi XXII. törvény a Munka Törvénykönyvéről", "repealed", []provision{
-			{"s127", "127", "127. § A rendkívüli munkaidő a túlmunka."},
+			{"s127", "", "127", "127. § A rendkívüli munkaidő a túlmunka."},
 		}},
 	} {
 		data, err := json.Marshal(map[string]any{"id": id, "type": "statute", "title": doc.title,
@@ -84,6 +86,12 @@ func TestStemmedSearch(t *testing.T) {
 			if r.DocumentID == "regi" {
 				t.Error("a repealed law is among the results")
 			}
+		}
+	})
+	t.Run("the heading finds its section", func(t *testing.T) {
+		got, _ := search(`{"query": "alapszabadság"}`)
+		if len(got) == 0 || got[0].ProvisionRef != "s117" || got[0].Heading == nil || *got[0].Heading != "58. Az alapszabadság" {
+			t.Errorf("got %+v, want s117 with its heading", got)
 		}
 	})
 	t.Run("amended laws are in force", func(t *testing.T) {

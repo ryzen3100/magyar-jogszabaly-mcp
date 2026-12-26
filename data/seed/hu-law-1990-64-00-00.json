@@ -129,6 +129,7 @@
     {
       "provision_ref": "s42",
       "chapter": "VIII. Fejezet - A választás rendszere és az eredmény megállapítása",
+      "heading": "Kislistás választás",
       "section": "42",
       "title": "42. §",
       "content": "42. § (1) A 10 000 vagy ennél kevesebb lakosú településeken a képviselőket kislistán választják. Ha kevesebb jelölt indul, mint a 8. § alapján megválasztható képviselők száma, a választás nem tartható meg, és időközi választást kell kitűzni. (2) A szavazólapon a választópolgár legfeljebb annyi jelöltre szavazhat, ahány tagja a képviselőtestületnek lehet. (3) (4) Képviselők azok a jelöltek lesznek, akik a megválasztható képviselők száma (8. §) szerint a legtöbb szavazatot kapták. (5) Szavazategyenlőség esetén sorsolással kell megállapítani, hogy az egyenlő számú szavazatot elért jelöltek közül melyik szerez mandátumot. (6) Ha a választáson az e törvényben meghatározottnál kevesebb képviselőt választanak meg, a be nem töltött képviselői helyekre időközi választást kell kiírni. (7) Ha a kislista jelöltjét polgármesternek is megválasztották, a kislistáról törölni kell, és helyébe a legtöbb szavazatot elért jelölt lép. (8)"
@@ -136,6 +137,7 @@
     {
       "provision_ref": "s43",
       "chapter": "VIII. Fejezet - A választás rendszere és az eredmény megállapítása",
+      "heading": "Vegyes választási rendszer",
       "section": "43",
       "title": "43. §",
       "content": "43. § (1) A fővárosi kerületekben és a 10 000-nél több lakosú településen a képviselők egy részét egyéni választókerületekben választják, másik része kompenzációs listáról jut mandátumhoz. (2) A választópolgárok az egyéni szavazólappal az egyéni választókerületi jelöltekre szavaznak."
@@ -143,6 +145,7 @@
     {
       "provision_ref": "s44",
       "chapter": "VIII. Fejezet - A választás rendszere és az eredmény megállapítása",
+      "heading": "Vegyes választási rendszer",
       "section": "44",
       "title": "44. §",
       "content": "44. § (1) Az egyéni választókerületekben az a jelölt lesz képviselő, aki a legtöbb érvényes szavazatot kapta. (2) Ha az egyéni választókerületben a választást azért nem lehetett megtartani, mert nem volt jelölt, továbbá, ha a legtöbb szavazatot két vagy több jelölt egyenlő számú szavazattal érte el, időközi választást kell kitűzni. (3) Egy-egy kompenzációs lista a település egyéni választókerületeiből összesített töredékszavazatok arányában kap mandátumot. Töredékszavazatnak minősül az egyéni választókerületben a jelölő szervezet jelöltjére leadott olyan szavazat, amellyel nem szereztek mandátumot. Ha a közös jelöltek jelölő szervezeteinek nincs közös kompenzációs listája és a közös jelölt nem lett képviselő, akkor a töredékszavazatok a közös jelöltet állító jelölő szervezetek száma szerinti arányban oszlanak meg a jelölő szervezetek önálló listái között. A töredékszavazatok felosztásánál a kiszámított szavazathányad egész része kerül fel az önálló kompenzációs listára. Ha valamely érintett jelölő szervezetnek nincs önálló kompenzációs listája, akkor a töredékszavazat reá eső része elvész."
@@ -150,6 +153,7 @@
     {
       "provision_ref": "s45",
       "chapter": "VIII. Fejezet - A választás rendszere és az eredmény megállapítása",
+      "heading": "Vegyes választási rendszer",
       "section": "45",
       "title": "45. §",
       "content": "45. § (1) A lista — a (4) bekezdésben levő számítási mód alapján — a szavazatok arányában kap mandátumot. (2) A kompenzációs listáról a jelöltek a bejelentés sorrendjében kapnak mandátumot. A kieső jelölt helyébe a sorrendben utána következő jelölt lép. Ha a lista jelöltjét polgármesternek vagy az egyéni választókerületben képviselőnek választották, a listáról törölni kell. (3) Ha Budapesten a jelölt egy fővárosi kerületi listáról és egy fővárosi listáról egyaránt mandátumot kapna, úgy nyilatkoznia kell, hogy melyiket fogadja el. Amelyik listáról nem fogadta el a mandátumot, arról a listáról törölni kell. (4) A számítás módja: a) Össze kell állítani egy táblázatot, amelyben minden lista neve alatt képezni kell egy számoszlopot. A számoszlop első száma az adott lista szavazatainak száma elosztva 1,5-del, a következő számok a harmada, ötöde, hetede stb. b) A táblázat segítségével lehet kiosztani a mandátumokat. Meg kell keresni a táblázatban előforduló legnagyobb számot, és amelyik lista számoszlopában találjuk meg azt, az a lista kap egy mandátumot. Ezt követően meg kell keresni a következő legnagyobb számot. Amelyik lista oszlopában találjuk, az a lista kap egy mandátumot. Ezt az eljárást kell folytatni mindaddig, míg kiosztásra kerül az összes mandátum. Ha a táblázatban előforduló legnagyobb szám keresésekor egyenlő legnagyobb számok vannak, akkor az a lista kap mandátumot, amelyik még addig nem szerzett mandátumot, illetőleg, amelyik kevesebb mandátumot kapott, végezetül, amelyik a listasorsolásnál kisebb sorszámot kapott. (5) Ha egy kompenzációs lista több mandátumot kap, mint a listán szereplő személyek száma, a mandátum betöltetlen marad."
@@ -268,42 +272,36 @@
     },
     {
       "provision_ref": "s1mellklet",
-      "chapter": "XV. Fejezet - Értelmező és záró rendelkezések",
       "section": "1. melléklet",
       "title": "1. melléklet",
       "content": "1. számú melléklet az 1990: LXIV. törvényhez"
     },
     {
       "provision_ref": "s2mellklet",
-      "chapter": "XV. Fejezet - Értelmező és záró rendelkezések",
       "section": "2. melléklet",
       "title": "2. melléklet",
       "content": "2. számú melléklet az 1990. évi LXIV. törvényhez"
     },
     {
       "provision_ref": "s3mellklet",
-      "chapter": "XV. Fejezet - Értelmező és záró rendelkezések",
       "section": "3. melléklet",
       "title": "3. melléklet",
       "content": "3. számú melléklet az 1990. évi LXIV. törvényhez A listaindításhoz szükséges egyéni választókerületi jelölések száma ---------------------------------- A településen az egyéni azoknak választó- a választókerületeknek kerületek a száma, amelyekben száma az egyéni jelöltállítás a listaindítás feltétele ------------------------------------ 10 2 14 3 15 3 16 4 70 000 lakos felett minden további 10 000 lakos után eggyel nő az egyéni választókerületben választott, és minden további 15 000 lakos után eggyel nő a listás képviselők száma. A listaindításhoz szükséges egyéni választókerületi jelölések számának megállapításakor törtszám esetén mindig lefelé kell kerekíteni."
     },
     {
       "provision_ref": "s4mellklet",
-      "chapter": "XV. Fejezet - Értelmező és záró rendelkezések",
       "section": "4. melléklet",
       "title": "4. melléklet",
       "content": "4. számú melléklet az 1990. évi LXIV. törvényhez Megyei közgyűlés tagjainak száma -------------------------------------------------- Megyenév A 10 000 10 000 közgyűlés lakos lakos tagjainak feletti alatti száma településekre jutó képviselő -------------------------------------------------- Baranya 40 11 29 Bács-Kiskun 46 19 27 Békés 40 18 22 Borsod-Abaúj-Zemplén 59 19 40 Csongrád 40 15 25 Fejér 40 6 34 Győr-Moson-Sopron 41 9 32 Hajdú-Bihar 40 16 24 Heves 40 10 30 Jász-Nagykun-Szolnok 40 18 22 Komárom-Esztergom 40 18 22 Nógrád 40 10 30 Pest 80 42 38 Somogy 40 9 31 Szabolcs-Szatmár-Bereg 48 9 39 Tolna 41 15 26 Vas 40 11 29 Veszprém 40 16 24 Zala 40 5 35"
     },
     {
       "provision_ref": "s5mellklet",
-      "chapter": "XV. Fejezet - Értelmező és záró rendelkezések",
       "section": "5. melléklet",
       "title": "5. melléklet",
       "content": "5. számú melléklet az 1990. évi LXIV. törvényhez"
     },
     {
       "provision_ref": "s6mellklet",
-      "chapter": "XV. Fejezet - Értelmező és záró rendelkezések",
       "section": "6. melléklet",
       "title": "6. melléklet",
       "content": "6. számú melléklet az 1990. évi LXIV. törvényhez"

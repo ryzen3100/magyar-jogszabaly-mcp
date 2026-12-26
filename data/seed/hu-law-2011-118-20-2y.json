@@ -9,78 +9,91 @@
   "provisions": [
     {
       "provision_ref": "s1",
+      "heading": "1. Hatály",
       "section": "1",
       "title": "1. §",
       "content": "1. § (1) E rendelet hatálya a) a benzin tárolására, illetve egy tárolóteleptől egy másikhoz, vagy egy tárolóteleptől egy töltőállomáshoz történő feltöltése és szállítása során használt műveletekre, berendezésekre, járművekre és hajókra, valamint b) a gépjárművek töltőállomásokon történő üzemanyag-feltöltésekor kibocsátott benzingőz mennyiségének csökkentésére terjed ki. (2) E rendelet hatálya a legfeljebb 100 m3/év forgalmú, valamint a kizárólag új gépjárművek előállításával vagy szállításával összefüggésben használt töltőállomásra nem terjed ki."
     },
     {
       "provision_ref": "s2",
+      "heading": "2. Értelmező rendelkezések",
       "section": "2",
       "title": "2. §",
       "content": "2. § 1. I. fázisú benzingőz-visszanyerő rendszer: a benzingőzökből benzin visszanyerésére szolgáló berendezés egy tárolótelepen lévő minden puffertartály-rendszert is beleértve, ideértve az olyan berendezést, amely benzin tárolásakor és a tárolótelepekről a töltőállomások részére történő elosztásakor benzingőz kibocsátásának megakadályozására és visszavezetésére szolgál; 2. II. fázisú benzingőz-visszanyerő rendszer: olyan berendezés, amely a töltőállomáson történő benzin-feltöltéskor a gépjármű üzemanyag-tartályából kiszorított benzingőzt eljuttatja a töltőállomáson lévő tárolótartályba, vagy vissza a benzinkútoszlopba, viszonteladás céljából; 3. benzin: adalékanyagokkal ellátott vagy adalékok nélküli, 27,6 kPa vagy ennél nagyobb Reid-gőznyomású szénhidrogén származék, amelyet gépjárművek számára üzemanyagként való használatára szántak, a cseppfolyós propán-bután gáz (LPG) kivételével; 4. benzingőz: a benzinből elpárolgó gáznemű vegyületek összessége; 5. benzingőz befogási hatékonyság: a II. fázisú benzingőz-visszanyerő rendszer által befogott benzingőz mennyiségének és az ilyen rendszer hiányában egyébként a légkörbe kibocsátott benzingőz mennyiségének aránya, százalékban kifejezve; 6. benzingőz/benzin arány: a II. fázisú benzingőz-visszanyerő rendszeren áthaladó benzingőz légköri nyomáson mért térfogatának és a kútoszlopnál mért benzin térfogatának az aránya; 7. 8. felújítás: meglévő töltőállomás műtárgyainak olyan átalakítása, amely az éghető folyadékok és olvadékok tárolótartályairól szóló miniszteri rendelet szerint létesítési vagy használatbavételi engedély birtokában végezhető el; 9. forgalom: a szállító tartályokból a töltőállomásra lefejtett benzin éves mennyisége, amelyet az egy naptári évnél hosszabb ideje működő töltőállomásoknál az előző évben lefejtett mennyiség alapján, az ennél rövidebb ideje működő vagy engedélyezés alatt álló töltőállomásoknál a tervezett éves lefejtésre kerülő mennyiség alapján kell meghatározni; 10. hajó: a víziközlekedésről szóló törvény szerinti, kizárólag vagy jellemzően belvízi utakon közlekedő hajó; 11. meglévő töltőállomás: olyan töltőállomás, amely 2012. január 1-je előtt kapott elvi építési, építési, használatbavételi vagy fennmaradási engedélyt; 12. pontforrás: a levegő védelméről szóló kormányrendelet szerinti légszennyező pontforrás; 13. szállítótartály: benzin tárolótelepek közötti, illetve tárolótelepről a töltőállomásra való szállítására használt közúti, vasúti vagy vízi úton szállított tartály; 14. tárolóberendezés: a tárolótelepen vagy töltőállomáson a benzin tárolására használt telepített tartály; 15. tárolótelep: a benzin tárolására, és annak közúti tartálykocsiba, vasúti tartálykocsiba vagy hajóba való töltésére használt létesítmény, beleértve a létesítmény helyszínén lévő minden tárolóberendezést is; 16. töltőállomás: minden olyan létesítmény, amelynél helyhez kötött tároló tartályból benzint töltenek be a gépjármű üzemanyagtartályába; 17. töltőberendezés: benzin szállítótartályokba való töltésére szolgáló, tárolótelepen lévő berendezés, amely ha közúti tartálykocsihoz használandó, egy vagy több töltőhelyből állhat; 18. töltőhely: tárolótelepen lévő szerkezet, amelynél egy adott időpontban csak egyetlen közúti tartálykocsiba tölthető benzin; 19. új töltőállomás: olyan töltőállomás, amely a 11. pont szerint nem minősül meglévő töltőállomásnak; 20. véggázkezelő berendezés: az a berendezés és műszaki eljárás, így különösen a gőzvisszatartó berendezés (úszófedeles tartály), adszorpciós eljárás vagy véggázégetés, amellyel a tárolóberendezésből vagy szállítótartályból kilépő levegő benzingőz tartalmát csökkentik."
     },
     {
       "provision_ref": "s3",
+      "heading": "3. A tárolótelepekre vonatkozó előírások",
       "section": "3",
       "title": "3. §",
       "content": "3. § A tárolóberendezést az 1. melléklet szerinti követelményeknek megfelelően kell tervezni és üzemeltetni."
     },
     {
       "provision_ref": "s4",
+      "heading": "4. A szállítótartályokra vonatkozó előírások",
       "section": "4",
       "title": "4. §",
       "content": "4. § (1) A szállítótartályt, a töltő- és ürítőberendezést a 2. melléklet szerinti követelményekkel összhangban kell megtervezni és üzemeltetni. (2) Az alsó töltésű közúti tartálykocsikat, valamint azok töltőállomásait úgy kell tervezni, kialakítani és üzemeltetni, hogy megfeleljenek a 3. melléklet szerinti követelményeknek."
     },
     {
       "provision_ref": "s5",
+      "heading": "5. A töltőállomásokra vonatkozó előírások",
       "section": "5",
       "title": "5. §",
       "content": "5. § A töltőállomásokon lévő töltő- és tárolóberendezéseket úgy kell tervezni, kialakítani és üzemeltetni, hogy megfeleljenek a 4. melléklet szerinti követelményeknek."
     },
     {
       "provision_ref": "s6",
+      "heading": "6. Eljárási szabályok",
       "section": "6",
       "title": "6. §",
       "content": "6. § (1) (2) A tárolóberendezések és szállítótartályok benzingőz-visszanyerő és véggázkezelő rendszerére a rendeletben előírt követelmények betartását az üzemeltetőnek saját költségén kétévente a a műszaki biztonsági feladatkörében eljáró fővárosi és megyei kormányhivatal járási (fővárosi kerületi) hivatalával (a továbbiakban: műszaki biztonsági hatóság) igazoltatni kell. (3) Az üzemeltetőnek a kútfejek benzingőz-visszanyerő rendszerére a 4. mellékletben előírt követelmények betartását a műszaki biztonsági hatósággal saját költségén, évente igazoltatni kell. A műszaki biztonsági hatóság az igazolás kiállítása során a vizsgálatról készített jegyzőkönyvet aláírással és bélyegzőlenyomattal látja el. (4) A pontforrásnak minősülő véggázkezelő és egyéb műszaki megoldású berendezés üzemeltetőjének a megengedett kibocsátási határérték betartását kétévente saját költségén, akkreditált laboratóriummal ellenőriztetnie kell, és az erről készült jegyzőkönyvet a környezetvédelmi hatóságnak meg kell küldenie. (5) Az automatikus monitoring rendszer üzemeltetése esetén a benzingőz befogási hatékonyság igazoltatását – a (3) bekezdéstől eltérően – három évente legalább egyszer kell elvégezni. (6) Az üzemeltetőnek a benzingőz-visszanyerő és véggázkezelő rendszer megfelelőségét az üzembe helyezés során a műszaki biztonsági hatósággal ellenőriztetni és igazoltatni kell. Az erről készült jegyzőkönyvet a hatóság megküldi a környezetvédelmi hatóság részére. (7) A pontforrásnak minősülő véggázkezelő és egyéb műszaki megoldású berendezés esetén a megengedett határérték betartását az üzembe helyezés során az üzemeltetőnek akkreditált laboratóriummal ellenőriztetnie kell, és a jegyzőkönyvet meg kell küldenie a környezetvédelmi hatóságnak. (8) A vizsgálatok dokumentációját az üzemeltetés helyén 5 évig meg kell őrizni."
     },
     {
       "provision_ref": "s7",
+      "heading": "7. Nyilvántartás",
       "section": "7",
       "title": "7. §",
       "content": "7. § (1) A környezetvédelmi hatóság a benzingőz-visszanyerő, véggázkezelő és a pontforrásnak minősülő véggázkezelő berendezésekről, rendszerekről nyilvántartást vezet. (2) Az (1) bekezdés szerinti nyilvántartás a benzingőz-visszanyerő vagy véggázkezelő rendszer telepítésének helyét (EOV koordinátákkal) és idejét, a kútfejek számát, valamint az ezekhez tartozó automata monitoring rendszerek felsorolását tartalmazza."
     },
     {
       "provision_ref": "s7a",
+      "heading": "7/A. Az európai uniós tájékoztatási kötelezettség",
       "section": "7/A",
       "title": "7/A. §",
       "content": "7/A. § A 94/63/EK európai parlamenti és tanácsi irányelv 3. cikk (1) bekezdése, 4. cikk (1) bekezdése, valamint 9. cikke szerinti tájékoztatási és jelentési kötelezettség teljesítéséről a környezetvédelemért felelős miniszter gondoskodik."
     },
     {
       "provision_ref": "s8",
+      "heading": "8. Jogkövetkezmények",
       "section": "8",
       "title": "8. §",
       "content": "8. § (1) Ha a műszaki biztonsági hatóság az ellenőrzése során az e rendeletben foglalt követelményektől eltérő működést tapasztal, ideértve az igazoltatási és ellenőrzési kötelezettség elmulasztását is, akkor az ellenőrzésről készített jegyzőkönyvet megküldi a környezetvédelmi hatóságnak. (2) A környezetvédelmi hatóság az ellenőrzése során az e rendeletben foglalt követelményektől eltérően működtetett berendezések esetén – ideértve az igazoltatási és ellenőrzési kötelezettség elmulasztását is – a levegő védelméről szóló kormányrendelet szerinti jogkövetkezményeket alkalmazza."
     },
     {
       "provision_ref": "s9",
+      "heading": "9. Záró és átmeneti rendelkezések",
       "section": "9",
       "title": "9. §",
       "content": "9. § (1) Ez a rendelet – a (2) és (3) bekezdésben foglalt kivétellel – 2012. január 1-jén lép hatályba. (2) Az 1. melléklet 9. pontja 2013. január 1-jén lép hatályba. (3) A 4. melléklet 8. pontja 2015. január 1-jén lép hatályba."
     },
     {
       "provision_ref": "s9a",
+      "heading": "9. Záró és átmeneti rendelkezések",
       "section": "9/A",
       "title": "9/A. §",
       "content": "9/A. § (1) A 4. melléklet 7. pontja szerinti automata monitoring rendszert: a) új töltőállomások kútoszlopaira a töltőállomás létesítése során, b) meglévő töltőállomások kútoszlopaira a töltőállomás felújítása során, de legkésőbb 2016. december 31-ig kell felszerelni. (2) E rendeletnek a benzin tárolásából, elosztásából és töltőállomáson a gépjármű feltöltéséből származó illékony szerves vegyület (VOC) csökkentéséről szóló 118/2011. (XII. 15.) VM rendelet módosításáról szóló 38/2014. (IV. 4.) VM rendelettel (a továbbiakban: Módr. 1.) megállapított rendelkezéseit a Módr. 1. hatálybalépésekor folyamatban lévő ügyekben is alkalmazni kell."
     },
     {
       "provision_ref": "s10",
+      "heading": "9. Záró és átmeneti rendelkezések",
       "section": "10",
       "title": "10. §",
       "content": "10. § Ez a rendelet a) az illékony szerves vegyületeknek (VOC) a benzin tárolásából és tárolótelepekről töltőállomások részére történő elosztásából származó kibocsátása csökkentéséről szóló, 1994. december 20-i 94/63/EK európai parlamenti és tanácsi irányelvnek, b) a gépjárművek töltőállomásokon történő üzemanyag-feltöltésekor kibocsátott benzingőz II. fázisú visszanyeréséről szóló, 2009. október 21-i 2009/126/EK európai parlamenti és tanácsi irányelvnek, valamint c) a gépjárművek töltőállomásokon történő üzemanyag-feltöltésekor kibocsátott benzingőz II. fázisú visszanyeréséről szóló 2009/126/EK irányelvnek a műszaki fejlődéshez való hozzáigazítása céljából történő módosításáról szóló, 2014. október 21-i 2014/99/EU bizottsági irányelvnek való megfelelést szolgálja."
     },
     {
       "provision_ref": "s11",
+      "heading": "9. Záró és átmeneti rendelkezések",
       "section": "11",
       "title": "11. §",
       "content": "11. §"

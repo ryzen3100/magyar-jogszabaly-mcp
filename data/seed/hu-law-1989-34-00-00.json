@@ -9,18 +9,21 @@
   "provisions": [
     {
       "provision_ref": "s1",
+      "chapter": "ELSŐ RÉSZ A VÁLASZTÓJOG",
       "section": "1",
       "title": "1. §",
       "content": "1. §"
     },
     {
       "provision_ref": "s2",
+      "chapter": "ELSŐ RÉSZ A VÁLASZTÓJOG",
       "section": "2",
       "title": "2. §",
       "content": "2. §"
     },
     {
       "provision_ref": "s3",
+      "chapter": "ELSŐ RÉSZ A VÁLASZTÓJOG",
       "section": "3",
       "title": "3. §",
       "content": "3. § A választójog gyakorlása a választópolgár szabad elhatározásán alapul."
@@ -146,119 +149,102 @@
     },
     {
       "provision_ref": "s1mellklet",
-      "chapter": "XII. Fejezet Záró rendelkezések",
       "section": "1. melléklet",
       "title": "1. melléklet",
       "content": "1. számú melléklet [az 52. § a) pontjához]"
     },
     {
       "provision_ref": "s2mellklet",
-      "chapter": "XII. Fejezet Záró rendelkezések",
       "section": "2. melléklet",
       "title": "2. melléklet",
       "content": "2. számú melléklet [az 52. § b) pontjához] Szám Főváros, megye Egyéni vélasztókerületek száma Területi választókerüle- tenként megszerezhető mandátumok száma 1. Budapest 32 28 2. Baranya 7 6 3. Bács-Kiskun 10 8 4. Békés 7 6 5. Borsod-Abaúj-Zemplén 13 11 6. Csongrád 7 6 7. Fejér 7 6 8. Győr-Moson-Sopron 7 6 9. Hajdú-Bihar 9 8 10. Heves 6 5 11. Jász-Nagykun-Szolnok 8 6 12. Komárom-Esztergom 5 5 13. Nógrád 4 4 14. Pest 16 14 15. Somogy 6 5 16. Szabolcs-Szatmár-Bereg 10 9 17. Tolna 5 4 18. Vas 5 4 19. Veszprém 7 6 20. Zala 5 5 Összesen: 176 152"
     },
     {
       "provision_ref": "s3mellklet",
-      "chapter": "XII. Fejezet Záró rendelkezések",
       "section": "3. melléklet",
       "title": "3. melléklet",
       "content": "3. számú melléklet [az 52. § c) pontjához] Szám Főváros, megye Területi választókerületenként azoknak az egyéni választókerületeknek a száma, amelyekben az egyéni jelöltállítás a területi lista állításának a feltétele 1. Budapest 8 2. Baranya 2 3. Bács-Kiskun 2 4. Békés 2 5. Borsod-Abaúj-Zemplén 3 6. Csongrád 2 7. Fejér 2 8. Győr-Moson-Sopron 2 9. Hajdú-Bihar 2 10. Heves 2 11. Jász-Nagykun-Szolnok 2 12. Komárom-Esztergom 2 13. Nógrád 2 14. Pest 4 15. Somogy 2 16. Szabolcs-Szatmár-Bereg 2 17. Tolna 2 18. Vas 2 19. Veszprém 2 20. Zala 2"
     },
     {
       "provision_ref": "s4mellklet",
-      "chapter": "XII. Fejezet Záró rendelkezések",
       "section": "4. melléklet",
       "title": "4. melléklet",
       "content": "4. számú melléklet [az 52. § d) pontjához] A szavazatösszesítés és a választási eredmény megállapításának számítási módja I. Egyéni választókerület 1. Érvényes és érvénytelen választási forduló: a) Érvényes első választási forduló Érvényes az első választási forduló, ha a szavazáson a választásra jogosult választópolgároknak több mint a fele szavazott. b) Érvénytelen első választási forduló Érvénytelen az első választási forduló, ha a szavazáson a választásra jogosultak fele vagy ennél kevesebb választópolgár szavazott. c) Érvényes második választási forduló Az érvénytelen vagy az eredménytelen első választási fordulót [1/b) és 2/b) pont] követő második forduló érvényes. 2. Eredményes és eredménytelen választási forduló: a) Eredményes első választási forduló Eredményes az az érvényes első választási forduló [1/a) pont], amelyen az egyik jelölt megkapta a szavazatoknak több mint a felét. b) Eredménytelen első választási forduló Eredménytelen az az első érvényes választási forduló [1/a) pont], amelyen egyik jelölt sem kapta meg a szavazatoknak több mint a felét. c) Eredményes második választási forduló Eredményes az az érvényes [1/a) pont] vagy az érvénytelen [1/b) pont] első választási fordulót követő második választási forduló, amelyen a jelöltek eltérő számú szavazatot kaptak. d) Eredménytelen második választási forduló Eredménytelen az a második választási forduló, amelyen a jelöltek azonos számú szavazatot kaptak. Egyéni választókerületben országgyűlési képviselő az a jelölt lesz, aki az első érvényes választási fordulóban megkapta a 2/a) pont szerinti szavazatszámot, vagy a második választási fordulóban a 2/c) pontban foglaltakra figyelemmel a legtöbb érvényes szavazatot kapta. II. Területi választókerület 1. Érvényes és érvénytelen választási forduló a) Érvényes választási forduló Érvényes az első választási forduló, ha a szavazáson a választásra jogosultak több mint a fele szavazott. b) Érvénytelen választási forduló Érvénytelen az első választási forduló, ha a szavazáson a választásra jogosultak fele vagy annál kevesebb választópolgár szavazott. c) Érvényes második választási forduló Érvényes az érvénytelen első fordulót [1/b) pont] követő második választási forduló. 2. A területi listás választási eredmény kiszámításának előfeltételei: a) területi listákra leadott érvényes szavazatok országos összesítése pártonként külön-külön, b) azon pártok körének megállapítása, amelyekre leadott szavazatok összege nem haladta meg a törvény 8. § (5) bekezdésében meghatározott százalékos határt. 3. A területi választókerületben az érvényes választási forduló eredményének kiszámítása: a) A pártok választási listáira leadott érvényes szavazatok számát össze kell adni (a továbbiakban: összes érvényes szavazat). b) A választókerületben megszerezhető mandátumok számához egyet hozzá kell adni (a továbbiakban: osztó). c) Az összes érvényes szavazatot el kell osztani az osztóval. Az így kapott hányados az egy mandátum megszerzéséhez szükséges szavazatszám. d) Meg kell állapítani az egy mandátum eléréséhez szükséges szavazatok számának kétharmadát (a továbbiakban: kétharmados határ). e) A párt választási listájára leadott szavazatok számát el kell osztani az egy mandátum megszerzéséhez szükséges szavazatok számával. Az osztás eredményenkénti egész szám a pártok által elért mandátumok száma, figyelembe véve a törvény 8. § (8) bekezdését is. Az osztás maradéka, továbbá a mandátumot nem eredményező szavazatok a töredékszavazatok. f) Ha a mandátumoknak az e) pont szerinti elosztása után még betöltetlen mandátum marad, akkor a töredékszavazatok csökkenő sorrendjében kapnak a pártok mandátumot a kétharmados határig. Ha a választókerületben minden mandátumot betöltöttek, akkor függetlenül a kétharmados határtól, több mandátumot elosztani nem lehet. A mandátumot nem eredményező töredékszavazatok — a törvény 8. § (4) bekezdésében meghatározott töredékszavazatok kivételével — az országos listára kerülnek. g) A területi választókerületben az f) pontban elvégzett számítás után még betöltetlenül maradó mandátumok felkerülnek az országos listára. III. A töredékszavazatok alapján az országos listán elérhető mandátumok elosztása 1. Az egyén, a területi választókerületben keletkezett törekdékszavazatokat [9. § (1) bekezdés], országosan pártonként külön-külön összesíteni kell, figyelemmel a törvény 8. § (4) bekezdésére is (a továbbiakban: a pártra leadott töredékszavazat). 2. A pártokra leadott töredékszavazatokat országosan összesíteni kell (a továbbiakban: országos töredékszavazat). 3. Az országos listán elérhető mandátumok számához (58) hozzá kell adni a területi listán be nem töltött mandátumok számát [II./3 g)]. 4. A töredékszavazatok alapján ki kell osztani az országos listán elérhető mandátumokat. Ennek eljárása a következő: Összeállítunk egy táblázatot, amelynek első sorát a pártokra leadott töredékszavazatok képezik. Minden párt töredékszavazatai alatt képezünk egy számoszlopot, amelynek első száma az adott párt töredékszavazatainak a fele, a következő szám a harmada, negyede stb. 5. A táblázat segítségével osztjuk ki a mandátumokat. Meg kell keresni a táblázatban előforduló legnagyobb számot. Amelyik párt számoszlopában találjuk meg azt, az a párt kap egy mandátumot. Ezt követően meg kell keresni a következő legnagyobb számot. Amelyik párt oszlopában találjuk, az a párt kap egy mandátumot. Ezt az eljárást folytatjuk, míg ki nem osztjuk az összes mandátumot. Ha a táblázatban előforduló legnagyobb szám keresése során egyenlő legnagyobb számokat találunk, akkor a törvény 8. § (8) bekezdése szerint kell meghatározni, hogy melyik párt kapja a mandátumot. IV. A %-os határ és a területi listán megszerezhető mandátumok kapcsolata 1. A területi listákra leadott szavazatok számát országosan, pártonként külön-külön összesíteni kell (a továbbiakban: a pártra leadott listás szavazatok száma). 2. A pártokra leadott listás szavazatokat összesíteni kell (a továbbiakban: listás szavazatok száma.) 3. Ki kell számítani a pártlistás szavazatok 8. § (5) bekezdésében meghatározott százalékát. 4. Az a párt, amelyik a pártra leadott listás szavazatok száma alapján több szavazatot kapott mint a 8. § (5) bekezdésében meghatározott százalék, megszerzi a területi választókerületben és a töredékszavazatok alapján az országos listáról elért mandátumait. 5. Az a párt, amelyik a pártra leadott listás szavazataival nem haladja meg a 8. § (5) bekezdésében meghatározott százalékot a) elveszti az egyéni választókerületben elért töredékszavazatait, b) nem szerez a területi választókerületben mandátumot, c) nem szerez mandátumot az országos listán."
     },
     {
       "provision_ref": "s5mellklet",
-      "chapter": "XII. Fejezet Záró rendelkezések",
       "section": "5. melléklet",
       "title": "5. melléklet",
       "content": "5. számú melléklet [az 52. § e) pontjához]"
     },
     {
       "provision_ref": "s6mellklet",
-      "chapter": "XII. Fejezet Záró rendelkezések",
       "section": "6. melléklet",
       "title": "6. melléklet",
       "content": "6. számú melléklet [az 52. § e) pontjához]"
     },
     {
       "provision_ref": "s7mellklet",
-      "chapter": "XII. Fejezet Záró rendelkezések",
       "section": "7. melléklet",
       "title": "7. melléklet",
       "content": "7. számú melléklet [az 52. § f) pontjához]"
     },
     {
       "provision_ref": "s8mellklet",
-      "chapter": "XII. Fejezet Záró rendelkezések",
       "section": "8. melléklet",
       "title": "8. melléklet",
       "content": "8. számú melléklet [az 52. § f) pontjához]"
     },
     {
       "provision_ref": "s9mellklet",
-      "chapter": "XII. Fejezet Záró rendelkezések",
       "section": "9. melléklet",
       "title": "9. melléklet",
       "content": "9. számú melléklet [az 52. § f) pontjához]"
     },
     {
       "provision_ref": "s10mellklet",
-      "chapter": "XII. Fejezet Záró rendelkezések",
       "section": "10. melléklet",
       "title": "10. melléklet",
       "content": "10. számú melléklet [az 52. § f) pontjához]"
     },
     {
       "provision_ref": "s11mellklet",
-      "chapter": "XII. Fejezet Záró rendelkezések",
       "section": "11. melléklet",
       "title": "11. melléklet",
       "content": "11. számú melléklet [az 52. § e) pontjához]"
     },
     {
       "provision_ref": "s12mellklet",
-      "chapter": "XII. Fejezet Záró rendelkezések",
       "section": "12. melléklet",
       "title": "12. melléklet",
       "content": "12. számú melléklet (az 52. § g) pontjához)"
     },
     {
       "provision_ref": "s13mellklet",
-      "chapter": "XII. Fejezet Záró rendelkezések",
       "section": "13. melléklet",
       "title": "13. melléklet",
       "content": "13. számú melléklet [az 52. § g) pontjához]"
     },
     {
       "provision_ref": "s14mellklet",
-      "chapter": "XII. Fejezet Záró rendelkezések",
       "section": "14. melléklet",
       "title": "14. melléklet",
       "content": "14. számú melléklet [az 52. § h) pontjához]"
     },
     {
       "provision_ref": "s15mellklet",
-      "chapter": "XII. Fejezet Záró rendelkezések",
       "section": "15. melléklet",
       "title": "15. melléklet",
       "content": "15. számú melléklet [az 52. § i) pontjához]"
     },
     {
       "provision_ref": "s16mellklet",
-      "chapter": "XII. Fejezet Záró rendelkezések",
       "section": "16. melléklet",
       "title": "16. melléklet",
       "content": "16. számú melléklet [az 52. § j) pontjához]"
     },
     {
       "provision_ref": "s17mellklet",
-      "chapter": "XII. Fejezet Záró rendelkezések",
       "section": "17. melléklet",
       "title": "17. melléklet",
       "content": "17. számú melléklet [az 52. § f) pontjához]"

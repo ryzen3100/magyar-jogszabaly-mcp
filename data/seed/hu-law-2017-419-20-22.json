@@ -9,18 +9,21 @@
   "provisions": [
     {
       "provision_ref": "s1",
+      "heading": "1. A belföldi kérelem",
       "section": "1",
       "title": "1. §",
       "content": "1. § (1) A hatósági erkölcsi bizonyítvány kiállítása iránti kérelem (a továbbiakban: kérelem) előterjesztésére rendszeresített papíralapú űrlap postai kereskedelmi áruként, az egyetemes postai szolgáltató postai szolgáltató helynek minősülő felvételi pontjain szerezhető be, és kizárólag postai úton terjeszthető elő. A kérelem a digitális államról és a digitális szolgáltatások nyújtásának egyes szabályairól szóló törvény szerinti, a Kormány által kötelezően biztosított elektronikus azonosítási szolgáltatásokon keresztül egyedi informatikai alkalmazás igénybevételével, valamint a digitális államról és a digitális szolgáltatások nyújtásának egyes szabályairól szóló törvény szerinti keretalkalmazáson keresztül elektronikus úton is előterjeszthető. (2) A bűnügyi nyilvántartó szerv által működtetett ügyfélszolgálaton (a továbbiakban: ügyfélszolgálat) vagy kormányablakban személyesen előterjesztett kérelmet az ügyfélszolgálat vagy a kormányablak készíti el, amelyet a kérelmező a helyszínen aláír. (3) A kérelem elektronikus ügyintézési ponton keresztül történő előterjesztésekor a kérelmező az elektronikus ügyintézési pont által generált, elektronikusan megjelenített kérelem tartalmát hagyja jóvá."
     },
     {
       "provision_ref": "s2",
+      "heading": "2. A külföldi kérelem",
       "section": "2",
       "title": "2. §",
       "content": "2. § (1) A kérelmező a kérelmet külföldön, külföldön történő felhasználás céljából (a továbbiakban: külföldi kérelem), Magyarország diplomáciai vagy konzuli képviseletén a külföldi kérelem előterjesztésére rendszeresített papíralapú űrlapon terjesztheti elő. (2) A külföldi kérelmet a hivatásos konzuli tisztviselő a digitális államról és a digitális szolgáltatások nyújtásának egyes szabályairól szóló törvény szerinti elektronikus úton vagy – ha ennek feltételei nem adottak – elektronikus levélben továbbítja a bűnügyi nyilvántartó szerv részére."
     },
     {
       "provision_ref": "s3",
+      "heading": "3. Ügyintézési határidő",
       "section": "3",
       "title": "3. §",
       "content": "3. § (1) Az ügyintézési határidő a) az ügyfélszolgálaton személyesen előterjesztett kérelem esetén öt nap, b) minden más módon előterjesztett belföldi kérelem, valamint a külföldi kérelem esetében nyolc nap. (2) A bűnügyi nyilvántartó szerv az ügyfelet a hatósági erkölcsi bizonyítványban, adatvédelmi záradékban felhívja az adatok jogszerű felhasználására."
@@ -33,6 +36,7 @@
     },
     {
       "provision_ref": "s5",
+      "heading": "5. Záró rendelkezések",
       "section": "5",
       "title": "5. §",
       "content": "5. § Ez a rendelet 2018. január 1-jén lép hatályba."

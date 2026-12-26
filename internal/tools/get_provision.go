@@ -32,6 +32,7 @@ type ProvisionResult struct {
 	DocumentTitle string  `json:"document_title"`
 	ProvisionRef  string  `json:"provision_ref"`
 	Chapter       *string `json:"chapter"`
+	Heading       *string `json:"heading,omitempty"` // the headings right above the section
 	Section       string  `json:"section"`
 	Title         *string `json:"title"`
 	Content       string  `json:"content"`
@@ -86,13 +87,9 @@ func GetProvision(ctx context.Context, db *sql.DB, args map[string]any) (any, Re
 		ref = parsed.Section
 	}
 	if ref != nil && *ref != "" {
-		candidates := statute.SectionRefCandidates(*ref)
-		if len(candidates) > 0 {
-			where, args := provisionRefQuery(resolvedID, candidates)
+		if where, args, ok := provisionRefQuery(resolvedID, *ref); ok {
 			row := db.QueryRowContext(ctx,
-				"SELECT "+provisionColumns+" FROM legal_provisions WHERE "+where+
-					" ORDER BY id LIMIT 1",
-				args...)
+				"SELECT "+provisionColumns+" FROM legal_provisions WHERE "+where, args...)
 			provision, err := scanProvision(row.Scan, resolvedID, docTitle, docURL)
 			if err != nil {
 				return nil, ResponseMetadata{}, fmt.Errorf("query provision: %w", err)
@@ -148,7 +145,7 @@ func GetProvision(ctx context.Context, db *sql.DB, args map[string]any) (any, Re
 // provisionColumns lists the legal_provisions columns get_provision reads,
 // in scanProvision's scan order — an explicit list, not SELECT *, so a
 // schema change cannot silently shift the positional Scan.
-const provisionColumns = "id, document_id, provision_ref, chapter, section, title, content"
+const provisionColumns = "id, document_id, provision_ref, chapter, heading, section, title, content"
 
 // scanProvision maps one legal_provisions row (provisionColumns order) to a
 // ProvisionResult; nil (no error) when the row is empty.
@@ -156,9 +153,9 @@ func scanProvision(scan func(dest ...any) error, resolvedID, docTitle string,
 	docURL sql.Null[string]) (*ProvisionResult, error) {
 	var (
 		id, documentID, provisionRef, section, content string
-		chapter, title                                 sql.Null[string]
+		chapter, heading, title                        sql.Null[string]
 	)
-	if err := scan(&id, &documentID, &provisionRef, &chapter, &section, &title, &content); err != nil {
+	if err := scan(&id, &documentID, &provisionRef, &chapter, &heading, &section, &title, &content); err != nil {
 		if errors.Is(err, sql.ErrNoRows) {
 			return nil, nil
 		}
@@ -169,6 +166,7 @@ func scanProvision(scan func(dest ...any) error, resolvedID, docTitle string,
 		DocumentTitle: docTitle,
 		ProvisionRef:  provisionRef,
 		Chapter:       nullStringPtr(chapter),
+		Heading:       nullStringPtr(heading),
 		Section:       section,
 		Title:         nullStringPtr(title),
 		Content:       content,

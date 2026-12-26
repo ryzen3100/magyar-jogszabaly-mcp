@@ -27,6 +27,7 @@ type SearchLegislationResult struct {
 	Status        string  `json:"status"`
 	ProvisionRef  string  `json:"provision_ref"`
 	Chapter       *string `json:"chapter"`
+	Heading       *string `json:"heading,omitempty"` // the headings right above the section
 	Section       string  `json:"section"`
 	Title         *string `json:"title"`
 	Snippet       string  `json:"snippet"`
@@ -82,6 +83,7 @@ const (
         ld.status,
         lp.provision_ref,
         lp.chapter,
+        lp.heading,
         lp.section,
         lp.title,
         bm25(provisions_fts) as relevance
@@ -103,6 +105,7 @@ const (
         ld.status,
         lp.provision_ref,
         lp.chapter,
+        lp.heading,
         lp.section,
         lp.title,
         substr(lp.content, 1, 200) as snippet,
@@ -569,6 +572,7 @@ type rankedRow struct {
 	documentTitle string
 	provisionRef  string
 	chapter       sql.Null[string]
+	heading       sql.Null[string]
 	section       string
 	title         sql.Null[string]
 	status        string
@@ -587,7 +591,7 @@ func queryRankedRows(ctx context.Context, db *sql.DB, query string, params []any
 	for rows.Next() {
 		var r rankedRow
 		if err := rows.Scan(&r.provisionID, &r.documentID, &r.documentTitle,
-			&r.status, &r.provisionRef, &r.chapter, &r.section, &r.title, &r.relevance); err != nil {
+			&r.status, &r.provisionRef, &r.chapter, &r.heading, &r.section, &r.title, &r.relevance); err != nil {
 			return nil, fmt.Errorf("scan ranked row: %w", err)
 		}
 		out = append(out, r)
@@ -610,7 +614,7 @@ func queryLikeRows(ctx context.Context, db *sql.DB, query string, params []any) 
 		var r rankedRow
 		var relevance int64
 		if err := rows.Scan(&r.documentID, &r.documentTitle, &r.status, &r.provisionRef,
-			&r.chapter, &r.section, &r.title, &r.snippet, &relevance); err != nil {
+			&r.chapter, &r.heading, &r.section, &r.title, &r.snippet, &relevance); err != nil {
 			return nil, fmt.Errorf("scan like row: %w", err)
 		}
 		r.relevance = float64(relevance)
@@ -701,6 +705,7 @@ func toResult(r rankedRow) SearchLegislationResult {
 		Status:        r.status,
 		ProvisionRef:  r.provisionRef,
 		Chapter:       nullStringPtr(r.chapter),
+		Heading:       nullStringPtr(r.heading),
 		Section:       r.section,
 		Title:         nullStringPtr(r.title),
 		Snippet:       r.snippet,

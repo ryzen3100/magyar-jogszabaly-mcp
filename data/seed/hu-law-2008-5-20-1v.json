@@ -9,120 +9,140 @@
   "provisions": [
     {
       "provision_ref": "s1",
+      "heading": "I. ÁLTALÁNOS RENDELKEZÉSEK",
       "section": "1",
       "title": "1. §",
       "content": "1. § (1) Ez a rendelet határozza meg a választási irodáknak és a közreműködő közigazgatási szerveknek az országos népszavazás előkészítésével és lebonyolításával kapcsolatos feladatait. (2) A választási iroda tagjait a feladataik ellátására fel kell készíteni. A felkészítésen való részvétel kötelező. A felkészítésért a választási iroda vezetője a felelős. (3) A választási irodák a) ellátják a népszavazás előkészítésével, lebonyolításával kapcsolatos szervezési feladatokat, b) gondoskodnak a választópolgárok tájékoztatásáról, választási információs szolgálatot működtetnek, c) ellátják a választási bizottságok titkársági feladatait, döntésre előkészítik a választási bizottságok hatáskörébe tartozó ügyeket, a benyújtott jogorvoslati kérelmeket továbbítják az azok elbírálására hatáskörrel rendelkező szervekhez, d) biztosítják a választási bizottságok működésének és a szavazás lebonyolításának tárgyi és technikai feltételeit, megszervezik a választási szervek tagjainak oktatását, e) gondoskodnak a választási iratok kezeléséről, biztonságos őrzéséről, illetőleg megsemmisítéséről, f) a népszavazási infrastruktúra működésének összehangolása és a népszavazás informatikai lebonyolításában részt vevők felkészítése céljából ellátják az igazgatási és informatikai próbákkal kapcsolatos feladatokat, g) az adatvédelem és az informatikai biztonság követelményeinek biztosításával, feladatkörükben eljárva működtetik a népszavazás lebonyolításához szükséges választási információs rendszereket, és h) a technikai háttér megteremtésével segítséget nyújtanak a szavazatok összesítéséhez, a népszavazás eredményének megállapításához. (4) A népszavazás informatikai rendszerét (Integrált Választási Szolgáltató Rendszer, a továbbiakban: informatikai rendszer) – állami feladatként – a Közigazgatási és Elektronikus Közszolgáltatások Központi Hivatala (a továbbiakban: KEKKH) a fővárosi és megyei kormányhivatal közreműködésével működteti. Az informatikai rendszer a KEKKH-ban, a területi választási irodákban (a továbbiakban: TVI), a fővárosi és megyei kormányhivatalban, valamint a fővárosi és megyei kormányhivatal járási (fővárosi kerületi) hivatalának okmányirodai feladatokat ellátó szervezeti egységében működő számítógépparkra, a többi településen az anyakönyvi feladatokhoz telepített, a KEKKH számítóközpontjával hálózati kapcsolatban lévő számítógépes munkaállomásokra épül. (5) Az informatikai feladatokat a KEKKH informatikai irányításával kell végrehajtani. (6) A helyi választási iroda (a továbbiakban: HVI) vezetője dönt arról, hogy helyben, másik HVI, a fővárosi és megyei kormányhivatal vagy a KEKKH közreműködésével állítja elő a névjegyzéket. (7) A HVI számítógépet használ a) a választási eljárásról szóló 1997. évi C. törvény (a továbbiakban: Ve.) 10. § (2) bekezdése szerinti szavazókör (a továbbiakban: kijelölt szavazókör) kijelöléséhez, jelentéséhez, b) a választójogosultság megállapításához, illetve ellenőrzéséhez, c) az igazolás kiadásához, d) a névjegyzékből igazolás kiadása miatt törölt választópolgárok jegyzéke (a továbbiakban: T jegyzék), a névjegyzékbe igazolás alapján felvett választópolgárok jegyzéke (a továbbiakban: F jegyzék) és a külképviseleti névjegyzék vezetéséhez, e) a névjegyzék továbbvezetéséhez szükséges segédlista eléréséhez, f) a külképviseleti névjegyzék adatainak továbbításához, g) a szavazóköri azonosítók megismeréséhez, h) a Zárólap adatainak rögzítéséhez, i) a rendkívüli események jelentéséhez, a napközbeni jelentéshez, j) az adatlapok és a jegyzőkönyvek rögzítéséhez és ellenőrzéséhez, valamint k) a névjegyzékbe többször vagy jogosulatlanul felvettek adatainak ellenőrzéséhez. (8) A fővárosi és megyei kormányhivatal járási (fővárosi kerületi) hivatalának székhelye szerinti település HVI-je a (7) bekezdésben meghatározott adatfeldolgozási feladatok mellett a feldolgozási illetékességébe tartozó települések helyett – a vészhelyzeti működésre előírtak szerint – adatfeldolgozási feladatokat, továbbá más, a választás számítógépes rendszerének működtetésével kapcsolatos feladatot is ellát. (9) A külképviseleti választási iroda (a továbbiakban: KÜVI) számítógépet használ a külképviseleti névjegyzék, a szavazólap és egyéb iratok előállításához. (10) A választási eredmény országosan összesített adatai a következők: a) a szavazást megelőző nap 16 óráig a névjegyzékbe felvett választópolgárok száma, b) a szavazás napján a névjegyzékbe igazolás alapján felvett választópolgárok száma, c) a választópolgárok száma a névjegyzékben a szavazás befejezésekor, d) a visszautasított polgárok száma, e) a szavazóként megjelent választópolgárok száma, f) az urnákban és az érvényes szavazási iratokban lévő szavazólapok száma, g) az e) és az f) pont szerinti adatok különbsége, h) az érvénytelen szavazatok száma, i) az érvényes szavazatok száma, j) az érvényes szavazatokból az IGEN szavazatok száma, és k) az érvényes szavazatokból a NEM szavazatok száma."
     },
     {
       "provision_ref": "s2",
+      "heading": "II. HELYI VÁLASZTÁSI IRODA",
       "section": "2",
       "title": "2. §",
       "content": "2. § Minden településen (a fővárosban minden kerületben) önálló HVI működik. Közös önkormányzati hivatalhoz tartozó településeken a HVI feladatait közös HVI látja el."
     },
     {
       "provision_ref": "s3",
+      "heading": "A helyi választási iroda feladatai a szavazás napját megelőző időszakban",
       "section": "3",
       "title": "3. §",
       "content": "3. § (1) A HVI a) helyben szokásos módon, legkésőbb a népszavazás kitűzését követő 5. napon közzéteszi, valamint a központi körzetesítő rendszerbe rögzíti a kijelölt szavazókör címét, b) kihirdeti a névjegyzék közszemlére tételének időpontját, és közszemlére teszi a névjegyzéket, c) értesítő megküldésével tájékoztatja a választópolgárokat a névjegyzékbe való felvételükről, valamint a szavazás időpontjáról és helyéről, d) közleményt ad ki a szavazás helyéről és idejéről, a szavazás módjáról, e) tájékoztatja a választópolgárokat a külképviseleti névjegyzékbe vétellel és a külképviseleti szavazással kapcsolatos tudnivalókról, f) ellátja az igazolással kapcsolatos ügyintézést, g) megszervezi a mozgásukban gátolt választópolgárok mozgóurnás szavazását, h) gondoskodik a központi nyomtatványok átvételéről a TVI által megjelölt helyen és időben, az ezekkel kapcsolatos ügyviteli feladatok ellátásáról, valamint a helyben készülő nyomtatványok előállításáról, i) fogadja a központilag – szavazókörönként – összeállított szállítódobozokat, tartalmukat tételesen ellenőrzi, elhelyezi bennük a jelszót tartalmazó lezárt borítékokat, és gondoskodik a szavazás napjáig történő megőrzésükről, j) felvezeti a jegyzőkönyvekre az informatikai rendszerből előállított lista alapján a szavazóköri azonosítót és a szavazókörök egyéb adatait, k) a szavazást megelőző napon előkészíti és tételenként – átvételi elismervénnyel – átadja a szavazatszámláló bizottságok (a továbbiakban: SZSZB) elnökei vagy helyetteseik részére a szavazás lebonyolításához szükséges nyomtatványokat, iratokat, bélyegzőt és egyéb kellékeket, valamint l) biztosítja a szavazáshoz szükséges technikai feltételeket, valamint a szavazóhelyiségek felszerelését. (2) A HVI vezetője a) a népszavazás kitűzéséig a szavazóköri beosztást érintő változás esetén megfelelően módosítja a szavazóköri beosztást, és gondoskodik a változásoknak a központi szavazóköri nyilvántartáson történő átvezetéséről, b) gondoskodik a névjegyzék összeállításáról, folyamatos vezetéséről, a névjegyzékbe való felvételről szóló értesítők elkészítéséről, valamint a választójoggal nem rendelkező nagykorú polgárok adatait tartalmazó jegyzék kezeléséről, c) dönt a külképviseleti névjegyzékbe való felvétel iránti kérelmekről, döntéséről – névjegyzékbe vétel esetén a külképviseleti szavazás helyéről és idejéről szóló tájékoztató megküldésével egyidejűleg – értesíti a kérelmezőket; a külképviseleti névjegyzékbe felvett választópolgárt törli a névjegyzékből, d) a külképviseleti névjegyzékbe felvett választópolgár kérésére a magyarországi szavazást megelőző 16. napig módosítja a külképviseleti szavazás helyét, vagy törli a választópolgárt a külképviseleti névjegyzékből és visszaveszi a lakcíme szerinti névjegyzékre, e) a külképviseleti névjegyzékbe vétellel kapcsolatos jogorvoslat esetén döntéséről haladéktalanul értesíti a választópolgárt, f) fogadja az SZSZB-kbe megbízott tagok bejelentését, gondoskodik eskütételükről, a helyben szokásos módon közzéteszi az SZSZB-k tagjainak és a HVI vezetőjének nevét, valamint a HVI hivatali helyiségének címét, g) biztosítja az SZSZB-k tagjainak szakmai felkészítését, h) a külképviseleti névjegyzékbe felvett választópolgárok adatait haladéktalanul, de legkésőbb a szavazást megelőző 8. napig rögzíti az informatikai rendszerben, i) kiadja az informatikai rendszerből előállított igazolást, törli a névjegyzékből az igazolást kérő választópolgárokat, egyidejűleg felveszi őket a T jegyzékre (abban az esetben is, ha a névjegyzék továbbvezetéséhez helyi számítógépes programot használ), j) azt a választópolgárt, akit a névjegyzékből igazolás kiadása miatt törölt, a választást megelőző 3. napig kérelmére egy alkalommal visszaveszi a névjegyzékre, felveszi az F jegyzékre, valamint bevonja a számára korábban kiadott igazolást, k) bejelentett igény alapján, díjfizetés ellenében a közszemlére tett névjegyzék másolatát átadja az arra jogosult igénylőnek, l) a telefonos adattovábbításhoz a jegyzőkönyvvezetők számára azonosító jelszavakat ad ki, m) a szavazást megelőző nap 16 órakor lezárja a névjegyzéket, n) a szavazást megelőző nap 16 órakor lezárja a T és az F jegyzékeket, valamint o) a TVI vezetőjének rendelkezésére figyelemmel megszervezi a T és F jegyzékek, a napközbeni jelentések, az adatlapok és a szavazóköri jegyzőkönyvek feldolgozását és továbbítását."
     },
     {
       "provision_ref": "s4",
+      "heading": "A helyi választási iroda feladatai a szavazás napját megelőző időszakban",
       "section": "4",
       "title": "4. §",
       "content": "4. § A fővárosi és megyei kormányhivatal járási (fővárosi kerületi) hivatalának székhelye szerinti település HVI-je a 3. §-ban foglaltakon túl ellátja az adatfeldolgozással kapcsolatos ellenőrzési és vészhelyzeti működési feladatokat, valamint közreműködik az oktatások szervezésével és lebonyolításával kapcsolatos feladatok ellátásában."
     },
     {
       "provision_ref": "s5",
+      "heading": "A helyi választási iroda feladatai a szavazás napján",
       "section": "5",
       "title": "5. §",
       "content": "5. § (1) Az SZSZB mellett működő jegyzőkönyvvezető a) közreműködik a szavazóhelyiség szabályszerű berendezésében, b) gondoskodik a visszautasítottak jegyzékének vezetéséről, a névjegyzék, a mozgóurnát kérők jegyzéke és – kijelölt szavazókör esetén – az F jegyzék továbbvezetéséről, c) 7.00, 9.00, 11.00, 13.00, 15.00 és 17.30 órakor adatot szolgáltat a HVI részére a szavazókörben megjelent választópolgárok számáról a napközbeni tájékoztató rendszerhez, d) a szavazás közben történt rendkívüli eseményről kiállított jegyzőkönyv másolatát továbbítja a HVI vezetőjéhez, e) teljes körűen kitölti és – a HVI vezetőjének utasítása szerint telefonon, telefaxon vagy az adatlapok szállításával – azonnal továbbítja az adatlapot, illetőleg annak adattartalmát a HVI-hez, f) közreműködik a szavazóköri jegyzőkönyv kiállításában, g) közreműködik a szavazóköri jegyzőkönyv, a szavazás közben történt rendkívüli eseményről kiállított jegyzőkönyvek, valamint az SZSZB határozatai másolatainak az SZSZB megbízott tagjai részére történő átadásában, továbbá h) közreműködik a szavazóurna, a szavazóköri jegyzőkönyv, valamint az egyéb választási iratok HVI székhelyére történő szállításában. (2) A HVI a) biztosítja az SZSZB-k működésének és a szavazás menetének törvényes feltételeit, b) fogadja és – ellenőrzést követően – az informatikai rendszerben haladéktalanul rögzíti a szavazókörökből érkezett napközbeni adatokat, a szavazás közben történt rendkívüli eseményekről kiállított jegyzőkönyveket, c) fogadja és – ellenőrzést követően – az informatikai rendszerben haladéktalanul rögzíti a hibátlan adatlapokat; amennyiben adathiány van az adatlapon, vagy az adatrögzítés során a rendszer összefüggés-hibát vagy egyéb hibát jelzett, a HVI vezetője azonnal intézkedik az adatlap javításáról és ezt követő rögzítéséről; a javítást a HVI az adatlapot kiállító jegyzőkönyvvezetővel egyetértésben végzi, d) fogadja a szavazóköri jegyzőkönyveket, azokat jogi és számszaki szempontból ellenőrzi, és haladéktalanul elvégzi az adatbeviteli teendőket (számítógépes adatfeldolgozásra a jegyzőkönyvek 1. példánya szolgál); a HVI a hibásan vagy hiányosan kitöltött jegyzőkönyvre felhívja az SZSZB figyelmét, és a jegyzőkönyv javítását követően intézkedik az adatok informatikai rendszerbeli korrekciójáról is, e) fogadja a szavazóurnákat és az F jegyzéket, azokat ellenőrzi, és elvégzi az adatbeviteli teendőket, valamint f) vezetői ügyeletet tart."
     },
     {
       "provision_ref": "s6",
+      "heading": "A helyi választási iroda feladatai a szavazás napján",
       "section": "6",
       "title": "6. §",
       "content": "6. § A fővárosi és megyei kormányhivatal járási (fővárosi kerületi) hivatalának székhelye szerinti település HVI-je az 5. §-ban foglaltakon túl, további feladatként gondoskodik a szavazatösszesítést akadályozó zavarok, vészhelyzetek elhárításáról, szükség szerint intézkedik a vészhelyzet esetére előírt tartalékmegoldások alkalmazásáról, és ezekről az intézkedésekről tájékoztatja a TVI, valamint az érintett HVI-k vezetőjét."
     },
     {
       "provision_ref": "s7",
+      "heading": "A helyi választási iroda feladatai a szavazás napját követően",
       "section": "7",
       "title": "7. §",
       "content": "7. § A HVI a) gondoskodik az SZSZB-ktől átvett választási iratok biztonságos tárolásáról, b) a szavazóköri jegyzőkönyvek 1. példányait a TVI vezetője által meghatározott rend szerint, legkésőbb a szavazást követő nap 14.00 óráig a TVI-hez továbbítja, c) a szavazást követő 3 napon keresztül biztosítja a szavazóköri jegyzőkönyvek 2. példányának nyilvánosságát, majd azokat 90 nap, illetve jogorvoslat esetén – a 90 napot meghaladó elbírálást követően – az ügy jogerős lezárása után irattározza, d) az Országos Választási Iroda (a továbbiakban: OVI) vezetőjének a befejezésre vonatkozó utasításáig folyamatosan működteti a számítógépes rendszert, és elvégzi az előírt adatfeldolgozási feladatokat, valamint e) ellenőrzi a névjegyzékbe többször vagy jogosulatlanul felvettek adatait, és a vizsgálat eredményét jelenti a TVI-nek; szükség esetén ismételt egyeztetést végez."
     },
     {
       "provision_ref": "s8",
+      "heading": "A helyi választási iroda feladatai a szavazás napját követően",
       "section": "8",
       "title": "8. §",
       "content": "8. § A fővárosi és megyei kormányhivatal járási (fővárosi kerületi) hivatalának székhelye szerinti település HVI-je a 7. §-ban foglaltakon túl, további feladatként a) a TVI vezetője által meghatározottak szerint átveszi az illetékességi területén lévő települések szavazóköri jegyzőkönyveit, azokat továbbítja a TVI-hez, valamint b) ellenőrzi a szavazóköri jegyzőkönyvek feldolgozásának megtörténtét."
     },
     {
       "provision_ref": "s9",
+      "heading": "III. KÜLKÉPVISELETI VÁLASZTÁSI IRODA A külképviseleti választási iroda feladatai a szavazást megelőző időszakban",
       "section": "9",
       "title": "9. §",
       "content": "9. § (1) A KÜVI a) biztosítja a szavazáshoz szükséges technikai feltételeket, valamint a szavazóhelyiségek felszerelését, b) a külképviselet épületében ellátja a külképviseleti szavazással kapcsolatos tájékoztatási feladatokat, c) kinyomtatja és hitelesíti a külképviseleti névjegyzéket, d) kinyomtatja a szavazólapokat a külképviseleti névjegyzékben szereplő választópolgárok száma kétszeresének megfelelő mennyiségben, és e) nyilvántartást vezet a kinyomtatott szavazólapokról. (2) A KÜVI vezetője gondoskodik a megfelelő szavazóhelyiség és a szavazáshoz szükséges egyéb technikai feltételek biztosításáról, a szavazólapok és az egyéb választási iratok biztonságos őrzéséről."
     },
     {
       "provision_ref": "s10",
+      "heading": "A külképviseleti választási iroda feladatai a szavazás napján",
       "section": "10",
       "title": "10. §",
       "content": "10. § A KÜVI a) szabályszerűen berendezi a szavazóhelyiséget, b) átadja a megfigyelőnek a kitűzőt, valamint tájékoztatja jogairól és kötelezettségeiről, c) ellátja a szavazással kapcsolatos feladatokat, d) gondoskodik a külképviseleti névjegyzék kezeléséről és a visszautasítottak jegyzéke vezetéséről, e) a szavazás közben történt rendkívüli eseményről kiállított jegyzőkönyvet, továbbá a KÜVI tevékenysége ellen benyújtott kifogást telefaxon azonnal továbbítja az OVI-hoz, f) két példányban kiállítja a szavazás befejezéséről szóló jegyzőkönyvet; annak 1. példányát, a külképviseleti névjegyzéket, a visszautasítottak jegyzékét, a rontott szavazólapokat tartalmazó lezárt borítékot, a kinyomtatott szavazólapokról készített nyilvántartást, a fel nem használt szavazólapokat kötegelve, valamint a rendkívüli eseményekről kiállított jegyzőkönyveket elhelyezi az urnában, és az urnát lezárja úgy, hogy ne lehessen abba szavazólapot elhelyezni vagy abból szavazólapot eltávolítani, és g) a szavazás befejezéséről kiállított jegyzőkönyv 2. példányát telefaxon továbbítja az OVI-hoz."
     },
     {
       "provision_ref": "s11",
+      "heading": "A külképviseleti választási iroda feladatai a szavazást követően",
       "section": "11",
       "title": "11. §",
       "content": "11. § A KÜVI gondoskodik a lezárt urna OVI-hoz szállításáról. A szavazást követő 90. napot követő munkanapon megsemmisíti a szavazás befejezéséről kiállított jegyzőkönyv 2. példányát."
     },
     {
       "provision_ref": "s12",
+      "heading": "IV. ORSZÁGGYŰLÉSI EGYÉNI VÁLASZTÓKERÜLETI VÁLASZTÁSI IRODA",
       "section": "12",
       "title": "12. §",
       "content": "12. §"
     },
     {
       "provision_ref": "s13",
+      "heading": "Az országgyűlési egyéni választókerületi választási iroda feladatai a szavazás napján",
       "section": "13",
       "title": "13. §",
       "content": "13. §"
     },
     {
       "provision_ref": "s14",
+      "heading": "V. TERÜLETI VÁLASZTÁSI IRODA",
       "section": "14",
       "title": "14. §",
       "content": "14. § (1) A TVI vezetője az illetékességi területéhez tartozó HVI-k tevékenységének irányítását, illetőleg feladataik végrehajtásának ellenőrzését az illetékes OEVI vezetőjének közreműködésével végzi. (2) A TVI a népszavazási informatikai feladatokat a fővárosi és megyei kormányhivatal közreműködésével látja el."
     },
     {
       "provision_ref": "s15",
+      "heading": "A területi választási iroda feladatai a szavazás napját megelőző időszakban",
       "section": "15",
       "title": "15. §",
       "content": "15. § (1) A TVI fogadja a területi választási bizottságba (a továbbiakban: TVB) megbízott tagok bejelentését, gondoskodik eskütételükről, a fővárosi, megyei közgyűlés hivatalos lapjában közzéteszi a TVB tagjainak és a TVI vezetőjének nevét, valamint a TVB és a TVI hivatali helyiségének címét. (2) A TVI vezetője a) ellenőrzi és irányítja az OEVI-k és a HVI-k tevékenységét, oktatást szervez, az OEVI- és a HVI-vezetők részére szakmai utasításokat adhat, b) a választási logisztikai rendszerre alapozva meghatározza a központi nyomtatványok elosztásának és a helyi készítésű nyomtatványok előállításának, szállításának és átvételének rendjét, c) felügyeli a Zárólapok feldolgozását, megteszi a szükséges intézkedéseket a nyilvántartásból hiányzó adatok pótlása, a hibás adatok kijavítása érdekében, d) elkészíti a vészhelyzetekre irányadó intézkedési tervet, e) kiadja a T és F jegyzékek, a napközbeni jelentések, az adatlapok és a szavazóköri jegyzőkönyvek feldolgozásával és továbbításával kapcsolatos utasítását, és f) felügyeli a T és F jegyzékek, a napközbeni jelentések, az adatlapok és a szavazóköri jegyzőkönyvek feldolgozásának és továbbításának megszervezését."
     },
     {
       "provision_ref": "s16",
+      "heading": "A területi választási iroda feladatai a szavazás napján",
       "section": "16",
       "title": "16. §",
       "content": "16. § (1) A TVI a) felügyeli az informatikai rendszer napközbeni jelentésekhez kapcsolódó és szavazatösszesítő funkcióinak használatát, b) gondoskodik az adatfeldolgozást akadályozó zavarok, vészhelyzetek elhárításáról, szükség esetén gondoskodik a tartalékmegoldások alkalmazásáról, és erről tájékoztatja az OVI vezetőjét, valamint c) a központi tájékoztató rendszer adatainak segítségével tájékoztatja a nyilvánosságot. (2) A TVI vezetője az OVI vezetőjének eltérő intézkedéséig vezetői ügyeletet tart."
     },
     {
       "provision_ref": "s17",
+      "heading": "A területi választási iroda feladatai a szavazás napját követően",
       "section": "17",
       "title": "17. §",
       "content": "17. § A TVI ellátja a szavazóköri jegyzőkönyvek 1. példányainak fogadásával és az OVI-hoz történő továbbításával kapcsolatos feladatokat."
     },
     {
       "provision_ref": "s18",
+      "heading": "VI. ORSZÁGOS VÁLASZTÁSI IRODA Az Országos Választási Iroda feladatai a szavazás napját megelőző időszakban",
       "section": "18",
       "title": "18. §",
       "content": "18. § (1) Az OVI a KEKKH közreműködésével a) elektronikus úton fogadja a kijelölt szavazókörök adatait, azokat nyilvánosságra hozza, b) biztosítja a HVI részére a névjegyzékek és az értesítők elkészítéséhez szükséges adatokat, nyomtatványokat, c) elektronikus úton fogadja a külképviseleti névjegyzék adatait, az azokon szereplő választópolgárok adatait külképviseletenkénti csoportosításban feldolgozza, d) fogadja a külképviseleti megfigyelő bejelentését, közreműködik a külképviseleti megfigyelő választójogának ellenőrzésében, e) a külképviseleti névjegyzéket, a szavazólapok képét és az egyéb választási iratokat, valamint a nyilvántartásba vett megfigyelők nevét és személyi azonosítóját megküldi a KÜVI-nek, f) kidolgozza és a feldolgozás helyére továbbítja a népszavazás eredményének számítógépes feldolgozásához szükséges azonosító kódrendszereket, g) megszervezi az igazgatási és informatikai próbákat, h) gondoskodik a szavazólapok előállításáról és szállításáról, i) gondoskodik a szavazáshoz szükséges központi nyomtatványok előállításáról és szállításáról, és j) gondoskodik az informatikai rendszer, a választási ügyviteli rendszer, a pénzügyi és logisztikai rendszer működtetéséről. (2) Az OVI a) a Duna Palotában (Budapest V. ker., Zrínyi utca 5.) választási központot működtet, b) fogadja az Országos Választási Bizottságba (a továbbiakban: OVB) megbízott tag bejelentését, gondoskodik eskütételéről, a Magyar Közlönyben közzéteszi az OVB tagjainak és az OVI vezetőjének nevét, valamint az OVB és az OVI hivatali helyiségének címét, és c) az OVB honlapján közzéteszi a kijelölt szavazókörök címét. (3) Az OVI vezetője meghatározza az országos igazgatási és informatikai próbák időpontjait, feladatait, résztvevőit."
     },
     {
       "provision_ref": "s19",
+      "heading": "Az Országos Választási Iroda feladatai a szavazás napján",
       "section": "19",
       "title": "19. §",
       "content": "19. § Az OVI a) a Duna Palotában választási központot működtet, b) fogadja és összesíti a napközbeni jelentések adatait, ezeket nyilvánosságra hozza, működteti az egyéb információs rendszereket, c) tájékoztatja az OVB-t a napközben történt rendkívüli eseményekről, és d) folyamatosan nyilvánosságra hozza a népszavazás előzetes eredményére vonatkozó tájékoztató adatokat."
     },
     {
       "provision_ref": "s20",
+      "heading": "Az Országos Választási Iroda feladatai a szavazás napját követően",
       "section": "20",
       "title": "20. §",
       "content": "20. § (1) Az OVI a) folyamatosan nyilvánosságra hozza a népszavazás előzetes eredményére vonatkozó tájékoztató adatokat, b) átveszi a szavazóköri jegyzőkönyvek 1. példányait, az OVB döntésének előkészítéseként tételesen ellenőrzi a szavazóköri jegyzőkönyvek és a számítógépes adatok azonosságát, és annak eredményéről jelentést tesz az OVB-nek, c) a KÜVI-től átvett szavazóurnákat átadja az OVB-nek, segítséget nyújt a külképviseleti szavazás eredményének megállapításához, és azt rögzíti az informatikai rendszerben, d) adatokat szolgáltat az OVB részére a népszavazás eredményének megállapítása, illetőleg közzététele céljából, e) gondoskodik a népszavazás eredményének a Magyar Közlönyben történő közzétételéről, f) a KEKKH útján működteti a visszaélések valószínűségét jelző rendszert, g) a választási iratokat (a jegyzőkönyvek kivételével) a szavazást követő 90. nap elteltével megsemmisíti, és h) a jegyzőkönyvek 1. példányát a szavazást követő 90. nap elteltével átadja a Magyar Országos Levéltárnak. (2) Az OVI vezetője a) utasítást ad az adatfeldolgozási feladatok elvégzésének, valamint a számítógépes rendszer működtetésének befejezésére, és b) elrendeli a TVI vezetői ügyelet befejezését."
@@ -135,12 +155,14 @@
     },
     {
       "provision_ref": "s34",
+      "heading": "VIII. ZÁRÓ RENDELKEZÉSEK",
       "section": "34",
       "title": "34. §",
       "content": "34. § (1) A választójogosultság nyilvántartásával összefüggő feladatokat e rendelet 1. melléklete, az országos népszavazáson használandó nyomtatványokat e rendelet 2. melléklete állapítja meg. (2)"
     },
     {
       "provision_ref": "s35",
+      "heading": "VIII. ZÁRÓ RENDELKEZÉSEK",
       "section": "35",
       "title": "35. §",
       "content": "35. § (1) Ez a rendelet a kihirdetését követő 8. napon lép hatályba. (2) A Rogy. e rendelet 3. melléklet mintájával megállapított 7. számú melléklet 1. számú mintáját csak az e rendelet hatálybalépését követően kitűzött időközi országgyűlési választásokon kell alkalmazni. (3)–(4) (5)"

@@ -9,108 +9,126 @@
   "provisions": [
     {
       "provision_ref": "s1",
+      "heading": "1. Jelentési kötelezettség",
       "section": "1",
       "title": "1. §",
       "content": "1. § (1) A betegellátó az egészségügyi és a hozzájuk kapcsolódó személyes adatok kezeléséről és védelméről szóló 1997. évi XLVII. törvény (a továbbiakban: Eüak.) 15. § (1) bekezdése szerinti jelentést a fertőző betegségek és a járványok megelőzése érdekében szükséges járványügyi intézkedésekről szóló miniszteri rendeletben meghatározott esetdefinícióknak megfelelően, az értesülést követő 24 órán belül teszi meg az érintett lakóhelye vagy tartózkodási helye szerint illetékes egészségügyi államigazgatási szerv részére. (2) A betegellátó köteles tájékoztatni az egészségügyi államigazgatási szervet a megbetegedés kimeneteléről, ha az (1) bekezdés szerint bejelentett fertőző betegségben szenvedő személy szövődménnyel, tartós szervi elváltozással gyógyult, vagy a betegség következtében meghalt. (3) Az (1) és a (2) bekezdés szerinti jelentést az 1. melléklet szerinti adattartalommal kell teljesíteni."
     },
     {
       "provision_ref": "s2",
+      "heading": "1. Jelentési kötelezettség",
       "section": "2",
       "title": "2. §",
       "content": "2. § Az Eüak. 1. számú mellékletében foglalt táblázat B) pontjában felsorolt fertőzések, illetve fertőző betegségek esetén a betegellátó az Eüak. 15. § (2) bekezdése szerint személyazonosításra alkalmatlan módon jelenti az egészségügyi államigazgatási szervnek az érintett egészségügyi adatainak a 2. és a 3. mellékletben meghatározott körét."
     },
     {
       "provision_ref": "s3",
+      "heading": "1. Jelentési kötelezettség",
       "section": "3",
       "title": "3. §",
       "content": "3. § (1) Ha bármely, mikrobiológiai vizsgálatot végző betegellátó, ide értve a kémiai vizsgálatok mellett mikrobiológiai vizsgálatokat is végző betegellátókat is (a továbbiakban együtt: mikrobiológiai vizsgálatot végző laboratórium) olyan vizsgálati eredményt állapít meg, amely a vizsgált egyén szervezetében közvetlenül vagy közvetetten bizonyítja az Eüak. 1. számú mellékletében felsorolt fertőzéseket, fertőző betegségeket, mérgezéseket okozó kórokozó jelenlétét, köteles azt 24 órán belül jelenteni – az Eüak. 1. számú melléklet A) pontja szerinti esetben a 4. melléklet szerinti adattartalommal, az Eüak. 1. számú melléklet B) pontja szerinti esetben a 4/A. melléklet szerinti adattartalommal – az elektronikus járványügyi felügyeleti rendszer útján. (2) A mikrobiológiai vizsgálatot végző laboratórium köteles személyazonosító adatokkal együtt jelenteni az (1) bekezdésben foglaltakon kívül minden olyan, az 5. mellékletben felsorolt kórokozók azonosítása céljából végzett laboratóriumi vizsgálat eredményét is, amelynél a vizsgálat nem igazolta a fertőzést, fertőzéses eredetű megbetegedést, mérgezést. (3) Felügyelet alá vont kórokozónak minősül az Enterobacter sakazakii, valamint minden olyan baktérium, amelynek esetében a mikrobiológiai vizsgálatot végző laboratórium legalább egy antibiotikummal szemben érzékenységi vizsgálati eredményt adott ki."
     },
     {
       "provision_ref": "s4",
+      "heading": "1. Jelentési kötelezettség",
       "section": "4",
       "title": "4. §",
       "content": "4. § A betegellátó a telephelye szerint illetékes népegészségügyi feladatkörében eljáró fővárosi és megyei kormányhivatal (a továbbiakban: megyei kormányhivatal) részére köteles jelenteni az érintett személy egészségügyi és személyazonosító adatait, ha klinikailag, illetve laboratóriumi vizsgálatok során észleli a 6. mellékletben felsorolt, egészségügyi ellátással összefüggő fertőzések előfordulását. A jelentést a beteg fekvőbeteg-gyógyintézetből távozását vagy az ott bekövetkezett halálát követő 14 munkanapon belül kell megtenni. Ha a beteg az egészségügyi ellátással összefüggő fertőzés tárgyévének december 31. napjáig nem távozott a fekvőbeteg-gyógyintézetből, a betegellátó az egészségügyi ellátással összefüggő fertőzés tárgyévének december 31. napját követő 14 munkanapon belül köteles megtenni a jelentést. Az egyes jelentések adattartalmát a 7. melléklet tartalmazza."
     },
     {
       "provision_ref": "s5",
+      "heading": "2. A jelentés módja",
       "section": "5",
       "title": "5. §",
       "content": "5. § (1) Az 1. és a 2. § szerinti bejelentést a kezelőorvos, az érintett halálának bekövetkezését követően felismert fertőző betegség esetén a halál okát megállapító orvos teszi meg. (2) A 3. § szerinti jelentéseket a mikrobiológiai vizsgálatot végző laboratórium vezetője által kijelölt személy teszi meg. (3) A 4. § szerinti jelentéseket az egészségügyi szolgáltató által infekciókontroll tevékenység végzésével megbízott személy teszi meg. (4) Az Országos Mentőszolgálat, továbbá a mentést, illetve betegszállítást végző egyéb szervezet telefonon vagy az elektronikus járványügyi felügyeleti rendszer útján jelenti az esemény helyére, kezdetére, a jellemző tünetekre, a veszélyeztetettek és a betegek számára vonatkozó egészségügyi adatokat, ha tevékenysége során fertőző betegség halmozott előfordulásáról vagy annak gyanújáról szerez tudomást."
     },
     {
       "provision_ref": "s6",
+      "heading": "2. A jelentés módja",
       "section": "6",
       "title": "6. §",
       "content": "6. § (1) Az 1–5. §-ban meghatározott jelentéseket elektronikusan, az elektronikus járványügyi felügyeleti informatikai rendszer útján kell megtenni. A bejelentés a következő módszerekkel tehető meg: a) az internetalapú űrlap manuális kitöltésével, vagy b) az internetalapú űrlap kitöltéséhez szükséges adatokat az egészségügyi szolgáltató saját elektronikus nyilvántartásából informatikai eszközök segítségével automatikusan betölti a járványügyi felügyeleti informatikai rendszerbe. (2) A 2. és a 3. § alapján meghatározott információkat a jelentésre kötelezettek a beteg (fertőzött) vagy a vizsgált személy adataiból az országos tisztifőorvos által meghatározott módszer alkalmazásával képzett, személyazonosításra alkalmatlan egyedi kóddal ellátva jelentik. (3) A jelentések online továbbításához szükséges formai követelményeket, a jelentés módjának technikai leírását, beleértve az adatszerkezetet, a rekordképeket és az adatmezők részletes definícióját, valamint a felhasználói kézikönyveket az országos tisztifőorvos az internetes honlapján teszi közzé."
     },
     {
       "provision_ref": "s7",
+      "heading": "3. Teendők a jelentés beérkezését követően",
       "section": "7",
       "title": "7. §",
       "content": "7. § (1) A bejelentést fogadó egészségügyi államigazgatási szerv a beérkezést követő munkanap végéig ellenőrzi, szükség esetén véleményezi az elektronikusan érkezett jelentéseket. (2) Ha a bejelentés nem a megbetegedés helye szerint illetékes fővárosi és megyei kormányhivatal népegészségügyi feladatkörében eljáró járási (fővárosi kerületi) hivatalához (a továbbiakban: járási hivatal) érkezik, a járási hivatal a bejelentés szerinti információkról haladéktalanul értesíti a megbetegedés helye szerint illetékes járási hivatalt. (3) Ha a bejelentett fertőző beteg megbetegedési helye nem azonos a lakóhelyével vagy a tartózkodási helyével, a járási hivatal a 8. mellékletben szereplő adatok átadásával tájékoztatja a beteg lakóhelye vagy tartózkodási helye szerint illetékes járási hivatalt. (4) Ha a bejelentés alapján az Eüak. 15. § (7) bekezdése szerinti állatról emberre terjedő fertőző betegség vagy annak gyanúja merül fel, a járási hivatal a 8. mellékletben meghatározott információk 24 órán belül történő továbbításával tájékoztatja a megbetegedés vagy az expozíció helye szerint illetékes élelmiszerlánc-felügyeleti szervet."
     },
     {
       "provision_ref": "s8",
+      "heading": "4. Helyesbítés",
       "section": "8",
       "title": "8. §",
       "content": "8. § (1) A bejelentő a jelentések bármely adatában történt változásról vagy a hibás adatközlésről köteles értesíteni azt az egészségügyi államigazgatási szervet, amely felé a jelentést tette. (2) Ha valamely fertőző betegség kórisméjével vagy annak gyanújával bejelentett beteg megfigyelése, vizsgálata során megállapítást nyer, hogy a kórisme téves, erről – helyesbítő céllal – új jelentést kell tenni."
     },
     {
       "provision_ref": "s9",
+      "heading": "5. Sürgős jelentések",
       "section": "9",
       "title": "9. §",
       "content": "9. § (1) A 9. melléklet szerinti sürgősen jelentendő fertőző betegségek vagy kórokozók előfordulása esetén a betegellátó az észlelést követő 12 órán belül – a jelentés megtétele mellett – telefonon is bejelenti a jelentés szerinti adatokat a telephelye szerint illetékes egészségügyi államigazgatási szervnek, vagy munkaidőn túl készenlétének, illetve ügyeletének, az pedig haladéktalanul értesíti az országos tisztifőorvost. (2) Az (1) bekezdés szerinti módon a betegellátó – az 1. és a 2. § rendelkezéseire tekintettel – haladéktalanul jelenti a telephelye szerint illetékes egészségügyi államigazgatási szervnek, ha egy jelentendő fertőző betegség, illetve bármely, egészségügyi ellátással összefüggő fertőzés halmozottan vagy járványosan fordul elő, valamint ha bármely egyéb fertőző betegség szokatlanul súlyos formában vagy meghatározott időszakban és meghatározott területen a megszokottnál lényegesen nagyobb gyakorisággal fordul elő."
     },
     {
       "provision_ref": "s10",
+      "heading": "6. A fertőző betegek nyilvántartása",
       "section": "10",
       "title": "10. §",
       "content": "10. § (1) A jelentett fertőző beteg személyes és egészségügyi adatait köteles nyilvántartani a) a jelentésre kötelezett betegellátó, b) a járási hivatal, valamint c) a megyei kormányhivatal. (2) A Nemzeti Népegészségügyi és Gyógyszerészeti Központ (a továbbiakban: NNGYK) országos nyilvántartást vezet a bejelentett fertőző megbetegedésekről, fertőzésekről, járványokról. (3) A betegellátó a saját informatikai rendszerében tartja nyilván a fertőző betegeket. Az adatok mentését, archiválást úgy kell biztosítani, hogy a nyilvántartás az Eüak. szerinti időtartamig hozzáférhető legyen. (4) A nyilvántartásban szereplő adatok teljességéért és pontosságáért az annak vezetésére kötelezett a felelős. (5) A járási hivatal az elektronikus járványügyi felügyeleti rendszer segítségével tartja nyilván a bejelentett fertőző megbetegedéseket, illetve az azok diagnózisát megalapozó laboratóriumi leleteket. (6) A megyei kormányhivatal a fertőző betegeknek a járási hivatalok által regisztrált adatait számítástechnikai eszközök segítségével tartja nyilván. (7) Az NNGYK az egész ország területéről származó egészségügyi adatokat számítástechnikai eszközök segítségével tartja nyilván. (8) A fertőzőbeteg-nyilvántartás egy naptári évre vonatkozó adatait a járási hivatal, a megyei kormányhivatal és az NNGYK az Eüak. szerint az egészségügyi dokumentáció megőrzésére irányadó időtartamig kezeli. Az adatbázis rögzítésére szolgáló szoftver archiválása során úgy kell eljárni, hogy 1991-ig visszamenőleg kezelhető legyen a teljes adatbázis."
     },
     {
       "provision_ref": "s11",
+      "heading": "7. Járványok adatainak kezelése",
       "section": "11",
       "title": "11. §",
       "content": "11. § (1) A járványokra vonatkozó adatokat az egészségügyi szolgáltató által infekciókontroll tevékenységgel megbízott személy, a járási hivatal, illetve a megyei kormányhivatal az elektronikus járványügyi felügyeleti rendszerbe rögzíti, és folyamatosan karbantartja. (2) A járvány kivizsgálását végző infekciókontroll személyzet, a járási hivatal vagy a megyei kormányhivatal az előzetes írásos jelentésnek az elektronikus járványügyi felügyeleti rendszerbe történő rögzítésével tájékoztatja az illetékes megyei kormányhivatalt, és az NNGYK-t. (3) A járvány lezajlása után, az esemény megítéléséhez szükséges információk összegyűjtését követően a járványt kivizsgáló infekciókontroll személyzet, a járási hivatal vagy a megyei kormányhivatal haladéktalanul zárójelentést készít, és rögzíti azt az elektronikus járványügyi felügyeleti rendszerben. (4) A megyei kormányhivatal módosíthatja a járási hivatal zárójelentését, ha az szakmailag indokolt."
     },
     {
       "provision_ref": "s12",
+      "heading": "8. A nyilvántartások és jelentések pontosítása",
       "section": "12",
       "title": "12. §",
       "content": "12. § (1) A nyilvántartások, illetve jelentések pontossága és megbízhatósága érdekében a betegellátó a járási hivatal vagy a megyei kormányhivatal felhívására közli a járási hivatallal, illetve a megyei kormányhivatallal az általa bejelentett fertőző megbetegedéssel összefüggésben rendelkezésére álló és az Eüak. alapján továbbítható valamennyi egészségügyi és személyazonosító adatot. (2) A járási hivatal a tudomására jutott, írásban dokumentált adatok alapján hivatalból pótolja az elmulasztott bejelentéseket, illetve helyesbíti az egyes fertőző betegségekkel kapcsolatos, korábban jelentett, de utóbb tévesnek bizonyult adatokat, amennyiben a betegellátó ezt felszólítás ellenére sem tette meg. A pótlás, helyesbítés határideje az értesüléstől számított 72 óra."
     },
     {
       "provision_ref": "s13",
+      "heading": "9. Összefoglaló jelentések",
       "section": "13",
       "title": "13. §",
       "content": "13. § (1) Az NNGYK, a megyei kormányhivatal és a járási hivatal a beérkezett adatok alapján heti, havi és éves összefoglaló jelentést készít a fertőző betegségek, a mikrobiológiai vizsgálatot végző laboratóriumok által jelentendő kórokozók előfordulásáról és adatot szolgáltat az országos tisztifőorvos, valamint a jogszabályok szerinti más szervezetek és intézmények számára. (2) Az egészségügyi ellátással összefüggő fertőzésekről szóló jelentések elkészítése tekintetében az egészségügyi ellátással összefüggő fertőzések megelőzéséről, e tevékenységek szakmai minimumfeltételeiről és felügyeletéről szóló miniszteri rendelet rendelkezései alkalmazandóak."
     },
     {
       "provision_ref": "s14",
+      "heading": "10. Nemzetközi jelentések",
       "section": "14",
       "title": "14. §",
       "content": "14. § (1) Az NNGYK mint a hazai járványügyi surveillance központ kapcsolatot tart az Európai Betegségmegelőzési és Járványügyi Központtal, és teljesíti az Európai Unió jogi aktusaiban előírt, fertőző betegségekkel összefüggő adatszolgáltatási kötelezettségeket. (2) Az NNGYK az Egészségügyi Világszervezetnek évente aggregált adatokat szolgáltat a hazánkban jelentendő fertőző betegségek előfordulásáról."
     },
     {
       "provision_ref": "s15",
+      "heading": "11. Záró rendelkezések",
       "section": "15",
       "title": "15. §",
       "content": "15. § Ez a rendelet 2014. február 1-jén lép hatályba."
     },
     {
       "provision_ref": "s16",
+      "heading": "11. Záró rendelkezések",
       "section": "16",
       "title": "16. §",
       "content": "16. § Az 1. §-ban meghatározott jelentések közül az Eüak. 1. számú mellékletében foglalt táblázat A) pontjában felsorolt és a fertőző betegségek és a járványok megelőzése érdekében szükséges járványügyi intézkedésekről szóló 18/1998 (VI. 3.) NM rendelet 1. számú mellékletében részletezett, személyazonosító adatokkal jelentendő fertőző betegségek esetén a fertőző beteg jelentés 2025. január 1-től csak a 6. § (1) bekezdés b) pontjában leírtak szerinti módon tehető meg."
     },
     {
       "provision_ref": "s17",
+      "heading": "11. Záró rendelkezések",
       "section": "17",
       "title": "17. §",
       "content": "17. § A 14. § (1) bekezdése az Európai Betegségmegelőzési és Járványvédelmi Központ létrehozásáról szóló, 2004. április 21-i 851/2004/EK európai parlamenti és tanácsi rendelet 4., 8. és 11. cikkében, valamint a határokon átterjedő súlyos egészségügyi veszélyekről és a 2119/98/EK határozat hatályon kívül helyezéséről szóló, 2013. október 22-i 1082/2013/EU európai parlamenti és tanácsi határozat 6. cikkében foglaltak végrehajtásához szükséges rendelkezéseket állapít meg."
     },
     {
       "provision_ref": "s18",
+      "heading": "11. Záró rendelkezések",
       "section": "18",
       "title": "18. §",
       "content": "18. § Ez a rendelet az 1082/2013/EU európai parlamenti és tanácsi határozat szerint a korai figyelmeztető és gyorsreagáló rendszer keretében a határokon át terjedő súlyos egészségügyi veszélyekkel kapcsolatos riasztások kiadására, valamint az ilyen veszélyekkel kapcsolatos információcserére, konzultációra és a reagálás koordinációjára vonatkozó eljárások megállapításáról szóló, 2017. február 13-i (EU) 2017/253 bizottsági végrehajtási határozat végrehajtásához szükséges rendelkezéseket állapít meg."
