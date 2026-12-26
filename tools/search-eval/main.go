@@ -3,8 +3,8 @@
 //
 // Usage: go run ./tools/search-eval [-db path] [-j n] [-v] questions.json...
 //
-// questions.json and tuning.json are the sets to tune on; unseen.json is the
-// control set. check_questions.py verifies new questions against the database.
+// questions.json and tuning.json are the sets to tune on; unseen.json and
+// hidden.json are control sets; chatbots of several providers wrote hidden.json. check_questions.py verifies new questions against the database.
 // Check the control set's totals only, and never tune against
 // its individual questions. The same author wrote both sets and the word list, so
 // even the control set flatters the word list somewhat.
