@@ -87,9 +87,9 @@ func FormatCitation(ctx context.Context, db *sql.DB, args map[string]any) (any, 
 	case section == "":
 		formatted = act
 	case format == "pinpoint":
-		formatted = section + ". §"
+		formatted = sectionLabel(section)
 	default:
-		formatted = act + " " + section + ". §"
+		formatted = act + " " + sectionLabel(section)
 	}
 
 	return FormatCitationResult{

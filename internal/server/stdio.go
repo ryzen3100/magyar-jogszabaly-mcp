@@ -40,6 +40,7 @@ func RunStdio() error {
 		},
 	)
 	tools.Register(srv, db, aboutContext)
+	addQueryLog(srv)
 
 	ctx, stop := signal.NotifyContext(context.Background(), os.Interrupt, syscall.SIGTERM)
 	defer stop()

@@ -224,6 +224,7 @@ func sessionServer(db *sql.DB, about *tools.AboutContext, sessions *sessionTrack
 		},
 	})
 	tools.Register(s, db, about)
+	addQueryLog(s)
 	registerPrompts(s)
 	registerResources(s, db, about)
 	return s

@@ -235,6 +235,13 @@ func TestSectionRefCandidates(t *testing.T) {
 		{"4.melléklet", []string{"4. melléklet", "s4mellklet"}},
 		{"3/A. melléklet", []string{"3/A. melléklet", "s3amellklet"}},
 		{"15. MELLÉKLET", []string{"15. melléklet", "s15mellklet"}},
+		// Articles of treaties and of the Fundamental Law.
+		{"3. cikk", []string{"3. cikk", "s3cikk"}},
+		{"3. Cikk (2)", []string{"3. cikk", "s3cikk"}},
+		{"12/A. cikk", []string{"12/A. cikk", "s12acikk"}},
+		{"s3cikk", []string{"3. cikk", "s3cikk"}},
+		{"XX. cikk", []string{"XX. cikk", "sxxcikk"}},
+		{"S) cikk", []string{"S. cikk", "sscikk"}},
 		// No usable reference at all.
 		{"", nil},
 		{"§", nil},

@@ -40,6 +40,10 @@ normalized Hungarian output, and EU directive/regulation cross-reference data.
   the word list. Tune on `questions.json` only and check just the totals of `unseen.json`.
   Changes to stemming or to the ranking prior need a database rebuild first; the word list
   does not.
+- Whole answers: `tools/answer-eval/answer_eval.py` has an AI client answer questions with the
+  server and counts its searches and correct citations. It uses the `claude` CLI and account.
+- Query log: opt-in through `HUNGARIAN_LAW_QUERY_LOG_DIR` (`internal/server/querylog.go`);
+  summarize it with `go run ./tools/query-report <dir>`.
 - HTTP smoke test: `python3 scripts/http-smoke.py http://127.0.0.1:<port>`.
 
 ## Architecture
@@ -121,6 +125,7 @@ Data inputs: `data/seed/*.json` (one JSON per statute, from njt.hu HTML),
   declares a JSON-Schema `inputSchema` with field descriptions. Keep SQL parameterized;
   reuse the existing FTS/query and document-ID helpers in `internal/fts` and `internal/statute`
   rather than constructing ad-hoc search or identifier parsing.
+- Ideas that were put off, with what is known about them, are in `IMPROVEMENTS.md`.
 - Audit/review docs live at repo root (`AUDIT_GOLANG_SKILLS.md`); check it before
   re-doing a known review.
 

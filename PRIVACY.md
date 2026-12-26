@@ -80,6 +80,14 @@ When you use this Tool through an AI client:
 - Files on your computer
 - Your full conversation history (depends on AI client configuration)
 
+### Optional Query Log
+
+The server does not record queries unless the operator sets `HUNGARIAN_LAW_QUERY_LOG_DIR`. It then appends every tool call (time, session, tool, **full arguments including the question**, number of results and first hits) to a daily file in that directory:
+
+- The log stays on the machine that runs the server and is readable only by the account running it
+- Files older than 30 days are deleted while the server runs with the log on; after switching it off, delete the rest yourself
+- Queries can identify clients or matters: tell the users of a shared server, and leave the log off for privileged work
+
 ---
 
 ## Professional Obligations (Hungary)

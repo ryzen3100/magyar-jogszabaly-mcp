@@ -49,7 +49,7 @@ type ParsedCitation struct {
 // All are RE2-safe; (?i) matches the JS /i flag.
 var (
 	hungarianFullRe = regexp.MustCompile(`(?i)^(\d{4}\.\s*évi\s+[IVXLCDM]+\.\s*törvény)\s+` +
-		`(\d+(?::\d+)?(?:\/[A-Za-z])?)\.\s*§`)
+		`(\d+(?::\d+)?(?:\/[A-Za-z])?)\.\s*(§|cikk)`)
 	hungarianDocRe = regexp.MustCompile(`(?i)^(\d{4}\.\s*évi\s+[IVXLCDM]+\.\s*törvény)$`)
 	// Decree + section: "210/2009. Korm. rendelet 1. §",
 	// "210/2009. (IX. 29.) Korm. rendelet 1. §" and the full-title form
@@ -57,12 +57,28 @@ var (
 	// Greedy group 1 keeps everything up to the LAST trailing "N. §" (decree
 	// titles are long and carry the promulgation date); the section grammar
 	// matches hungarianFullRe.
-	decreeFullRe   = regexp.MustCompile(`(?i)^(\d{1,4}/\d{4}\.?.*rendelet.*)\s+(\d+(?::\d+)?(?:\/[A-Za-z])?)\s*\.?\s*§$`)
+	decreeFullRe   = regexp.MustCompile(`(?i)^(\d{1,4}/\d{4}\.?.*rendelet.*)\s+(\d+(?::\d+)?(?:\/[A-Za-z])?)\s*\.?\s*(§|cikk)$`)
 	dbIDWithSecRe  = regexp.MustCompile(`(?i)^(hu-law-\d{4}-\d+-\d{2}-\d{2})\s+s?(\d+(?::\d+)?(?:\/[A-Za-z])?)$`)
 	dbIDOnlyRe     = regexp.MustCompile(`^(hu-law-\d{4}-\d+-\d{2}-\d{2})$`)
 	sectionFirstRe = regexp.MustCompile(`(?i)^Section\s+(\d+[A-Za-z]*(?:\(\d+\))?)\s*[,;]?\s+(.+)$`)
 	sectionLastRe  = regexp.MustCompile(`(?i)^(.+?)\s*[,;]?\s+(?:s\.?\s+|Section\s+)(\d+[A-Za-z]*(?:\(\d+\))?)$`)
 )
+
+// typedSection is the SectionRef for a number cited with "§" or "cikk".
+func typedSection(number, kind string) string {
+	if kind == "§" {
+		return number
+	}
+	return statute.ArticleSection(number)
+}
+
+// sectionLabel writes a SectionRef the way it is cited.
+func sectionLabel(ref string) string {
+	if _, ok := statute.ArticleNumber(ref); ok {
+		return ref
+	}
+	return ref + ". §"
+}
 
 // ParseCitation parses an Hungarian legal citation. Returns nil only for an
 // empty/whitespace string (the TS null).
@@ -72,9 +88,10 @@ func ParseCitation(citation string) *ParsedCitation {
 		return nil
 	}
 
-	// Hungarian formal: "2012. évi I. törvény 116. §" / "6:272. §" / "116/A. §"
+	// Hungarian formal: "2012. évi I. törvény 116. §" / "6:272. §" / "116/A. §",
+	// or an article of a treaty: "2005. évi CXXXIV. törvény 3. cikk"
 	if m := hungarianFullRe.FindStringSubmatch(trimmed); m != nil {
-		return &ParsedCitation{DocumentRef: strings.TrimSpace(m[1]), SectionRef: m[2], Structured: true}
+		return &ParsedCitation{DocumentRef: strings.TrimSpace(m[1]), SectionRef: typedSection(m[2], m[3]), Structured: true}
 	}
 
 	// Hungarian document only: "2012. évi I. törvény" (no section)
@@ -84,7 +101,7 @@ func ParseCitation(citation string) *ParsedCitation {
 
 	// Decree + section: "210/2009. Korm. rendelet 1. §"
 	if m := decreeFullRe.FindStringSubmatch(trimmed); m != nil {
-		return &ParsedCitation{DocumentRef: strings.TrimSpace(m[1]), SectionRef: m[2], Structured: true}
+		return &ParsedCitation{DocumentRef: strings.TrimSpace(m[1]), SectionRef: typedSection(m[2], m[3]), Structured: true}
 	}
 
 	// Database ID + section: "hu-law-2012-1-00-00 s116" / "… s6:272"
@@ -178,7 +195,7 @@ func ValidateCitation(ctx context.Context, db *sql.DB, args map[string]any) (any
 			).Scan(&provisionRef)
 		}
 		if errors.Is(err, sql.ErrNoRows) {
-			warnings = append(warnings, fmt.Sprintf("Provision \"%s. §\" not found in %s", parsedCitation.SectionRef, title))
+			warnings = append(warnings, fmt.Sprintf("Provision \"%s\" not found in %s", sectionLabel(parsedCitation.SectionRef), title))
 			return ValidateCitationResult{
 				Valid:         false,
 				Citation:      *parsed.Citation,
@@ -191,10 +208,14 @@ func ValidateCitation(ctx context.Context, db *sql.DB, args map[string]any) (any
 			return nil, ResponseMetadata{}, fmt.Errorf("query provision: %w", err)
 		}
 
+		english := "Section " + parsedCitation.SectionRef
+		if number, ok := statute.ArticleNumber(parsedCitation.SectionRef); ok {
+			english = "Article " + number
+		}
 		return ValidateCitationResult{
 			Valid:         true,
 			Citation:      *parsed.Citation,
-			Normalized:    fmt.Sprintf("%s %s. § (Section %s)", title, parsedCitation.SectionRef, parsedCitation.SectionRef),
+			Normalized:    fmt.Sprintf("%s %s (%s)", title, sectionLabel(parsedCitation.SectionRef), english),
 			DocumentID:    docID,
 			DocumentTitle: title,
 			ProvisionRef:  provisionRef,
