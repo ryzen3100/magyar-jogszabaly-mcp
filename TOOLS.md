@@ -25,7 +25,7 @@ Full-text search across all Hungarian statutes and regulations.
 - The wording of the law works best (*rendkívüli munkaidő*). Common everyday
   words (*túlóra*, *webshop*) also search for their legal terms, from
   `internal/fts/legal_terms.txt`.
-- Results are ranked by how well the provision matches, how well its law
+- Results are ranked by how well the provision and its heading match, how well its law
   matches elsewhere, and how often other laws cite that law.
 - When you know the law, pass `document_id`. Do the same when a result is from the right
   law but the wrong section.
@@ -37,7 +37,8 @@ Full-text search across all Hungarian statutes and regulations.
   does not occur widens to its single words.
 - Reverse case: `search_eu_implementations` searches **English** EU document titles.
 
-**Returns:** Matching provisions with document context, the status of the law, the best
+**Returns:** Matching provisions with document context (including `chapter` and `heading`,
+the small headings right above the section, when the law has them), the status of the law, the best
 matching part of the text with `>>> <<<` around matched words, and a relevance score
 (lower is better). `amended` marks a law that is in force and has a recorded change.
 
@@ -55,7 +56,7 @@ Retrieve the full text of a specific provision from a statute.
 | `section` | string | No | Section/article number; citation-style input is normalized (`"3"`, `"3. §"`, `"116/A"`, `"6:272. §"`, `"s13"`). Name a treaty article as `"3. cikk"`: the law promulgating it can have its own `3. §`. Omit to get all provisions. |
 | `provision_ref` | string | No | Direct provision reference (e.g., `"s13"`); alternative to `section`, normalized the same way |
 
-**Returns:** Full provision text with document metadata.
+**Returns:** Full provision text with its `chapter` and `heading`, and document metadata.
 
 ---
 

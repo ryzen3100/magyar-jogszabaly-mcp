@@ -27,8 +27,8 @@ const (
     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`
 
 	insertProvisionSQL = `
-    INSERT INTO legal_provisions (document_id, provision_ref, chapter, section, title, content, metadata)
-    VALUES (?, ?, ?, ?, ?, ?, ?)`
+    INSERT INTO legal_provisions (document_id, provision_ref, chapter, heading, section, title, content, metadata)
+    VALUES (?, ?, ?, ?, ?, ?, ?, ?)`
 
 	insertDefinitionSQL = `
     INSERT OR IGNORE INTO definitions (document_id, term, term_en, definition, source_provision)
@@ -205,8 +205,8 @@ func Build(outPath, seedDir, euMappingsPath string, logf func(format string, arg
 				}
 				metadata = string(b)
 			}
-			res, err := insertProvision.Exec(s.ID, p.ProvisionRef, nullIfEmpty(p.Chapter), p.Section,
-				nullIfEmpty(p.Title), p.Content, metadata)
+			res, err := insertProvision.Exec(s.ID, p.ProvisionRef, nullIfEmpty(p.Chapter),
+				nullIfEmpty(p.Heading), p.Section, nullIfEmpty(p.Title), p.Content, metadata)
 			if err != nil {
 				return fmt.Errorf("insert provision %s:%s: %w", s.ID, p.ProvisionRef, err)
 			}

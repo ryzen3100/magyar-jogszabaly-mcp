@@ -10,6 +10,7 @@
     {
       "provision_ref": "s1",
       "chapter": "I. Fejezet - ÁLTALÁNOS RENDELKEZÉSEK",
+      "heading": "A rendelet hatálya",
       "section": "1",
       "title": "1. §",
       "content": "1. § A rendelet hatálya kiterjed a közbeszerzési eljárásokban és tervpályázati eljárásokban elektronikus úton gyakorolt eljárási cselekményekre, az elektronikus árlejtésre, a közbeszerzésekről szóló 2015. évi CXLIII. törvény (a továbbiakban: közbeszerzési törvény) hatálya alá tartozó közbeszerzési eljárásokban részt vevő személyekre, szervezetekre, valamint a közbeszerzési eljárásban elektronikusan gyakorolható egyes eljárási cselekmények lebonyolításához informatikai támogatást nyújtó szolgáltatókra (a továbbiakban: szolgáltató)."
@@ -17,6 +18,7 @@
     {
       "provision_ref": "s23",
       "chapter": "I. Fejezet - ÁLTALÁNOS RENDELKEZÉSEK",
+      "heading": "Általános követelmények",
       "section": "23",
       "title": "23. §",
       "content": "2–3. § 23. §"
@@ -24,6 +26,7 @@
     {
       "provision_ref": "s45",
       "chapter": "I. Fejezet - ÁLTALÁNOS RENDELKEZÉSEK",
+      "heading": "Az elektronikus közbeszerzési szolgáltatások",
       "section": "4–5",
       "title": "4–5. §",
       "content": "4–5. §"
@@ -31,6 +34,7 @@
     {
       "provision_ref": "s6",
       "chapter": "I. Fejezet - ÁLTALÁNOS RENDELKEZÉSEK",
+      "heading": "Az elektronikus dokumentumokkal és kapcsolattartással szemben támasztott követelmények",
       "section": "6",
       "title": "6. §",
       "content": "6. §"
@@ -38,6 +42,7 @@
     {
       "provision_ref": "s7",
       "chapter": "II. Fejezet - A KÖZBESZERZÉSI ELJÁRÁS SORÁN ELEKTRONIKUSAN GYAKOROLHATÓ EGYES ELJÁRÁSI CSELEKMÉNYEK KÜLÖNÖS SZABÁLYAI",
+      "heading": "A közbeszerzési és tervpályázati hirdetmények közzétételére irányuló kérelmek és hirdetmények elektronikus úton történő benyújtása",
       "section": "7",
       "title": "7. §",
       "content": "7. § (1) A közbeszerzési törvényben meghatározott hirdetmények (a továbbiakban: hirdetmény) elektronikus úton történő benyújtására a közbeszerzési és tervpályázati hirdetmények feladásának, ellenőrzésének és közzétételének szabályairól, a hirdetmények mintáiról és egyes tartalmi elemeiről, valamint az éves statisztikai összegezésről szóló miniszteri rendelet (a továbbiakban: közzétételi rendelet) rendelkezései szerint, e rendeletben meghatározott követelményeknek megfelelően kerülhet sor. (2) A kérelmet és mellékleteit a) a Közbeszerzési Hatóság hirdetményellenőrzésért felelős szervezeti egysége által nyújtott, a www.kozbeszerzes.hu címen elérhető elektronikus szolgáltatás igénybevételével kell létrehozni, vagy b) a (3) bekezdés szerinti ügyfélkapus azonosítási rendszeren keresztül kell elektronikus üzenetként megküldeni a hirdetményellenőrzésért felelős szervezeti egység részére, vagy c) a (3) bekezdés szerinti ügyfélkapus azonosítási rendszeren keresztül elérhető, a hirdetményellenőrzésért felelős szervezeti egység által biztosított elektronikus szolgáltatással kell létrehozni. (3) A kérelem és mellékletei elektronikus úton történő benyújtása során a feladó (küldő) azonosítására a közigazgatási hatósági eljárás és szolgáltatás általános szabályairól szóló törvény szerinti központi elektronikus szolgáltató rendszer által működtetett ügyfélkapu (www.magyarorszag.hu/ugyfelkapu) is felhasználható. (4) A hirdetményt a simap.europa.eu által használt xml formátumban kell benyújtani. A benyújtott hirdetményeknek az Európai Unió Hivatalos Lapjában történő közzétételre való feladása esetén a megfelelő elektronikus feladásáról a hirdetményellenőrzésért felelős szervezeti egység gondoskodik. (5) A közzétételi rendeletben meghatározottakon túl a kérelemben meg kell adni a kérelmező elektronikus levélcímét, kivéve a (3) bekezdés szerinti ügyfélkapu felhasználásának esetében. (6) A kérelem és mellékletei kézhezvételét a hirdetményellenőrzésért felelős szervezeti egység a kézhezvétel napján haladéktalanul elektronikusan visszaigazolja a kérelmezőnek. (7) Ha a kérelem és mellékletei nem felelnek meg az (5) bekezdésben foglaltaknak, a közzétételi rendeletben meghatározott jogkövetkezmények alkalmazandóak. (8) Amennyiben a közzétételi rendelet szerinti hiánypótlás válik szükségessé, a hirdetményellenőrzésért felelős szervezeti egység a hiánypótlásra történő felhívást a kérelmező által az (5) bekezdés szerint megadott, illetve az ügyfélkapu által átadott elektronikus levelezési cím használatával küldi meg. (9) Az (1)–(8) bekezdésben foglaltakat megfelelően alkalmazni kell a közzétételi kérelem visszavonására irányuló, valamint a helyesbítési kérelemre is."
@@ -45,6 +50,7 @@
     {
       "provision_ref": "s8",
       "chapter": "II. Fejezet - A KÖZBESZERZÉSI ELJÁRÁS SORÁN ELEKTRONIKUSAN GYAKOROLHATÓ EGYES ELJÁRÁSI CSELEKMÉNYEK KÜLÖNÖS SZABÁLYAI",
+      "heading": "A közbeszerzési és tervpályázati hirdetmények közzétételére irányuló kérelmek és hirdetmények elektronikus úton történő benyújtása",
       "section": "8",
       "title": "8. §",
       "content": "8. § (1) A hirdetményellenőrzésért felelős szervezeti egység – a közbeszerzési törvényben és a közzétételi rendeletben meghatározott követelmények teljesülésének ellenőrzését megelőzően – az elektronikus úton benyújtott hirdetmény közzétételére irányuló kérelmet először abból a szempontból vizsgálja meg, hogy az megfelel-e a 7. § (2) bekezdése, valamint (4) és (5) bekezdése szerinti követelményeknek. Amennyiben a kérelem és mellékletei nem felelnek meg a 7. § (2) bekezdése, valamint (4) és (5) bekezdése szerinti követelményeknek, úgy annak beérkezésétől számított két munkanapon belül elektronikus úton vagy telefaxon felhívja az ajánlatkérőt a dokumentum ismételt benyújtására. (2) A közbeszerzési törvényben, illetve a közzétételi rendeletben meghatározott határidők számítását e rendelet 7. § (2) bekezdése, valamint (4) és (5) bekezdése szerinti követelmények teljesítésétől kell számítani."
@@ -52,6 +58,7 @@
     {
       "provision_ref": "s9",
       "chapter": "II. Fejezet - A KÖZBESZERZÉSI ELJÁRÁS SORÁN ELEKTRONIKUSAN GYAKOROLHATÓ EGYES ELJÁRÁSI CSELEKMÉNYEK KÜLÖNÖS SZABÁLYAI",
+      "heading": "A közbeszerzési eljárásokkal összefüggő információk nyilvánosságra hozatala",
       "section": "9",
       "title": "9. §",
       "content": "9. § (1) A Közbeszerzési Értesítő a Közbeszerzési Hatóság által szerkesztett, a Közbeszerzési Hatóság honlapjáról elérhető, díjtalan elektronikus kiadvány. (2) Ha a közbeszerzési törvény a közbeszerzési eljárással kapcsolatos információk, illetve tájékoztatás ajánlatkérő honlapján történő közzétételét írja elő és az ajánlatkérő nem rendelkezik saját honlappal, e kötelezettség – a közbeszerzési törvény ellentétes rendelkezésének hiányában – a szolgáltató adott közbeszerzési eljáráshoz kapcsolódó információk megjelenítésére szolgáló honlapján is teljesíthető. (3) Az ajánlatkérő az egyes közbeszerzési eljárásokra vonatkozó, nyilvános információkat saját honlapján, illetve a szolgáltató az adott eljáráshoz kapcsolódó információk megjelenítésére szolgáló nyilvános felületén is megjelentetheti. Hirdetmények esetében a közzétételre a közbeszerzési törvényben meghatározott módon, időben és tartalommal kerülhet sor."
@@ -59,6 +66,7 @@
     {
       "provision_ref": "s10",
       "chapter": "II. Fejezet - A KÖZBESZERZÉSI ELJÁRÁS SORÁN ELEKTRONIKUSAN GYAKOROLHATÓ EGYES ELJÁRÁSI CSELEKMÉNYEK KÜLÖNÖS SZABÁLYAI",
+      "heading": "A közbeszerzési dokumentumokkal összefüggő információk rendelkezésre bocsátása",
       "section": "10",
       "title": "10. §",
       "content": "10. § Ha a közbeszerzési törvény a közbeszerzési eljárásban közbeszerzési dokumentumok (a továbbiakban: közbeszerzési dokumentumok) készítését és rendelkezésre bocsátását írja elő vagy teszi lehetővé, az ajánlatkérő a dokumentációt az általa előzetesen a 3. § megfelelő alkalmazásával meghatározott és közzétett informatikai követelményeknek megfelelően, elektronikus formában bocsátja rendelkezésre, a közbeszerzési törvény 39. §-ának megfelelően."
@@ -66,6 +74,7 @@
     {
       "provision_ref": "s11",
       "chapter": "II. Fejezet - A KÖZBESZERZÉSI ELJÁRÁS SORÁN ELEKTRONIKUSAN GYAKOROLHATÓ EGYES ELJÁRÁSI CSELEKMÉNYEK KÜLÖNÖS SZABÁLYAI",
+      "heading": "A Közbeszerzési Hatóság értesítése hirdetmény nélküli tárgyalásos eljárás megkezdéséről",
       "section": "11",
       "title": "11. §",
       "content": "11. § Ahol a közbeszerzési törvény a hirdetmény nélküli tárgyalásos eljárás megkezdésével összefüggően a Közbeszerzési Hatóság értesítésének kötelezettségét írja elő, ez a kötelezettség elektronikus úton a Közbeszerzési Hatóság által meghatározott és közzétett módon is teljesíthető."
@@ -73,6 +82,7 @@
     {
       "provision_ref": "s12",
       "chapter": "II. Fejezet - A KÖZBESZERZÉSI ELJÁRÁS SORÁN ELEKTRONIKUSAN GYAKOROLHATÓ EGYES ELJÁRÁSI CSELEKMÉNYEK KÜLÖNÖS SZABÁLYAI",
+      "heading": "Az ajánlattételi dokumentumokra vonatkozó különös követelmények",
       "section": "12",
       "title": "12. §",
       "content": "12. §"
@@ -80,6 +90,7 @@
     {
       "provision_ref": "s13",
       "chapter": "II. Fejezet - A KÖZBESZERZÉSI ELJÁRÁS SORÁN ELEKTRONIKUSAN GYAKOROLHATÓ EGYES ELJÁRÁSI CSELEKMÉNYEK KÜLÖNÖS SZABÁLYAI",
+      "heading": "Az elektronikus úton benyújtott ajánlatok felbontásig történő megőrzése",
       "section": "13",
       "title": "13. §",
       "content": "13. §"
@@ -87,6 +98,7 @@
     {
       "provision_ref": "s14",
       "chapter": "II. Fejezet - A KÖZBESZERZÉSI ELJÁRÁS SORÁN ELEKTRONIKUSAN GYAKOROLHATÓ EGYES ELJÁRÁSI CSELEKMÉNYEK KÜLÖNÖS SZABÁLYAI",
+      "heading": "Az ajánlatok felbontása",
       "section": "14",
       "title": "14. §",
       "content": "14. §"
@@ -94,6 +106,7 @@
     {
       "provision_ref": "s15",
       "chapter": "II. Fejezet - A KÖZBESZERZÉSI ELJÁRÁS SORÁN ELEKTRONIKUSAN GYAKOROLHATÓ EGYES ELJÁRÁSI CSELEKMÉNYEK KÜLÖNÖS SZABÁLYAI",
+      "heading": "Az informatikai megfelelőség ellenőrzése",
       "section": "15",
       "title": "15. §",
       "content": "15. §"
@@ -101,6 +114,7 @@
     {
       "provision_ref": "s16",
       "chapter": "II. Fejezet - A KÖZBESZERZÉSI ELJÁRÁS SORÁN ELEKTRONIKUSAN GYAKOROLHATÓ EGYES ELJÁRÁSI CSELEKMÉNYEK KÜLÖNÖS SZABÁLYAI",
+      "heading": "Tájékoztatás az ajánlatok elbírálásáról",
       "section": "16",
       "title": "16. §",
       "content": "16. §"
@@ -115,6 +129,7 @@
     {
       "provision_ref": "s18",
       "chapter": "III. Fejezet - AZ ELEKTRONIKUS ÁRLEJTÉSSEL LEFOLYTATOTT ELJÁRÁS ÉS A JOGORVOSLATOK",
+      "heading": "A felhívás és a közbeszerzési dokumentumok kötelező tartalmi elemei",
       "section": "18",
       "title": "18. §",
       "content": "18. §"
@@ -122,6 +137,7 @@
     {
       "provision_ref": "s19",
       "chapter": "III. Fejezet - AZ ELEKTRONIKUS ÁRLEJTÉSSEL LEFOLYTATOTT ELJÁRÁS ÉS A JOGORVOSLATOK",
+      "heading": "Ajánlattevők értesítése",
       "section": "19",
       "title": "19. §",
       "content": "19. §"
@@ -129,6 +145,7 @@
     {
       "provision_ref": "s20",
       "chapter": "III. Fejezet - AZ ELEKTRONIKUS ÁRLEJTÉSSEL LEFOLYTATOTT ELJÁRÁS ÉS A JOGORVOSLATOK",
+      "heading": "Az informatikai rendszer működésének megismerése",
       "section": "20",
       "title": "20. §",
       "content": "20. §"
@@ -136,6 +153,7 @@
     {
       "provision_ref": "s21",
       "chapter": "III. Fejezet - AZ ELEKTRONIKUS ÁRLEJTÉSSEL LEFOLYTATOTT ELJÁRÁS ÉS A JOGORVOSLATOK",
+      "heading": "Az elektronikus árlejtés megkezdése",
       "section": "21",
       "title": "21. §",
       "content": "21. §"
@@ -143,6 +161,7 @@
     {
       "provision_ref": "s22",
       "chapter": "III. Fejezet - AZ ELEKTRONIKUS ÁRLEJTÉSSEL LEFOLYTATOTT ELJÁRÁS ÉS A JOGORVOSLATOK",
+      "heading": "A beérkezett ajánlatokkal összefüggő cselekmények",
       "section": "22",
       "title": "22. §",
       "content": "22. §"
@@ -150,6 +169,7 @@
     {
       "provision_ref": "s24",
       "chapter": "III. Fejezet - AZ ELEKTRONIKUS ÁRLEJTÉSSEL LEFOLYTATOTT ELJÁRÁS ÉS A JOGORVOSLATOK",
+      "heading": "Az ajánlatok megtétele, az ajánlati kötöttségre vonatkozó különös szabályok Az elektronikus árlejtés lezárása",
       "section": "24",
       "title": "24. §",
       "content": "24. §"
@@ -157,6 +177,7 @@
     {
       "provision_ref": "s25",
       "chapter": "III. Fejezet - AZ ELEKTRONIKUS ÁRLEJTÉSSEL LEFOLYTATOTT ELJÁRÁS ÉS A JOGORVOSLATOK",
+      "heading": "Az elektronikus árlejtés lebonyolítása során jelentkező üzemzavar esetén követendő eljárás",
       "section": "25",
       "title": "25. §",
       "content": "25. §"
@@ -164,6 +185,7 @@
     {
       "provision_ref": "s26",
       "chapter": "III. Fejezet - AZ ELEKTRONIKUS ÁRLEJTÉSSEL LEFOLYTATOTT ELJÁRÁS ÉS A JOGORVOSLATOK",
+      "heading": "Jogorvoslatok",
       "section": "26",
       "title": "26. §",
       "content": "26. §"
@@ -178,6 +200,7 @@
     {
       "provision_ref": "s26b",
       "chapter": "III/A. Fejezet - A KÖZBESZERZÉSI ELJÁRÁS SORÁN A MINISZTERELNÖKSÉG ÁLTAL ÜZEMELTETETT EGYSÉGES, ELEKTRONIKUS KÖZBESZERZÉSI RENDSZER HASZNÁLATÁNAK ÁTMENETI KÜLÖNÖS SZABÁLYAI",
+      "heading": "A gazdasági szereplőkre vonatkozó közös szabályok",
       "section": "26/B",
       "title": "26/B. §",
       "content": "26/B. § (1) A gazdasági szereplő a regisztráció során rögzíti, hogy a kis- és középvállalkozásokról, fejlődésük támogatásáról szóló törvény szerint mikro-, kis- vagy középvállalkozásnak minősül-e, erről az ajánlatban, több szakaszból álló eljárásban a részvételi jelentkezésben az ajánlattevőnek vagy részvételre jelentkezőnek ismételten nyilatkoznia nem kell. (2) Közös ajánlattétel esetén az ajánlatban vagy több szakaszból álló eljárásban a részvételi jelentkezésben csatolni kell a közbeszerzési törvény 35. § (2) bekezdés szerinti meghatalmazást tartalmazó okiratot. A meghatalmazásnak ki kell terjednie arra, hogy a közös ajánlattevők vagy részvételre jelentkezők képviseletére jogosult gazdasági szereplő adott eljárás tekintetében az EKR rendszerben elektronikus úton teendő nyilatkozatok megtételekor az egyes közös ajánlattevők vagy részvételre jelentkezők képviseletében eljárhat."
@@ -185,6 +208,7 @@
     {
       "provision_ref": "s26c",
       "chapter": "III/A. Fejezet - A KÖZBESZERZÉSI ELJÁRÁS SORÁN A MINISZTERELNÖKSÉG ÁLTAL ÜZEMELTETETT EGYSÉGES, ELEKTRONIKUS KÖZBESZERZÉSI RENDSZER HASZNÁLATÁNAK ÁTMENETI KÜLÖNÖS SZABÁLYAI",
+      "heading": "Kommunikáció a közbeszerzési eljárás során",
       "section": "26/C",
       "title": "26/C. §",
       "content": "26/C. § (1) Ahol a közbeszerzési törvény vagy a közbeszerzési törvény felhatalmazása alapján megalkotott külön jogszabály alapján az ajánlatkérő a közbeszerzési eljárás során valamely dokumentum benyújtását írja elő, a dokumentum benyújtható az EKR rendszerben kitöltött elektronikus űrlap alkalmazásával, vagy – amennyiben az adott dokumentumra a nyilatkozattétel nyelvén elektronikus űrlap nem áll rendelkezésre – a papíralapú dokumentum egyszerű elektronikus másolata formájában. Amennyiben az EKR rendszerben az adott dokumentumra vonatkozó elektronikus űrlap a nyilatkozattétel nyelvén nem áll rendelkezésre, a nyilatkozat csatolható az EKR rendszerben legalább fokozott biztonságú elektronikus aláírással ellátott dokumentumként is, az ajánlatkérő azonban – a (4) bekezdésben foglalt eset kivételével – nem követelheti meg elektronikus aláírás alkalmazását. (2) Ha az adott nyilatkozatra az EKR rendszerben elektronikus űrlap áll rendelkezésre, azt akkor is ki kell tölteni, ha az ajánlatkérő az adott nyilatkozat más nyelven történő benyújtását is lehetővé teszi az ajánlatban vagy részvételi jelentkezésben, és az ajánlattevő vagy részvételre jelentkező eltérő nyelvű nyilatkozatot csatol az EKR rendszerben. Ebben az esetben, ha az elektronikus űrlap magyar nyelven kerül kitöltésre, azt a csatolt nyilatkozat felelős fordításaként kell tekinteni. (3) Ahol a közbeszerzési törvény végrehajtási rendelete közjegyző vagy szakmai, illetve gazdasági kamara által hitelesített nyilatkozat benyújtását írja elő, a dokumentum benyújtható a papíralapon hitelesített dokumentum egyszerű elektronikus másolataként, vagy olyan formában is, ahol a papíralapon vagy legalább fokozott biztonságú elektronikus aláírással elektronikus úton megtett nyilatkozatot közjegyző vagy szakmai, illetve gazdasági kamara – legalább fokozott biztonságú elektronikus aláírással vagy bélyegzővel – elektronikusan látta el hitelesítéssel. (4) Az EKR rendszer használata esetén, amennyiben az olyan nyilatkozatot, amely közvetlenül valamely követelés érvényesítésének alapjául szolgál (különösen garanciavállaló nyilatkozat vagy kezességvállalásról szóló nyilatkozat), az ajánlatkérő akkor köteles elektronikus okiratként elfogadni, ha az megfelel a polgári perrendtartásról szóló törvény szerinti teljes bizonyító erejű magánokirat követelményeinek. (5) Az EKR rendszerben elektronikus úton tett nyilatkozat tekintetében az ajánlatkérő szervezet vagy – az ajánlatot vagy részvételi jelentkezést az EKR rendszerben benyújtó gazdasági szereplő esetében – a gazdasági szereplő képviselőjének kell tekinteni azt a személyt, aki az EKR rendszerben az ajánlatkérő szervezet vagy gazdasági szereplő részéről a nyilatkozattételhez szükséges hozzáféréssel és jogosultsággal rendelkezik. Az EKR rendszerben kitöltött elektronikus űrlapot e vélelem alapján az ajánlatkérő szervezet, illetve a gazdasági szereplő eredeti nyilatkozatának kell tekinteni. (6) Az EKR rendszerben elektronikus űrlapon benyújtandó nyilatkozatokat a közös ajánlattevők vagy részvételre jelentkezők, valamint az alkalmasság igazolásában részt vevő más szervezetek képviseletében az ajánlatot vagy részvételi jelentkezést benyújtó gazdasági szereplő teszi meg. A nyilatkozatok megtételére meghatalmazott gazdasági szereplő kizárólag azért felel, hogy a meghatalmazásnak és a számára rendelkezésre bocsátott nyilatkozatoknak, adatoknak az általa elektronikusan megtett nyilatkozatok megfelelnek. (7) Ahol a közbeszerzési törvény vagy a közbeszerzési törvény felhatalmazása alapján megalkotott külön jogszabály valamely dokumentum közvetlen megküldését írja elő, azon a dokumentum elektronikus hozzáférhetővé tételét is érteni kell. (8) Az ajánlatkérő annak érdekében, hogy a gazdasági szereplők által benyújtott dokumentumok tartalmát meg tudja jeleníteni, a közbeszerzési dokumentumokban előírja az EKR rendszerben csatolt formában benyújtandó elektronikus dokumentumok jellemzőire, így különösen a fájlformátumra vonatkozó követelményeket. Az ajánlatkérő ilyen előírásának biztosítania kell a gazdasági szereplők esélyegyenlőségét, és nem korlátozhatja a gazdasági szereplők részvételét a közbeszerzési eljárásban."
@@ -192,6 +216,7 @@
     {
       "provision_ref": "s26d",
       "chapter": "III/A. Fejezet - A KÖZBESZERZÉSI ELJÁRÁS SORÁN A MINISZTERELNÖKSÉG ÁLTAL ÜZEMELTETETT EGYSÉGES, ELEKTRONIKUS KÖZBESZERZÉSI RENDSZER HASZNÁLATÁNAK ÁTMENETI KÜLÖNÖS SZABÁLYAI",
+      "heading": "Egyes eljárási cselekmények részletes szabályai",
       "section": "26/D",
       "title": "26/D. §",
       "content": "26/D. § (1) Az elektronikusan megküldött dokumentum beérkezésének tényéről és a beérkezés időpontjáról az EKR rendszer haladéktalanul automatikus elektronikus visszaigazolást küld. Az elektronikus dokumentum beérkezésének ideje az automatikus visszaigazolásban szereplő időpont. (2) Amennyiben az EKR rendszerben az ajánlat részeként csatolt dokumentum nem tesz eleget a közbeszerzési dokumentumokban meghatározott, az ajánlat részét képező dokumentumok informatikai jellemzőire vonatkozó követelményeknek, de az olvasható, illetve megjeleníthető, az ajánlatkérő, amennyiben azt nem tartja szükségesnek, nem köteles hiánypótlásra felhívni az ajánlattevőt – ebben az esetben úgy kell tekinteni, hogy az ajánlat megfelelt az előírt követelményeknek. Amennyiben az ajánlat részeként csatolt dokumentum nem tesz eleget az előírt informatikai követelményeknek és az ajánlatkérő számára nem olvasható, illetve jeleníthető meg, ez nem tekinthető formai hiányosságnak, hanem úgy kell kezelni (a közbeszerzési törvény hiánypótlásra vonatkozó szabályaira figyelemmel), mintha az ajánlattevő az érintett dokumentumot nem nyújtotta volna be. (3) A gazdasági szereplő a közbeszerzési törvény 44. §-ának alkalmazása során az üzleti titkot tartalmazó dokumentum elkülönített elhelyezésére az EKR rendszerben erre szolgáló funkciót alkalmazza. (4) Ahol a közbeszerzési törvény az érdeklődésüket jelzett gazdasági szereplők tájékoztatását vagy felhívását írja elő, érdeklődését jelző gazdasági szereplőnek azt kell tekinteni, aki az EKR rendszerben az eljárás iránti érdeklődését az eljárásra vonatkozó „érdeklődés jelzése” gomb megnyomásával jelezte. (5) Az előzetes tájékoztatóval meghirdetett közbeszerzési eljárásban a gazdasági szereplő az eljárásban való részvételre vonatkozó szándéknyilatkozatát az EKR rendszerben erre szolgáló gomb megnyomásával elektronikusan teszi meg. (6) Ahol az EKR rendszer az ajánlatkérő által létrehozandó dokumentumra elektronikus űrlapot biztosít, az ajánlatkérő ezen dokumentumokat az elektronikus űrlap alkalmazásával köteles létrehozni."
@@ -199,6 +224,7 @@
     {
       "provision_ref": "s26e",
       "chapter": "III/A. Fejezet - A KÖZBESZERZÉSI ELJÁRÁS SORÁN A MINISZTERELNÖKSÉG ÁLTAL ÜZEMELTETETT EGYSÉGES, ELEKTRONIKUS KÖZBESZERZÉSI RENDSZER HASZNÁLATÁNAK ÁTMENETI KÜLÖNÖS SZABÁLYAI",
+      "heading": "Az ajánlattételi és részvételi határidő meghatározása",
       "section": "26/E",
       "title": "26/E. §",
       "content": "26/E. § Amennyiben az ajánlattételi vagy részvételi határidő módosítása szükséges, de az EKR rendszer működési hibája miatt módosító hirdetmény feladása, vagy értesítés megküldése nem lehetséges a közbeszerzési törvény 55. § (2)–(3) bekezdésében foglalt határidőknek megfelelően, az ajánlatkérő – amennyiben nem tér át az eljárás papíralapon történő folytatására – az ajánlattételi, illetve részvételi határidő módosításáról szóló hirdetményt az ajánlattételi vagy a részvételi határidő lejárta után is feladhatja, illetve a hirdetménnyel közzé nem tett felhívást a közbeszerzési törvény szerinti határidőn túl is kiküldheti, a működési hiba elhárulását követően haladéktalanul."
@@ -206,6 +232,7 @@
     {
       "provision_ref": "s26f",
       "chapter": "III/A. Fejezet - A KÖZBESZERZÉSI ELJÁRÁS SORÁN A MINISZTERELNÖKSÉG ÁLTAL ÜZEMELTETETT EGYSÉGES, ELEKTRONIKUS KÖZBESZERZÉSI RENDSZER HASZNÁLATÁNAK ÁTMENETI KÜLÖNÖS SZABÁLYAI",
+      "heading": "Az ajánlatok és a részvételi jelentkezések benyújtása és felbontása",
       "section": "26/F",
       "title": "26/F. §",
       "content": "26/F. § (1) Az ajánlattételi és részvételi határidő munkanapokon reggel nyolc és délután tizenhat óra közötti időszakra eső időpontban határozható meg. (2) Az ajánlatokat vagy részvételi jelentkezéseket tartalmazó iratok felbontását az ajánlattételi, illetve részvételi határidő lejártát követően, kettő órával később kell megkezdeni. (3) Az ajánlatoknak vagy részvételi jelentkezéseknek az ajánlattételi, illetve a részvételi határidő lejártának időpontjáig kell elektronikusan beérkeznie. A beérkezés időpontjáról az EKR rendszer visszaigazolást küld. (4) Az elektronikusan benyújtott ajánlatok vagy részvételi jelentkezések felbontását az EKR rendszer végzi úgy, hogy a bontás időpontjában az ajánlatok (részvételi jelentkezések) az ajánlatkérő számára hozzáférhetővé válnak. (5) Részben elektronikusan benyújtott részvételi jelentkezés és ajánlat bontását a (4) bekezdésben foglaltak szerint az EKR rendszer végzi, az ajánlatkérő azonban ebben az esetben a részvételi jelentkezés és az ajánlat EKR rendszeren kívül beérkező részeit – külön bontás tartása nélkül – a megfelelő ajánlathoz társítja és azt dokumentálja. Fizikai modellek benyújtása esetén az ajánlatkérő azt fénykép vagy jegyzőkönyv készítésével és annak az EKR rendszerbe az eljárás iratai közötti feltöltésével dokumentálja."
@@ -213,6 +240,7 @@
     {
       "provision_ref": "s26g",
       "chapter": "III/A. Fejezet - A KÖZBESZERZÉSI ELJÁRÁS SORÁN A MINISZTERELNÖKSÉG ÁLTAL ÜZEMELTETETT EGYSÉGES, ELEKTRONIKUS KÖZBESZERZÉSI RENDSZER HASZNÁLATÁNAK ÁTMENETI KÜLÖNÖS SZABÁLYAI",
+      "heading": "Az ajánlat és a részvételi jelentkezés módosítása",
       "section": "26/G",
       "title": "26/G. §",
       "content": "26/G. § Az ajánlattevő és a részvételre jelentkező az ajánlattételi, illetve részvételi határidő lejártáig új ajánlat, illetve részvételi jelentkezés benyújtásával módosíthatja az ajánlatát, illetve részvételi jelentkezését. Ebben az esetben az elsőként benyújtott ajánlatot vagy részvételi jelentkezést az új ajánlat vagy részvételi jelentkezés megtétele előtt vissza kell vonnia."
@@ -220,6 +248,7 @@
     {
       "provision_ref": "s26h",
       "chapter": "III/A. Fejezet - A KÖZBESZERZÉSI ELJÁRÁS SORÁN A MINISZTERELNÖKSÉG ÁLTAL ÜZEMELTETETT EGYSÉGES, ELEKTRONIKUS KÖZBESZERZÉSI RENDSZER HASZNÁLATÁNAK ÁTMENETI KÜLÖNÖS SZABÁLYAI",
+      "heading": "Számítási hiba javítása",
       "section": "26/H",
       "title": "26/H. §",
       "content": "26/H. § Ha az ajánlatkérő az ajánlatban az értékelésre kiható számítási hibát észlel – a hiba és a javítandó érték, valamint a javítás eredményeként meghatározott érték megjelölésével –, felhívja az ajánlattevőt annak javítására. A számítási hiba javításának az eredményét az ajánlatkérő akként állapítja meg, hogy a közbeszerzés tárgya elemeinek tételesen meghatározott értékeit (az alapadatokat) alapul véve kiszámítja az összesített ellenértéket vagy más – az ajánlatban megtalálható számításon alapuló – adatot. Ha a számítási hiba javítását nem, vagy nem az előírt határidőben teljesítették, az ajánlat érvénytelen."
@@ -227,6 +256,7 @@
     {
       "provision_ref": "s26i",
       "chapter": "III/A. Fejezet - A KÖZBESZERZÉSI ELJÁRÁS SORÁN A MINISZTERELNÖKSÉG ÁLTAL ÜZEMELTETETT EGYSÉGES, ELEKTRONIKUS KÖZBESZERZÉSI RENDSZER HASZNÁLATÁNAK ÁTMENETI KÜLÖNÖS SZABÁLYAI",
+      "heading": "Az eljárás eredménytelensége",
       "section": "26/I",
       "title": "26/I. §",
       "content": "26/I. § A közbeszerzési törvény 75. §-ában foglaltak mellett az ajánlatkérő eredménytelenné nyilváníthatja az eljárást, ha a) az EKR rendszer működési hibája olyan jogsértést eredményez, amely a közbeszerzési törvényben meghatározott alapelvek érvényesülését biztosító módon nem orvosolható vagy b) az EKR rendszer üzemeltetője által közzétett tájékoztatás alapján az EKR rendszer részben vagy egészben tartósan nem tudja biztosítani a közbeszerzési törvénynek és végrehajtási rendeleteinek megfelelő eljárást."
@@ -234,6 +264,7 @@
     {
       "provision_ref": "s26j",
       "chapter": "III/A. Fejezet - A KÖZBESZERZÉSI ELJÁRÁS SORÁN A MINISZTERELNÖKSÉG ÁLTAL ÜZEMELTETETT EGYSÉGES, ELEKTRONIKUS KÖZBESZERZÉSI RENDSZER HASZNÁLATÁNAK ÁTMENETI KÜLÖNÖS SZABÁLYAI",
+      "heading": "Az EKR rendszer üzemeltetése",
       "section": "26/J",
       "title": "26/J. §",
       "content": "26/J. § Az EKR rendszer fejlesztésében és működtetésében közreműködőket nem terheli kártérítési felelősség a felhasználókkal szemben az EKR rendszer működéséből, működési zavaraiból, az üzemeltetés során felmerülő hibákból eredő károkért."
@@ -241,6 +272,7 @@
     {
       "provision_ref": "s27",
       "chapter": "IV. Fejezet - ZÁRÓ RENDELKEZÉSEK",
+      "heading": "Hatálybalépés",
       "section": "27",
       "title": "27. §",
       "content": "27. § (1) Ez a rendelet 2008. január 1-jén lép hatályba, rendelkezéseit a hatálybalépése után megkezdett közbeszerzésekre [Kbt. 35. § (2) bekezdés], tervpályázatokra, illetőleg ezekkel kapcsolatban a kérelmező által feladott, illetőleg megküldött hirdetményekre kell alkalmazni. (2) E rendeletnek az egyes közbeszerzési tárgyú rendeletek módosításáról szóló 238/2013. (VI. 30.) Korm. rendelet (a továbbiakban: MódR.) 1. §-ában megállapított rendelkezéseit a MódR. hatálybalépését követően megkezdett közbeszerzési eljárások esetében kell alkalmazni. (3) E rendeletnek a tervpályázati eljárások szabályairól szóló 305/2011. (XII. 23.) Korm. rendelet és a közbeszerzési eljárásokban elektronikusan gyakorolható eljárási cselekmények szabályairól, valamint az elektronikus árlejtés alkalmazásáról szóló 257/2007. (X. 4.) Korm. rendelet módosításáról szóló 36/2014. (II. 19.) Korm. rendelettel (a továbbiakban: Mód2. rendelet) megállapított rendelkezéseit a Mód2. rendelet hatálybalépését követően megkezdett tervpályázati eljárásokra kell alkalmazni. (4) E rendeletnek az egyes közbeszerzési tárgyú kormányrendeletek módosításáról szóló 323/2015. (X. 30.) Korm. rendelettel megállapított rendelkezéseit a módosító rendelet hatálybalépését követően megkezdett közbeszerzési eljárások esetében kell alkalmazni."
@@ -248,6 +280,7 @@
     {
       "provision_ref": "s28",
       "chapter": "IV. Fejezet - ZÁRÓ RENDELKEZÉSEK",
+      "heading": "Jogharmonizációs záradék",
       "section": "28",
       "title": "28. §",
       "content": "28. § Ez a rendelet – a közbeszerzési törvénnyel együtt – a következő uniós jogi aktusoknak való megfelelést szolgálja: a) az Európai Parlament és a Tanács 2014/23/EU irányelve (2014. február 26.) a koncessziós szerződésekről; b) az Európai Parlament és a Tanács 2014/24/EU irányelve (2014. február 26.) a közbeszerzésről és a 2004/18/EK irányelv hatályon kívül helyezéséről; c) az Európai Parlament és a Tanács 2014/25/EU irányelve (2014. február 26.) a vízügyi, energiaipari, közlekedési és postai szolgáltatási ágazatban működő ajánlatkérők beszerzéseiről és a 2004/17/EK irányelv hatályon kívül helyezéséről."

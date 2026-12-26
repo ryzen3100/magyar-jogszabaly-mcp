@@ -9,168 +9,196 @@
   "provisions": [
     {
       "provision_ref": "s1",
+      "heading": "1. Általános rendelkezések",
       "section": "1",
       "title": "1. §",
       "content": "1. § (1) E rendelet hatálya a) az állami ingatlan-nyilvántartási térképi adatbázis felhasználására, b) a víziközmű-szolgáltatást, az elválasztott rendszerű csapadékvíz-elvezetést, a szénhidrogén-ellátást, a távhőszolgáltatást, a villamosenergia-ellátást biztosító közművezetékekre, valamint az elektronikus hírközlési építményekre, c) az egységes elektronikus közműnyilvántartási rendszerre (a továbbiakban: e-közmű), d) az e-közmű adatszolgáltatóra és az e-közműben regisztrációra kötelezettre, e) az e-közműt üzemeltető szervezetre, f) az e-közmű felhasználóra, g) az építésügyi hatósági és sajátos építményfajták esetében építésügyi hatósági feladatokat ellátó szervekre, valamint h) a felügyeleti hatóságokra terjed ki. (2)"
     },
     {
       "provision_ref": "s2",
+      "heading": "1. Általános rendelkezések",
       "section": "2",
       "title": "2. §",
       "content": "2. § E rendelet alkalmazásában 1. adatszolgáltatás: az e-közmű adatok biztosítása az e-közmű számára, elektronikus módon, az e rendeletben és az ÁSZF-ben lefektetett feltételek szerint, 2. adatszolgáltatási szintek: az e-közmű által szolgáltatott adatok minőségét és felhasználhatóságát kifejező kategóriák, 3. ÁSZF: az e-közmű rendszerre vonatkozó Általános Szerződési Feltételek, 4. e-közmű: olyan egységes, elektronikus közműnyilvántartó rendszer, amely internetes felületén a közművezeték-üzemeltetők nyilvántartásaiban található adatokat megjelenítve biztosítja a közművezetékek adataihoz való hozzáférést a felhasználók számára, illetve támogatja az egykapus elektronikus közműegyeztetési folyamatot, 5. e-közműt üzemeltető szervezet: az e-közmű rendszer üzemeltetésével, fenntartásával és fejlesztésével megbízott szerv, 6. e-közműből történő információszolgáltatás: a közművezeték-üzemeltetők által szolgáltatott adatokhoz előre meghatározott tartalommal és szerkezetben történő, elektronikus úton megvalósuló hozzáférés biztosítása, 7. elválasztott rendszerű csapadékvíz-elvezetés: a település elkülönített belterületi csapadékvíz-elvezető rendszerének üzemeltetése révén nyújtott szolgáltatás, amely a víziközmű-szolgáltatásról szóló 2011. évi CCIX. törvény egyes rendelkezéseinek végrehajtásáról szóló kormányrendelet elválasztott rendszerű szennyvízelvezetésre vonatkozó előírásainak érvényesülését szolgálja, 8. felhasználó: a lakosság, a tervezők, a közigazgatási szervek, a bíróság, a gazdálkodási tevékenységet folytató szervezetek, a szakmai és érdekképviseleti szervezetek, 9. felügyeleti hatóság: a) az elektronikus hírközlésről szóló 2003. évi C. törvény 10. § (1) bekezdésében, b) a Magyar Energetikai és Közmű-szabályozási Hivatalról szóló 2013. évi XXII. törvény 1. § (1) bekezdésében, c) a vízügyi igazgatási és a vízügyi, valamint a vízvédelmi hatósági feladatokat ellátó szervek kijelöléséről szóló 223/2014. (IX. 4.) Korm. rendelet 10. § (1) bekezdésében, valamint d) a Budapest Főváros Kormányhivatalának egyes ipari és kereskedelmi ügyekben eljáró hatóságként történő kijelöléséről, valamint a területi mérésügyi és műszaki biztonsági hatóságokról szóló 365/2016. (XI. 29.) Korm. rendelet 22/B. § (1) bekezdésében meghatározott szervezet, 9a. közmű-állásfoglalás: az e-közmű rendszer által kiadott, az igényelt kapacitás kiszolgálását biztosítani képes közműellátás meglétét vagy az elláthatóság feltételeit tartalmazó, a közművezeték-üzemeltetők nyilatkozatain alapuló, elektronikusan hitelesített dokumentum, 9b. közműegyeztetés: az a tervezett építési tevékenységhez kötődő tevékenység, amelynek során a kérelmező által megjelölt, EOV koordináták által behatárolt földrajzi terület vonatkozásában az egyes közművezeték-üzemeltetők nyilvántartásukból térképi adatszolgáltatást nyújtanak, és nyilatkozatukban állást foglalnak a közművezeték környezetében végzendő munkák megvalósíthatóságáról, nyilatkoznak a tényleges megvalósítás feltételeiről vagy tilalmáról, valamint nyilatkoznak az igényelt kapacitás kiszolgálását biztosítani képes közműellátás meglétéről vagy az elláthatóság feltételeiről, 9c. közműnyilatkozat: az e-közmű rendszer által kiadott, elektronikusan hitelesített dokumentum, amely minimálisan az építési munkák által érintett hálózatrészek biztonságos megközelítésének, keresztezésének, védelembe helyezésének, áthelyezésének érdekében szükséges műszaki feltételek előírásait tartalmazó, a közművezeték-üzemeltetők által kiadott, sajátos építményfajták engedélyezési eljárásához szükséges és az általános építményfajták esetében az építőipari kivitelezési tevékenység szakszerűségét megalapozó nyilatkozatokon alapul, 10. közművezeték: gazdálkodási tevékenységet folytató szervezet által üzemeltetett, közterületen, térszín felett, térszínen vagy térszín alatt elhelyezett vezetékrendszer és az ÁSZF-ben meghatározott kapcsolódó építmények."
     },
     {
       "provision_ref": "s3",
+      "heading": "2. Az e-közmű feladata",
       "section": "3",
       "title": "3. §",
       "content": "3. § Az e-közmű feladata információ szolgáltatása a) helyrajzi szám alapján egy adott földrészlet közművezetékkel való ellátottságáról és azok elhelyezkedéséről, b) a közművezeték tulajdonosáról, üzemeltetőjéről és szolgáltatói engedélyeséről, továbbá azok elérhetőségéről, c) tájékoztatási szinten az állami adóhatóság részére, adóbevallást követő utólagos ellenőrzési tevékenységéhez, d) a közműegyeztetési folyamatban résztvevők számára a tervezési területen lévő közművezetékek és műtárgyaik vagy a hozzájuk tartozó berendezések térbeli elhelyezkedéséről és műszaki adatairól, e) a felügyeleti hatóságok részére az e rendeletben foglalt feladataik elvégzéséhez, f) az építmények építését, létesítését engedélyező, ellenőrző hatóságok részére eljárásaik során végzett feladataikhoz."
     },
     {
       "provision_ref": "s3a",
+      "heading": "2. Az e-közmű feladata",
       "section": "3/A",
       "title": "3/A. §",
       "content": "3/A. § A Kormány az elektronikus hírközlésről szóló 2003. évi C. törvény 83. § (3a) bekezdése szerinti egyablakos információs pontként az e-közműt üzemeltető szervezetet jelöli ki."
     },
     {
       "provision_ref": "s4",
+      "heading": "3. Az e-közmű üzemeltetése, fenntartása és fejlesztése",
       "section": "4",
       "title": "4. §",
       "content": "4. § (1) Az e-közmű üzemeltetéséért, fenntartásáért és fejlesztésért az építésügyi szabályozásért és építéshatósági ügyekért felelős miniszter (a továbbiakban: miniszter) felelős. (2) A miniszter az (1) bekezdés szerinti feladatok ellátásáról a kizárólagos joggal rendelkező Lechner Tudásközpont Nonprofit Korlátolt Felelősségű Társaság (a továbbiakban: e-közműt üzemeltető szervezet) útján gondoskodik. (3) Az e-közműt üzemeltető szervezet évente jelentést készít a miniszternek az e-közmű fenntartásával és fejlesztésével kapcsolatos tevékenységéről. (4) A miniszter vagy az általa megbízott személy vagy szervezet bármikor jogosult az (1) bekezdés szerinti feladatok teljesítésének ellenőrzésére, amely keretében: a) betekinthet az e-közműt üzemeltető szervezet dokumentumaiba, és b) felvilágosítást kérhet az e-közműt üzemeltető szervezet tisztségviselőjétől és alkalmazottaitól. (5) Az e-közmű szolgáltatások igénybevételéért a felhasználó az e-közműt üzemeltető szervezet részére, elektronikus úton e-közmű rendszerhasználati díjat fizet. A rendszerhasználati díj az e-közműt üzemeltető szervezet bevétele, amelyet külön számlán kell kezelni. (6) A közművezeték-üzemeltetők az e rendeletben előírt kötelezettségeik teljesítésével összefüggésben díjazásra nem jogosultak, díjaikban azt nem érvényesíthetik."
     },
     {
       "provision_ref": "s5",
+      "heading": "4. Az e-közmű részére történő adatszolgáltatás",
       "section": "5",
       "title": "5. §",
       "content": "5. § (1) Az e-közmű részére adatszolgáltatásra kötelezett: a) a közművezeték elhelyezkedése tekintetében a közművezetékek üzemeltetője, amelynél az e-közmű által szolgáltatott adat elsődlegesen keletkezik és felelős annak naprakész nyilvántartásáért (a továbbiakban: közművezeték-üzemeltető), b) az állami ingatlan-nyilvántartási térképi adatbázis tekintetében az állami ingatlan-nyilvántartási térképi adatbázis szolgáltatására jogszabályban kijelölt szerv (a továbbiakban: térképi adatbázist szolgáltató szerv), c) a 8/A. §-ban meghatározott adatok tekintetében a felügyeleti hatóság. (2) Az e-közmű részére térképi adatszolgáltatásra nem kötelezett a) a sajátos építményfajták körébe tartozó honvédelmi és katonai célú építményekre vonatkozó építésügyi hatósági engedélyezési eljárások szabályairól szóló kormányrendelet szerinti honvédelmi és katonai célú közművezetékek, b) a bányászatról szóló törvény szerinti bányászati tevékenységgel és a bányászati hulladék kezelésével kapcsolatos mezőbeni vezetékrendszerek, c) az atomenergiáról szóló törvény szerinti nukleáris létesítmények, nukleáris létesítménnyel összefüggő építmények, nukleáris rendszer és rendszerelemek, d) a villamosenergia-átviteli hálózat 220 kV-os, 400 kV-os és 750 kV-os távvezetékeinek, e) a nagynyomású szénhidrogén-vezetékek, f) az elektronikus hírközlés veszélyhelyzeti és minősített időszaki felkészítésének rendszeréről, az államigazgatási szervek feladatairól, működésük feltételeinek biztosításáról szóló kormányrendelet szerinti kormányzati célú hálózatok, g) a nemzetbiztonsági célú, illetve rendeltetésű építmények, h) a közlekedési hálózatok biztosító és távközlési vezetékeinek, i) a mobil távközlési építmények üzemeltetője, kizárólag az a)–i) pontban foglaltak vonatkozásában, azonban az e-közmű rendszerben regisztrálni és közműnyilatkozat kiadására irányuló közműegyeztetési folyamatban részt venni köteles. (3) Az (1) és (2) bekezdés szerinti e-közmű adatszolgáltatók regisztráció útján kötelesek csatlakozni az e-közműre. A regisztrációt az e-közmű regisztrációs és adatfeltöltő felületén lévő elektronikus adatlap kitöltésével kell végrehajtani, újonnan alakuló közművezeték-üzemeltető esetében az üzemeltetés megkezdésétől számított 15 napon belül. (4) Az e-közműt üzemeltető szervezet a sikeres regisztrációt követően azonnal az 1. melléklet szerinti elektronikus tanúsítványt állít ki a regisztráció megtörténtéről a közművezeték-üzemeltető részére. (5) Az e-közműt üzemeltető szervezet a (4) bekezdés szerinti elektronikus tanúsítványában igazolja, hogy az adott közművezeték-üzemeltető az e-közmű regisztrált adatszolgáltatója. A közművezeték-üzemeltető a tanúsítvány kiállításának napjától minősül az e-közmű regisztrált adatszolgáltatójának. (6) A regisztrációt követően a) a közművezeték-üzemeltető a 11. §-ban meghatározott határidőtől, b) a 11. §-ban szereplő határidő után üzemeltetést megkezdő közművezeték-üzemeltető azonnal, c) a felügyeleti hatóság a 8/A. §-ban meghatározott rendszerességgel köteles a folyamatos adatszolgáltatásra. (7) Az (1) bekezdés a) és b) pontja szerinti e-közmű adatszolgáltatóknak rendelkezniük kell Egységes Országos Vetületi Rendszerben (a továbbiakban: EOV rendszerben) vezetett nyilvántartással. (8) Az e-közműt üzemeltető szervezet rendszeresen ellenőrzi az e-közmű regisztrációs adatbázisában foglalt adatok összhangját a felügyeleti hatóság által biztosított adatokkal. Ha eltérést észlel az adatok között, azt – az eltérés pontos megjelölésével – haladéktalanul jelzi a felügyeleti hatóság felé."
     },
     {
       "provision_ref": "s6",
+      "heading": "4. Az e-közmű részére történő adatszolgáltatás",
       "section": "6",
       "title": "6. §",
       "content": "6. § (1) A közművezeték-üzemeltető naprakész adatot szolgáltat az e-közmű számára. Az adatszolgáltatás műszaki követelményeit az ÁSZF határozza meg. (1a) Újonnan létesítendő közművezeték esetében a) létesítési (építési) engedély esetében az engedélyben foglalt nyomvonalat az annak véglegessé válásától, b) bejelentés esetében a bejelentési dokumentációban foglalt nyomvonalat a bejelentéstől, c) az a)–b) pont alá nem tartozó esetben az egyéb dokumentációban foglalt nyomvonalat az annak bemutatásától számított 15 napon belül a közművezeték építtetője vagy leendő üzemeltetője, mint tervezett nyomvonalat, nyilvántartásába veszi. (1b) A nyilvántartásba vételt követően a közművezeték üzemeltetőjének 15 napon belül gondoskodnia kell a tervezett nyomvonal e-közmű részére történő adatszolgáltatásáról. (2) Az újonnan létesült közművezeték csak az 5. melléklet szerinti műszaki követelmények alapján, a földmérési és térképészeti tevékenység végzéséhez szükséges szakképzettségről szóló miniszteri rendeletben meghatározott szakképzettséggel rendelkező személy (a továbbiakban: geodéziai bemérést végző személy) által elvégzett geodéziai bemérést követően kerülhet be a nyilvántartásba. A térszín alatt elhelyezett közművezeték geodéziai bemérését a vezeték elfedése előtt, nyílt munkaárokban kell végezni. (3) Az újonnan létesült közművezeték használatbavételi (üzemeltetési) engedélyének kérelmezője a geodéziai bemérést végző személy által elkészített bemérési dokumentációt köteles megküldeni a közművezeték-üzemeltető részére. (4) A közművezeték-üzemeltető a megküldéstől számított 15 napon belül a geodéziai bemérésben foglalt nyomvonalat a) ellenőrzi, b) minősíti a 6. melléklet szerinti adatszolgáltatási szintek alapján és c) szakági nyilvántartásába veszi. (5) A közművezeték-üzemeltető a (4) bekezdésben foglaltak megtörténtéről a használatbavételi (üzemeltetési) engedély kérelmezője részére az e-közmű felületén keresztül igazolást állít ki. (6) A közművezeték-üzemeltető a végleges használatbavételi (üzemeltetési) engedély közlését követően 15 napon belül gondoskodik a nyilvántartásba vett közművezeték e-közmű részére történő adatszolgáltatásáról. (7) A közművezeték fennmaradási engedélyének megszerzése során a (3)–(6) bekezdést azzal az eltéréssel kell alkalmazni, hogy a korábban épített közművezetékeknél az 5. melléklet 5. pontja szerinti utólagos bemérést kell elvégezni."
     },
     {
       "provision_ref": "s7",
+      "heading": "4. Az e-közmű részére történő adatszolgáltatás",
       "section": "7",
       "title": "7. §",
       "content": "7. § A közművezeték-üzemeltető köteles a valós állapotot tükröző adatot szolgáltatni az e-közműt üzemeltető szervezet részére a) az általa üzemeltetett közműhálózat által lefedett településekről, b) az a) pontban szereplő településekre kiterjedően működő ügyfélszolgálatairól, c) a közműegyeztetésben feladatkörrel rendelkező munkatársa címéről és közvetlen elérhetőségéről és d) az általa üzemeltetett közműhálózat tulajdonosairól, szolgáltatói engedélyeseiről és azok elérhetőségéről."
     },
     {
       "provision_ref": "s7a",
+      "heading": "4. Az e-közmű részére történő adatszolgáltatás",
       "section": "7/A",
       "title": "7/A. §",
       "content": "7/A. § Az e-közműt üzemeltető szervezet rendszeresen ellenőrzi a 6. § és a 7. § szerinti adatszolgáltatási tevékenységet. Ha adatvesztést, vagy az adatszolgáltatás nem, vagy nem megfelelő teljesítését észleli, azt – a felmerülő probléma pontos megjelölésével – haladéktalanul jelzi az érintett közművezeték-üzemeltetőnek és a felügyeleti hatóságnak."
     },
     {
       "provision_ref": "s8",
+      "heading": "4. Az e-közmű részére történő adatszolgáltatás",
       "section": "8",
       "title": "8. §",
       "content": "8. § A térképi adatbázist szolgáltató szerv az állami ingatlan-nyilvántartási térképi adatbázis adatait a magyar építészetről szóló törvény alapján az alábbiak szerint, térítésmentesen biztosítja az e-közmű részére: a) az ingatlan-nyilvántartási térképi adatbázis adatai, helyrajzi szám alapú kereséssel, WMS szolgáltatás keretében jeleníthetők meg a felhasználók számára az e-közmű rendszerben, b) a WMS szolgáltatás 1:500 és 1:10000 méretarány-tartomány között vehető igénybe; a szolgáltatott képek előállítása 1:500 méretarányban történik, c) a térképi adatbázist szolgáltató szerv a szolgáltatást az ingatlan-nyilvántartási térképi adatbázis minden negyedév első napján hatályos adataiból nyújtja; az adatok frissítése az adott negyedév második hónapjának első napjáig történik meg."
     },
     {
       "provision_ref": "s8a",
+      "heading": "4. Az e-közmű részére történő adatszolgáltatás",
       "section": "8/A",
       "title": "8/A. §",
       "content": "8/A. § A felügyeleti hatóságnak az e-közműben az erre a célra kialakított külön felületen az e-közmű üzemeltetője részére az alábbi adatokat kell elektronikusan átadnia, majd negyedévente frissítenie: a) a közművezeték-üzemeltető neve, adószáma, székhelye és működési engedélyének száma, b) a közművezeték-üzemeltető közműhálózattal lefedett területe, települési szintig megjelölve."
     },
     {
       "provision_ref": "s8b",
+      "heading": "4. Az e-közmű részére történő adatszolgáltatás",
       "section": "8/B",
       "title": "8/B. §",
       "content": "8/B. § (1) A felügyeleti hatóság, az e-közmű üzemeltetőjétől kapott, 5. § (8) bekezdése szerinti jelzés alapján ellenőrzi a közművezeték-üzemeltető regisztrációját, valamint a 7/A. § szerinti, az e-közműt üzemeltető szervezettől kapott jelzés alapján az e-közmű részére történő adatszolgáltatást, a számára az e-közműben biztosított elektronikus felületen. (2) A közművezeték-üzemeltetői téves adatszolgáltatáson vagy adathiányon alapuló terv vagy kivitelezési károkozás esetén az abból származó felelősség – a (3) bekezdésben foglalt kivétellel – a közművezeték-üzemeltetőt terheli. (3) Ha a közműegyeztetést kezdeményező élt a 9/B. § (5) bekezdésében foglalt felülbírálat lehetőségével, az így meg nem keresett közművezeték-üzemeltető által üzemeltetett közmű körében felmerülő, az elmaradt egyeztetésre visszavezethető károkozás esetén a felelősség a közműegyeztetést kezdeményezőt terheli."
     },
     {
       "provision_ref": "s8c",
+      "heading": "4. Az e-közmű részére történő adatszolgáltatás",
       "section": "8/C",
       "title": "8/C. §",
       "content": "8/C. § Az ÁSZF-et az e-közműt üzemeltető szervezet dolgozza ki és a miniszter hagyja jóvá. Az ÁSZF tartalmazza: a) az e-közmű felé történő adatszolgáltatás módjára, részletes műszaki tartalmára, gyakoriságára, az adatok kezelésére, b) az e-közműből történő adatszolgáltatásért fizetendő e-közmű rendszerhasználati díj mértékére vonatkozó előírásokat, melyeket az e-közműt üzemeltető szervezet a www.e-epites.hu honlapon tesz közzé."
     },
     {
       "provision_ref": "s8d",
+      "heading": "4. Az e-közmű részére történő adatszolgáltatás",
       "section": "8/D",
       "title": "8/D. §",
       "content": "8/D. §"
     },
     {
       "provision_ref": "s8e",
+      "heading": "4/A. Az e-közmű részéről történő adatszolgáltatás",
       "section": "8/E",
       "title": "8/E. §",
       "content": "8/E. § (1) Az e-közmű a felügyeleti hatóság számára a jogszabályban meghatározott ellenőrzési feladatainak ellátásához díjmentesen szolgáltat naprakész adatokat a) a regisztrált közművezeték-üzemeltetőkről, valamint b) az adatszolgáltatási kötelezettségek teljesítésének elmaradásáról. (2) Az e-közmű az építmények építését, létesítését engedélyező, ellenőrző hatóságok részére feladataik ellátásához díjmentesen biztosít hozzáférést a közműegyeztető rendszerben tárolt adatokhoz, információkhoz. (3) Az e-közmű az állami adóhatóság részére, utólagos ellenőrzési feladatai ellátásához betekintést biztosít a közművezetékek tulajdonosainak – állami vagy helyi önkormányzati tulajdonban lévő közművezetékek esetében az üzemeltetőinek – közműhálózati hosszadataihoz. (4) Az e-közmű az Építésügyi Dokumentációs és Információs Központról, valamint az Országos Építésügyi Nyilvántartásról szóló kormányrendelet szerinti, az Országos Építésügyi Nyilvántartás működését elősegítő további elektronikus alkalmazások, továbbá a területfejlesztéssel és a területrendezéssel kapcsolatos információs rendszerről és a kötelező adatközlés szabályairól szóló kormányrendelet szerinti Nemzeti Ingatlanberuházás Helyszínkereső alkalmazás számára elérhetővé teszi a 9. § (2) bekezdés a) pontja szerinti naprakész adatokat."
     },
     {
       "provision_ref": "s9",
+      "heading": "5. Az e-közmű tájékoztató rendszere",
       "section": "9",
       "title": "9. §",
       "content": "9. § (1) Az e-közmű tájékoztató rendszere a felhasználók számára elektronikus azonosítást követően díjmentesen elérhető. Az e-közmű személyes adatot nem tartalmaz. (2) Az e-közmű tájékoztató rendszere az alábbi információkat szolgáltatja a felhasználók számára: a) az e-közmű által szolgáltatott térképi adat, vagyis a közművezeték nyomvonala, elhelyezkedésének módja, a közműhálózati hierarchiában betöltött funkciója, szakági típusa, általa szállított közeg, valamint a szállítás módja és a kapcsolódó metaadatok az ÁSZF-ben meghatározottak szerint, b) a közművezeték-üzemeltetők által üzemeltetett közműhálózattal érintett települések, c) a közművezeték-üzemeltetőknek a b) pontban szereplő településekre kiterjedően működő ügyfélszolgálatai. (3) Az 5. § (2) bekezdésében foglalt üzemeltetőnek az ÁSZF-ben részletezettek szerint lehetősége van az e-közmű felé internetes térképi szolgáltatást nyújtani. Az e-közmű az ily módon szolgáltatott térképi adatokat nem teszi elérhetővé a felhasználók számára, kizárólag a közműegyeztetés folyamatában való részvétel automatikus megállapításához használja fel."
     },
     {
       "provision_ref": "s9a",
+      "heading": "5/A. Az e-közmű közműegyeztető rendszere",
       "section": "9/A",
       "title": "9/A. §",
       "content": "9/A. § (1) A tervezéshez szükséges adatokat csak az a tervezői jogosultsággal rendelkező, az e-közmű rendszerben regisztrált tervező vagy az általa képviselt tervezési vállalkozás igényelheti, amelynek tevékenységéhez az e-közmű által szolgáltatott, az ÁSZF-ben meghatározott tartalmú adatra szüksége van. (2) A tervező a regisztrációt az e-közmű regisztrációs és adatfeltöltő felületén lévő elektronikus adatlap kitöltésével véglegesíti. (3) Az e-közműt üzemeltető szervezet a regisztráció jóváhagyása során ellenőrzi a tervezői jogosultságot a nyilvántartást végző kamarák névjegyzékei alapján. Amennyiben a regisztrációt kezdeményező nem rendelkezik aktív tervezői jogosultsággal, az e-közműt üzemeltető szervezet elutasítja a regisztrációt. (4) A jóváhagyott regisztrációról az e-közműt üzemeltető szervezet elektronikus igazolást állít ki a tervező részére. (5) Az e-közmű rendszerbe regisztrált tervező a tervezési területen található közműhálózatokról az ÁSZF-ben foglaltak szerint kaphat adatokat. Az adatszolgáltatás rendszerhasználati díj megfizetéséhez kötött. Az ÁSZF-ben meghatározott mértékű rendszerhasználati díjat az e-közmű internetes felületén keresztül, a 4. § (5) bekezdésében foglaltaknak megfelelően kell kiegyenlíteni."
     },
     {
       "provision_ref": "s9b",
+      "heading": "5/A. Az e-közmű közműegyeztető rendszere",
       "section": "9/B",
       "title": "9/B. §",
       "content": "9/B. § (1) A közműnyilatkozatot vagy közmű-állásfoglalást kérelmező kizárólag a közműegyeztető rendszeren keresztül indíthatja el és folytathatja le az egyeztetési folyamatot. (2) A közműnyilatkozat vagy közmű-állásfoglalás kérelmezése e-közmű rendszerhasználati díj megfizetéséhez kötött. Az ÁSZF-ben meghatározott mértékű rendszerhasználati díjat az e-közmű internetes felületén keresztül, a 4. § (5) bekezdésében foglaltaknak megfelelően kell kiegyenlíteni. (3) Közműnyilatkozat-kérelemhez tervdokumentációt kell csatolni. A tervdokumentáció felülnézeti rajzi mellékleteire vonatkozó előírásokat az ÁSZF tartalmazza. (4) Közműnyilatkozat kérelmezése esetén az e-közmű rendszer a közművezeték-üzemeltetők által megadott adatok és a 6. § (1) bekezdése szerint szolgáltatott térképi adatszolgáltatások alapján automatikusan megállapítja a közműegyeztetés folyamatában való részvétel szükségességét. Közmű-állásfoglalás kérelmezése esetén az e-közmű rendszer nem állapítja meg automatikusan a közműegyeztetés folyamatában való részvétel szükségességét. (5) A közműnyilatkozatot kérelmező a (4) bekezdésben foglaltak szerinti automatikus megállapítás eredményét további közművezeték-üzemeltetőkkel bővítheti, a közműegyeztetés folyamatában való részvétel szükségességét indokolási kötelezettség mellett felülbírálhatja. (6) Az e-közmű rendszer a (4) és (5) bekezdésben foglaltak szerint megjelölt közművezeték-üzemeltetőket felkéri a közműegyeztetés lebonyolítására."
     },
     {
       "provision_ref": "s9c",
+      "heading": "5/A. Az e-közmű közműegyeztető rendszere",
       "section": "9/C",
       "title": "9/C. §",
       "content": "9/C. § (1) A közművezeték-üzemeltetőnek – a (2) és (3) bekezdésben foglaltak kivételével – 8 napon belül nyilatkoznia kell érintettségéről. Amennyiben úgy nyilatkozik, hogy érintett, a további kérdésekről további 22 napon belül nyilatkoznia kell, az adott szakágra vonatkozó előírások szerint. Ha a közművezeték-üzemeltető e határidőkön belül nem ad választ, az e-közműt üzemeltető szervezet jelzi azt a felügyeleti hatóságnak. A felügyeleti hatóság 5 napon belül intézkedik, hogy az érintett közművezeték-üzemeltető a felszólítását követő 5 napon belül adja meg a nyilatkozatát. (2) Amennyiben jogszabály az (1) bekezdésben foglaltaktól eltérően úgy rendelkezik, hogy a közműegyeztetés lefolytatására nyitva álló határidő eredménytelen elteltét követően a közművezeték-üzemeltető hozzájárulását megadottnak kell tekinteni, vagy úgy kell tekinteni, hogy előírást nem kívánt tenni, akkor az e-közmű az ágazati jogszabályban foglalt határidő eredménytelen elteltét követően a közművezeték-üzemeltető hozzájárulását megadottnak tekinti. Ebben az esetben az (1) bekezdés szerinti – a közművezeték-üzemeltető érintettségéről tett – nyilatkozatra, valamint a felügyeleti hatóság intézkedésére nem kerül sor. (3) A közművezeték-üzemeltetők az (1) és (2) bekezdésben meghatározott határidőkön belül tehetik meg a kérelemre vonatkozó észrevételeiket, az e-közmű rendszeren keresztül. A rendszer rögzíti az érintettségre és a további kérdésekre vonatkozó nyilatkozatok megadásának időpontját és tartalmát. (4) A közművezeték-üzemeltető a közműegyeztetési folyamat során egy alkalommal kérhet hiánypótlást. Az e-közmű rendszer automatikusan értesíti a kérelmezőt a hiánypótlási felhívásról. A hiánypótlás idejére az (1) és (2) bekezdésben foglalt határidő felfüggesztésre kerül. (5) A kérelmezőnek a folyamatban felkért összes közművezeték-üzemeltető első válasza után egy alkalommal van lehetősége a hiánypótlás teljesítésére, az utolsóként beérkezett közművezeték-üzemeltetői választ követő legfeljebb 30 napon belül, amely a közműegyeztetésre nyitva álló határidőbe nem számít bele. Amennyiben a hiánypótlást e határidőn belül nem teljesíti, a közműegyeztetési eljárás megszűnik. (6) A közműnyilatkozatok és közmű-állásfoglalások kiadásáról az egyeztetést kérelmező elektronikus értesítést kap. (7) Az e-közmű rendszer által kiállított közműnyilatkozaton kívül más dokumentum közműnyilatkozatként hatósági eljárásban nem használható fel. (8) A közműnyilatkozat és a közmű-állásfoglalás érvényességi ideje 1 év."
     },
     {
       "provision_ref": "s9d",
+      "heading": "5/B. Jogkövetkezmények",
       "section": "9/D",
       "title": "9/D. §",
       "content": "9/D. § A 9/E. § rendelkezései az elektronikus hírközlésről szóló 2003. évi C. törvény 47. § (3a) bekezdésében megállapított tényállás esetében nem alkalmazhatók."
     },
     {
       "provision_ref": "s9e",
+      "heading": "5/B. Jogkövetkezmények",
       "section": "9/E",
       "title": "9/E. §",
       "content": "9/E. § (1) Ha a közművezeték-üzemeltető az e rendeletben foglalt kötelezettségének határidőben nem tesz eleget, a felügyeleti hatóság a) felhívja a közművezeték-üzemeltető figyelmét a kötelezettségei teljesítésére és határidő tűzésével kötelezi a jogsértés megszüntetésére, b) ha az a) pont szerinti kötelezésben foglaltaknak a közművezeték-üzemeltető határidőben nem tesz eleget, a (2) és (3) bekezdésben meghatározottak szerint szabja ki a bírságot. (2) A bírság összegének meghatározásakor a felügyeleti hatóság a körülmények mérlegelését köteles elvégezni, különös tekintettel a következőkre: a) a jogsértés súlya, b) a jogsértéssel okozott vagyoni hátrány mértéke, illetve a jogsértéssel elért vagy elérhető vagyoni előny mértéke, c) a magatartás felróhatósága, d) korábbi, az e rendeletben foglalt kötelezettségekkel összefüggő jogsértő magatartás, e) a jogsértő állapot megszüntetésére tett intézkedés, f) a bírságnak ismételt kiszabása esetén az előző bírságolások száma és mértéke. (3) A bírság felső határa a közművezeték-üzemeltetőnek az engedélyköteles vagy bejelentésköteles tevékenységéből származó, tárgyévet megelőző évi nettó árbevételének 1%-a, de legalább 10 millió forint. (4) A bírság a közművezeték-üzemeltető általi árképzésnél költségnövelő tényezőként nem vehető figyelembe. (5) A kiszabott bírság összegét a felügyeleti hatóság határozatának véglegessé válásától számított 15 napon belül a felügyeleti hatóságnak kell megfizetni. (6) Az (5) bekezdésben meghatározott határidő elmulasztása esetén a közművezeték-üzemeltető késedelmi pótlék fizetésére köteles, amelynek mértéke minden naptári nap után a felszámítás időpontjában érvényes jegybanki alapkamat kétszeresének 365-öd része. (7) Amennyiben a bírság kiszabására okot adó körülményt a közművezeték-üzemeltető a részére megállapított határidőre nem szünteti meg, a bírság ismételten kiszabható."
     },
     {
       "provision_ref": "s10",
+      "heading": "6. Hatálybalépés",
       "section": "10",
       "title": "10. §",
       "content": "10. § Ez a rendelet 2013. november 1-jén lép hatályba."
     },
     {
       "provision_ref": "s11",
+      "heading": "7. Átmeneti rendelkezések",
       "section": "11",
       "title": "11. §",
       "content": "11. § (1) A 2. § 9. pont c) vagy d) pontja szerinti felügyeleti hatóság – a (2) bekezdésben foglalt kivétellel – akkor is eljár, ha a feladatkörébe tartozó közművezeték-üzemeltető részvételével a magyar építészetről szóló 2023. évi C. törvény hatálybalépésével összefüggő egyes kormányrendeletek módosításáról szóló 285/2024. (IX. 30.) Korm. rendelet (a továbbiakban: Módr2.) hatálybalépésekor folyamatban lévő közműegyeztetés során a közművezeték-üzemeltető az e rendeletben meghatározott kötelezettségét elmulasztja. (2) Az e-közműt üzemeltető szervezet a Módr2. hatálybalépését megelőző egy évnél korábban kezdeményezett közműegyeztetések közül azokat, amelyekben a 2. § 9. pont c) vagy d) pontja szerinti felügyeleti hatóság feladatkörébe tartozó közművezeték-üzemeltető időközben megszűnt, lezárja, és „eredménytelenül lezárva” jelzéssel látja el. Ezekben az esetekben közműnyilatkozat kiadására nem kerül sor. (3) Azon települési önkormányzat belterületén található, közterületi csapadékvíz-elvezető rendszert üzemeltető helyi önkormányzatok, akik nem alakítottak ki adatszolgáltatást az e-közmű felé a magyar építészetről szóló 2023. évi C. törvény hatálybalépésével összefüggő egyes kormányrendeletek módosításáról szóló 285/2024. (IX. 30.) Korm. rendelet hatálybalépését megelőzően, a közművezetékekre vonatkozó adatokat e rendelet szerint 2025. április 1-jétől kötelesek naprakészen szolgáltatni. (4) (5)"
     },
     {
       "provision_ref": "s12",
+      "heading": "7. Átmeneti rendelkezések",
       "section": "12",
       "title": "12. §",
       "content": "12. §"
     },
     {
       "provision_ref": "s13",
+      "heading": "7. Átmeneti rendelkezések",
       "section": "13",
       "title": "13. §",
       "content": "13. §"
     },
     {
       "provision_ref": "s14",
+      "heading": "7. Átmeneti rendelkezések",
       "section": "14",
       "title": "14. §",
       "content": "14. §"
     },
     {
       "provision_ref": "s15",
+      "heading": "7. Átmeneti rendelkezések",
       "section": "15",
       "title": "15. §",
       "content": "15. §"
     },
     {
       "provision_ref": "s16",
+      "heading": "8. Az Európai Unió jogának való megfelelés",
       "section": "16",
       "title": "16. §",
       "content": "16. § E rendelet 3/A. §-a a nagy sebességű elektronikus hírközlő hálózatok kiépítési költségeinek csökkentésére irányuló intézkedésekről szóló, 2014. május 15-i 2014/61/EU európai parlamenti és tanácsi irányelv 4. cikk (2) és (3) bekezdésének, 6. cikk (3) bekezdésének, valamint 10. cikk (4) bekezdésének való megfelelést szolgálja."

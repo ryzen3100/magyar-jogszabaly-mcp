@@ -9,66 +9,77 @@
   "provisions": [
     {
       "provision_ref": "s1",
+      "heading": "Jelentési kötelezettség",
       "section": "1",
       "title": "1. §",
       "content": "1. § (1) A betegellátó bejelenti az érintett személy egészségügyi és személyazonosító adatait, amennyiben klinikailag, illetve laboratóriumi eljárások során észleli az 1. számú mellékletben felsorolt fertőzések, fertőzéses eredetű betegségek, mérgezések (a továbbiakban együtt: fertőző betegségek) előfordulását vagy ezek gyanúját. A bejelentést a megbetegedés helye szerint illetékes fővárosi és megyei kormányhivatal járási (fővárosi kerületi) hivatala járási (fővárosi kerületi) népegészségügyi intézetéhez (a továbbiakban: járási népegészségügyi intézet) kell megtenni, kivéve a multirezisztens kórokozók által okozott, egészségügyi ellátással összefüggő fertőzésre és a nosocomialis (kórházi) véráramfertőzésre (nosocomialis szepszis) vonatkozókat. (2) Az (1) bekezdés szerinti fertőző betegségeket vagy azok gyanúját – a Lyme-kór, a scarlatina és a varicella kivételével – a betegség lezajlását (gyógyulás vagy halál) követően a betegellátó a kijelentőlap megküldésével jelenti ki az (1) bekezdés szerinti járási népegészségügyi intézetnél. A Lyme-kór, a scarlatina és a varicella diagnózissal bejelentett betegségek kijelentése csak szövődmény előfordulása, illetve halálos kimenetel esetén kötelező. (3) Amennyiben a mikrobiológiai vizsgálatot végző laboratórium vezetője a laboratóriumban olyan mikrobiológiai laboratóriumi vizsgálati eredményt állapít meg, amely közvetlenül vagy közvetetten bizonyítja a 6. számú mellékletben felsorolt, fertőző betegségeket okozó mikroorganizmusok valamelyikének jelenlétét a vizsgált egyén szervezetében, köteles 24 órán belül jelenteni az érintett személy egészségügyi és személyazonosító adatait a laboratórium telephelye szerint illetékes fővárosi és megyei kormányhivatal népegészségügyi szakigazgatási szervének (a továbbiakban: megyei népegészségügyi szakigazgatási szerv)."
     },
     {
       "provision_ref": "s2",
+      "heading": "Jelentési kötelezettség",
       "section": "2",
       "title": "2. §",
       "content": "2. § (1) Az 1. számú melléklet II. pontjában felsorolt fertőző betegségek vagy ezeknek gyanúja esetén a betegellátó az érintett egészségügyi adatait jelenti be a járási népegészségügyi intézetnek. (2) Amennyiben a járási népegészségügyi intézet kérte az érintett személyazonosító adatait is [Eüak. 15. § (2) bekezdés], azokat a betegellátó haladéktalanul továbbítja részére. (3) A (2) bekezdés szerinti esetben a betegellátó a fertőző beteget az 1. § (2) bekezdésének megfelelően kijelenti."
     },
     {
       "provision_ref": "s3",
+      "heading": "A jelentésre kötelezettek",
       "section": "3",
       "title": "3. §",
       "content": "3. § (1) Az 1–2. §-ok szerinti be- és kijelentést a kezelést végző orvos, az érintett halálának bekövetkezését követően felismert fertőző betegség esetén a halál okát megállapító orvos teszi meg. (2) Az (1) bekezdésben foglaltakon túl a betegellátó bejelenti, ha feltehetően még be nem jelentett fertőző betegségről szerez tudomást. (3) Az Országos Mentőszolgálat, továbbá mentést, illetve betegszállítást végző egyéb szervezet orvosa jelenti a megyei népegészségügyi szakigazgatási szervnek az egészségügyi adatokat, ha tevékenysége során fertőző betegség járványos méretű előfordulásáról vagy annak gyanújáról szerez tudomást."
     },
     {
       "provision_ref": "s4",
+      "heading": "A jelentés módja",
       "section": "4",
       "title": "4. §",
       "content": "4. § (1) Az 1. § (1) bekezdése és 2. § (2) bekezdése szerinti bejelentést a 2. számú melléklet szerinti,,FERTŐZŐ BETEG BEJELENTÉSE'' elnevezésű nyomtatványon (a továbbiakban: bejelentőlap), az 1. § (2) bekezdése és 2. § (3) bekezdése szerinti kijelentést a 3. számú melléklet szerinti,,FERTŐZŐ BETEG KIJELENTÉSE'' elnevezésű nyomtatványon (a továbbiakban: kijelentőlap) kell megtenni (2) Az (1) bekezdés szerinti be-, illetve kijelentő lapokat kell értelemszerűen alkalmazni a 2. § (1) bekezdése szerinti jelentés esetén is azzal, hogy az érintett személyazonosító adataira vonatkozó rovatokat nem kell kitölteni. (3) Amennyiben a halál bekövetkezte után nyer csak megállapítást, hogy az elhunyt személy olyan fertőző betegségben szenvedett, amelyet be kellett volna jelenteni, a be- és a kijelentést egyidejűleg kell megtenni. (4) Ha a fertőző betegség kórisméjének felállítását követően az érintett személyt kórházba szállítják, a kijelentést a betegellátó a bejelentő lapon is megteheti, de,,az orvos megjegyzései'' rovatban jelezni kell, hogy egyidejű be- és kijelentésről van szó. (5) A multirezisztens kórokozók által okozott, egészségügyi ellátással összefüggő fertőzés és a nosocomialis véráramfertőzés (nosocomialis szepszis) jelentése csak elektronikus úton történhet az adatoknak az ÁNTSZ Epidemiológiai Felügyeleti Rendszert kiszolgáló Informatikai Rendszerének (a továbbiakban: EFRIR) adatbázisába történő rögzítésével. A jelentés adattartalmát a 7., illetve 8. számú melléklet tartalmazza."
     },
     {
       "provision_ref": "s5",
+      "heading": "A jelentés továbbítása",
       "section": "5",
       "title": "5. §",
       "content": "5. § (1) A jelentés megtételére kötelezett betegellátó a kitöltött be-, illetve kijelentő lapot zárt borítékban a fertőző betegség kórisméjének vagy annak gyanújának megállapítását követő 24 órán belül megküldi a járási népegészségügyi intézetnek. (2) A járási népegészségügyi intézet a be- és kijelentőlap (a továbbiakban együtt: jelentőlap) kézhezvételét követő munkanap végéig annak adatait rögzíti az EFRIR központi adatbázisába. (3) Amennyiben a bejelentőlap nem a megbetegedés helye szerint illetékes észlelő orvostól érkezett, a járási népegészségügyi intézet a 4. számú melléklet szerinti „Járványügyi értesítés fertőző betegről” elnevezésű nyomtatványon (a továbbiakban: járványügyi értesítés) a kézhezvételtől számított 24 órán belül vagy az EFRIR-en keresztül haladéktalanul értesíti a megbetegedés helye szerint illetékes járási népegészségügyi intézetet. (4) Amennyiben a bejelentés az Eüak. 15. § (7) bekezdése szerinti állatról emberre terjedő fertőző betegségről vagy annak gyanújáról szól, a járási, illetve fővárosi kerületi tisztifőorvos (a továbbiakban együtt: járási tisztifőorvos) a járványügyi értesítést 24 órán belül megküldi a megbetegedés helye szerint illetékes hatósági állatorvosnak is. (5) A (3)–(4) bekezdések szerinti értesítés telefonon, faxon, illetve elektronikus úton is megtehető, ha az érintettel vagy környezetével kapcsolatban halasztást nem tűrő intézkedés megtételére van szükség. (6) Amennyiben a bejelentett fertőző beteg megbetegedési helye nem azonos a lakóhelyével vagy tartózkodási helyével, a járási tisztifőorvos a járványügyi értesítés megküldésével tájékoztatja a beteg állandó lakóhelye szerint illetékes járási népegészségügyi intézetet, amely értesíti a beteg háziorvosát (házi gyermekorvosát). (7) Az OEK a hozzá beérkezett, a Magyar Honvédségre vonatkozó adatokat naponta továbbítja az MH Egészségvédelmi Intézet Járványügyi Mikrobiológiai Osztályára. (8) A be- és kijelentő lapok, illetve a járványügyi értesítő továbbítására mindig a leggyorsabb módot kell választani."
     },
     {
       "provision_ref": "s6",
+      "heading": "Helyesbítés",
       "section": "6",
       "title": "6. §",
       "content": "6. § (1) Amennyiben valamely fertőző betegség kórisméjével vagy annak gyanújával bejelentett beteg megfigyelése, vizsgálata során megállapítást nyer, hogy a kórisme téves, erről helyesbítő jelentést kell tenni. (2) A be- és kijelentő lap bármely adatában történt változást jelenteni kell a járási népegészségügyi intézetnek."
     },
     {
       "provision_ref": "s7",
+      "heading": "Sürgős jelentések",
       "section": "7",
       "title": "7. §",
       "content": "7. § (1) A betegellátó a bejelentőlap megküldésével egyidejűleg a betegellátó telephelye szerint illetékes megyei népegészségügyi szakigazgatási szervnek vagy ügyeletének, valamint az Országos Epidemiológiai Központnak (a továbbiakban: OEK), vagy az OEK ügyeletének telefonon és faxon bejelenti a megbetegedett személy személyazonosító és egészségügyi adatait az 5. számú mellékletben felsorolt fertőző betegségek előfordulása esetén. (2) Az (1) bekezdés szerinti módon a betegellátó bejelenti, ha az 1. számú mellékletben felsorolt – személyazonosító adatokkal együtt jelentendő – bármely, emberről emberre terjedő fertőző betegség halmozottan fordul elő, valamint bármely egyéb fertőző betegséget, amennyiben az szokatlanul súlyos formában vagy a megszokottnál lényegesen nagyobb gyakorisággal, járványosan fordul elő. (3) Az (1)–(2) bekezdések szerint bejelentett fertőző betegségről a megyei népegészségügyi szakigazgatási szerv telefonon, faxon, táviratilag, elektronikus úton vagy más alkalmas módon haladéktalanul értesíti a megbetegedés helye szerint illetékes járási népegészségügyi intézetet."
     },
     {
       "provision_ref": "s8",
+      "heading": "A fertőző betegek nyilvántartása",
       "section": "8",
       "title": "8. §",
       "content": "8. § (1) A bejelentett fertőző beteget – saját működési területére vonatkozóan – nyilvántartja a) a háziorvos, házi gyermekorvos, b) a járási népegészségügyi intézet, valamint c) a megyei népegészségügyi szakigazgatási szerv. (2) Az Országos Epidemiológiai Központ (a továbbiakban: OEK) az ország egész területéről nyilvántartja a bejelentett fertőző betegek egészségügyi adatait. (3) A háziorvos (házi gyermekorvos) a fertőző betegekről a C. 3337–21/a.r.sz. számú,,Fertőző betegek nyilvántartása'' elnevezésű nyomtatványon vezeti a nyilvántartást. A háziorvos (házi gyermekorvos) a nyilvántartó lapra az általa bejelentett fertőző betegeket, továbbá azokat a személyeket jegyzi föl, akikről járványügyi értesítést kapott. A házi gyermekorvos a nyilvántartást csak az általa ellátott korosztályokba tartozó fertőző betegségben szenvedő gyermekekről vezeti. (4) A háziorvos (házi gyermekorvos) a nyilvántartást a bejegyzések időrendje vagy a fertőző betegségek szerinti csoportosításban vezeti. A nyilvántartó lapokat legalább 30 évig meg kell őrizni. (5) A nyilvántartó lapon a be-, illetve kijelentő lapok adatait, valamint minden, a beteg gyógykezelése során később szerzett egészségügyi adatot kell feltüntetni. Téves kórisme miatt történt módosítást, illetve törlést oly módon kell megtenni, hogy az eredeti adatok olvashatók legyenek. A nyilvántartásban szereplő adatok teljességéért és pontosságáért az annak vezetésére kötelezett orvos felelős. (6) A járási népegészségügyi intézet a jelentő lapokat – melyek alapján a számítógépes nyilvántartás (a továbbiakban: adatbázis) készül – betegségenként, ezen belül településenkénti csoportosításban tárolja. (7) A megyei népegészségügyi szakigazgatási szerv a járási népegészségügyi intézetektől hozzá eljuttatott fertőző betegek adatait számítástechnikai eszközök segítségével tartja nyilván. (8) Az OEK az egész ország területéről származó egészségügyi adatokat számítástechnikai eszközök segítségével tartja nyilván. (9) A fertőző beteg nyilvántartás egy naptári évre vonatkozó adatait a járási népegészségügyi intézet és a megyei népegészségügyi szakigazgatási szerv 30 évig, az OEK 50 évig őrzi meg. Az adatbázis rögzítésére szolgáló szoftver archiválása során úgy kell eljárni, hogy 2000-ig visszamenőleg a teljes adatbázis kezelhető legyen."
     },
     {
       "provision_ref": "s9",
+      "heading": "Összefoglaló és időszakos jelentések",
       "section": "9",
       "title": "9. §",
       "content": "9. § (1) A járványokra vonatkozó előzetes és időszakos adatokat a járási népegészségügyi intézetek és a megyei népegészségügyi szakigazgatási szervek a központi fertőzőbeteg adatbázisba rögzítik, és folyamatosan karbantartják. A járvány lezajlását követően haladéktalanul a járási népegészségügyi intézet zárójelentést küld a megyei népegészségügyi szakigazgatási szervnek, melyet a megyei népegészségügyi szakigazgatási szerv az OEK részére továbbít. (2) Az OEK a beérkezett adatok alapján heti, havi és éves összefoglaló jelentést készít a fertőző betegségek, illetve fertőző betegek számának alakulásáról."
     },
     {
       "provision_ref": "s10",
+      "heading": "A nyilvántartások és az időszakos jelentések pontosítása",
       "section": "10",
       "title": "10. §",
       "content": "10. § (1) A nyilvántartások, illetve jelentések pontossága és megbízhatósága érdekében a járási népegészségügyi intézet vagy a megyei népegészségügyi szakigazgatási szerv felhívására a betegellátó közöl minden rendelkezésére álló, a bejelentett fertőző betegséggel összefüggő adatot. (2) A járási népegészségügyi intézet a tudomására jutott írásbeli adatok alapján hivatalból helyesbíti az egyes fertőző betegségekkel kapcsolatos eredetileg jelentett, de utóbb tévesnek bizonyult adatokat, amennyiben a betegellátó ezt felszólítás ellenére sem tette meg. A helyesbítés határideje a tárgyévet követő év január 31. napja."
     },
     {
       "provision_ref": "s11",
+      "heading": "Vegyes és záró rendelkezések",
       "section": "11",
       "title": "11. §",
       "content": "11. § (1) Ez a rendelet 1998. január 1. napján lép hatályba. Hatálybalépésével egyidejűleg a fertőző betegek bejelentéséről és nyilvántartásáról szóló 19/1966. (Eü. K. 15.) EüM utasítás, valamint az azt módosító 20/1973. (Eü. K. 17.) EüM utasítás és a 10/1985. (Eü. K. 16.) EüM utasítás hatályát veszti. (2) Az e rendelet 2–4. számú mellékletei szerinti nyomtatványok beszerzéséről, valamint azoknak az érintett betegellátók, illetve a járási népegészségügyi intézethez történő eljuttatásáról a megyei népegészségügyi szakigazgatási szerv – saját költségvetése terhére – gondoskodik. (3) (4) Az OEK az e rendelet hatálybalépését megelőzően általa nyilvántartott – fertőző betegségekre vonatkozó – adatokat az azok keletkezésétől számított 30 évig megőrzi."

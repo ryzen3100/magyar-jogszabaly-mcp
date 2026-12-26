@@ -9,78 +9,91 @@
   "provisions": [
     {
       "provision_ref": "s1",
+      "heading": "Értelmező rendelkezések",
       "section": "1",
       "title": "1. §",
       "content": "1. § E rendelet alkalmazásában: a) környezetvédelmi ügyfél jel (KÜJ): természetes személy, jogi személy és jogi személyiséggel nem rendelkező szervezet egyedi környezetvédelmi azonosító adata; b) környezetvédelmi területi jel (KTJ): környezetvédelmi objektum egyedi környezetvédelmi azonosító adata; c) egyedi környezetvédelmi azonosító adat: környezetvédelmi ügyfél jel (KÜJ), illetve környezetvédelmi területi jel (KTJ), mely biztosítja a környezetvédelmi ügyfelek, illetve környezetvédelmi objektumok egyedi azonosítását; d) környezetvédelmi ügyfél (a továbbiakban: ügyfél): da) akire (amelyre) a hatóság jogokat vagy kötelezettségeket állapított meg, db) akiket (amelyeket) a környezet használatával, igénybevételével, állapotával kapcsolatos tájékoztatási kötelezettség terhel, dc) akiket (amelyeket) a hatóság a környezet szennyezésének és károsodásának megelőzése, csökkentése, megszűnése és felszámolása miatt nyilvántart, dd) akiket (amelyeket) a hatóság a környezet használatával, szennyezésével és károsításával kapcsolatban fizetési kötelezettség teljesítése, ellenőrzése érdekében nyilvántart; e) környezetvédelmi objektum: olyan terület, helyhez kötött létesítmény, tárgy, építmény, engedély-, bejelentés-, vagy nyilvántartásba vétel-köteles tevékenység végzésének helye, amellyel összefüggésben az Országos Környezetvédelmi Információs Rendszerhez (a továbbiakban: OKIR) kapcsolódóan az e rendeletben felsorolt szervek környezetvédelmi közigazgatási hatósági eljárást folytatnak le, vagy amellyel kapcsolatban az ügyfél környezetvédelmi adatszolgáltatást teljesít; f) Környezetvédelmi Alapnyilvántartó Rendszer (a továbbiakban: KAR): az OKIR részét képező szakrendszer-modulok által közösen használt alapadatok regisztrációs rendszere, amely az e rendelet 1. mellékletében meghatározott adatokat, továbbá az OKIR-ral kapcsolatos környezetvédelmi adatszolgáltatások teljesítéséhez szükséges meghatalmazásokat tartalmazza; g) KAR adatszolgáltatás: az alapadatoknak a környezeti alapnyilvántartás részére történő bejelentése egyedi környezetvédelmi azonosító adatok létrehozása, azok módosítása, valamint a meghatalmazott regisztrációja céljából; h) objektum jellemző pontja: a környezetvédelmi objektum területére eső pont, amely a térképi ábrázolás során az objektumot reprezentálja. A jellemző pontot az adatszolgáltató határozza meg, amelynek az objektum címe szerinti település közigazgatási területére kell esnie; i) kódjellegű adat: adatszolgáltatásokban tulajdonságok, jelenségek, fogalmak azonosításához használt adat, amelynek lehetséges értékeit előre meghatározott lista tartalmazza; j) k)"
     },
     {
       "provision_ref": "s2",
+      "heading": "Egyedi környezetvédelmi azonosító adat létrehozása és alkalmazása",
       "section": "2",
       "title": "2. §",
       "content": "2. § (1) Az egyedi környezetvédelmi azonosító adat az ügyfél környezetvédelmi közigazgatási hatósági eljárás, továbbá az OKIR-ral kapcsolatos környezetvédelmi adatszolgáltatás során való azonosítására szolgál. (2) Az egyedi környezetvédelmi azonosító adatot a hatóság – a (3) bekezdésben foglalt kivétellel – elektronikus úton benyújtott kérelemre hozza létre. Egyedi környezetvédelmi azonosító adat hiányában környezetvédelmi közigazgatási hatósági eljárás lefolytatására irányuló kérelem nem nyújtható be, továbbá környezetvédelmi adatszolgáltatás nem teljesíthető. (3) Az egyedi környezetvédelmi azonosító adatot hivatalból kell létrehozni, ha a (4) bekezdésben meghatározott hatóság egyedi környezetvédelmi azonosító adattal nem rendelkező ügyféllel szemben hivatalból folytat eljárást. Ebben az esetben az adatot létrehozó szerv az ügyfelet – ha az adatok nem állnak teljes körűen rendelkezésre – adatszolgáltatásra kötelezi. (4) A környezeti alapnyilvántartásba a környezetvédelmi hatóság, a vízvédelmi hatóság, valamint ezek országos illetékességű szervei jegyezhetnek be egyedi környezetvédelmi azonosító adatokat. (5) A KAR adatait a Központi Statisztikai Hivatal külön jogszabály alapján statisztikai célra, egyedi azonosításra alkalmas módon, elektronikusan, térítésmentesen átveheti és kezelheti."
     },
     {
       "provision_ref": "s3",
+      "heading": "Egyedi környezetvédelmi azonosító adat létrehozása és alkalmazása",
       "section": "3",
       "title": "3. §",
       "content": "3. § (1) Egyedi környezetvédelmi azonosító adat létrehozása az alábbi szerveknél kezdeményezhető, illetve azokat az alábbi szervek hozzák létre: a) a KÜJ azonosítót az a környezetvédelmi hatóság, illetve az a vízvédelmi hatóság hozza létre, amelyhez az ügyfél kérelmével fordul; b) ha a KÜJ azonosítóval már rendelkező ügyfél KTJ azonosító(ka)t, vagy a KÜJ azonosítóval még nem rendelkező ügyfél a KÜJ azonosító mellett KTJ azonosító(ka)t is igényel, az azonosítók létrehozását az objektum(ok) jellemző pontja szerint illetékes környezetvédelmi hatóságnál, illetve vízvédelmi hatóságnál kell kezdeményezni. (2) Ha az egyedi környezetvédelmi azonosító adat létrehozása a környezetvédelmi hatóság, vagy a vízvédelmi hatóság országos illetékességű szervének hatáskörébe tartozó eljáráshoz szükséges, az azonosítókat e szerv hozza létre. (3)"
     },
     {
       "provision_ref": "s4",
+      "heading": "Egyedi környezetvédelmi azonosító adat létrehozása és alkalmazása",
       "section": "4",
       "title": "4. §",
       "content": "4. § Azonosító adat hivatalból történő létrehozása esetén a KÜJ-t az a szerv hozza létre, amelyik a környezetvédelmi vagy vízvédelmi hatósági eljárást folytatja. KTJ esetén az eljárást folytató szerv az objektum(ok) jellemző pontja szerint illetékes környezetvédelmi hatóságnál vagy vízvédelmi hatóságnál kezdeményezi az azonosító létrehozását."
     },
     {
       "provision_ref": "s5",
+      "heading": "Egyedi környezetvédelmi azonosító adat létrehozása és alkalmazása",
       "section": "5",
       "title": "5. §",
       "content": "5. § Egyedi környezetvédelmi azonosító adatokkal rendelkező ügyfélnek minden kérelmében, illetve környezetvédelmi adatszolgáltatásában fel kell azokat tüntetnie."
     },
     {
       "provision_ref": "s6",
+      "heading": "Egyedi környezetvédelmi azonosító adat létrehozása és alkalmazása",
       "section": "6",
       "title": "6. §",
       "content": "6. § (1) A KAR adatszolgáltatás adattartalmát e rendelet 1. melléklete határozza meg. (2) Az ügyfél az adatszolgáltatását meghatalmazott útján kizárólag az 1. melléklet szerinti formai és tartalmi követelményeknek megfelelően benyújtott meghatalmazással teljesítheti."
     },
     {
       "provision_ref": "s7",
+      "heading": "Egyedi környezetvédelmi azonosító adat létrehozása és alkalmazása",
       "section": "7",
       "title": "7. §",
       "content": "7. §"
     },
     {
       "provision_ref": "s8",
+      "heading": "Egyedi környezetvédelmi azonosító adat létrehozása és alkalmazása",
       "section": "8",
       "title": "8. §",
       "content": "8. § Az egyedi környezetvédelmi azonosító adat létrehozására irányuló eljárásban az ügyintézési határidő 5 nap."
     },
     {
       "provision_ref": "s9",
+      "heading": "Egyedi környezetvédelmi azonosító adat létrehozása és alkalmazása",
       "section": "9",
       "title": "9. §",
       "content": "9. § A 3. §-ban meghatározott szervek döntéseinek a környezetvédelmi azonosító adatokat tartalmazniuk kell."
     },
     {
       "provision_ref": "s10",
+      "heading": "Egyedi környezetvédelmi azonosító adat létrehozása és alkalmazása",
       "section": "10",
       "title": "10. §",
       "content": "10. § (1) A környezetvédelmi alapnyilvántartásban rögzített adatok megváltozását – amennyiben jogszabály másként nem rendelkezik – a változást követő 15 napon belül az ügyfélnek be kell jelentenie. (2) Az adatok megváltozásáról szóló bejelentést a 3. §-ban meghatározott szervek felé kell teljesíteni. A változásjelentés feldolgozása után, a nyilvántartásban szereplő adatokról az ügyfél részére új döntést kell kiküldeni."
     },
     {
       "provision_ref": "s11",
+      "heading": "Egyedi környezetvédelmi azonosító adat létrehozása és alkalmazása",
       "section": "11",
       "title": "11. §",
       "content": "11. § Az egyedi környezetvédelmi azonosító adat létrehozására irányuló kérelem igazgatási szolgáltatási díj, illetve illetékmentes."
     },
     {
       "provision_ref": "s12",
+      "heading": "Egyedi környezetvédelmi azonosító adat létrehozása és alkalmazása",
       "section": "12",
       "title": "12. §",
       "content": "12. § A KAR-ban nyilvántartott ügyfél adatai, az ügyfél által szolgáltatott környezetvédelmi adatok, a hatóság által hozott határozatok adatai külön jogszabály szerint – a személyes adatok kivételével – nyilvánosak, azokat az OKIR publikus felületén közzé kell tenni."
     },
     {
       "provision_ref": "s13",
+      "heading": "Záró rendelkezések",
       "section": "13",
       "title": "13. §",
       "content": "13. § (1) Ez a rendelet a kihirdetését követő 15. napon lép hatályba. (2) (3)"

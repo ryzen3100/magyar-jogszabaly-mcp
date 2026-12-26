@@ -7,78 +7,91 @@
   "provisions": [
     {
       "provision_ref": "s1",
+      "heading": "1. Értelmező rendelkezések",
       "section": "1",
       "title": "1. §",
       "content": "1. § (1) E rendelet alkalmazásában 1. ideiglenes rendszerhasználat: legfeljebb 12 hónap határozott időtartamú rendszerhasználat, 2. kisfeszültségű csatlakozás: az a csatlakozás, amelyiknél a csatlakozási pont 1 kV-ot meg nem haladó névleges feszültségen van, de nem minősül közép/kisfeszültségű csatlakozásnak, 3. közép/kisfeszültségű csatlakozás: az a csatlakozás, amelyiknél az 1 kV-ot meg nem haladó névleges feszültségű csatlakozási pont a) a közép/kisfeszültségű transzformátor kapcsain, b) a közép/kisfeszültségű transzformátor kapcsairól közvetlenül ellátott, a transzformátorállomás részét képező kisfeszültségű kapcsoló- vagy elosztóberendezésben, vagy c) technikai okokból a közép/kisfeszültségű transzformátorállomástól a vezeték nyomvonal vízszintes vetületére vetítve 3 méteren belül elhelyezett fogyasztásmérő szekrényben található, 4. középfeszültségű csatlakozás: az a csatlakozás, amelyiknél a csatlakozási pont 1 kV-nál nagyobb, de 35 kV-ot meg nem haladó névleges feszültségen van, de nem minősül nagy/középfeszültségű csatlakozásnak, 5. nagy/középfeszültségű csatlakozás: az a csatlakozás, amelyiknél az 1 kV-nál nagyobb, de 35 kV-ot meg nem haladó névleges feszültségű csatlakozási pont a nagy/középfeszültségű transzformátorállomásban a transzformátorkapcsokon, vagy a kapcsokról közvetlenül ellátott kapcsoló- vagy elosztóberendezésben található, 6. nagyfeszültségű csatlakozás: az a csatlakozás, amelyiknél a csatlakozási pont 35 kV-nál nagyobb névleges feszültségen van. (2) Az (1) bekezdésben meg nem határozott fogalmakat a villamos energiáról szóló 2007. évi LXXXVI. törvény (a továbbiakban: VET), valamint az annak felhatalmazása alapján kiadott jogszabályok rendelkezései szerint kell értelmezni."
     },
     {
       "provision_ref": "s2",
+      "heading": "2. A rendszerhasználati díjak típusai",
       "section": "2",
       "title": "2. §",
       "content": "2. § (1) A VET 142. § (1) bekezdés c) pontja szerinti elosztási díj része a) az elosztói alapdíj, b) az elosztói teljesítménydíj, c) az elosztói forgalmi díj, d) az elosztói meddő energia díj, e) az elosztói veszteség díj és f) az elosztói menetrend kiegyensúlyozási díj. (2) Az elosztási díj a) profil elszámolású felhasználók esetében elosztói alapdíjból, elosztói forgalmi díjból, elosztói veszteség díjból, elosztói menetrend kiegyensúlyozási díjból, valamint – a vezérelt felhasználók kivételével – elosztói meddő energia díjból, b) az a) pont alá nem tartozó rendszerhasználók esetében elosztói alapdíjból, elosztói teljesítménydíjból, elosztói forgalmi díjból, elosztói meddő energia díjból és elosztói veszteség díjból áll."
     },
     {
       "provision_ref": "s3",
+      "heading": "3. A rendszerhasználati díjak megfizetése",
       "section": "3",
       "title": "3. §",
       "content": "3. § (1) A rendszerhasználati díjakat – a (2) bekezdés szerinti eltéréssel – a rendszerhasználó fizeti meg. (2) A VET 63. § (1) bekezdése szerinti esetben a hálózathoz csatlakozó felhasználó helyett a felhasználó által megbízott kereskedő fizeti meg a rendszerhasználati díjakat."
     },
     {
       "provision_ref": "s4",
+      "heading": "3. A rendszerhasználati díjak megfizetése",
       "section": "4",
       "title": "4. §",
       "content": "4. § (1) Az átviteli rendszerirányító részére az átviteli-rendszerirányítási díjat és a rendszerszintű szolgáltatások díját a) az átviteli hálózatra közvetlenül vagy közvetve csatlakozó aa) felhasználó, ab) erőmű, ac) közvetlen vezeték vagy magánvezeték engedélyese vagy üzemeltetője, b) az elosztó az elosztó hálózatra csatlakozó rendszerhasználók után és c) a rendszerösszekötő vezetéken keresztül villamosenergia-szállítást végző ca) az átviteli hálózatról történő villamosenergia-kiszállítás után és cb) az átviteli hálózatra történő villamosenergia-beszállítás után fizeti meg. (2) Az elosztó részére az átviteli-rendszerirányítási díjat és a rendszerszintű szolgáltatások díját az elosztó hálózatra közvetlenül vagy közvetve csatlakozó a) felhasználó, b) erőmű, c) közvetlen vezeték vagy magánvezeték engedélyese vagy üzemeltetője fizeti meg."
     },
     {
       "provision_ref": "s5",
+      "heading": "3. A rendszerhasználati díjak megfizetése",
       "section": "5",
       "title": "5. §",
       "content": "5. § Az elosztó részére az elosztási díjat a) az elosztó hálózatra közvetlenül vagy közvetve csatlakozó aa) felhasználó, ab) erőmű, ac) a közvetlen vezeték vagy magánvezeték engedélyese vagy üzemeltetője, valamint további elosztó, b) az országhatárt keresztező elosztó vezetéken keresztül villamosenergia-szállítást végző ba) az elosztó hálózatról történő villamosenergia-kiszállítás után és bb) az elosztó hálózatra történő villamosenergia-beszállítás után fizeti meg."
     },
     {
       "provision_ref": "s6",
+      "heading": "3. A rendszerhasználati díjak megfizetése",
       "section": "6",
       "title": "6. §",
       "content": "6. § Az elosztó részére a közvilágítási elosztási díjat az elosztó hálózatra a közvilágítási elosztó hálózaton keresztül csatlakozó felhasználó fizeti meg."
     },
     {
       "provision_ref": "s7",
+      "heading": "3. A rendszerhasználati díjak megfizetése",
       "section": "7",
       "title": "7. §",
       "content": "7. § Az 1. mellékletben megállapított rendszerhasználati díjak a hálózathasználati szerződés részét képezik, az általános forgalmi adó összegét nem tartalmazzák."
     },
     {
       "provision_ref": "s8",
+      "heading": "4. A rendszerhasználati díjak alkalmazásának szabályai",
       "section": "8",
       "title": "8. §",
       "content": "8. § A rendszerhasználati díjak és azok alkalmazási feltételei a) belföldi villamosenergia-forgalom esetében a csatlakozási pontra, b) villamos energia határon keresztül történő ki- és beszállítása esetében a határkeresztezés elszámolási pontjára vonatkoznak."
     },
     {
       "provision_ref": "s9",
+      "heading": "4. A rendszerhasználati díjak alkalmazásának szabályai",
       "section": "9",
       "title": "9. §",
       "content": "9. § (1) A Ft/kWh mértékegységben megállapított rendszerhasználati díjakat a villamos energia egész számú kWh-ban – a (2)–(3) bekezdésben foglaltakat is figyelembe véve – meghatározott havi mennyisége után kell megfizetni a 2. mellékletben foglaltaknak megfelelően. (2) Kétirányú mérés esetében az elszámolás alapját képező villamosenergia-mennyiségeket az adott mérési ponton a kereskedelmi szabályzatban rögzített elszámolási mérési intervallumokban irányonként kell megállapítani, és a forgalomarányos – kWh-ra vetített – rendszerhasználati díjakat elszámolási időszakonként a háztartási méretű kiserőművek esetében a mérési intervallumokban mért, irányonként elkülönített és összegzett mennyiségek különbsége alapján, minden más esetben az irányonként elkülönített és összegzett villamosenergia-mennyiségek alapján, irányonként kell megfizetni. (3) Ha az elszámolási mérés nem a csatlakozási ponton van, a mért villamos energia mennyisége a nem mért hálózati szakasz veszteségével a (4) bekezdés szerint korrigálható. (4) Ha a mérési pont és a csatlakozási pont feszültségszintje azonos, akkor a soros hálózati elemek veszteségét az elosztói szabályzat szerint kell meghatározni. Ha a mérési pont és a csatlakozási pont feszültsége nem azonos, akkor a villamosenergia-forgalom adatait az (5) vagy (6) bekezdés szerint növelni vagy csökkenteni kell a vételezési adatok csatlakozási pontra történő meghatározása érdekében. (5) A terhelt transzformátor hatásos veszteségét a) 500 kVA transzformátor névleges teljesítményig a mért energiaforgalom 2,5%-ával, b) 501–1000 kVA transzformátor névleges teljesítmény között a mért energiaforgalom 1,5%-ával, c) 1000 kVA transzformátor névleges teljesítmény felett a mért energiaforgalom 1%-ával kell figyelembe venni. (6) A rendszerhasználó tulajdonában lévő, hálózatra kapcsolt terheletlen transzformátor esetében a transzformátor típusának megfelelő mérési lapokon feltüntetett, a hálózathasználati szerződés mellékletében szereplő üresjárási hatásos veszteséget (kWh/hó), valamint – a transzformátor egyedi fázisjavítása hiányában – a meddő villamos energiát (kVArh/hó) is el kell számolni a csatlakozási ponthoz tartozó rendszerhasználati díjakkal."
     },
     {
       "provision_ref": "s10",
+      "heading": "4. A rendszerhasználati díjak alkalmazásának szabályai",
       "section": "10",
       "title": "10. §",
       "content": "10. § (1) A villamos energia rendszerhasználati díjakat a hálózati engedélyes – egyéb megállapodás hiányában – havonta 1 alkalommal, az általa a 3. mellékletben foglaltak figyelembevételével kiállított számlával alkalmazza. (2) A rendszerhasználati díjak megfizetése – a (3) és (4) bekezdésben foglalt kivétellel – utólag történik. (3) Az elosztói alapdíj és teljesítménydíj megfizetése előre esedékes. (4) Az előrefizetős mérők esetében a Ft/kWh mértékegységben megállapított rendszerhasználati díjak megfizetése is előre, a mérők feltöltésekor, a feltöltött villamosenergia-mennyiség alapján esedékes."
     },
     {
       "provision_ref": "s11",
+      "heading": "4. A rendszerhasználati díjak alkalmazásának szabályai",
       "section": "11",
       "title": "11. §",
       "content": "11. § (1) Ha a VET 159. § (1) bekezdés 13. pontja alapján a Magyar Energetikai és Közmű-szabályozási Hivatal (a továbbiakban: Hivatal) által kiadott határozatban megállapított – e rendelet szempontjából legfeljebb négy – minőségi mutatószám közül legalább egy, a (2) bekezdésben meghatározott mértékű eltérést mutat, a rendszerhasználati díj alkalmazására jogosult a beszámolási évet követő naptári év július 1-je – december 31-e közötti időszakában az elosztási díjaknál – az elosztói veszteség díj kivételével – a (2)–(3) bekezdésnek megfelelő díjcsökkentést köteles alkalmazni az általa kiszolgált rendszerhasználók esetében. (2) Az (1) bekezdés szerint kötelezően alkalmazandó díjcsökkentés mértéke a) 1%, ha az adott minőségi mutatószám vonatkozásában a teljesítés legalább 5%-kal, de 10%-nál kisebb mértékben, b) 2%, ha az adott minőségi mutatószám vonatkozásában a teljesítés legalább 10%-kal marad el a minimális minőségi követelménytől. (3) Ha több minőségi mutatószám esetében következik be a (2) bekezdésben meghatározott teljesítéselmaradás, akkor a díjcsökkentés mértékét az érintett mutatószámokra meghatározott díjcsökkentési mértékek összeadásával kell megállapítani. (4) A díjcsökkentés az elosztó számára külön felszólítás nélkül kötelező, és arról köteles a felhasználóit tájékoztatni. (5) Ha a VET 63. § (1) bekezdése szerint eljáró kereskedő a (2)–(3) bekezdés szerint meghatározott díjcsökkentésben részesült, köteles a díjcsökkentés teljes összegét – egyetemes szolgáltató esetében a Hivatallal egyeztetett módon – közvetlenül vagy közvetve az érintett felhasználóknak továbbadni."
     },
     {
       "provision_ref": "s12",
+      "heading": "5. Az elosztók közötti kiegyenlítő fizetések mértékére vonatkozó szabályok",
       "section": "12",
       "title": "12. §",
       "content": "12. § (1) Az átviteli rendszerirányító az elosztók által fizetett átviteli-rendszerirányítási díjból származó bevételének azon részét, amely az elosztók által fizetendő átviteli-rendszerirányítási díj és az egyéb rendszerhasználók által fizetendő átviteli-rendszerirányítási díj különbségéből adódik, a VET 142/B. § (5) bekezdésén alapuló, utólag adott árengedmény jogcímen a 4. mellékletben megállapított arányoknak megfelelően köteles megosztani az elosztók között. (2) Az (1) bekezdés szerinti árengedményt az átviteli-rendszerirányítási díjra és a rendszerszintű szolgáltatások díjára vonatkoztatva, azok arányának megfelelően kell nyújtani."
     },
     {
       "provision_ref": "s13",
+      "heading": "6. Záró rendelkezések",
       "section": "13",
       "title": "13. §",
       "content": "13. § (1) Ez a rendelet 2013. november 1-jén lép hatályba. (2)"

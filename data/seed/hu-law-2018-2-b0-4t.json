@@ -9,60 +9,70 @@
   "provisions": [
     {
       "provision_ref": "s1",
+      "heading": "1. Bevezető rendelkezések - Az utasítás célja",
       "section": "1",
       "title": "1. §",
       "content": "1. § [Az utasítás célja] Az utasítás (a továbbiakban: Szabályzat) célja a bírósági peres és nemperes eljárásokra adott általános meghatalmazások közhiteles nyilvántartásáról szóló 2017. évi XLIII. törvényben (a továbbiakban: Ánytv.) meghatározott nyilvántartások vezetéséhez, valamint a bírósági peres és nemperes eljárásokra adott általános meghatalmazások közhiteles nyilvántartásának részletes szabályairól szóló 17/2017. (XII. 15.) IM rendeletben (a továbbiakban: Rendelet) szereplő informatikai rendszer üzemeltetéséhez kapcsolódó feladatok meghatározása."
     },
     {
       "provision_ref": "s2",
+      "heading": "1. Bevezető rendelkezések - Az utasítás hatálya",
       "section": "2",
       "title": "2. §",
       "content": "2. § [Az utasítás hatálya] A Szabályzat hatálya a bíróságok szervezetéről és igazgatásáról szóló 2011. évi CLXI. törvény 16. §-ában meghatározott bíróságokra (a továbbiakban: bíróságok)és az Országos Bírósági Hivatalra (a továbbiakban: OBH) terjed ki."
     },
     {
       "provision_ref": "s3",
+      "heading": "1. Bevezető rendelkezések - Értelmező rendelkezések",
       "section": "3",
       "title": "3. §",
       "content": "3. § [Értelmező rendelkezések] A Szabályzat alkalmazásában 1. adattovábbítási nyilvántartás: az Ánytv. 17. §-ában meghatározott, a Nyilvántartásból teljesített adatszolgáltatásokról vezetett nyilvántartás; 2. Alkalmazás: az OBH saját fejlesztésű informatikai rendszere a Nyilvántartás vezetésére és az abból való adatszolgáltatás teljesítésére, valamint a jogosultak nyilvántartására; 3. betekintő: hozzáférési jogosultsági szint; közvetlen hozzáféréssel a Nyilvántartásban szereplő adatok megismerésére és kezelésére jogosult bíró, igazságügyi alkalmazott és önálló bírósági végrehajtó, valamint az OBH kijelölt tisztviselője; 4. jogosultak nyilvántartása: az Ánytv. 18. §-ában meghatározott, a Nyilvántartásban adatrögzítésre kötelezett, illetve abból közvetlen hozzáférésre, adatok megismerésére és kezelésére jogosultak nyilvántartása; 5. Nyilvántartás: az Ánytv. 1–3. §-ában meghatározott általános meghatalmazások közhiteles nyilvántartása; 6. szerep alapú csoportosítás: a jogosultak nyilvántartásában szereplő csoportosítás, amely alapján megállapítható, hogy az adott jogosult milyen hozzáférési jogokkal rendelkezik; 7. szerkesztő: hozzáférési jogosultsági szint; a törvényszéknek a Nyilvántartásban adat rögzítésére és módosítására kijelölt igazságügyi alkalmazottja; 8. üzemszerű működésért felelős személy: az OBH informatikáért felelős főosztályának vezetője."
     },
     {
       "provision_ref": "s4",
+      "heading": "2. A Nyilvántartásból történő adatszolgáltatás - A közvetlen hozzáféréshez való jogosultság biztosítása",
       "section": "4",
       "title": "4. §",
       "content": "4. § [A közvetlen hozzáféréshez való jogosultság biztosítása] (1) Az OBH az Ánytv. 14. § (1)–(2) bekezdésében meghatározott szervek részére az ott meghatározott célból történő adatszolgáltatást az Alkalmazás útján teljesíti. (2) A közvetlen hozzáférési jogosultság gyakorlása az Alkalmazás használatával az egyedi azonosítóval rendelkező, hozzáférésre felhatalmazott személyek útján történik. (3) Az egyedi azonosító iránti kérelmet, valamint az 1. mellékletben feltüntetett táblázatot − az OBH elnökéhez címezve − elektronikus levélben kell benyújtani a nyilvántartásokkal összefüggő feladatokért felelős OBH szervezeti egységnek (a továbbiakban: OBH nyilvántartásokért felelős szervezeti egység). (4) Az egyedi azonosító iránti kérelemről − annak ellenőrzését követően − az OBH nyilvántartásokért felelős szervezeti egységének vezetője dönt. A jogszabályi feltételeknek megfelelő kérelem esetén az egyedi azonosító létrehozásra kerül. Amennyiben az egyedi azonosító iránti kérelem nem felel meg a jogszabályban rögzített feltételeknek, az OBH nyilvántartásokért felelős szervezeti egységének vezetője erről tájékoztatja a kérelmezőt. (5) (6) A közvetlen hozzáférésre jogosult szervet az OBH nyilvántartásokért felelős szervezeti egysége a kérelem benyújtását követő nyolc napon belül tájékoztatja a hozzáférésre felhatalmazott személy részére kiállított egyedi azonosítóról és az Alkalmazás használatához szükséges technikai ismeretekről. (7) (8) (9) A Nyilvántartáshoz való hozzáférési jogosultság a felhatalmazott személyt határozatlan ideig, de legfeljebb a jogosultság törléséig illeti meg. (10) A közvetlen hozzáférési jogosultság módosítására vagy megszüntetésére e § rendelkezéseit megfelelően alkalmazni kell. (11) A közvetlen hozzáférésre jogosult bíróság és szerv, illetve a nevében felhatalmazott személy adataiban bekövetkező változásról három munkanapon belül értesíti az OBH-t."
     },
     {
       "provision_ref": "s5",
+      "heading": "2. A Nyilvántartásból történő adatszolgáltatás - A bíróság közvetlen hozzáférésének külön szabályai",
       "section": "5",
       "title": "5. §",
       "content": "5. § [A bíróság közvetlen hozzáférésének külön szabályai] (1) A bíróság a közvetlen hozzáférési jogosultságát az egyedi azonosítóval rendelkező bíró vagy igazságügyi alkalmazott útján gyakorolja. (2) Az egyedi azonosító iránti kérelmet a munkáltatói jogkört gyakorló bíróság elnöke vagy elnökhelyettese, akadályoztatása esetén a kollégiumvezető a 4. §-ban meghatározott módon nyújtja be. (3) Az egyedi azonosítóval rendelkező bírákról és igazságügyi alkalmazottakról a munkáltatói jogkört gyakorló bírósági elnök nyilvántartást vezet, és gondoskodik a nyilvántartást érintő változások átvezetéséről."
     },
     {
       "provision_ref": "s6",
+      "heading": "2. A Nyilvántartásból történő adatszolgáltatás - A közvetett hozzáférés útján történő adatszolgáltatás",
       "section": "6",
       "title": "6. §",
       "content": "6. § [A közvetett hozzáférés útján történő adatszolgáltatás] (1) Az Ánytv. 14. § (3)–(5) bekezdésében meghatározott közvetett hozzáférésre jogosultnak a Nyilvántartásból történő adatigénylése iránti kérelmét az OBH nyilvántartásokért felelős szervezeti egysége ellenőrzi. (2) A kérelmet elektronikus úton az erre rendszeresített űrlapon, papír alapon a 2. melléklet szerinti nyomtatványon kell benyújtani. (3) A közfeladatot ellátó szerv a kérelmét az erre rendszeresített űrlapon nyújthatja be. (4) A (2) és (3) bekezdésben meghatározott nyomtatványok a bíróságok központi honlapján érhetők el. A 2. melléklet szerinti papíralapú kérelem-nyomtatvány átvételének lehetőségét az OBH és a bíróságok az OBH Országos Nyilvántartási Irodájában, illetve a bíróságokon ügyfélfogadási időben is biztosítják. (5) A kérelemről az OBH nyilvántartásokért felelős szervezeti egység vezetője dönt. A jogszabályi rendelkezéseknek megfelelő kérelem esetén az OBH nyilvántartásokért felelős szervezeti egysége a kérelem beérkezésétől számított nyolc munkanapon belül adatot szolgáltat, vagy tájékoztatja a kérelmezőt, hogy az adatszolgáltatás – tekintettel a Rendelet 13. § (3) bekezdésében foglaltakra – nem teljesíthető. (6) A papíralapú kérelem személyes benyújtásának, illetve az (5) bekezdésben meghatározott adatszolgáltatás vagy tájékoztatás személyes átvételének lehetőségét az OBH Országos Nyilvántartási Iroda ügyfélszolgálatán (cím: 1055 Budapest, Szalay u. 16.) biztosítani kell."
     },
     {
       "provision_ref": "s7",
+      "heading": "2. A Nyilvántartásból történő adatszolgáltatás - Hiánypótlás",
       "section": "7",
       "title": "7. §",
       "content": "7. § [Hiánypótlás] (1) Ha az OBH nyilvántartásokért felelős szervezeti egysége az adatszolgáltatás iránti kérelem 6. § (1) bekezdésében foglalt ellenőrzése nyomán a Rendelet 13. § (4) bekezdését alkalmazza, a kérelem benyújtását követő nyolc munkanapon belül tizenöt napos határidő biztosításával hiánypótlási felhívást ad ki. (2) Amennyiben a hiányok pótlására határidőn belül nem kerül sor, az adatszolgáltatás nem teljesíthető. Erről az OBH nyilvántartásokért felelős szervezeti egysége öt napon belül a Rendelet 4. melléklete szerinti tartalmú tájékoztatást ad ki. (3) Amennyiben a hiányt határidőben pótolják, a hiánypótlás beérkezésétől számított nyolc munkanapon belül kell az adatszolgáltatást teljesíteni."
     },
     {
       "provision_ref": "s8",
+      "heading": "2. A Nyilvántartásból történő adatszolgáltatás - Az OBH munkatársainak hozzáférése",
       "section": "8",
       "title": "8. §",
       "content": "8. § [Az OBH munkatársainak hozzáférése] (1) Az OBH nyilvántartásokért felelős szervezeti egységének tisztviselői jogosultak az OBH által működtetett informatikai rendszer alkalmazásaihoz való hozzáférésre a Nyilvántartáshoz kapcsolódó adatszolgáltatási és adatkezelési feladatok ellátása érdekében. (2) Az üzemszerű működésért felelős személyek a feladatellátáshoz szükséges mértékben jogosultak a 3. § 1., 4., 5. pontjában meghatározott nyilvántartásokhoz való hozzáférésre."
     },
     {
       "provision_ref": "s9",
+      "heading": "2. A Nyilvántartásból történő adatszolgáltatás - Az adattovábbítási nyilvántartás",
       "section": "9",
       "title": "9. §",
       "content": "9. § [Az adattovábbítási nyilvántartás] (1) Az OBH nyilvántartásokért felelős szervezeti egysége az Alkalmazás útján vezeti az adattovábbítási nyilvántartást. (2) Az adattovábbítási nyilvántartás az alábbi adatokat tartalmazza: a) az adatkezelő nyilvántartási azonosítóját, b) az adattovábbítást kérő nevét, lakcímét (nem természetes személy esetén nevét, székhelyét), c) az adattovábbítás célját, d) az adattovábbítás jogalapját, e) a kérelemhez fűződő jogi érdek igazolását, f) a kérelmező által az adattovábbításhoz közölt adatokat, g) az adattovábbítás időpontját, h) a továbbított személyes adatok körének meghatározását. (3)"
     },
     {
       "provision_ref": "s10",
+      "heading": "3. A Nyilvántartásba történő bejegyzés, törlés, betekintés - Az eljáró bíróságok feladatai",
       "section": "10",
       "title": "10. §",
       "content": "10. § [Az eljáró bíróságok feladatai] (1) A bíróság szerkesztője az új meghatalmazást, valamint a már korábban a Nyilvántartásba vett meghatalmazást az adatváltozás bejegyzése vagy a meghatalmazásnak a Nyilvántartásból történő törlése esetén a határozat jogerőre emelkedését követően köteles rögzíteni az Alkalmazásban az Ánytv. 3. § (1) bekezdésében meghatározott adatokkal, valamint feltölti az ügyben keletkezett valamennyi határozatot PDF-formátumban. A bejegyzés adatainak helytállóságáért a bejegyzést elrendelő bíróság elnöke felel. (2) A szerkesztő, illetve a betekintő az Alkalmazásból a Nyilvántartásba rögzített adatokat tartalmazó kivonatot elektronikus aláírással ellátva nyomtathatja ki. (3) (4) (5)"
@@ -75,12 +85,14 @@
     },
     {
       "provision_ref": "s12",
+      "heading": "5. Záró rendelkezések - Iratkezelési szabályok",
       "section": "12",
       "title": "12. §",
       "content": "12. § [Iratkezelési szabályok] A szabályzat rendelkezéseivel kapcsolatban az OBH-hoz beérkezett és ott keletkezett iratok kezelésére az OBH iratkezelési szabályzatát kell alkalmazni."
     },
     {
       "provision_ref": "s13",
+      "heading": "5. Záró rendelkezések - Hatálybalépés",
       "section": "13",
       "title": "13. §",
       "content": "13. § [Hatálybalépés] Ez az utasítás a közzétételét követő napon lép hatályba."

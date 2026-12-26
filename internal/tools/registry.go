@@ -116,7 +116,7 @@ func toolDefs() []toolDef {
 			description: "Retrieve the full text of a specific provision (section) from an Hungarian statute. " +
 				"Specify a document_id (Act title, abbreviation, or internal ID) and optionally a section or provision_ref. " +
 				"Omit section/provision_ref to get ALL provisions in the statute (use sparingly — can be large). " +
-				"Returns provision text, chapter, section number, and metadata. " +
+				"Returns provision text, chapter, the heading above the section, section number, and metadata. " +
 				"Supports Act title references (e.g., \"2011. évi CXII. törvény\"), abbreviations, and full titles. " +
 				"Use this when you know WHICH provision you want. For discovery, use search_legislation instead.",
 			title:  "Get provision text",

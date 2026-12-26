@@ -9,48 +9,56 @@
   "provisions": [
     {
       "provision_ref": "s1",
+      "heading": "1. A rendelet tárgya, hatálya",
       "section": "1",
       "title": "1. §",
       "content": "1. § (1) E rendelet hatálya kiterjed a villamos energiáról szóló 2007. évi LXXXVI. törvény (a továbbiakban: Vet.) hatálya alá tartozó villamosmű, termelői, magán- és közvetlen vezeték tervezésének, kivitelezésének, üzembe helyezésének, üzemeltetésének, átalakításának, javításának és megszüntetésének műszaki biztonsági követelményeire. (2) Az e rendeletben foglaltaknak a villamosműre vonatkozó rendelkezéseit jogszabály eltérő rendelkezése hiányában nem kell alkalmazni az atomenergiáról szóló 1996. évi CXVI. törvényben meghatározott nukleáris létesítményre. (3) Az 1. melléklet szerinti villamosművek, termelői, magán- és közvetlen vezetékek műszaki biztonsági szabályzatában foglaltaknak a villamos berendezésre vonatkozó rendelkezéseit jogszabály eltérő rendelkezése hiányában nem kell alkalmazni a) a bányafelügyelet hatáskörébe utalt tevékenységek során használt villamos berendezésekre és b) az összekötő és felhasználói berendezésekről, valamint a potenciálisan robbanásveszélyes közegben működő villamos berendezésekről és védelmi rendszerekről szóló 40/2017. (XII. 4.) NGM rendelet [a továbbiakban: 40/2017. (XII. 4.) NGM rendelet] hatálya alá tartozó villamos berendezésekre. (4) A Vet. 116. § (3) bekezdés a) és b) pontjában meghatározott kiserőműre a 40/2017. (XII. 4.) NGM rendeletben a felhasználói berendezésre vonatkozó műszaki biztonsági követelményeket kell alkalmazni."
     },
     {
       "provision_ref": "s2",
+      "heading": "1. A rendelet tárgya, hatálya",
       "section": "2",
       "title": "2. §",
       "content": "2. § (1) Jogszabály eltérő rendelkezése hiányában az e rendeletben foglalt követelményeket kell alkalmazni a villamos hálózat vagy villamos berendezés – ideértve az energetikai rendszerek akkumulátorait és az Egyesült Nemzetek Európai Gazdasági Bizottsága (ENSZ-EGB) 100. számú előírásának hatálya alá tartozó nagyfeszültségű elektromos hajtású, valamint hibrid hajtásláncú gépjárművek vontatási akkumulátorait és komponenseit is – feszültség alatt álló szerkezeti részein végzett valamennyi olyan tevékenységre, mely tevékenységet végző személy a feszültség alatt álló berendezésnek feszültség alatt álló részeit testével közvetlenül, szigetelt vagy szigeteletlen munkaeszközével, egyéni védőeszközével vagy munkadarabbal közvetve a munkamódszerektől függően megérinti, átívelési távolságon belül megközelíti, létesítési, üzembe helyezési, üzemeltetési, üzemzavar-elhárítási és -megelőzési, javítási és karbantartási feladatok végrehajtása céljából (a továbbiakban: FAM tevékenység). (2) A 2. mellékletben foglaltakat nem kell alkalmazni az egyszerű feszültség alatti munkavégzésre."
     },
     {
       "provision_ref": "s3",
+      "heading": "2. A műszaki biztonságra vonatkozó követelmények",
       "section": "3",
       "title": "3. §",
       "content": "3. § (1) A villamosművet, termelői, magán- és közvetlen vezetéket úgy kell megtervezni, létesíteni, üzembe helyezni, üzemeltetni, átalakítani, javítani, rendszeresen karbantartani, üzemen kívül helyezni és megszüntetni, hogy az megfeleljen az 1. melléklet szerinti villamosművek, termelői, magán- és közvetlen vezetékek műszaki biztonsági szabályzatában meghatározott műszaki biztonsági követelményeknek, valamint a környezetvédelmi, tűzvédelmi, katasztrófavédelmi és munkavédelmi jogszabályokban előírtaknak. (2) Az 1. melléklet szerinti villamosművek, termelői, magán- és közvetlen vezetékek műszaki biztonsági szabályzata előírásainak alkalmazásától eltérni csak a (3) bekezdés szerint lehet. Amennyiben az e rendeletben meghatározott valamely berendezés vagy tevékenység megfelel a műszaki biztonsági szabályzatban hivatkozott szabványokban megtalálható követelményeknek, akkor úgy kell tekinteni, hogy egyidejűleg teljesíti az e rendeletben foglaltakat is. (3) Az 1. melléklet szerinti villamosművek, termelői, magán- és közvetlen vezetékek műszaki biztonsági szabályzatában foglalt egyes műszaki előírásoktól a tervező eltérhet, ha a műszaki biztonsági szabályzatban foglaltak alapján igazolja, hogy a műszaki biztonsági szabályzat előírásai szerint elérhető vagy magasabb műszaki biztonsági szintet más módon biztosítja. (4) Ha az üzemeltető az (1) bekezdésben foglalt tevékenysége során rendellenességet észlel, minden intézkedést megtesz annak megszüntetésére."
     },
     {
       "provision_ref": "s4",
+      "heading": "3. A FAM tevékenységre vonatkozó követelmények",
       "section": "4",
       "title": "4. §",
       "content": "4. § A FAM tevékenység végzésének biztonsági követelményeit – ide nem értve az egyéni védőeszközök megfelelőségének értékelésével kapcsolatos követelményeket – a 2. mellékletben meghatározott FAM Tevékenység Biztonsági Szabályzat tartalmazza."
     },
     {
       "provision_ref": "s5",
+      "heading": "4. A szakági műszaki szakbizottság működése és feladatai",
       "section": "5",
       "title": "5. §",
       "content": "5. § (1) Az e rendelet hatálya alá tartozó villamosművek, termelői, magán- és közvetlen vezetékek létesítési és üzemeltetési tapasztalatainak figyelembevételével a műszaki biztonság biztosítására, továbbá minden villamos berendezésen a feszültség alatti munkavégzés biztonságát növelő alkalmazások széles körű elterjedésének elősegítésére az iparügyekért felelős miniszter (a továbbiakban: miniszter) szakági műszaki szakbizottságot (a továbbiakban: Szakbizottság) hoz létre. (2) A Szakbizottság az e rendelet hatálya alá tartozó villamosművek, termelői, magán- és közvetlen vezetékek tervezésével, létesítésével, üzemeltetésével és a feszültség alatti munkavégzéssel kapcsolatban szakági műszaki előírások formájában a villamosművek, termelői, magán- és közvetlen vezetékek műszaki biztonsági szabályzatának követelményeit, az egészségvédelem magas szintjét kielégítő, valamint a műszaki-tudományos színvonallal és a gazdasági megfontolások alapján megvalósítható gyakorlattal összhangban álló műszaki megoldásokat dolgoz ki, azokat rendszeresen felülvizsgálja, és az adott időszak technikai színvonalának megfelelően frissíti. (3) A Szakbizottságba tagot a következő szervezetek javasolhatnak: a) a műszaki biztonsági feladatkörében eljáró Budapest Főváros Kormányhivatala: 1 fő, b) a foglalkoztatáspolitikáért felelős miniszter által vezetett minisztérium: 1 fő, c) elosztó hálózati engedélyesek: engedélyesenként 1 fő, d) átviteli rendszerirányító: 1 fő, e) Magyar Mérnöki Kamara Elektrotechnika Tagozat: 1 fő, f) Magyar Kereskedelmi és Iparkamara – Elektronika és Elektrotechnika Ágazati Készségtanács: 1 fő, g) Magyar Elektrotechnikai Egyesület: 1 fő, h) Energiagazdálkodási Tudományos Egyesület: 2 fő, i) a szakterületen működő egyéb, a miniszter által felkért civil szervezetek (1-1 fő). (4) A Szakbizottság tagjait a miniszter öt év időtartamra bízza meg. (5) A Szakbizottság megalkotja a működési szabályzatát, és tagjai közül három év időtartamra megválasztja a Szakbizottság elnökét. (6) A Szakbizottság által elfogadott szakági műszaki előírásokat a kormányzati honlapon, valamint a termékinformációs pont honlapján közzé kell tenni. A szakági műszaki előírásokban foglalt műszaki megoldást úgy kell tekinteni, hogy az megfelel az adott kor technikai színvonalának."
     },
     {
       "provision_ref": "s6",
+      "heading": "5. Záró rendelkezések",
       "section": "6",
       "title": "6. §",
       "content": "6. § Ez a rendelet a kihirdetését követő 90. napon lép hatályba."
     },
     {
       "provision_ref": "s7",
+      "heading": "5. Záró rendelkezések",
       "section": "7",
       "title": "7. §",
       "content": "7. § (1) Az e rendelet hatálybalépését megelőzően a Feszültség Alatti Munkavégzés Biztonsági Szabályzatának kiadásáról szóló 72/2003. (X. 29.) GKM rendeletben [a továbbiakban: 72/2003. (X. 29.) GKM rendelet] foglaltak alapján megszerzett, átvételi vizsgálat és időszakos vizsgálat végzésére vonatkozó jogosultság az e rendelet szerinti jóváhagyási eljárás lefolytatása nélkül gyakorolható a jogosultságot megállapító döntésben meghatározott időpontig vagy határozatlan időre szóló jogosultság esetében 2023. december 31-ig. (2) Az e rendeletben foglaltak nem érintik a 72/2003. (X. 29.) GKM rendeletben meghatározott feljogosítás időbeli hatályát. (3) A 2. mellékletben meghatározott olyan tevékenység esetében, amelyet az e rendelet hatálybalépését megelőzően az egyes ipari és kereskedelmi tevékenységek gyakorlásához szükséges képesítésekről, valamint egyes műszaki szabályozási tárgyú miniszteri rendeletek módosításáról szóló 34/2021. (VII. 26.) ITM rendelet 1. melléklete nem tartalmazott, a tevékenységet folytató személynek 2026. december 31. napjáig kell eleget tennie a 2. mellékletben meghatározott követelményeknek."
     },
     {
       "provision_ref": "s8",
+      "heading": "5. Záró rendelkezések",
       "section": "8",
       "title": "8. §",
       "content": "8. §"

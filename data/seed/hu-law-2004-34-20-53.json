@@ -9,48 +9,56 @@
   "provisions": [
     {
       "provision_ref": "s1",
+      "heading": "Adatkezelésre jogosult szervek",
       "section": "1",
       "title": "1. §",
       "content": "1. § (1) A Vám- és Pénzügyőrség külön jogszabályban meghatározott hatósági jogkörrel rendelkező felső-, közép- és alsó fokú szerve hatósági jogkörének gyakorlása során, valamint a Vám- és Pénzügyőrség rendszerfejlesztésért felelős szerve jogosult bűnmegelőzési, bűnüldözési, valamint hatósági eljárási és szabálysértési adatok kezelésére. (2) A Vám- és Pénzügyőrség az (1) bekezdésben meghatározott tevékenysége érdekében az alábbi adatbázisokat működteti: a) RobotzsaruNeo rendszer szabálysértési modul, amely a szabálysértési eljárásokkal kapcsolatos, a VPtv. 38. § (1) bekezdésében meghatározott adatokat tartalmazza. A RobotzsaruNeo rendszer szabálysértési modulját kezelő szervek felsorolását és a hozzáférési jogosultságokat az 1. számú melléklet tartalmazza; b) Vámadat-feldolgozó rendszer és alrendszerei, melyekben a vámigazgatási eljárás ügyfeleinek a közösségi vámjog végrehajtásáról szóló 2003. évi CXXVI. törvény 17. § (2) bekezdésében meghatározott adatait kezeli. A vámhatóság a Vámadat-feldolgozó rendszerben és alrendszereiben tartja nyilván továbbá az adott vámigazgatási eljáráshoz kapcsolódó és vámtitoknak minősülő adatokat. A Vámadat-feldolgozó rendszer és alrendszereinek részeit, valamint az azokat kezelő szervek felsorolását és a hozzáférési jogosultságot a 2. számú melléklet tartalmazza; c) Jövedéki adatkezelő rendszerek és alrendszerei, amelyekben a jövedéki igazgatási és – a jövedéki adó és az energiaadó tekintetében – az adóigazgatási eljárás ügyfeleinek a b) pontban meghatározott adatait kezeli. A vámhatóság a jövedéki adatkezelő rendszerekben és alrendszerekben tartja nyilván továbbá az adott jövedéki igazgatási és – a jövedéki adó és az energiaadó tekintetében – az adóigazgatási eljáráshoz kapcsolódó és adótitoknak minősülő adatokat, valamint a jövedéki eljárásokhoz kapcsolódó illetékek adatait. A jövedéki adatkezelő rendszereket és alrendszereit, az azokban rögzített adatállományokat, valamint a jövedéki adatkezelő rendszereket kezelő szervek felsorolását és a hozzáférési jogosultságokat a 3. számú melléklet tartalmazza; d) a Központi Folyószámla Rendszerben tartja nyilván a vámhatóság a vámigazgatási, adóigazgatási és jövedéki igazgatási ügyek során előírt terhelések és követelések könyvelési adatait. A Központi Folyószámla Rendszert kezelő szervek felsorolását és a hozzáférési jogosultságokat a 4. számú melléklet tartalmazza; e) a Bűnügyi Kockázatelemző Adatbázis (a továbbiakban: RABÁN) a vámhatóság kiemelt felderítésének kockázatelemzési szempontból lényeges, a VPtv. 36. § (1) bekezdése e) és f) pontjában meghatározott személyes és különleges, illetve az árukkal, szállító eszközökkel, a jogsértéssel érintett cégekkel kapcsolatos adatok nyilvántartására szolgál. A RABÁN-t kezelő szervek felsorolását és a hozzáférési jogosultságokat az 5. számú melléklet tartalmazza; f) RobotzsaruNeo rendszer, mely a folyamatban lévő és a lefolytatott büntetőeljárásokkal kapcsolatos, a VPtv. 36. §-a (1) bekezdésének g) pontjában meghatározott adatok, valamint a pénzmosás és a terrorizmus finanszírozása megelőzéséről és megakadályozásáról szóló 2007. évi CXXXVI. törvény 23. §-ában foglalt bejelentések nyilvántartására szolgál. A RobotzsaruNeo rendszert kezelő szervek felsorolását és a hozzáférési jogosultságokat a 6. számú melléklet tartalmazza; g) Határon Átlépő Készpénzforgalom Nyilvántartás, mely a Közösségbe belépő vagy a Közösséget elhagyó 10 000 euró vagy azt meghaladó értékű készpénzt birtokló természetes személy, továbbá a készpénz tulajdonosának, címzettjének a Közösség területére belépő, illetve a Közösség területét elhagyó készpénz ellenőrzéséről szóló 1899/2005/EK parlamenti és tanácsi rendelet 5. Cikke (2) bekezdésében, valamint a végrehajtásáról szóló 2007. évi XLVIII. törvény 2. §-ának (2) bekezdésében meghatározott adatait kezeli. A Határon Átlépő Készpénzforgalom Nyilvántartást kezelő szervek felsorolását és a hozzáférési jogosultságokat a 7. számú melléklet tartalmazza; h) Elektronikus Környezetvédelmi Termékdíj-feldolgozó Rendszer, melyben a vámhatóság az adóigazgatási eljárás ügyfeleinek a környezetvédelmi termékdíjról, továbbá egyes termékek környezetvédelmi termékdíjáról szóló 1995. évi LVI. törvény 4/B. §-ában meghatározott adatait kezeli. A vámhatóság elektronikus környezetvédelmi termékdíj-feldolgozó rendszerben tartja nyilván továbbá az adott adóigazgatási eljáráshoz kapcsolódó és adótitoknak minősülő adatokat. Az Elektronikus Környezetvédelmi Termékdíj-feldolgozó Rendszer alrendszereit, valamint az azt kezelő szervek felsorolását és a hozzáférési jogosultságot a 8. számú melléklet tartalmazza. i) Fémkereskedelmi és Ellenőrzési Rendszer, amelyben fémkereskedelmi hatóságként az egyes fémek begyűjtésével és értékesítésével összefüggő visszaélések visszaszorításáról szóló törvényben meghatározott adatokat kezeli. A Fémkereskedelmi és Ellenőrzési Rendszert kezelő szervek felsorolását és a hozzáférési jogosultságokat a 9. számú melléklet tartalmazza; j) Az Illetékkezelő rendszerben kerülnek előírásra a jövedéki eljárásokhoz, és fémkereskedelmi eljárásokhoz nem kapcsolódó illeték összegek. Az Illetékkezelő rendszert kezelő szervek felsorolását és a hozzáférési jogosultságokat a 10. számú melléklet tartalmazza."
     },
     {
       "provision_ref": "s2",
+      "heading": "Az adatbiztonság technikai szabályai",
       "section": "2",
       "title": "2. §",
       "content": "2. § (1) Az informatikai rendszer technikai (hardwere) elemeinek elhelyezésére szolgáló helyiséget úgy kell kialakítani, hogy az megfelelő védelmet biztosítson a külső és a belső veszélyforrásokkal (szándékos fizikai rongálás, közműellátás zavarai) szemben egyaránt. (2) Az informatikai rendszer technikai elemeinek elhelyezésére szolgáló épületben olyan be- és kiléptető rendszer üzemeltetése szükséges, mely a személyi forgalom pontos, visszakereshető naplózására mindenkor alkalmas. (3) Az adatbázis adatainak bármely célú felhasználásakor (másolás, megjelenítés, nyomtatás, kimutatások készítése) a felhasználók azonosítása, a rendszer részeinek használatára való jogosultság ellenőrzése, a jogosultságnak nem megfelelő rendszerrészekbe történő belépés kizárása kötelező."
     },
     {
       "provision_ref": "s3",
+      "heading": "Az adatbiztonság technikai szabályai",
       "section": "3",
       "title": "3. §",
       "content": "3. § (1) Hálózati kiszolgáló gépen (a továbbiakban: szerver) vagy számítógépen tárolt adatokat az alábbiak szerint kell kezelni: a) az adatokat tartalmazó szervert elkülönítetten, az erre a célra kialakított, zárt helyiségben kell üzemeltetni, és biztosítani kell a folyamatos működéshez szükséges technikai feltételeket, így különösen a szünetmentes tápellátást, a megfelelő páratartalom és hőmérséklet szinten tartását, a kisugárzás elleni védelmet, b) az a) pont szerint kialakított helyiségben elhelyezésre kerülő egyéb számítástechnikai eszközök körét szigorúan meg kell határozni, és azok nem lehetnek adatkapcsolatban az adatokat tartalmazó szerverrel, c) az a) pont szerint kialakított helyiség vonatkozásában be- és kiléptető rendszert kell működtetni, amely visszakereshető módon dokumentálja a személyi forgalmat, d) az adatokat tartalmazó szervert elérő munkaállomás csak kódolt adatátviteli hálózaton keresztül kapcsolódhat a szerverhez, e) az adatkezelési feladatokat ellátó munkaállomásoknak felhasználó azonosítás és autentikáció után kell kapcsolódnia a szerverhez, jelszórendszert kell kialakítani, f) az adathoz való hozzáférést szervezeti és beosztási hierarchiának megfelelően kell kialakítani, g) az adathordozó tartalmát az arra jogosult személy is csak a feladata végrehajtása érdekében, a hozzáférési jogosultságának keretei között ismerheti meg, h) az adaton végzett műveletről napló állományt kell készíteni, i) a szerver védelmi rendszerét úgy kell kialakítani, hogy az megakadályozza az adatkezelésre használt számítástechnikai tárolóeszközbe történő illetéktelen bevitelt, a tár tartalmának illetéktelen törlését vagy bármilyen módon való megváltoztatását, illetve bármely adatmódosítást felhasználói jogosultsághoz kell kötni, j) biztosítani kell a szerver napra kész és a kor követelményének megfelelő folyamatos vírusvédelmét. (2) Biztosítani kell a raktározott állapotú szoftvert tartalmazó adathordozó, a biztonsági másolat, a munkakópia, az archivált adatot tartalmazó adathordozó 2. § (1) bekezdés szerinti védelmét."
     },
     {
       "provision_ref": "s4",
+      "heading": "Az adatbiztonság technikai szabályai",
       "section": "4",
       "title": "4. §",
       "content": "4. § Egyéb adathordozón, így különösen iraton, fényképen, hangfelvételen (a továbbiakban: irat) tárolt adatokat az alábbiak szerint kell kezelni: a) az iratok elhelyezésére szolgáló helyiségek kialakításánál a 2. § (1) bekezdésben foglaltak az irányadók, b) az iratokról, azok mozgásáról és felhasználásukról a nyomon követhetőség érdekében hiteles nyilvántartást kell vezetni, c) biztosítani kell az iratokhoz való jogosulatlan hozzáférés megakadályozását, ennek érdekében meg kell határozni az irattárba való belépés rendjét, d) az iratok tartalmát az arra jogosult személy is csak a feladata végrehajtása érdekében, a hozzáférési jogosultságának keretei között ismerheti meg."
     },
     {
       "provision_ref": "s5",
+      "heading": "Az adatbiztonság technikai szabályai",
       "section": "5",
       "title": "5. §",
       "content": "5. § A használatban lévő szoftver esetében: a) a programok átadás-átvételéről nyilvántartást kell vezetni, b) biztosítani kell, hogy a belépés ellenőrizhető legyen (felhasználói hitelesítés), a rendszer autentikációja, hozzáférés és jogosultság kezelése szempontjából megfelelő biztonságot nyújtson, c) el kell végezni az új vagy változtatott szoftver megfelelő minősítését (implementálás), d) biztosítani kell, hogy a program előállítása teljes, világos legyen (specifikáció), e) a felhasználói felületnek egyszerűnek és érthetőnek kell lennie, f) a feladat ellátásához szükséges mértékben kell meghatározni a hozzáférési jogosultságot, g) csak ellenőrzött és vírusmentes adathordozót lehet felhasználni, h) szoftver importja a hálózaton keresztül tilos."
     },
     {
       "provision_ref": "s6",
+      "heading": "Az adatbiztonság technikai szabályai",
       "section": "6",
       "title": "6. §",
       "content": "6. § (1) Az e rendeletben foglaltaknak megfelelő részletes adatvédelmi és adatbiztonsági szabályzat kiadásáról, továbbá a belső adatvédelmi felelős kijelöléséről a Vám- és Pénzügyőrség országos parancsnoka gondoskodik. (2)"
     },
     {
       "provision_ref": "s7",
+      "heading": "Az adatbiztonság technikai szabályai",
       "section": "7",
       "title": "7. §",
       "content": "7. §"
     },
     {
       "provision_ref": "s8",
+      "heading": "Hatálybalépés",
       "section": "8",
       "title": "8. §",
       "content": "8. § (1) E rendelet – a (2) bekezdés kivételével – 2004. augusztus 1. napján lép hatályba. (2)"

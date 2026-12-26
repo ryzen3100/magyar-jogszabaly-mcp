@@ -9,114 +9,133 @@
   "provisions": [
     {
       "provision_ref": "s1",
+      "heading": "ÁLTALÁNOS RENDELKEZÉSEK A rendelet hatálya és alkalmazási köre",
       "section": "1",
       "title": "1. §",
       "content": "1. § (1) A rendelet az 1. mellékletben ismertetett hagyományos vasúti rendszernek az Európai Gazdasági Térségről szóló megállapodásban részes államok (a továbbiakban: EGT-állam) területén belüli kölcsönös átjárhatósága megvalósításához szükséges, a Magyar Köztársaság területén levő hagyományos vasúti rendszerre vonatkozó követelményeit határozza meg. (2) A rendelet hatálya a Magyar Köztársaság területén folytatott vasúti közlekedési tevékenységet ellátó vagy szolgáltatást nyújtó, továbbá az abban részt vevő szervezetekre terjed ki. (3) A rendelet alkalmazási köre a hagyományos vasúti rendszer részeinek tervezésére, kivitelezésére, üzembe helyezésére, korszerűsítésére, felújítására, üzemeltetésére és karbantartására terjed ki."
     },
     {
       "provision_ref": "s2",
+      "heading": "Értelmező rendelkezések",
       "section": "2",
       "title": "2. §",
       "content": "2. § E rendelet alkalmazásában a) hagyományos vasúti rendszer: a hagyományos vasúti személyszállítás és árutovábbítás, továbbá kombinált árufuvarozás céljára épített hagyományos vasúti pálya, a pálya tartozékai és üzemi létesítményei, valamint az ezek használatára tervezett vasúti járművek összessége; b) kölcsönös átjárhatóság: a biztonságos és folyamatos hagyományos vasúti közlekedés lehetősége a vasúti rendszerek szabályozási, műszaki és üzemeltetési feltételeinek teljesítése esetén való kölcsönös használhatóságára; c) alrendszer: a hagyományos vasúti rendszer – 2. mellékletben meghatározott – strukturális és működési egysége; d) rendszerelem: a hagyományos vasúti rendszer részét képező minden olyan összetevő, alkotóelem, alkatrész, alkatrészcsoport, részegység vagy fődarab, beleértve a nem anyagi (pl. szoftverek) összetevőket is, amelytől – közvetlenül vagy közvetve – a hagyományos vasúti rendszerek kölcsönös átjárhatósága függ; e) európai előírás: magyar szabványként bevezetett, harmonizált európai szabvány, közös műszaki előírás vagy európai műszaki engedély; f) bejelentett szervezet: a rendszerelemek megfelelőségének és alkalmazhatóságának megállapítására és az alrendszerek EK-hitelesítési eljárásának lefolytatására kijelölt szervezet; g) alapvető jellemző: szabályozási, műszaki vagy üzemeltetési feltétel, amely nélkülözhetetlen a kölcsönös átjárhatósághoz; h) egyedi eset: a hagyományos vasúti rendszer bármely olyan része, amely földrajzi vagy domborzati okból, illetve a városi környezettel vagy a meglévő vasúti rendszerrel való összeegyeztethetőséget korlátozó okok miatt a Vtv. 2. §-a (5) bekezdésének 10. pontjában meghatározott kölcsönös átjárhatóságot lehetővé tevő műszaki előírásokban (a továbbiakban: ÁME) akár ideiglenesen, akár véglegesen különleges rendelkezéseket igényel. Ide tartozhatnak különösen az Európai Gazdasági Térség (a továbbiakban: EGT) többi részétől elszigetelt, vagy az eltérő űrszelvényű, nyomtávú, illetve vágánytengely-távolságú vasúti pályák és hálózatok; továbbá a kizárólag helyi, regionális vagy történelmi jelentőségű vasúti járművek, valamint az EGT-államon kívüli harmadik országból származó, vagy ezen országokban induló vasúti járművek, amennyiben az adott jármű nem halad át az EGT valamely két állama közötti határon; i) korszerűsítés: egy alrendszeren vagy az alrendszer egy részén végrehajtott olyan átalakítási munka, amely növeli az alrendszer teljesítményét; j) karbantartás keretében történő pótlás: rendszerelemek azonos funkciójú és teljesítményű rendszerelemekkel történő cseréje, megelőző vagy javítási célú karbantartás keretein belül; k) üzembe helyezés: mindazok a műveletek, amelyekkel az alrendszert a tervezett üzemállapotba hozzák."
     },
     {
       "provision_ref": "s3",
+      "heading": "A KÖLCSÖNÖS ÁTJÁRHATÓSÁG FELTÉTELRENDSZERE Alapvető követelmények és a kölcsönös átjárhatóságot lehetővé tevő műszaki előírások",
       "section": "3",
       "title": "3. §",
       "content": "3. § (1) A hagyományos vasúti rendszernek, az alrendszereknek és a kölcsönös átjárhatóságot lehetővé tevő rendszerelemeknek, beleértve a kapcsolódási pontokat is, meg kell felelniük a 3. mellékletben meghatározott alapvető követelményeknek. (2) Az alrendszerekre egy vagy – szükség esetén – több ÁME vonatkozik. Egy ÁME több alrendszerre is vonatkozhat. (3) Az alrendszernek minden tekintetben meg kell felelnie az arra vonatkozó ÁME-nak vagy ÁME-knak, és ennek a követelménynek az alrendszer használatának teljes időtartama alatt eleget kell tennie."
     },
     {
       "provision_ref": "s4",
+      "heading": "A KÖLCSÖNÖS ÁTJÁRHATÓSÁG FELTÉTELRENDSZERE Alapvető követelmények és a kölcsönös átjárhatóságot lehetővé tevő műszaki előírások",
       "section": "4",
       "title": "4. §",
       "content": "4. § (1) Az ÁME-től – beleértve a járművekre vonatkozó előírásokat is – abban az esetben lehet eltérni, ha a) az ÁME közzétételének időpontjában az új vasútvonal építése, vagy a már meglevő vasútvonal felújítása vagy korszerűsítése előrehaladott állapotban van, vagy a vonatkozó szerződések teljesítése már megkezdődött; b) olyan meglévő vasútvonal felújítására vagy korszerűsítésére kerül sor, amelynek űrszelvénye, nyomtávja, vágánytengely-távolsága vagy villamos vontatási áramrendszere nem egyezik meg a vonatkozó ÁME előírásaival; c) a meglévő vonal tervezett felújítása, meghosszabbítása vagy korszerűsítése során az ÁME alkalmazása veszélyeztetné a projekt gazdaságosságát és/vagy akadályozná a vasúti rendszer további részével történő zavartalan együttműködést; d) balesetet vagy természeti csapást követően a vasúti rendszer gyors helyreállításának feltételei gazdasági vagy műszaki szempontból nem teszik lehetővé a vonatkozó ÁME teljes körű vagy részleges alkalmazását; e) az ÁME-t az EGT-államokon kívüli, az EGT fő vasúti hálózatának nyomtávjától eltérő nyomtávot alkalmazó országokból érkező vagy azokba tartó járművek esetében kell alkalmazni. (2) Az ÁME-től való eltérés engedélyezését – az eltérés és az eltérés okainak megjelölésével – az engedélyt kérő a vasúti közlekedési hatóságnál kérelmezi. Az eltérés iránti kérelemről a vasúti közlekedési hatóság értesíti az Európai Bizottságot (a továbbiakban: Bizottság). Az értesítéshez mellékelni kell azt a dokumentumot, amely ismerteti azt az ÁME-t vagy annak azt a részét, amelyet nem kívánnak alkalmazni, és meg kell jelölni azokat az előírásokat is, amelyeket helyette alkalmazni terveznek. (3) A Bizottság döntése alapján a vasúti közlekedési hatóság dönt az ÁME-tól való eltérés engedélyezéséről és az engedélyezés feltételeiről."
     },
     {
       "provision_ref": "s5",
+      "heading": "A rendszerelem",
       "section": "5",
       "title": "5. §",
       "content": "5. § (1) A rendszerelemet akkor lehet forgalomba hozni, ha lehetővé teszi a hagyományos vasúti rendszer kölcsönös átjárhatóságát, ugyanakkor megfelel az alapvető követelményeknek. (2) A rendszerelemet – a (3) bekezdésben meghatározott kivétellel – csak tervezett felhasználási területén lehet alkalmazni. (3) Az (1) bekezdésben meghatározott követelmények – amennyiben az arra vonatkozó követelményeknek a rendszerelem megfelel – nem akadályozhatják a rendszerelem más – nem vasúti – alkalmazás céljából történő forgalomba hozatalát. (4) Az e rendeletnek megfelelő rendszerelemnek a hagyományos transzeurópai vasúti rendszerben történő felhasználás céljából történő forgalomba hozatalát a hatóság nem tilthatja meg, nem korlátozhatja, illetve nem akadályozhatja, így különösen nem írhat elő olyan ellenőrzést, amelyet a megfelelőséget és alkalmazhatóságot megállapító EK-hitelesítési eljárás keretében már elvégeztek."
     },
     {
       "provision_ref": "s6",
+      "heading": "A rendszerelem",
       "section": "6",
       "title": "6. §",
       "content": "6. § (1) A 4. melléklet szerinti megfelelőséget, illetve alkalmazhatóságot igazoló EK-megfelelőségi nyilatkozat arra a rendszerelemre vonatkozóan állítható ki, amely megfelel a 3. mellékletben meghatározott alapvető követelményeknek. (2) Amennyiben a kölcsönös átjárhatóságot lehetővé tevő rendszerelemre egyéb uniós irányelvek alapján megalkotott jogszabályok rendelkezései is vonatkoznak, az EK-megfelelőségi nyilatkozat az egyéb jogszabályoknak való megfelelést is tartalmazza. (3) A rendszerelemnek a vonatkozó ÁME-ben meghatározott felhasználásra való megfelelőségét és alkalmazhatóságát a bejelentett szervezet az 5. melléklet szerinti EK-hitelesítési eljárással vizsgálja meg. (4) A rendszerelem abban az esetben is megfelel az alapvető követelményeknek, ha teljesíti a vonatkozó ÁME-ban megállapított feltételeket, vagy az ezeknek megfelelően kidolgozott európai előírásokat."
     },
     {
       "provision_ref": "s7",
+      "heading": "A rendszerelem",
       "section": "7",
       "title": "7. §",
       "content": "7. § (1) Amennyiben a vasúti közlekedési hatóság megállapítja, hogy az e rendeletnek megfelelően közvetlenül vagy közvetve alkalmazott európai előírások nem felelnek meg az alapvető követelményeknek, haladéktalanul tájékoztatja a közlekedésért felelős minisztert (a továbbiakban: miniszter). (2) Amennyiben a vasúti közlekedési hatóság megállapítja, hogy az EK-megfelelőségi nyilatkozattal rendelkező és forgalomba hozott rendszerelem a rendeltetésszerű használat során nem felel meg az alapvető követelményeknek, a rendszerelem alkalmazási területének korlátozására, használatának betiltására vagy forgalomból való kivonására eljárást indít, és haladéktalanul tájékoztatja a minisztert. (3) A miniszter egyetértése (jóváhagyása) esetén a vasúti közlekedési hatóság értesíti a Bizottságot megállapításairól, a megtett intézkedésekről és a döntés indokairól. A (2) bekezdésben szereplő megállapításról szóló tájékoztatásban meg kell jelölni, hogy a rendszerelem a) az alapvető követelmények be nem tartása, b) az európai előírások nem megfelelő alkalmazása, c) az európai előírások elégtelen volta miatt nem felel meg az alapvető követelményeknek. (4) Amennyiben az értesítés alapján a Bizottság megállapítja a (2) bekezdés szerinti intézkedés indokoltságát, azt továbbra is fenn kell tartani. (5) Amennyiben a Bizottságtól kapott tájékoztatás szerint a (2) bekezdés szerinti intézkedés nem indokolt, azt a vasúti közlekedési hatóság köteles haladéktalanul megszüntetni. (6) Amennyiben egy EK-megfelelőségi nyilatkozattal rendelkező rendszerelem nem felel meg a rendszerelemre vonatkozó előírásoknak, a vasúti közlekedési hatóság javaslatot tesz a kijelölőnek az EK-megfelelőségi nyilatkozatot kiállító szervezet működésének korlátozására vagy visszavonására. Az intézkedések megtételéről a vasúti közlekedési hatóság tájékoztatja a Bizottságot és az EGT-államokat."
     },
     {
       "provision_ref": "s8",
+      "heading": "A rendszerelem",
       "section": "8",
       "title": "8. §",
       "content": "8. § (1) A rendszerelem megfelelőségét és alkalmazhatóságát igazoló EK-megfelelőségi nyilatkozat kiadásának feltételeként a gyártó vagy az EGT területén letelepedett meghatalmazott képviselője köteles alkalmazni a vonatkozó ÁME-ban előírt rendelkezéseket. (2) A rendszerelem megfelelőségének és alkalmazhatóságának megállapítására vonatkozó tanúsítási eljárást az a bejelentett szervezet köteles elvégezni, amelyhez a gyártó vagy az EGT területén letelepedett meghatalmazott képviselője a kérelmet benyújtotta. (3) Amennyiben sem a gyártó, sem az EGT területén letelepedett képviselője nem teljesítette az (1) és (2) bekezdésből következő kötelezettségeit, úgy azok teljesítése a rendszerelemet forgalomba hozó szervezetre hárulnak. E rendelet szempontjából ugyanezen kötelezettségek vonatkoznak mindazokra, akik a rendszerelemet vagy azok különböző részeit összeszerelik, továbbá rendszerelemet gyártanak saját használatra. (4) (5) Amennyiben a jogsértő állapot a (4) bekezdésben foglalt határidő lejárta után is fennáll, a vasúti közlekedési hatóság megteszi a rendszerelem piaci forgalmazásának korlátozásához, megtiltásához, illetve a piacról való kivonásához szükséges intézkedéseket."
     },
     {
       "provision_ref": "s9",
+      "heading": "Alrendszerek",
       "section": "9",
       "title": "9. §",
       "content": "9. § (1) A hagyományos vasúti rendszer strukturális alrendszere vagy annak része csak abban az esetben helyezhető üzembe, és csak akkor működtethető, ha tervezése, kivitelezése és karbantartása biztosítja, hogy a strukturális alrendszer vagy annak része megfeleljen a vonatkozó alapvető követelményeknek a hagyományos transzeurópai vasúti rendszerbe történő beillesztés során. Az üzembe helyezés engedélyezési alapja a 14. §-ban megállapított EK-hitelesítési eljárás alapján kiadott EK-hitelesítési nyilatkozat. (2) Az alrendszerek üzembe helyezésének és használatbavételének engedélyezési és üzemeltetésük ellenőrzésének hatósági feladatait külön jogszabályban meghatározott módon a vasúti közlekedési hatóság látja el. (3) A vasúti közlekedési hatóság a vonatkozó ÁME-kben megállapított eljárások alkalmazásával az alrendszerek üzembe helyezésekor és azt követően rendszeres időközönként ellenőrzi, hogy az alrendszerek létesítése, üzembe helyezése, üzemeltetése és karbantartása megfelel-e a vonatkozó alapvető követelményeknek. (4) Jogsértő üzemeltetésnek minősül, ha az üzemben tartó vasúti szervezet a vasúti rendszer alrendszerét hatályos EK-hitelesítési nyilatkozat hiányában működteti. (5) Új engedély szükséges minden olyan esetben, amikor a tervezett munkák hatással lehetnek az érintett alrendszer általános biztonsági szintjére. Ha új engedélyre van szükség, a vasúti közlekedési hatóság határozza meg, hogy az ÁME-ket milyen mértékben kell a projektre alkalmazni. A vasúti közlekedési hatóság a döntéséről értesíti a Bizottságot és a többi EGT-államot."
     },
     {
       "provision_ref": "s10",
+      "heading": "Vasúti járművek üzembe helyezése és nyilvántartása",
       "section": "10",
       "title": "10. §",
       "content": "10. § (1) A járművek üzembe helyezésének engedélyezésekor a vasúti közlekedési hatóság minden egyes járművet alfanumerikus azonosító kóddal lát el. A kódot minden járművön fel kell tüntetni és be kell jegyezni a vasúti közlekedési hatóság által vezetett – 17. §-ban meghatározott – nemzeti járműnyilvántartásba. (2) A nemzeti járműnyilvántartás nyilvános. A vasúti közlekedési hatóság a nyilvántartást internetes honlapján közzéteszi. (3) A vasúti közlekedési hatóság engedélyezheti az EGT-n kívüli országban üzembe helyezett járműveknek a Magyar Köztársaság területén történő üzembe helyezését, amennyiben ezek egy eltérő kódrendszer szerint egyértelműen azonosíthatók. Ezt követően a vasúti közlekedési hatóság köteles gondoskodni arról, hogy a (4) bekezdés c), d) és e) pontjában felsorolt adatok a nemzeti nyilvántartásból lehívhatók legyenek. (4) A nemzeti járműnyilvántartásnak – az Európai Vasúti Ügynökség (a továbbiakban: Ügynökség) által meghatározott tartalmi és formai követelmények figyelembevételével – legalább a következő információkat kell tartalmaznia: a) hivatkozások az EK-hitelesítési nyilatkozatra és a kibocsátó szervezetre; b) hivatkozás az (1) bekezdés szerinti járműnyilvántartásra; c) a jármű tulajdonosának vagy üzembentartójának azonosítása; d) a jármű használatára vonatkozó bármilyen korlátozás; e) a jármű karbantartási ütemtervére vonatkozó alapvető biztonsági adatok."
     },
     {
       "provision_ref": "s11",
+      "heading": "A strukturális alrendszerekre vonatkozó további szabályok",
       "section": "11",
       "title": "11. §",
       "content": "11. § (1) Az alapvető követelményeknek megfelelő, a hagyományos vasúti rendszer részét képező strukturális alrendszer létrehozása, üzembe helyezése és üzemeltetése nem tiltható meg, nem korlátozható és nem akadályozható meg. Nem lehet előírni olyan ellenőrzést, amelyet már elvégeztek az EK-hitelesítési eljárás részeként. Ez a rendelkezés nem mentesít a külön jogszabályokban meghatározott engedélyek kiadásához szükséges feltételek teljesítése alól. (2) A hagyományos vasúti rendszer azon strukturális alrendszere tekinthető kölcsönösen átjárhatónak és a rá vonatkozó alapvető követelményeknek megfelelőnek, amelyik rendelkezik EK-hitelesítési nyilatkozattal. (3) A hagyományos vasúti rendszert alkotó valamely strukturális alrendszer kölcsönös átjárhatóságának EK-hitelesítési eljárását az erre kijelölt, bejelentett szervezet az alapvető követelményekkel összhangban, a vonatkozó ÁME-kra történő hivatkozással végzi el. (4) A műszaki szabályok jegyzékének változása esetén a vasúti közlekedési hatóság értesíti a Bizottságot."
     },
     {
       "provision_ref": "s12",
+      "heading": "A strukturális alrendszerekre vonatkozó további szabályok",
       "section": "12",
       "title": "12. §",
       "content": "12. § (1) Amennyiben valamely, e rendelet hatálya alá tartozó, vasúti közlekedési tevékenységet ellátó vagy szolgáltatást nyújtó, továbbá az abban részt vevő szervezet úgy ítéli meg, hogy egy ÁME nem elégíti ki teljes mértékben az alapvető követelményeket, úgy erről a vasúti közlekedési hatóságot köteles tájékoztatni. (2) A vasúti közlekedési hatóság megvizsgálja a bejelentést, és amennyiben megállapítja annak megalapozottságát, a miniszter egyetértésével tájékoztatja a Bizottságot."
     },
     {
       "provision_ref": "s13",
+      "heading": "Telematikai alkalmazásokra vonatkozó szabályok",
       "section": "13",
       "title": "13. §",
       "content": "13. § Az árufuvarozás telematikai alrendszere tekintetében a transzeurópai hagyományos vasúti rendszer fuvarozási szolgáltatások telematikai alkalmazásai alrendszerére vonatkozó átjárhatósági műszaki előírásról szóló, 2005. december 23-i 62/2006/EK bizottsági rendelet alkalmazandó."
     },
     {
       "provision_ref": "s14",
+      "heading": "Az EK-hitelesítési eljárás és az EK-hitelesítési nyilatkozat",
       "section": "14",
       "title": "14. §",
       "content": "14. § (1) A strukturális alrendszer megfelelőségének tanúsítására az alrendszer létrehozása vagy beszerzése érdekében az alrendszer tervezője, gyártója, kivitelezője vagy a beszerzést végző szervezet, illetve hivatalos képviselője (a továbbiakban: hitelesítés-kérelmező) megbízza az általa kiválasztott, EK-hitelesítési eljárásra kijelölt bejelentett szervezetet az 5. mellékletben ismertetett EK-hitelesítési eljárás elvégzésével. (2) A bejelentett szervezet tevékenysége a tervezési szakasznál kezdődik és a teljes építési vagy gyártási időszakot magában foglalva az alrendszer forgalomba helyezése előtti átvételig tart. Tevékenysége kiterjed továbbá az alrendszernek azzal a rendszerrel való kapcsolódási pontjaira, amelybe az alrendszer beépítésre kerül, a vonatkozó ÁME-ban és a 17. §-ban előírt jegyzékekben rendelkezésre álló adatok figyelembevételével. (3) A bejelentett szervezet a hitelesítés-kérelmező költségére a tervezés, az építés vagy gyártás, valamint az üzembe helyezés szakaszait (a továbbiakban együtt: létesítési szakaszok) külön-külön ellenőrzi. (4) A bejelentett szervezet valamennyi létesítési szakaszhoz kapcsolódóan EK-megfelelőségi tanúsítványt állít ki, amelyben tanúsítja, hogy az alrendszer megfelel e rendeletben foglaltaknak, a vonatkozó egyéb előírásoknak és üzembe helyezhető. Amennyiben az előírt feltételek nem teljesülnek, a tanúsítvány kiadását megtagadja. (5) A megfelelőségi tanúsítvány alapján a hitelesítés-kérelmező EK-hitelesítési nyilatkozatot állít ki, amelyet a (6) bekezdés szerinti műszaki dokumentációval együtt nyújt be az engedélyezési eljárás során a vasúti közlekedési hatóságnak. (6) A bejelentett szervezet felelős az EK-hitelesítési nyilatkozatot kísérő, az 5. mellékletben meghatározott műszaki dokumentáció összeállításáért. A műszaki dokumentációban szerepelnie kell az alrendszer jellemzőire vonatkozó minden szükséges dokumentumnak, továbbá a kölcsönös átjárhatóságot lehetővé tevő rendszerelemek megfelelőségét és alkalmazhatóságát igazoló valamennyi dokumentumnak. Emellett a műszaki dokumentációnak tartalmaznia kell a használati feltételekre és korlátozásokra, valamint az időszakos ellenőrzésre, beszabályozásra és karbantartásra vonatkozó belső utasításokat."
     },
     {
       "provision_ref": "s15",
+      "heading": "Az EK-hitelesítési eljárás és az EK-hitelesítési nyilatkozat",
       "section": "15",
       "title": "15. §",
       "content": "15. §"
     },
     {
       "provision_ref": "s16",
+      "heading": "Bejelentett szervezet",
       "section": "16",
       "title": "16. §",
       "content": "16. § (1) A rendszerelemek megfelelőségének és alkalmazhatóságának megállapítására szolgáló eljárás, továbbá a strukturális alrendszerek hitelesítési eljárásának elvégzéséért felelős szervezet kijelölésére a műszaki termékek megfelelőségét vizsgáló, ellenőrző és tanúsító szervezetek kijelöléséről szóló 182/1997. (X. 17.) Korm. rendelet, valamint a műszaki termékek megfelelőségét vizsgáló, ellenőrző és tanúsító szervezetek kijelölésének részletes szabályairól szóló 4/1999. (II. 24.) GM rendelet előírásait kell megfelelően alkalmazni. (2) Az (1) bekezdésben említett rendeleteknek, valamint e rendeletben meghatározott egyéb követelményeknek megfelelő vizsgáló, ellenőrző és tanúsító szervezet kijelöléséről és annak hatásköréről a miniszter értesíti a Bizottságot, valamint a Bizottságtól előzetesen beszerzett azonosítási számról és a szervezet hatásköréről az EGT-államokat. (3) Az Európai Unió Hivatalos Lapjában közzétett bejelentett szervezetek jegyzékében bejegyzett, az EGT valamely államában működő bármely szervezet hitelesítési tevékenységének eredményét a rendszerelemek megfelelőségének és alkalmazhatóságának megállapítása, és a strukturális alrendszerek hitelesítési eljárása tekintetében el kell fogadni. (4) A bejelentett szervezet – továbbá annak vezetője és a bejelentett szervezet hatáskörébe tartozó eljárásokban részt vevő munkaviszonyban álló, munkavégzésre irányuló egyéb jogviszony, illetve polgári jogi jogviszony alapján munkát végző természetes és jogi személyek, jogi személyiség nélküli gazdasági társaságok (a továbbiakban együtt: munkatárs) – sem közvetlenül, sem meghatalmazott képviselőként nem vehetnek részt a rendszerelemek vagy az alrendszerek tervezésében, előállításában, építésében, karbantartásában vagy üzemeltetésében. Ez nem zárja ki a műszaki információk cseréjét a gyártó, a kivitelező, vagy a tervező, és a bejelentett szervezet között. (5) A munkatárs pártatlanságát biztosítani kell. Javadalmazása nem függhet az általa elvégzett ellenőrzések számától vagy ezek eredményétől. (6) A munkatársnak az e rendeletben meghatározott tevékenységek ellátásához szükséges a) szakirányú műszaki és szakmai képzettséggel, b) az általa végzett vizsgálatokra és ellenőrzésekre vonatkozó követelmények ismeretével, c) szakmai gyakorlattal, valamint d) az általa végzett vizsgálatok és ellenőrzések hivatalos dokumentálására való jogosultsággal és ismeretekkel kell rendelkeznie. (7) A bejelentett szervezetet el kell látni mindazokkal az eszközökkel és berendezésekkel, amelyek a szervezet által végzett vizsgálatok és ellenőrzések maradéktalan elvégzéséhez szükségesek. (8) A bejelentett szervezetnek függetlennek kell lenni a rendszerelem, illetve alrendszer gyártójától, forgalmazójától és annak üzemeltetőjétől, valamint az engedélyező hatóságtól. A bejelentett szervezet és annak munkatársa az ellenőrzéseket szakmai feddhetetlenséggel és hozzáértéssel köteles végezni, és el kell utasítani minden olyan nyomást és ösztönzést – különösen a pénzügyi jellegűeket –, amelyek befolyásolhatják döntésüket, illetve ellenőrzésük eredményét, különösen abban az esetben, ha azokkal olyanok próbálkoznak, akiket az ellenőrzés eredménye érint. (9) A munkatárs köteles a tevékenységével kapcsolatban tudomására jutott üzleti titkot megőrizni. (10) A bejelentett szervezetnek megfelelő kárfedezettel kell rendelkeznie. (11) Amennyiben a kijelölés feltételeit nem teljesítő szervezettől a miniszter a jóváhagyást visszavonta, erről a Bizottságot és az EGT-államokat a vasúti közlekedési hatóság útján tájékoztatja. (12) Amennyiben a vasúti közlekedési hatóság megállapítja, hogy az EGT más államában működő bejelentett szervezet nem felel meg a vonatkozó előírásoknak, erről haladéktalanul tájékoztatja a minisztert. Amennyiben a vasúti közlekedési hatóságtól kapott tájékoztatás indokolt, a miniszter haladéktalanul értesíti a Bizottságot a megállapításokról, a megtett intézkedésekről és a döntés indokairól."
     },
     {
       "provision_ref": "s17",
+      "heading": "VEGYES RENDELKEZÉSEK",
       "section": "17",
       "title": "17. §",
       "content": "17. § A vasúti közlekedési hatóság köteles gondoskodni a vasúti pálya és a vasúti járművek fő jellemzőit rögzítő jegyzékek elkészítéséről és évenkénti aktualizálásáról. A nyilvántartásokban fel kell tüntetni az egyes alrendszerek, és azok viszonyát a vonatkozó ÁME-kban előírt jellemzőkhöz. A jegyzékeket a vasúti közlekedési hatóság honlapján teszi közzé, és erről tájékoztatja az Ügynökséget."
     },
     {
       "provision_ref": "s18",
+      "heading": "ZÁRÓ RENDELKEZÉSEK Hatálybalépés",
       "section": "18",
       "title": "18. §",
       "content": "18. § (1) Ez a rendelet a kihirdetését követő 15. napon lép hatályba. (2) E rendelet rendelkezéseit a hatálybalépését követően indult eljárásokban kell alkalmazni. (3) Az e rendelet 1. mellékletének A) pontjában meghatározott vonalakon túl a hagyományos vasúti rendszer részét képező pályahálózatra vonatkozó ÁME-kat hatálybalépésüktől kezdve kell alkalmazni."
     },
     {
       "provision_ref": "s19",
+      "heading": "Az Európai Unió jogának való megfelelés",
       "section": "19",
       "title": "19. §",
       "content": "19. § Ez a rendelet a következő uniós jogi aktusoknak való megfelelést szolgálja: a) az Európai Parlament és a Tanács 2001/16/EK irányelve (2001. március 19.) a hagyományos transzeurópai vasúti rendszerek kölcsönös átjárhatóságáról, b) az Európai Parlament és a Tanács 2004/50/EK irányelve (2004. április 29.) a nagysebességű transzeurópai vasúti rendszer kölcsönös átjárhatóságáról szóló 96/48/EK tanácsi irányelv és a hagyományos transzeurópai vasúti rendszer kölcsönös átjárhatóságáról szóló 2001/16/EK európai parlamenti és tanácsi irányelv módosításáról, 2. cikk, c) a Bizottság 2007/32/EK irányelve (2007. június 1.) a nagysebességű transzeurópai vasúti rendszer kölcsönös átjárhatóságáról szóló 96/48/EK tanácsi irányelv VI. mellékletének és a hagyományos transzeurópai vasúti rendszer kölcsönös átjárhatóságáról szóló 2001/16/EK európai parlamenti és tanácsi irányelv VI. mellékletének módosításáról."

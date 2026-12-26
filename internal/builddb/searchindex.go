@@ -50,7 +50,7 @@ func buildSearchIndex(db *sql.DB, citedBy map[string]int) error {
 		return fmt.Errorf("begin search index transaction: %w", err)
 	}
 	defer tx.Rollback() // no-op once committed
-	insertText, err := tx.Prepare(`INSERT INTO provisions_stem_fts (rowid, law, chapter, content) VALUES (?, ?, ?, ?)`)
+	insertText, err := tx.Prepare(`INSERT INTO provisions_stem_fts (rowid, law, chapter, heading, content) VALUES (?, ?, ?, ?, ?)`)
 	if err != nil {
 		return fmt.Errorf("prepare stemmed text insert: %w", err)
 	}
@@ -79,7 +79,8 @@ func buildSearchIndex(db *sql.DB, citedBy map[string]int) error {
 				for i := worker; i < len(batch); i += len(stemmers) {
 					p := &batch[i]
 					if _, ok := laws[p.documentID]; ok {
-						p.chapter, p.content = stemmer.Text(p.chapter), stemmer.Text(p.content)
+						p.chapter, p.heading = stemmer.Text(p.chapter), stemmer.Text(p.heading)
+						p.content = stemmer.Text(p.content)
 					}
 				}
 			})
@@ -91,7 +92,7 @@ func buildSearchIndex(db *sql.DB, citedBy map[string]int) error {
 			if !ok {
 				continue
 			}
-			if _, err := insertText.Exec(p.id, law.title, p.chapter, p.content); err != nil {
+			if _, err := insertText.Exec(p.id, law.title, p.chapter, p.heading, p.content); err != nil {
 				return fmt.Errorf("index provision %d: %w", p.id, err)
 			}
 			prior := law.prior
@@ -113,12 +114,13 @@ func buildSearchIndex(db *sql.DB, citedBy map[string]int) error {
 }
 
 type provisionText struct {
-	id                                int64
-	documentID, ref, chapter, content string
+	id                                         int64
+	documentID, ref, chapter, heading, content string
 }
 
 func readProvisions(tx *sql.Tx, after int64) ([]provisionText, error) {
-	rows, err := tx.Query(`SELECT id, document_id, provision_ref, coalesce(chapter, ''), content
+	rows, err := tx.Query(`SELECT id, document_id, provision_ref, coalesce(chapter, ''),
+		coalesce(heading, ''), content
 		FROM legal_provisions WHERE id > ? ORDER BY id LIMIT ?`, after, indexBatch)
 	if err != nil {
 		return nil, fmt.Errorf("read provisions: %w", err)
@@ -127,7 +129,7 @@ func readProvisions(tx *sql.Tx, after int64) ([]provisionText, error) {
 	batch := make([]provisionText, 0, indexBatch)
 	for rows.Next() {
 		var p provisionText
-		if err := rows.Scan(&p.id, &p.documentID, &p.ref, &p.chapter, &p.content); err != nil {
+		if err := rows.Scan(&p.id, &p.documentID, &p.ref, &p.chapter, &p.heading, &p.content); err != nil {
 			return nil, fmt.Errorf("scan provision: %w", err)
 		}
 		batch = append(batch, p)

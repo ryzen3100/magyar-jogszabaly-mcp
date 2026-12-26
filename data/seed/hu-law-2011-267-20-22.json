@@ -9,90 +9,105 @@
   "provisions": [
     {
       "provision_ref": "s1",
+      "heading": "1. Értelmező rendelkezések",
       "section": "1",
       "title": "1. §",
       "content": "1. § E rendelet alkalmazásában 1. bajba jutott légijármű: a) az eltűnt, b) a kényszerhelyzetbe került, vagy c) a légiközlekedési balesetet szenvedett [a továbbiakban a)–c) pont együttesen: esemény] légijármű; 2. kárhelyszín parancsnok: a hivatásos katasztrófavédelmi szerv, vagy a hivatásos vagy önkormányzati tűzoltóság állományából kijelölt, tűzoltás, műszaki mentés irányítására jogosult személy; 3. kommunikációs rendszer: a kormányzati operatív koordináció alkalmazására létrehozott zárt rádiótávközlő rendszer, amelynek célja, hogy egységes összeköttetést valósítson meg az OLKMR szervezetei között; 4. kutatás: a rendelkezésre álló erők és eszközök alkalmazásával végzett légi és földi tevékenységek összessége a bajba jutott légijármű, annak személyzete, utasai és az esemény által veszélyeztetett személyek, anyagi javak felderítésére; 5. kutató-mentő egység: a kutatás és mentés eredményes végrehajtásához az e rendeletben meghatározott képességekkel rendelkező, gyakorlott személyzetből és a szükséges eszközökből álló mobil egység; 6. kutató-mentő körzet: Magyarország államhatára által körülhatárolt terület, valamint légtér, amely szektorokra tagolódik; 7. légi kutatás: a szükséges speciális berendezésekkel felszerelt, a feladatra felkészített személyzettel rendelkező légijármű az eltűnt légijármű és az azon tartózkodó személyek helyzetének meghatározása érdekében végrehajtott repülése, valamint az esemény kapcsán érintett terület átvizsgálására irányuló tevékenység; 8. légi kutató-mentő tevékenység: az alábbi szolgáltatások biztosítása, ellátása: vészhelyzeti figyelés, kommunikáció, a légi és földi kutató, illetve légi és földi mentő feladatok összehangolása, kezdeti orvosi segítségnyújtás, vagy orvosi mentés nyilvános és magán erők és eszközök használatával, beleértve az együttműködő légijárműveket, illetve egyéb járműveket és létesítményeket; 9. mentés: veszélybe került személyek megsegítése érdekében végrehajtott tevékenységek összessége, mely magában foglalja a tűzoltási és műszaki mentési feladatokat, az első egészségügyi szaksegélyt, valamint a veszélyeztetett területen az emberi, anyagi és környezeti értékek megóvása érdekében végzett feladatok együttes rendszerét."
     },
     {
       "provision_ref": "s2",
+      "heading": "2. Az Országos Légi Kutató-Mentő Rendszer",
       "section": "2",
       "title": "2. §",
       "content": "2. § (1) Az Országos Légi Kutató-Mentő Rendszer (a továbbiakban: OLKMR) a Kutatás-Mentést Koordináló Központból (a továbbiakban: KMKK), a légi kutató-mentő tevékenységbe bevonható légi és földi erőkből, illetve eszközökből, valamint az azok irányítását és kiszolgálását végző szakszemélyzetből álló rendszer. (2) Az OLKMR a) a katasztrófák elleni védekezésért felelős miniszter által a hivatásos katasztrófavédelmi szervek, a hivatásos tűzoltóság és az önkormányzati tűzoltóság, valamint a polgári védelmi szervezet állományából, b) a honvédelmért felelős miniszter által a Magyar Honvédség (a továbbiakban: MH) állományából, c) az egészségügyért felelős miniszter által az Országos Mentőszolgálat (a továbbiakban: OMSZ) állományából, valamint d) a rendészetért felelős miniszter által az általános rendőrségi feladatok ellátására létrehozott szerv (a továbbiakban: rendőrség) állományából kijelölt kutató-mentő egységekből áll. (3) Az OLKMR kutató-mentő egységeinek a) légi erőit az MH Légi Kutató-Mentő Szolgálat, a Magyar Légimentő Nonprofit Kft. és a Készenléti Rendőrség légi járművei és azok személyzete; b) földi erőit a Belügyminisztérium Országos Katasztrófavédelmi Főigazgatóság (a továbbiakban: BM OKF), a hivatásos katasztrófavédelmi szerv területi szervei, a hivatásos tűzoltóság és az önkormányzati tűzoltóság, az MH, az OMSZ és a Rendőrség Országos Légi Kutató-Mentő Tervben (a továbbiakban: Terv) kijelölt eszközei és állománya képezik. (4) A nem állami szervezetek erői és eszközei és a nem állami mentőszervezetek az OLKMR szervezetébe kizárólag a BM OKF vezetőjének döntése alapján – az e rendeletben meghatározott feltételek teljesítése esetén a BM OKF és a nem állami szervezet, valamint a nem állami mentőszervezet között köthető szerződésben foglaltaknak megfelelően – vonhatók be. (5) Az OLKMR-be tartozó szerveknél a kutató-mentő egység feladatát a szervek alapfeladatai figyelembevételével kell meghatározni, a nemzetközi polgári repülésről Chicagóban, az 1944. december hó 7. napján aláírt Egyezmény Függelékeinek kihirdetéséről szóló 2007. évi XLVI. törvénnyel kihirdetett 12. számú Függelékben (a továbbiakban: ICAO 12. számú Függelék) meghatározott követelményeknek, valamint a légiközlekedésről szóló 1995. évi XCVII. törvény előírásainak megfelelően."
     },
     {
       "provision_ref": "s3",
+      "heading": "3. A Kutatás-Mentés Koordináló Központ",
       "section": "3",
       "title": "3. §",
       "content": "3. § (1) A KMKK a BM OKF és a Magyar Honvédség Légierő Parancsnokság (a továbbiakban: MH LEP) bázisán 24 órás szolgálati rendben működő ügyeleti szolgálat. (2) A KMKK a kutatással-mentéssel kapcsolatos feladatok koordinálására és vezetésére létrehozott, a kutató-mentő körzetben a kutató és mentő munka összehangolt irányításáért felelős szerv. (3) A KMKK feladatai: a) az OLKMR riasztása, b) az OLKMR tevékenységének irányítása és koordinációja, c) Az OLKMR működtetésével kapcsolatos tájékoztatás megszervezése a Tervben foglaltak szerint, d) kapcsolattartás a szomszédos országok légi kutató-mentő központjaival. (4) A KMKK tagja a KMKK vezető ügyeletese, a BM OKF Főügyelete (a továbbiakban: BM OKF FÜ) és az MH Légi Vezetési és Irányítási Központ Műveletirányító Váltása (a továbbiakban: MH LVIK MIV). (5) A KMKK vezető ügyeletese a BM OKF állományának tagja, aki a KMKK feladatainak végrehajtását irányítja. (6) A KMKK vezető ügyeletese tájékoztatja a közlekedésért felelős minisztert az OLKMR riasztásáról, és a kutatató-mentő egységek igénybevételéről."
     },
     {
       "provision_ref": "s4",
+      "heading": "4. Az Országos Légi Kutató-Mentő Rendszer irányítása",
       "section": "4",
       "title": "4. §",
       "content": "4. § (1) Az OLKMR elemeinek és egységeinek műveleti tevékenységét a KMKK vezető ügyeletes koordinálja, aki dönt a kutató-mentő egységeket felügyelő szervezetek, továbbá az OMSZ Mentésirányítási Központja által javasolt légi és földi eszközök igénybe vételéről, az általuk végrehajtandó feladatokról, valamint az MH LVIK MIV-n és a BM OKF FÜ-n keresztül koordinálja azok tevékenységét. (2) A BM OKF főigazgatójának intézkedésére a Tervben foglaltak szerint a BM OKF állományából műveletirányító operatív törzs kerülhet létrehozásra, amely kiegészíthető a 2. § (2) bekezdésében meghatározott miniszterek által vezetett minisztériumok képviselőivel. (3) A KMKK vezető ügyeletese dönt az MH LVIK MIV javaslatára a légi járművek, a BM OKF FÜ javaslatára a földi eszközök igénybe vételéről. Az MH LVIK MIV és a BM OKF FÜ meghatározza a légi és földi kutató-mentő egységek konkrét feladatait, koordinálja azok tevékenységét."
     },
     {
       "provision_ref": "s5",
+      "heading": "4. Az Országos Légi Kutató-Mentő Rendszer irányítása",
       "section": "5",
       "title": "5. §",
       "content": "5. § (1) A kárhelyszín-parancsnoknak csak olyan személy jelölhető ki, aki a tűz elleni védekezésről, a műszaki mentésről és a tűzoltóságról szóló 1996. évi XXXI. törvény 7. § (1) bekezdése által említett feltételeknek megfelel. (2) Az egészségügyi mentést a kárhelyszín-parancsnok alárendeltségében lévő, az OMSZ állományából kijelölt, egészségügyi kárhely parancsnok irányítja. (3) Az alaprendeltetésből adódó feladatok végrehajtásában az érintett szervezetek helyszíni vezetői önálló döntési jogkörrel rendelkeznek. (4) Az OLKMR kijelölt egységeit az érintett szervezetek helyszíni vezetői saját hatáskörben vezetik."
     },
     {
       "provision_ref": "s6",
+      "heading": "5. A légi kutatás-mentés körébe tartozó feladatok",
       "section": "6",
       "title": "6. §",
       "content": "6. § (1) Az OLKMR az alábbi légi kutatás-mentéssel összefüggő feladatokat látja el: a) Magyarország területén és légterében bajba jutott légi jármű személyzetének, utasainak felkutatása és mentése; b) Magyarország területén bekövetkezett légiközlekedési baleset következményeinek felderítése, és közreműködés a következmények felszámolásában; c) a szomszédos országok területén és légterében nemzetközi szerződés vagy felkérés alapján történő légi kutatás-mentés. (2) Az OLKMR légi járművei az alábbi katasztrófavédelmi feladatok ellátásában vehetők igénybe: a) az eltűnt személyek légi úton történő felkutatása; b) katasztrófa által érintett személyek és tárgyak légi úton történő kimenekítése."
     },
     {
       "provision_ref": "s7",
+      "heading": "6. A riasztás rendje",
       "section": "7",
       "title": "7. §",
       "content": "7. § (1) A KMKK vezető ügyeletese saját hatáskörben jogosult az OLKMR egészének vagy egyes elemeinek riasztására. (2) Az OLKMR elemei és kutató-mentő egységei az 1. § 1. pontja szerinti esemény bekövetkezése, vagy kialakulásuk közvetlen veszélye esetén kerülnek igénybevételre. (3) Az OLKMR-re egységes riasztási rendszert kell alkalmazni. (4) Az OLKMR bármely szerve által észlelt vagy tudomására jutott, légi járművel történt légiközlekedési balesetről és súlyos repülőeseményről haladéktalanul köteles tájékoztatni a KMKK vezető ügyeletesét. A tájékoztatás formáját a Terv tartalmazza."
     },
     {
       "provision_ref": "s8",
+      "heading": "7. Az összeköttetés és az információtovábbítás rendje",
       "section": "8",
       "title": "8. §",
       "content": "8. § (1) A légiforgalmi szolgálat az illetékességi légtere vonatkozásában tudomására jutott, légi járművel történt légiközlekedési baleset és súlyos repülőesemény bekövetkezése vagy annak közvetlen veszélye esetén haladéktalanul köteles tájékoztatni a KMKK vezető ügyeletesét. (2) Az OLKMR elemei között elsődlegesen rádiótávközlő rendszert, másodlagosan hangrögzítési lehetőséggel ellátott telefonkapcsolatot kell létesíteni."
     },
     {
       "provision_ref": "s9",
+      "heading": "8. A légi kutatás-mentés feltételei",
       "section": "9",
       "title": "9. §",
       "content": "9. § (1) A KMKK vezető ügyeletes beosztás csak a légiközlekedéssel összefüggő szakterületen, és a mentési feladatok végrehajtásában tapasztalattal rendelkező személlyel tölthető be. (2) A légi kutató-mentő szolgálatot ellátó szervezetek a rendelkezésre álló erőket és eszközöket saját erőforrásaik alapján, és saját bázisukon rendszeresítik."
     },
     {
       "provision_ref": "s10",
+      "heading": "8. A légi kutatás-mentés feltételei",
       "section": "10",
       "title": "10. §",
       "content": "10. § (1) A kutatás-mentésben érintett szervezetek tevékenységének összehangolására, valamint az OLKMR tevékenységének rendjére a BM OKF az érintett szervezetek bevonásával tervet készít, melyet az OMSZ főigazgatójának, az országos rendőrfőkapitánynak és az MHP LEP parancsnokának egyetértésével a BM OKF főigazgatója hagyja jóvá. (2) A KMKK tevékenységének rendjét szolgálati utasítás szabályozza, amelyet az érintett szervezetek bevonásával a BM OKF készít el, és a BM OKF főigazgatója és az MHP LEP parancsnoka hagyja jóvá."
     },
     {
       "provision_ref": "s11",
+      "heading": "9. A légi kutató-mentő tevékenység engedélyezése",
       "section": "11",
       "title": "11. §",
       "content": "11. § (1) Légi kutatás-mentő tevékenység végzésére a katonai légügyi hatóság hatósági engedélyt annak adhat, aki az alábbi együttes feltételeknek megfelel: a) a légi kutató-mentő szolgálatot ellátó szervezet megfelel a riaszthatósági követelményeknek; b) a feladatra kijelölt szakszemélyzet rendelkezik a hatályos jogszabályok alapján a katonai légügyi hatóság által kiadott, az adott légi jármű kategóriára és típusra meghatározott szakszolgálati engedéllyel; c) a feladatba bevont légi jármű rendelkezik a katonai légügyi hatóság által kiadott típusalkalmassági és légialkalmassági bizonyítvánnyal, valamint a balesetet szenvedett személyzettel való kommunikációra alkalmas rádió-berendezéssel; a légi jármű kommunikációs rendszere lehetővé teszi valamennyi, a kutató-mentő feladat irányításában részt vevő vezetési és irányító ponttal, a bevont más légi és földi erőkkel való kapcsolattartást. (2) A (1) bekezdésben foglaltakon túlmenően légi kutató-mentő tevékenység végzésére hatósági engedélyt az a szervezet kaphat, amely rendelkezik a következő feltételek valamelyikével: a) a légi jármű alkalmas vizuális kutatás, valamint műszeres kutatás végrehajtására, ha képes az ICAO 12. számú Függelék dokumentumban a légi kutatásra meghatározott frekvenciákon üzemelő vészjel adók vételére; b) a légi jármű rendelkezik olyan képességgel, amellyel leszállás nélkül a helyszínről ülő vagy fekvő személyt tud kiemelni; c) a légi jármű és annak szakszemélyzete képes minden napszakban, látási meteorológiai körülmények és műszerrepülési meteorológiai körülmények között vizuális és műszeres kutatás végrehajtására, valamint a sérültek különböző módszerrel történő fedélzetre vételére, a hatályos jogszabályok alapján a meghatározott egészségügyi intézménybe történő szállítására. (3) A légi kutató-mentő tevékenység folytatását és a tevékenység végzésre vonatkozó engedélyben foglaltak megtartását a katonai légügyi hatóság rendszeresen, de legalább évente egy alkalommal ellenőrzi. (4) A katonai légügyi hatóság a légi kutató-mentő tevékenység gyakorlását felfüggeszti, ha a) a szakszemélyzet akadályozza a hatóság (3) bekezdés szerinti ellenőrzését, vagy b) a légi kutató-mentő szervezet a légi kutató-mentő tevékenységet az engedélyben foglaltaktól eltérően gyakorolja. (5) A katonai légügyi hatóság a légi kutató-mentő tevékenység végzésére vonatkozó engedélyt visszavonja, ha a) a légi kutató-mentő szervezet a kérelemben valótlan adatokat jelölt meg, vagy b) ha az engedély kiadásához szükséges feltételek már nincsenek meg. (6) A (4) és (5) bekezdésben meghatározott esetben a katonai légügyi hatóság intézkedésként a tevékenység végzésére vonatkozó engedélyt azonnali hatállyal bevonhatja, és az engedélyt elveheti, amelyről átvételi elismervényt állít ki. Az engedély bevonása esetén a katonai légügyi hatóság az engedély felfüggesztéséről vagy visszavonásáról 5 napon belül dönt, vagy az engedélyt visszaadja. (7) A légi kutató-mentő tevékenységre vonatkozó engedély visszavonása vagy a tevékenység gyakorlásának felfüggesztése esetén új engedély kiadására, illetve a tevékenység folytatására – kérelemre – akkor kerülhet sor, ha a kérelmező a visszavonás vagy a tevékenység felfüggesztése alapjául szolgáló hiányosságokat pótolta, vagy a szabálytalanságokat megszüntette."
     },
     {
       "provision_ref": "s12",
+      "heading": "10. Az érintett személyi állomány továbbképzése",
       "section": "12",
       "title": "12. §",
       "content": "12. § (1) A kijelölt kutató-mentő egységek érintett állománya részére a BM OKF évente egy alkalommal szakmai továbbképzést és gyakorlatot szervez. (2) A kutató-mentő tevékenységbe bevonható szervezeteknek évente legalább egy alkalommal önálló részgyakorlatot kell tartani. (3) A légi kutató-mentő tevékenységet végző állomány a nemzeti és nemzetközi jogosultságok megszerzése céljából külföldi szaktanfolyamon vehet részt."
     },
     {
       "provision_ref": "s13",
+      "heading": "11. Az Országos Légi Kutató-Mentő Rendszer létrehozásának, fenntartásának és működtetésének költségei",
       "section": "13",
       "title": "13. §",
       "content": "13. § (1) Az OLKMR létrehozásának, fenntartásának, működtetésének – ideértve a felkészülést és a készenlétet is – költségeit az érintett fejezeteknél kell tervezni és biztosítani. (2) Az (1) bekezdésben felsorolt feladatok pénzügyi tervezésénél figyelembe kell venni az EUROCONTROL által a kutató-mentő körzet vonatkozásában léginavigációs szolgáltatást nyújtó szervezet közreműködésével folyósításra kerülő, a légi kutatás-mentés fenntartására, fejlesztésére szolgáló hozzájárulás mértékét."
     },
     {
       "provision_ref": "s14",
+      "heading": "12. Záró rendelkezések",
       "section": "14",
       "title": "14. §",
       "content": "14. § Ez a rendelet a kihirdetését követő harmadik hónap első napján lép hatályba."
     },
     {
       "provision_ref": "s15",
+      "heading": "12. Záró rendelkezések",
       "section": "15",
       "title": "15. §",
       "content": "15. §"
