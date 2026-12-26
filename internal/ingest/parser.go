@@ -54,7 +54,7 @@ var (
 	blockClassPattern          = regexp.MustCompile(`(?i)^<(?:div|h1|h2)\b[^>]*class="([^"]*)"`)
 	szakaszJelPattern          = regexp.MustCompile(`(?i)<span class="szakasz-jel">([\s\S]*?)</span>`)
 	legacyClassPattern         = regexp.MustCompile(`(?i)preambulum`)
-	sectionContentClassPattern = regexp.MustCompile(`(?i)szakasz|bekezdes|pont|alpont|mondat|szoveg|szelet`)
+	sectionContentClassPattern = regexp.MustCompile(`(?i)szakasz|bekezdes|pont|alpont|mondat|szoveg|szelet|tablazat`)
 	leadingDigitsPattern       = regexp.MustCompile(`^\d+`)
 
 	// Annex blocks of the new njt layout. Every annex opens with a
@@ -226,6 +226,8 @@ type njtBlock struct {
 	blockPos   int
 }
 
+const footnoteStart = `<div class="footnote"`
+
 func extractNjtBlocks(html string) []njtBlock {
 	locations := jhIDMarkerPattern.FindAllStringSubmatchIndex(html, -1)
 	blocks := make([]njtBlock, 0, len(locations))
@@ -236,7 +238,10 @@ func extractNjtBlocks(html string) []njtBlock {
 			nextStart = locations[i+1][0]
 		}
 
-		blockHTML := strings.TrimSpace(html[chunkStart:nextStart])
+		// The portal's editorial footnotes follow the last block of the page.
+		// They are not law text.
+		chunk, _, _ := strings.Cut(html[chunkStart:nextStart], footnoteStart)
+		blockHTML := strings.TrimSpace(chunk)
 		if blockHTML == "" {
 			continue
 		}

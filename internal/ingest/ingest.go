@@ -3,6 +3,7 @@ package ingest
 import (
 	"context"
 	"encoding/json"
+	"errors"
 	"fmt"
 	"io"
 	"net/http"
@@ -39,6 +40,10 @@ type Options struct {
 	SkipFetch        bool
 	DiscoverOnly     bool
 	InForceOnly      bool
+	// Since (YYYY-MM-DD) updates an existing corpus: only laws with a
+	// time-state that started or ended on or after this day are fetched, and
+	// they are re-fetched even when a seed exists.
+	Since string
 	// AuthorTypes selects the njt.hu jogszabálytípus filter codes passed to
 	// discovery (one search per code, results merged). "0000" = törvény,
 	// "2220" = Korm. rendelet; the empty string means every type. Empty
@@ -389,6 +394,12 @@ func (p *Pipeline) Run(ctx context.Context, opts Options) error {
 	if opts.Full {
 		mode = "full corpus discovery"
 	}
+	if opts.Since != "" {
+		if opts.Full || opts.SkipFetch {
+			return fmt.Errorf("-since cannot be combined with -full or -skip-fetch")
+		}
+		mode = "changes since " + opts.Since
+	}
 	p.printf("  Mode: %s\n", mode)
 
 	if opts.Full {
@@ -413,7 +424,15 @@ func (p *Pipeline) Run(ctx context.Context, opts Options) error {
 
 	var acts []ActIndexEntry
 
-	if opts.Full {
+	if opts.Since != "" {
+		var err error
+		if acts, err = p.changedActs(ctx, opts.Since, opts.Resume); err != nil {
+			return err
+		}
+		// The change list already accounts for resume; an existing seed is
+		// exactly what has to be replaced.
+		opts.Resume = false
+	} else if opts.Full {
 		var discovered []DiscoveredLaw
 		if !opts.RefreshDiscovery {
 			discovered = p.readDiscoveryCache(opts.InForceOnly, opts.AuthorTypes)
@@ -545,26 +564,97 @@ func ToMetadataOnlyAct(act ActIndexEntry) seed.DocumentSeed {
 	}
 }
 
-var deferredBlockStartPattern = regexp.MustCompile(`class="pH borderStart"data-show-order="(\d+)"`)
+// deferredBlockClass marks a part of a long act that njt.hu loads on scroll.
+const deferredBlockClass = `class="pH borderStart"`
 
-// ExtractDeferredBlockStarts returns the sorted show-order values of the
-// deferred blocks in an act page.
-func ExtractDeferredBlockStarts(html string) []int {
-	var starts []int
-	for _, m := range deferredBlockStartPattern.FindAllStringSubmatch(html, -1) {
-		n, err := strconv.Atoi(m[1])
-		if err != nil {
-			continue
-		}
-		starts = append(starts, n)
-	}
-	slices.Sort(starts)
-	return starts
-}
+var (
+	deferredBlockPattern = regexp.MustCompile(
+		`class="pH borderStart"\s*data-show-order="(\d+)"(?:\s+data-last-show-order="(\d+)")?`)
+	// placeholderIDPattern matches the innermost blocks of the page that are
+	// still to be loaded. The loaded block carries the same id, except that an
+	// annex anchor ("ME2") only arrives as its jhId marker. Placeholders that
+	// wrap others (slices) are not served themselves.
+	placeholderIDPattern = regexp.MustCompile(
+		`<div id="([^"]+)" class="pH\b[^>]*>(?:\s*<span id="([^"]*)"></span>)*\s*</div>`)
+	elementIDPattern = regexp.MustCompile(`<[a-z0-9]+ (?:class="jhId" )?id="([^"]+)"`)
+)
 
 type blockRange struct {
 	Start int  `json:"start"`
-	Last  *int `json:"last,omitempty"` // omitted for the final range (TS: null omitted)
+	Last  *int `json:"last,omitempty"` // only when the page states it
+}
+
+// ExtractDeferredBlocks returns the deferred block ranges of an act page in
+// document order, exactly as the site itself requests them: njt.hu returns a
+// full slice for a bare start, and only the final, shorter slice needs (and
+// states) its last block. Sending the next start as last would repeat the
+// block on every boundary.
+func ExtractDeferredBlocks(html string) []blockRange {
+	var ranges []blockRange
+	for _, m := range deferredBlockPattern.FindAllStringSubmatch(html, -1) {
+		start, err := strconv.Atoi(m[1])
+		if err != nil {
+			continue
+		}
+		r := blockRange{Start: start}
+		if last, err := strconv.Atoi(m[2]); err == nil {
+			r.Last = &last
+		}
+		ranges = append(ranges, r)
+	}
+	slices.SortFunc(ranges, func(a, b blockRange) int { return a.Start - b.Start })
+	return ranges
+}
+
+// missingBlocks counts the placeholders of page that loaded does not fill.
+func missingBlocks(page, loaded string) (missing, total int) {
+	have := map[string]bool{}
+	for _, m := range elementIDPattern.FindAllStringSubmatch(loaded, -1) {
+		have[m[1]] = true
+	}
+	for _, m := range placeholderIDPattern.FindAllStringSubmatch(page, -1) {
+		total++
+		if !have[m[1]] && !have[m[2]] {
+			missing++
+		}
+	}
+	return missing, total
+}
+
+// fetchBlocks loads the given slices of an act. Slices full of embedded images
+// can exceed the response limit together, so such a request is split.
+func (p *Pipeline) fetchBlocks(ctx context.Context, documentID string, ranges []blockRange) (string, error) {
+	payload, err := json.Marshal(blockRequestBody{DocumentID: documentID, Data: ranges})
+	if err != nil {
+		return "", err
+	}
+	resp, err := p.Fetcher.Fetch(ctx, p.resolveURL(p.BaseURL+ajaxBlockPath), &RequestOptions{
+		Method: http.MethodPost,
+		Body:   string(payload),
+		Headers: map[string]string{
+			"Accept":       "text/html,application/json,*/*",
+			"Content-Type": "application/json; charset=utf-8",
+		},
+	})
+	if errors.Is(err, errBodyTooLarge) && len(ranges) > 1 {
+		half := len(ranges) / 2
+		first, err := p.fetchBlocks(ctx, documentID, ranges[:half])
+		if err != nil {
+			return "", err
+		}
+		second, err := p.fetchBlocks(ctx, documentID, ranges[half:])
+		if err != nil {
+			return "", err
+		}
+		return first + "\n" + second, nil
+	}
+	if err != nil {
+		return "", err
+	}
+	if resp.Status != 200 {
+		return "", fmt.Errorf("HTTP %d", resp.Status)
+	}
+	return resp.Body, nil
 }
 
 type blockRequestBody struct {
@@ -578,8 +668,13 @@ type blockRequestBody struct {
 func (p *Pipeline) HydrateDeferredBlocks(
 	ctx context.Context, html string, act ActIndexEntry, logHydration bool,
 ) (string, error) {
-	starts := ExtractDeferredBlockStarts(html)
-	if len(starts) == 0 {
+	ranges := ExtractDeferredBlocks(html)
+	// njt.hu once added whitespace to this markup and every long law lost its
+	// later sections unnoticed: an unread placeholder must fail the act.
+	if n := strings.Count(html, deferredBlockClass); n != len(ranges) {
+		return "", fmt.Errorf("read %d of %d deferred block markers for %s: njt.hu layout changed?", len(ranges), n, act.ID)
+	}
+	if len(ranges) == 0 {
 		return html, nil
 	}
 
@@ -588,48 +683,31 @@ func (p *Pipeline) HydrateDeferredBlocks(
 		return html, nil
 	}
 
-	ranges := make([]blockRange, len(starts))
-	for i, start := range starts {
-		ranges[i].Start = start
-		if i+1 < len(starts) {
-			ranges[i].Last = &starts[i+1]
-		}
-	}
-
 	var appended strings.Builder
 	for i := 0; i < len(ranges); i += deferredBlockChunkSize {
 		end := min(i+deferredBlockChunkSize, len(ranges))
 
-		payload, err := json.Marshal(blockRequestBody{DocumentID: documentID, Data: ranges[i:end]})
+		body, err := p.fetchBlocks(ctx, documentID, ranges[i:end])
 		if err != nil {
-			return "", err
-		}
-
-		resp, err := p.Fetcher.Fetch(ctx, p.resolveURL(p.BaseURL+ajaxBlockPath), &RequestOptions{
-			Method: http.MethodPost,
-			Body:   string(payload),
-			Headers: map[string]string{
-				"Accept":       "text/html,application/json,*/*",
-				"Content-Type": "application/json; charset=utf-8",
-			},
-		})
-		if err != nil {
-			return "", err
-		}
-		if resp.Status != 200 {
-			return "", fmt.Errorf("deferred block fetch failed for %s (HTTP %d)", act.ID, resp.Status)
+			return "", fmt.Errorf("deferred blocks of %s: %w", act.ID, err)
 		}
 
 		appended.WriteString("\n")
-		appended.WriteString(resp.Body)
+		appended.WriteString(body)
 	}
 
-	// ranges is never empty here: empty starts returned early above.
+	// ranges is never empty here: no ranges returned early above.
 	if logHydration {
 		p.printf("    -> hydrated %d deferred block ranges\n", len(ranges))
 	}
 
-	return html + "\n" + appended.String(), nil
+	if missing, total := missingBlocks(html, appended.String()); missing > 0 {
+		return "", fmt.Errorf("%d of %d deferred blocks missing for %s", missing, total, act.ID)
+	}
+
+	// Renaming the placeholders marks them as loaded, so the hydrated page can
+	// be cached and re-parsed offline.
+	return strings.ReplaceAll(html, deferredBlockClass, `class="pH borderLoaded"`) + "\n" + appended.String(), nil
 }
 
 // ParseSourceCacheKey is the source-cache file stem for an act: the njt.hu
@@ -907,6 +985,11 @@ func (r *actRunner) ingestOneAct(
 	hydratedHTML, err := p.HydrateDeferredBlocks(ctx, html, act, r.verbose)
 	if err != nil {
 		return err
+	}
+	if hydratedHTML != html {
+		if err := writeFileAtomic(sourceFile, []byte(hydratedHTML), 0o644); err != nil {
+			return err
+		}
 	}
 	parsed := ParseHungarianHTML(hydratedHTML, act)
 

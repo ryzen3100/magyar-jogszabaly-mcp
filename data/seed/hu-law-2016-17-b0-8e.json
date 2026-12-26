@@ -47,7 +47,7 @@
       "provision_ref": "s7",
       "section": "7",
       "title": "7",
-      "content": "b) a Készenléti Rendőrségre (a továbbiakban: KR), a Repülőtéri Rendőr Igazgatóságra (a továbbiakban: RRI),, a Rendőrségi Oktatási és Kiképző Központra (a továbbiakban: ROKK), a Nemzetközi Oktatási Központra (a továbbiakban: NOK), a vármegyei (fővárosi) rendőr-főkapitányságokra (a továbbiakban együtt: területi szervek);"
+      "content": "b) a Készenléti Rendőrségre (a továbbiakban: KR), a Terrorelhárítási Központra (a továbbiakban: TEK), a Nemzeti Nyomozó Irodára (a továbbiakban: NNI), a Repülőtéri Rendőr Igazgatóságra (a továbbiakban: RRI), a Rendőrségi Oktatási és Kiképző Központra (a továbbiakban: ROKK), a Nemzetközi Oktatási Központra (a továbbiakban: NOK), a megyei (fővárosi) rendőr-főkapitányságokra (a továbbiakban együtt: területi szervek);"
     },
     {
       "provision_ref": "s8",
@@ -161,13 +161,13 @@
       "provision_ref": "s26",
       "section": "26",
       "title": "26",
-      "content": "b) a KR, az RRI ügyeletei;"
+      "content": "b) a KR, a TEK és az RRI ügyeletei;"
     },
     {
       "provision_ref": "s27",
       "section": "27",
       "title": "27",
-      "content": "c) a vármegyei (fővárosi) rendőr-főkapitányságok tevékenység-irányítási központjai (a továbbiakban: TIK);"
+      "content": "c) a megyei (fővárosi) rendőr-főkapitányságok tevékenység-irányítási központjai (a továbbiakban: TIK);"
     },
     {
       "provision_ref": "s28",
@@ -1079,7 +1079,7 @@
       "provision_ref": "s179",
       "section": "179",
       "title": "179",
-      "content": "b) a vármegyei (fővárosi) rendőr-főkapitányság irányítása alá tartozó rendőrkapitányságok esetében a szolgálatparancsnoknál;"
+      "content": "b) a megyei (fővárosi) rendőr-főkapitányság irányítása alá tartozó rendőrkapitányságok esetében a szolgálatparancsnoknál;"
     },
     {
       "provision_ref": "s180",
@@ -1157,13 +1157,13 @@
       "provision_ref": "s192",
       "section": "192",
       "title": "192",
-      "content": "a) az ORFK főigazgatóságai, az ORFK Ellenőrzési Szolgálat, az ORFK Hivatal, az ORFK Titkársági Főosztály, az ORFK Kommunikációs Szolgálat, az ORFK Költségvetési Ellenőrzési Iroda, valamint a ROKK, a NOK értesítési feladataira kijelölt három-három munkatársát;"
+      "content": "a) az ORFK főigazgatóságai, az ORFK Ellenőrzési Szolgálat, az ORFK Hivatal, az ORFK Titkársági Főosztály, az ORFK Kommunikációs Szolgálat, az ORFK Költségvetési Ellenőrzési Iroda, valamint az NNI, a ROKK és a NOK értesítési feladataira kijelölt három-három munkatársát;"
     },
     {
       "provision_ref": "s193",
       "section": "193",
       "title": "193",
-      "content": "b) a KR, az RRI ügyeleteit;"
+      "content": "b) a KR, a TEK és az RRI ügyeleteit;"
     },
     {
       "provision_ref": "s194",
@@ -1487,13 +1487,13 @@
       "provision_ref": "s247",
       "section": "247",
       "title": "247",
-      "content": "a) a KR-nél két fő;"
+      "content": "a) a KR-nél és a TEK-nél két fő;"
     },
     {
       "provision_ref": "s248",
       "section": "248",
       "title": "248",
-      "content": "b) az RRI-n legalább egy fő;"
+      "content": "b) az NNI-nél és RRI-n legalább egy fő;"
     },
     {
       "provision_ref": "s249",
@@ -1505,7 +1505,7 @@
       "provision_ref": "s250",
       "section": "250",
       "title": "250",
-      "content": "d) a vármegyei rendőr főkapitányságokon és a ROKK-on legalább egy fő"
+      "content": "d) a megyei rendőr főkapitányságokon és a ROKK-on legalább egy fő"
     },
     {
       "provision_ref": "s251",
@@ -1571,7 +1571,7 @@
       "provision_ref": "s261",
       "section": "261",
       "title": "261",
-      "content": "i) a KR Személy- és Objektumvédelmi Igazgatóság;"
+      "content": "i) a KR Objektumvédelmi Igazgatóság;"
     },
     {
       "provision_ref": "s262",
@@ -1601,720 +1601,750 @@
       "provision_ref": "s266",
       "section": "266",
       "title": "266",
-      "content": "n) a KR Nemzeti Nyomozó Iroda;"
+      "content": "n) a KR Humánigazgatási Szolgálat;"
     },
     {
       "provision_ref": "s267",
       "section": "267",
       "title": "267",
-      "content": "o) a KR Humánigazgatási Szolgálat;"
+      "content": "o) a KR Parlamentvédelmi Igazgatóság;"
     },
     {
       "provision_ref": "s268",
       "section": "268",
       "title": "268",
-      "content": "p)"
+      "content": "p) a TEK Műveleti Igazgatóság Paksi Műveleti Főosztály;"
     },
     {
       "provision_ref": "s269",
       "section": "269",
       "title": "269",
-      "content": "q) a NOK;"
+      "content": "q) az NNI Terrorizmus Elleni Szolgálat;"
     },
     {
       "provision_ref": "s270",
       "section": "270",
       "title": "270",
-      "content": "r) a BRFK Főkapitányi Közvetlen Szervek;"
+      "content": "r) az NNI Gazdasági Szervek;"
     },
     {
       "provision_ref": "s271",
       "section": "271",
       "title": "271",
-      "content": "s) a BRFK Bűnügyi Szervek;"
+      "content": "s) az NNI Bűnügyi Szervek;"
     },
     {
       "provision_ref": "s272",
       "section": "272",
       "title": "272",
-      "content": "t) a BRFK Gazdasági Igazgatóság;"
+      "content": "t) a NOK;"
     },
     {
       "provision_ref": "s273",
       "section": "273",
       "title": "273",
-      "content": "u) a BRFK Rendészeti Szervek Közrendvédelmi Főosztály;"
+      "content": "u) a BRFK Főkapitányi Közvetlen Szervek;"
     },
     {
       "provision_ref": "s274",
       "section": "274",
       "title": "274",
-      "content": "v) a BRFK Rendészeti Szervek Közlekedésrendészeti Főosztály;"
+      "content": "v) a BRFK Bűnügyi Szervek;"
     },
     {
       "provision_ref": "s275",
       "section": "275",
       "title": "275",
-      "content": "w) a helyi szervek."
+      "content": "w) a BRFK Gazdasági Igazgatóság;"
     },
     {
       "provision_ref": "s276",
       "section": "276",
       "title": "276",
-      "content": "84. A kijelölt védelmi tiszt eredeti beosztásának ellátása melletti kijelölés alapján látja el feladatait."
+      "content": "x) a BRFK Rendészeti Szervek Közrendvédelmi Főosztály;"
     },
     {
       "provision_ref": "s277",
       "section": "277",
       "title": "277",
-      "content": "85. A KR, az RRI, a ROKK és a vármegyei (fővárosi) rendőr-főkapitányságok vezetői szervezési hatáskörükben meghatározzák a kinevezett védelmi tiszt(ek) szervezeti elhelyezkedését, amely során figyelembe kell venni a szakirányítást végző ORFK VIO-nak az ORFK szervezetében történő elhelyezkedését."
+      "content": "y) a BRFK Rendészeti Szervek Közlekedésrendészeti Főosztály;"
     },
     {
       "provision_ref": "s278",
       "section": "278",
       "title": "278",
-      "content": "86. A kinevezett és a kijelölt védelmi tisztek (a továbbiakban együtt: védelmi tisztek) a feladataik ellátását akadályozó távollétük esetén történő helyettesítésükről az érintett rendőri szervek vezetői gondoskodnak."
+      "content": "z) a helyi szervek."
     },
     {
       "provision_ref": "s279",
       "section": "279",
       "title": "279",
-      "content": "87. A védelmi tiszteknek az alábbi együttes követelményeknek kell megfelelniük:"
+      "content": "84. A kijelölt védelmi tiszt eredeti beosztásának ellátása melletti kijelölés alapján látja el feladatait."
     },
     {
       "provision_ref": "s280",
       "section": "280",
       "title": "280",
-      "content": "a) a Nemzeti Közszolgálati Egyetem védelmi igazgatási szakán szerzett felsőfokú végzettség, vagy más felsőfokú végzettség és a felsőfokú rendőrszervező (tiszti) szakképzésen szerzett végzettség vagy Rendőrtiszti Főiskolán szerzett diploma;"
+      "content": "85. A KR, a TEK, az NNI, az RRI, a ROKK és a megyei (fővárosi) rendőr-főkapitányságok vezetői szervezési hatáskörükben meghatározzák a kinevezett védelmi tiszt(ek) szervezeti elhelyezkedését, amely során figyelembe kell venni a szakirányítást végző ORFK VIO-nak az ORFK szervezetében történő elhelyezkedését."
     },
     {
       "provision_ref": "s281",
       "section": "281",
       "title": "281",
-      "content": "b) legalább öt év szolgálati idő teljesítése hivatásos rendvédelmi, katonai területen;"
+      "content": "86. A kinevezett és a kijelölt védelmi tisztek (a továbbiakban együtt: védelmi tisztek) a feladataik ellátását akadályozó távollétük esetén történő helyettesítésükről az érintett rendőri szervek vezetői gondoskodnak."
     },
     {
       "provision_ref": "s282",
       "section": "282",
       "title": "282",
-      "content": "c) az utasítás szerinti berendelhetőség biztosítottsága;"
+      "content": "87. A védelmi tiszteknek az alábbi együttes követelményeknek kell megfelelniük:"
     },
     {
       "provision_ref": "s283",
       "section": "283",
       "title": "283",
-      "content": "d) jogszabályban meghatározott nemzetbiztonsági ellenőrzés megléte."
+      "content": "a) a Nemzeti Közszolgálati Egyetem védelmi igazgatási szakán szerzett felsőfokú végzettség, vagy más felsőfokú végzettség és a felsőfokú rendőrszervező (tiszti) szakképzésen szerzett végzettség vagy Rendőrtiszti Főiskolán szerzett diploma;"
     },
     {
       "provision_ref": "s284",
       "section": "284",
       "title": "284",
-      "content": "88."
+      "content": "b) legalább öt év szolgálati idő teljesítése hivatásos rendvédelmi, katonai területen;"
     },
     {
       "provision_ref": "s285",
       "section": "285",
       "title": "285",
-      "content": "89."
+      "content": "c) az utasítás szerinti berendelhetőség biztosítottsága;"
     },
     {
       "provision_ref": "s286",
       "section": "286",
       "title": "286",
-      "content": "13. A kinevezett védelmi tisztek"
+      "content": "d) jogszabályban meghatározott nemzetbiztonsági ellenőrzés megléte."
     },
     {
       "provision_ref": "s287",
       "section": "287",
       "title": "287",
-      "content": "90. A kinevezett védelmi tiszt a 85. pontban meghatározott szervezeti alárendeltségben, az ORFK VIO szakirányítása mellett végzi a feladatait. A kinevezett védelmi tiszt alapvető feladata a Rendőrség különleges jogrend időszakában történő továbbműködésének biztosítása érdekében a védelmi és biztonsági igazgatási tevékenység tervezése, szervezése, koordinálása."
+      "content": "88."
     },
     {
       "provision_ref": "s288",
       "section": "288",
       "title": "288",
-      "content": "91. A kinevezett védelmi tiszt szakirányítói tevékenysége körében jogosult a védelmi és biztonsági igazgatási tevékenységgel összefüggésben az alárendelt szerveket ellenőrizni, az alárendelt szerveknél a kijelölt védelmi tisztek részére feladatot meghatározni."
+      "content": "89."
     },
     {
       "provision_ref": "s289",
       "section": "289",
       "title": "289",
-      "content": "92. A kinevezett védelmi tiszt a felkészülés időszakában"
+      "content": "13. A kinevezett védelmi tisztek"
     },
     {
       "provision_ref": "s290",
       "section": "290",
       "title": "290",
-      "content": "a) köteles:"
+      "content": "90. A kinevezett védelmi tiszt a 85. pontban meghatározott szervezeti alárendeltségben, az ORFK VIO szakirányítása mellett végzi a feladatait. A kinevezett védelmi tiszt alapvető feladata a Rendőrség különleges jogrend időszakában történő továbbműködésének biztosítása érdekében a védelmi és biztonsági igazgatási tevékenység tervezése, szervezése, koordinálása."
     },
     {
       "provision_ref": "s291",
       "section": "291",
       "title": "291",
-      "content": "aa) a védelmi és biztonsági igazgatási feladatok ellátása során a minősített adatok védelmére vonatkozó adatvédelmi és az ügykezelési szabályok megtartására,"
+      "content": "91. A kinevezett védelmi tiszt szakirányítói tevékenysége körében jogosult a védelmi és biztonsági igazgatási tevékenységgel összefüggésben az alárendelt szerveket ellenőrizni, az alárendelt szerveknél a kijelölt védelmi tisztek részére feladatot meghatározni."
     },
     {
       "provision_ref": "s292",
       "section": "292",
       "title": "292",
-      "content": "ab) folyamatosan pontosítani, naprakészen tartani a különleges jogrend időszakában történő működéshez szükséges terveket, kimutatásokat, nyilvántartásokat, adatokat, kiutaló határozatokat és valamennyi dokumentumot,"
+      "content": "92. A kinevezett védelmi tiszt a felkészülés időszakában"
     },
     {
       "provision_ref": "s293",
       "section": "293",
       "title": "293",
-      "content": "ac) folyamatosan figyelemmel kísérni a különleges jogrend időszakában jelentkező feladatokat szabályozó normákat, a részére azokban meghatározott feladatokat ellátni,"
+      "content": "a) köteles:"
     },
     {
       "provision_ref": "s294",
       "section": "294",
       "title": "294",
-      "content": "ad) elkészíteni az éves értesítési gyakorlatok és ellenőrzések tervét,"
+      "content": "aa) a védelmi és biztonsági igazgatási feladatok ellátása során a minősített adatok védelmére vonatkozó adatvédelmi és az ügykezelési szabályok megtartására,"
     },
     {
       "provision_ref": "s295",
       "section": "295",
       "title": "295",
-      "content": "ae) éves munkatervet készíteni a védelmi és biztonsági igazgatási feladatok végrehajtására,"
+      "content": "ab) folyamatosan pontosítani, naprakészen tartani a különleges jogrend időszakában történő működéshez szükséges terveket, kimutatásokat, nyilvántartásokat, adatokat, kiutaló határozatokat és valamennyi dokumentumot,"
     },
     {
       "provision_ref": "s296",
       "section": "296",
       "title": "296",
-      "content": "af) a személyi állomány és a szakirányítása alá tartozó kijelölt védelmi tisztek részére az aktuális feladatok körében évente rendszeresen továbbképzést tartani,"
+      "content": "ac) folyamatosan figyelemmel kísérni a különleges jogrend időszakában jelentkező feladatokat szabályozó normákat, a részére azokban meghatározott feladatokat ellátni,"
     },
     {
       "provision_ref": "s297",
       "section": "297",
       "title": "297",
-      "content": "ag) folyamatosan figyelemmel kísérni a harcérték modul pontos vezetését,"
+      "content": "ad) elkészíteni az éves értesítési gyakorlatok és ellenőrzések tervét,"
     },
     {
       "provision_ref": "s298",
       "section": "298",
       "title": "298",
-      "content": "ah) ellenőrizni minden hét utolsó munkanapján 11 óráig a következő munkaszüneti napokra és az azt követő első munkanapra vonatkozó berendelhetőségi adatok leadását, illetve az adott héten teljesített harcérték jelentések végrehajtását, és az ellenőrzések tapasztalatairól köteles jelentést tenni közvetlen vezetője részére;"
+      "content": "ae) éves munkatervet készíteni a védelmi és biztonsági igazgatási feladatok végrehajtására,"
     },
     {
       "provision_ref": "s299",
       "section": "299",
       "title": "299",
-      "content": "b) képviseli a szervet:"
+      "content": "af) a személyi állomány és a szakirányítása alá tartozó kijelölt védelmi tisztek részére az aktuális feladatok körében évente rendszeresen továbbképzést tartani,"
     },
     {
       "provision_ref": "s300",
       "section": "300",
       "title": "300",
-      "content": "ba) a rendőri szerv védelmi és biztonsági igazgatási szempontjai és feladatai alapján a Védelmi Bizottság szakértői munkacsoportjában,"
+      "content": "ag) folyamatosan figyelemmel kísérni a harcérték modul pontos vezetését,"
     },
     {
       "provision_ref": "s301",
       "section": "301",
       "title": "301",
-      "content": "bb) kijelölés alapján védelmi és biztonsági igazgatási konferenciákon, értekezleteken, gyakorlatokon;"
+      "content": "ah) ellenőrizni minden hét utolsó munkanapján 11 óráig a következő munkaszüneti napokra és az azt követő első munkanapra vonatkozó berendelhetőségi adatok leadását, illetve az adott héten teljesített harcérték jelentések végrehajtását, és az ellenőrzések tapasztalatairól köteles jelentést tenni közvetlen vezetője részére;"
     },
     {
       "provision_ref": "s302",
       "section": "302",
       "title": "302",
-      "content": "c) védelmi és biztonsági igazgatási szempontok alapján véleményezi, illetve javaslatot tesz közvetlen elöljárójának:"
+      "content": "b) képviseli a szervet:"
     },
     {
       "provision_ref": "s303",
       "section": "303",
       "title": "303",
-      "content": "ca) a munkatervi feladatokra,"
+      "content": "ba) a rendőri szerv védelmi és biztonsági igazgatási szempontjai és feladatai alapján a Védelmi Bizottság szakértői munkacsoportjában,"
     },
     {
       "provision_ref": "s304",
       "section": "304",
       "title": "304",
-      "content": "cb) a védelmi és biztonsági igazgatási kiadások költségvetési terveire,"
+      "content": "bb) kijelölés alapján védelmi és biztonsági igazgatási konferenciákon, értekezleteken, gyakorlatokon;"
     },
     {
       "provision_ref": "s305",
       "section": "305",
       "title": "305",
-      "content": "cc) a különleges jogrend időszakára vonatkozó feladatokkal összefüggő normatervezetekre."
+      "content": "c) védelmi és biztonsági igazgatási szempontok alapján véleményezi, illetve javaslatot tesz közvetlen elöljárójának:"
     },
     {
       "provision_ref": "s306",
       "section": "306",
       "title": "306",
-      "content": "93. A kinevezett védelmi tiszt a különleges jogrend időszakában, illetve annak rendszabályaként elrendelt magasabb készenlétbe helyezés esetén:"
+      "content": "ca) a munkatervi feladatokra,"
     },
     {
       "provision_ref": "s307",
       "section": "307",
       "title": "307",
-      "content": "a) részt vesz a különleges jogrend időszakában történő vezetési rendszerek magasabb készenlétbe helyezésével kapcsolatos rendőri feladatok koordinálásában;"
+      "content": "cb) a védelmi és biztonsági igazgatási kiadások költségvetési terveire,"
     },
     {
       "provision_ref": "s308",
       "section": "308",
       "title": "308",
-      "content": "b) közreműködik a nemzetgazdaságból lebiztosított anyagi, technikai eszközök, objektumok és szolgáltatások kijelölő (kiutaló) határozat alapján történő átvételében;"
+      "content": "cc) a különleges jogrend időszakára vonatkozó feladatokkal összefüggő normatervezetekre."
     },
     {
       "provision_ref": "s309",
       "section": "309",
       "title": "309",
-      "content": "c) külön utasításra részt vesz az operatív törzs munkájában;"
+      "content": "93. A kinevezett védelmi tiszt a különleges jogrend időszakában, illetve annak rendszabályaként elrendelt magasabb készenlétbe helyezés esetén:"
     },
     {
       "provision_ref": "s310",
       "section": "310",
       "title": "310",
-      "content": "d) ellátja a rendőri szerv különleges jogrend időszakára vonatkozó terveiben a részére meghatározott feladatokat."
+      "content": "a) részt vesz a különleges jogrend időszakában történő vezetési rendszerek magasabb készenlétbe helyezésével kapcsolatos rendőri feladatok koordinálásában;"
     },
     {
       "provision_ref": "s311",
       "section": "311",
       "title": "311",
-      "content": "94. A kinevezett védelmi tiszt közreműködik:"
+      "content": "b) közreműködik a nemzetgazdaságból lebiztosított anyagi, technikai eszközök, objektumok és szolgáltatások kijelölő (kiutaló) határozat alapján történő átvételében;"
     },
     {
       "provision_ref": "s312",
       "section": "312",
       "title": "312",
-      "content": "a) az értesítési tervek aktualizálásában;"
+      "content": "c) külön utasításra részt vesz az operatív törzs munkájában;"
     },
     {
       "provision_ref": "s313",
       "section": "313",
       "title": "313",
-      "content": "b) a hadkötelesek meghagyásba helyezésében;"
+      "content": "d) ellátja a rendőri szerv különleges jogrend időszakára vonatkozó terveiben a részére meghatározott feladatokat."
     },
     {
       "provision_ref": "s314",
       "section": "314",
       "title": "314",
-      "content": "c) a különleges jogrend időszakára vonatkozó készletek és normák kidolgozásában;"
+      "content": "94. A kinevezett védelmi tiszt közreműködik:"
     },
     {
       "provision_ref": "s315",
       "section": "315",
       "title": "315",
-      "content": "d) a magasabb készenlétbe helyezéssel kapcsolatos tervek kidolgozásában;"
+      "content": "a) az értesítési tervek aktualizálásában;"
     },
     {
       "provision_ref": "s316",
       "section": "316",
       "title": "316",
-      "content": "e) a szervezeti és működési szabályzat különleges jogrend időszakára vonatkozó fejezetének kidolgozásában;"
+      "content": "b) a hadkötelesek meghagyásba helyezésében;"
     },
     {
       "provision_ref": "s317",
       "section": "317",
       "title": "317",
-      "content": "f) az értesítési gyakorlatok tervezésében és végrehajtásában;"
+      "content": "c) a különleges jogrend időszakára vonatkozó készletek és normák kidolgozásában;"
     },
     {
       "provision_ref": "s318",
       "section": "318",
       "title": "318",
-      "content": "g) a rendőri szerv életvédelmi létesítményei (óvóhelyek) működőképességének ellenőrzésében;"
+      "content": "d) a magasabb készenlétbe helyezéssel kapcsolatos tervek kidolgozásában;"
     },
     {
       "provision_ref": "s319",
       "section": "319",
       "title": "319",
-      "content": "h) a személyi állomány egyéni védőeszközei állapotának ellenőrzésében;"
+      "content": "e) a szervezeti és működési szabályzat különleges jogrend időszakára vonatkozó fejezetének kidolgozásában;"
     },
     {
       "provision_ref": "s320",
       "section": "320",
       "title": "320",
-      "content": "i) a különleges jogrend időszakában történő igények lebiztosításában;"
+      "content": "f) az értesítési gyakorlatok tervezésében és végrehajtásában;"
     },
     {
       "provision_ref": "s321",
       "section": "321",
       "title": "321",
-      "content": "j) a veszélyelhárítási feladattervek kidolgozásában."
+      "content": "g) a rendőri szerv életvédelmi létesítményei (óvóhelyek) működőképességének ellenőrzésében;"
     },
     {
       "provision_ref": "s322",
       "section": "322",
       "title": "322",
-      "content": "95. A kinevezett védelmi tiszt tervezi, szervezi, koordinálja és ellenőrzi:"
+      "content": "h) a személyi állomány egyéni védőeszközei állapotának ellenőrzésében;"
     },
     {
       "provision_ref": "s323",
       "section": "323",
       "title": "323",
-      "content": "a) a rendőri szerv magasabb készenlétbe helyezésével és a különleges jogrend időszakában jelentkező feladatok ellátására történő felkészülésével kapcsolatos tevékenységét;"
+      "content": "i) a különleges jogrend időszakában történő igények lebiztosításában;"
     },
     {
       "provision_ref": "s324",
       "section": "324",
       "title": "324",
-      "content": "b) a rendőri szerv védelmi és biztonsági igazgatási gyakorlatait;"
+      "content": "j) a veszélyelhárítási feladattervek kidolgozásában."
     },
     {
       "provision_ref": "s325",
       "section": "325",
       "title": "325",
-      "content": "c) a vezetők és beosztottak különleges jogrend időszakában jelentkező feladatokra történő felkészítését;"
+      "content": "95. A kinevezett védelmi tiszt tervezi, szervezi, koordinálja és ellenőrzi:"
     },
     {
       "provision_ref": "s326",
       "section": "326",
       "title": "326",
-      "content": "d) a vezetők és beosztottak részére a harcérték modullal kapcsolatos feladatokra történő felkészítését;"
+      "content": "a) a rendőri szerv magasabb készenlétbe helyezésével és a különleges jogrend időszakában jelentkező feladatok ellátására történő felkészülésével kapcsolatos tevékenységét;"
     },
     {
       "provision_ref": "s327",
       "section": "327",
       "title": "327",
-      "content": "e) a rendőri szerv együttműködését a védelmi és biztonsági igazgatási tevékenység során."
+      "content": "b) a rendőri szerv védelmi és biztonsági igazgatási gyakorlatait;"
     },
     {
       "provision_ref": "s328",
       "section": "328",
       "title": "328",
-      "content": "96. A kinevezett védelmi tiszt jelentést tesz elöljárójának:"
+      "content": "c) a vezetők és beosztottak különleges jogrend időszakában jelentkező feladatokra történő felkészítését;"
     },
     {
       "provision_ref": "s329",
       "section": "329",
       "title": "329",
-      "content": "a) évente a rendőri szerv védelmi és biztonsági igazgatási feladatai végrehajtásáról;"
+      "content": "d) a vezetők és beosztottak részére a harcérték modullal kapcsolatos feladatokra történő felkészítését;"
     },
     {
       "provision_ref": "s330",
       "section": "330",
       "title": "330",
-      "content": "b) az értesítési gyakorlatok végrehajtásáról és eredményéről."
+      "content": "e) a rendőri szerv együttműködését a védelmi és biztonsági igazgatási tevékenység során."
     },
     {
       "provision_ref": "s331",
       "section": "331",
       "title": "331",
-      "content": "97. A kinevezett védelmi tiszt együttműködik:"
+      "content": "96. A kinevezett védelmi tiszt jelentést tesz elöljárójának:"
     },
     {
       "provision_ref": "s332",
       "section": "332",
       "title": "332",
-      "content": "a) a Magyar Honvédség és a rendvédelmi szervek törzseivel, valamint a területi és helyi védelmi bizottságokkal;"
+      "content": "a) évente a rendőri szerv védelmi és biztonsági igazgatási feladatai végrehajtásáról;"
     },
     {
       "provision_ref": "s333",
       "section": "333",
       "title": "333",
-      "content": "b) a sajtó- és lakosságtájékoztatási feladatok ellátásáért felelős személlyel."
+      "content": "b) az értesítési gyakorlatok végrehajtásáról és eredményéről."
     },
     {
       "provision_ref": "s334",
       "section": "334",
       "title": "334",
-      "content": "98. A kinevezett védelmi tisztek munkaköri leírását a 90–97. pontok alapulvételével, az adott szerv sajátosságaihoz igazodva kell meghatározni."
+      "content": "97. A kinevezett védelmi tiszt együttműködik:"
     },
     {
       "provision_ref": "s335",
       "section": "335",
       "title": "335",
-      "content": "14. A kijelölt védelmi tisztek"
+      "content": "a) a Magyar Honvédség és a rendvédelmi szervek törzseivel, valamint a területi és helyi védelmi bizottságokkal;"
     },
     {
       "provision_ref": "s336",
       "section": "336",
       "title": "336",
-      "content": "99. A 83. pont a)–f) és p)–q) alpontjában felsorolt szervezeti egységek és elemek kijelölt védelmi tisztje a szervezeti egység és szervezeti elem vezetőjének közvetlen alárendeltségében, az ORFK VIO szakirányítása mellett végzi védelmi és biztonsági igazgatási feladatait."
+      "content": "b) a sajtó- és lakosságtájékoztatási feladatok ellátásáért felelős személlyel."
     },
     {
       "provision_ref": "s337",
       "section": "337",
       "title": "337",
-      "content": "100. A szakirányítási feladatok egységes végrehajtása érdekében:"
+      "content": "98. A kinevezett védelmi tisztek munkaköri leírását a 90–97. pontok alapulvételével, az adott szerv sajátosságaihoz igazodva kell meghatározni."
     },
     {
       "provision_ref": "s338",
       "section": "338",
       "title": "338",
-      "content": "a) a KR-nél a kijelölt védelmi tiszt a szervezeti egység vagy szervezeti elem vezetőjének közvetlen alárendeltségében, a KR Ügyeleti és Védelmi Szolgálat szakirányítása mellett;"
+      "content": "14. A kijelölt védelmi tisztek"
     },
     {
       "provision_ref": "s339",
       "section": "339",
       "title": "339",
-      "content": "b) a BRFK-nál a kijelölt védelmi tiszt a szervezeti elem vezetőjének közvetlen alárendeltségében, a BRFK Rendészeti Szervek Koordinációs és Szakirányító Osztály szakirányítása mellett;"
+      "content": "99. A 83. pont a)–f) és t) alpontjában felsorolt szervezeti egységek és elemek kijelölt védelmi tisztje a szervezeti egység és szervezeti elem vezetőjének közvetlen alárendeltségében, az ORFK VIO szakirányítása mellett végzi védelmi és biztonsági igazgatási feladatait."
     },
     {
       "provision_ref": "s340",
       "section": "340",
       "title": "340",
-      "content": "c) a helyi szerveknél a kijelölt védelmi tiszt a vármegyei (fővárosi) rendőr-főkapitányság kinevezett védelmi tisztjének szakirányítása mellett"
+      "content": "100. A szakirányítási feladatok egységes végrehajtása érdekében:"
     },
     {
       "provision_ref": "s341",
       "section": "341",
       "title": "341",
-      "content": "végzi védelmi és biztonsági igazgatási feladatait."
+      "content": "a) a KR-nél a kijelölt védelmi tiszt a szervezeti egység vagy szervezeti elem vezetőjének közvetlen alárendeltségében, a KR Ügyeleti és Védelmi Szolgálat szakirányítása mellett;"
     },
     {
       "provision_ref": "s342",
       "section": "342",
       "title": "342",
-      "content": "101. A kijelölt védelmi tiszt alapvető feladata a Rendőrség különleges jogrend időszakában történő továbbműködésének biztosítása érdekében a szerv, szervezeti egység vagy elem által végrehajtandó védelmi és biztonsági igazgatási feladatok tervezése, szervezése és koordinálása."
+      "content": "b) a BRFK-nál a kijelölt védelmi tiszt a szervezeti elem vezetőjének közvetlen alárendeltségében, a BRFK Rendészeti Szervek Koordinációs és Szakirányító Osztály szakirányítása mellett;"
     },
     {
       "provision_ref": "s343",
       "section": "343",
       "title": "343",
-      "content": "102. A kijelölt védelmi tiszt a felkészülés időszakában"
+      "content": "c) a helyi szerveknél a kijelölt védelmi tiszt a megyei (fővárosi) rendőr-főkapitányság kinevezett védelmi tisztjének szakirányítása mellett"
     },
     {
       "provision_ref": "s344",
       "section": "344",
       "title": "344",
-      "content": "a) köteles:"
+      "content": "d) a TEK kijelölt védelmi tisztje a TEK kinevezett védelmi tisztjének szakirányítása mellett;"
     },
     {
       "provision_ref": "s345",
       "section": "345",
       "title": "345",
-      "content": "aa) a kijelölés keretében végzett védelmi és biztonsági igazgatási tevékenység során ellátott feladatokról nyilvántartást vezetni,"
+      "content": "e) az NNI kijelölt védelmi tisztjei az NNI kinevezett védelmi tisztjének szakirányítása mellett"
     },
     {
       "provision_ref": "s346",
       "section": "346",
       "title": "346",
-      "content": "ab) a védelmi és biztonsági igazgatási feladatok ellátása során a minősített adatok védelmére vonatkozó adatvédelmi és az ügykezelési szabályok megtartására,"
+      "content": "végzi védelmi és biztonsági igazgatási feladatait."
     },
     {
       "provision_ref": "s347",
       "section": "347",
       "title": "347",
-      "content": "ac) folyamatosan naprakészen tartani a különleges jogrend időszakában a működéshez szükséges terveket, kimutatásokat, nyilvántartásokat, adatokat és valamennyi dokumentumot,"
+      "content": "101. A kijelölt védelmi tiszt alapvető feladata a Rendőrség különleges jogrend időszakában történő továbbműködésének biztosítása érdekében a szerv, szervezeti egység vagy elem által végrehajtandó védelmi és biztonsági igazgatási feladatok tervezése, szervezése és koordinálása."
     },
     {
       "provision_ref": "s348",
       "section": "348",
       "title": "348",
-      "content": "ad) folyamatosan figyelemmel kísérni a különleges jogrend időszakára vonatkozó feladatokat szabályozó normákat, a részére azokban meghatározott feladatokat ellátni,"
+      "content": "102. A kijelölt védelmi tiszt a felkészülés időszakában"
     },
     {
       "provision_ref": "s349",
       "section": "349",
       "title": "349",
-      "content": "ae) a rendőri szerv személyi állománya részére az aktuális feladatok körében évente rendszeresen továbbképzést tartani;"
+      "content": "a) köteles:"
     },
     {
       "provision_ref": "s350",
       "section": "350",
       "title": "350",
-      "content": "b) jelentést tesz elöljárójának:"
+      "content": "aa) a kijelölés keretében végzett védelmi és biztonsági igazgatási tevékenység során ellátott feladatokról nyilvántartást vezetni,"
     },
     {
       "provision_ref": "s351",
       "section": "351",
       "title": "351",
-      "content": "ba) évente a rendőri szerv védelmi és biztonsági igazgatási feladatai végrehajtásáról,"
+      "content": "ab) a védelmi és biztonsági igazgatási feladatok ellátása során a minősített adatok védelmére vonatkozó adatvédelmi és az ügykezelési szabályok megtartására,"
     },
     {
       "provision_ref": "s352",
       "section": "352",
       "title": "352",
-      "content": "bb) az értesítési gyakorlatok végrehajtásáról és eredményéről;"
+      "content": "ac) folyamatosan naprakészen tartani a különleges jogrend időszakában a működéshez szükséges terveket, kimutatásokat, nyilvántartásokat, adatokat és valamennyi dokumentumot,"
     },
     {
       "provision_ref": "s353",
       "section": "353",
       "title": "353",
-      "content": "c) közreműködik:"
+      "content": "ad) folyamatosan figyelemmel kísérni a különleges jogrend időszakára vonatkozó feladatokat szabályozó normákat, a részére azokban meghatározott feladatokat ellátni,"
     },
     {
       "provision_ref": "s354",
       "section": "354",
       "title": "354",
-      "content": "ca) a kiértesítési tervek aktualizálásában,"
+      "content": "ae) a rendőri szerv személyi állománya részére az aktuális feladatok körében évente rendszeresen továbbképzést tartani;"
     },
     {
       "provision_ref": "s355",
       "section": "355",
       "title": "355",
-      "content": "cb) a hadkötelesek meghagyásba helyezésében,"
+      "content": "b) jelentést tesz elöljárójának:"
     },
     {
       "provision_ref": "s356",
       "section": "356",
       "title": "356",
-      "content": "cc) a különleges jogrend időszakára vonatkozó készletek és normák kidolgozásában,"
+      "content": "ba) évente a rendőri szerv védelmi és biztonsági igazgatási feladatai végrehajtásáról,"
     },
     {
       "provision_ref": "s357",
       "section": "357",
       "title": "357",
-      "content": "cd) a magasabb készenlétbe helyezéssel kapcsolatos tervek kidolgozásában,"
+      "content": "bb) az értesítési gyakorlatok végrehajtásáról és eredményéről;"
     },
     {
       "provision_ref": "s358",
       "section": "358",
       "title": "358",
-      "content": "ce) az értesítési gyakorlatok végrehajtásában,"
+      "content": "c) közreműködik:"
     },
     {
       "provision_ref": "s359",
       "section": "359",
       "title": "359",
-      "content": "cf) a rendőri szerv életvédelmi létesítményei (óvóhelyek) működőképességének ellenőrzésében,"
+      "content": "ca) a kiértesítési tervek aktualizálásában,"
     },
     {
       "provision_ref": "s360",
       "section": "360",
       "title": "360",
-      "content": "cg) a személyi állomány egyéni védőeszközei állapotának ellenőrzésében;"
+      "content": "cb) a hadkötelesek meghagyásba helyezésében,"
     },
     {
       "provision_ref": "s361",
       "section": "361",
       "title": "361",
-      "content": "d) segíti:"
+      "content": "cc) a különleges jogrend időszakára vonatkozó készletek és normák kidolgozásában,"
     },
     {
       "provision_ref": "s362",
       "section": "362",
       "title": "362",
-      "content": "da) a különleges jogrend időszakára vonatkozó igények összeállítását,"
+      "content": "cd) a magasabb készenlétbe helyezéssel kapcsolatos tervek kidolgozásában,"
     },
     {
       "provision_ref": "s363",
       "section": "363",
       "title": "363",
-      "content": "db) a veszélyelhárítási feladattervek kidolgozását;"
+      "content": "ce) az értesítési gyakorlatok végrehajtásában,"
     },
     {
       "provision_ref": "s364",
       "section": "364",
       "title": "364",
-      "content": "e) együttműködik az illetékes védelmi bizottsággal;"
+      "content": "cf) a rendőri szerv életvédelmi létesítményei (óvóhelyek) működőképességének ellenőrzésében,"
     },
     {
       "provision_ref": "s365",
       "section": "365",
       "title": "365",
-      "content": "f) képviseli a rendőri szervet:"
+      "content": "cg) a személyi állomány egyéni védőeszközei állapotának ellenőrzésében;"
     },
     {
       "provision_ref": "s366",
       "section": "366",
       "title": "366",
-      "content": "fa) a rendőri szerv védelmi és biztonsági igazgatás szempontjai és feladatai alapján a helyi védelmi bizottság szakértői munkacsoportjában,"
+      "content": "d) segíti:"
     },
     {
       "provision_ref": "s367",
       "section": "367",
       "title": "367",
-      "content": "fb) kijelölés alapján védelmi és biztonsági igazgatási konferenciákon, értekezleteken, gyakorlatokon;"
+      "content": "da) a különleges jogrend időszakára vonatkozó igények összeállítását,"
     },
     {
       "provision_ref": "s368",
       "section": "368",
       "title": "368",
-      "content": "g) védelmi és biztonsági igazgatási szempontok alapján véleményezi, illetve javaslatot tesz elöljárójának a különleges jogrend időszakában jelentkező feladatokkal összefüggő normatervezetek koordinációjával kapcsolatosan;"
+      "content": "db) a veszélyelhárítási feladattervek kidolgozását;"
     },
     {
       "provision_ref": "s369",
       "section": "369",
       "title": "369",
-      "content": "h) tervezi, szervezi, koordinálja és ellenőrzi:"
+      "content": "e) együttműködik az illetékes védelmi bizottsággal;"
     },
     {
       "provision_ref": "s370",
       "section": "370",
       "title": "370",
-      "content": "ha) a rendőri szerv magasabb készenlétbe helyezésével és a különleges jogrend időszakában jelentkező feladatokra való felkészülésével kapcsolatos tevékenységét,"
+      "content": "f) képviseli a rendőri szervet:"
     },
     {
       "provision_ref": "s371",
       "section": "371",
       "title": "371",
-      "content": "hb) az értesítési feladatok végrehajtását,"
+      "content": "fa) a rendőri szerv védelmi és biztonsági igazgatás szempontjai és feladatai alapján a helyi védelmi bizottság szakértői munkacsoportjában,"
     },
     {
       "provision_ref": "s372",
       "section": "372",
       "title": "372",
-      "content": "hc) a rendőri szerv más szervekkel történő együttműködését a védelmi és biztonsági igazgatási tevékenység során,"
+      "content": "fb) kijelölés alapján védelmi és biztonsági igazgatási konferenciákon, értekezleteken, gyakorlatokon;"
     },
     {
       "provision_ref": "s373",
       "section": "373",
       "title": "373",
-      "content": "hd) a védelmi és biztonsági igazgatási felkészülést és a minősített adatvédelmi szabályok betartását."
+      "content": "g) védelmi és biztonsági igazgatási szempontok alapján véleményezi, illetve javaslatot tesz elöljárójának a különleges jogrend időszakában jelentkező feladatokkal összefüggő normatervezetek koordinációjával kapcsolatosan;"
     },
     {
       "provision_ref": "s374",
       "section": "374",
       "title": "374",
-      "content": "103. A kijelölt védelmi tiszt a különleges jogrend időszakában:"
+      "content": "h) tervezi, szervezi, koordinálja és ellenőrzi:"
     },
     {
       "provision_ref": "s375",
       "section": "375",
       "title": "375",
-      "content": "a) részt vesz a különleges jogrend időszakában történő vezetési rendszerek magasabb készenlétbe helyezésével kapcsolatos rendőri feladatok koordinálásában;"
+      "content": "ha) a rendőri szerv magasabb készenlétbe helyezésével és a különleges jogrend időszakában jelentkező feladatokra való felkészülésével kapcsolatos tevékenységét,"
     },
     {
       "provision_ref": "s376",
       "section": "376",
       "title": "376",
-      "content": "b) közreműködik a lebiztosított anyagi, technikai eszközök, objektumok, szolgáltatások kiutaló határozat alapján történő átvételében."
+      "content": "hb) az értesítési feladatok végrehajtását,"
     },
     {
       "provision_ref": "s377",
       "section": "377",
       "title": "377",
-      "content": "104. A kijelölt védelmi tisztek kijelölésről szóló dokumentuma mellékletét képező feladatrendszert a 99–103. pontban foglaltak alapulvételével, az adott szerv sajátosságaihoz mérten kell meghatározni."
+      "content": "hc) a rendőri szerv más szervekkel történő együttműködését a védelmi és biztonsági igazgatási tevékenység során,"
     },
     {
       "provision_ref": "s378",
       "section": "378",
       "title": "378",
-      "content": "III. FEJEZET"
+      "content": "hd) a védelmi és biztonsági igazgatási felkészülést és a minősített adatvédelmi szabályok betartását."
     },
     {
       "provision_ref": "s379",
       "section": "379",
       "title": "379",
-      "content": "ZÁRÓ RENDELKEZÉSEK"
+      "content": "103. A kijelölt védelmi tiszt a különleges jogrend időszakában:"
     },
     {
       "provision_ref": "s380",
       "section": "380",
       "title": "380",
-      "content": "105."
+      "content": "a) részt vesz a különleges jogrend időszakában történő vezetési rendszerek magasabb készenlétbe helyezésével kapcsolatos rendőri feladatok koordinálásában;"
     },
     {
       "provision_ref": "s381",
       "section": "381",
       "title": "381",
-      "content": "105/A. A 40. pontban meghatározott terveket a közvetlen felettes szerv vezetője hagyja jóvá."
+      "content": "b) közreműködik a lebiztosított anyagi, technikai eszközök, objektumok, szolgáltatások kiutaló határozat alapján történő átvételében."
     },
     {
       "provision_ref": "s382",
       "section": "382",
       "title": "382",
-      "content": "106. A tervek végrehajthatóságáért és naprakészen tartásáért a rendőri szervek vezetői a felelősek."
+      "content": "104. A kijelölt védelmi tisztek kijelölésről szóló dokumentuma mellékletét képező feladatrendszert a 99–103. pontban foglaltak alapulvételével, az adott szerv sajátosságaihoz mérten kell meghatározni."
     },
     {
       "provision_ref": "s383",
       "section": "383",
       "title": "383",
-      "content": "107. A rendőri szervek vezetői az új tervek jóváhagyását követően 8 napon belül intézkednek a régi tervek saját hatáskörben történő irattári kezelésére."
+      "content": "III. FEJEZET"
     },
     {
       "provision_ref": "s384",
       "section": "384",
       "title": "384",
-      "content": "108. Ez az utasítás a közzétételét követő napon lép hatályba."
+      "content": "ZÁRÓ RENDELKEZÉSEK"
     },
     {
       "provision_ref": "s385",
       "section": "385",
       "title": "385",
+      "content": "105."
+    },
+    {
+      "provision_ref": "s386",
+      "section": "386",
+      "title": "386",
+      "content": "105/A. A 40. pontban meghatározott terveket a közvetlen felettes szerv vezetője hagyja jóvá."
+    },
+    {
+      "provision_ref": "s387",
+      "section": "387",
+      "title": "387",
+      "content": "106. A tervek végrehajthatóságáért és naprakészen tartásáért a rendőri szervek vezetői a felelősek."
+    },
+    {
+      "provision_ref": "s388",
+      "section": "388",
+      "title": "388",
+      "content": "107. A rendőri szervek vezetői az új tervek jóváhagyását követően 8 napon belül intézkednek a régi tervek saját hatáskörben történő irattári kezelésére."
+    },
+    {
+      "provision_ref": "s389",
+      "section": "389",
+      "title": "389",
+      "content": "108. Ez az utasítás a közzétételét követő napon lép hatályba."
+    },
+    {
+      "provision_ref": "s390",
+      "section": "390",
+      "title": "390",
       "content": "109."
     },
     {
@@ -2333,13 +2363,13 @@
       "provision_ref": "s3mellklet",
       "section": "3. melléklet",
       "title": "3. melléklet",
-      "content": "3. melléklet a 17/2016. (VII. 29.) ORFK utasításhoz MINTA Szervezeti egység megnevezése Szám: NÉVJEGYZÉK a ………………………………………………… Vármegyei Rendőr-főkapitányság személyi állománya értesítésére és berendelésére Utolsó pontosítás dátuma: 201… év ………………… hó ……-n Pontosítást végrehajtotta: ………………………………… aláírás TIK elérhetősége: BM-vonal: Városi vonal: Mobilszám: Faxszám: A(z) ………………………………………………… Vármegyei Rendőr-főkapitányság Hivatala Dátum: ………………………………… vezető aláírása Az értesítési terv mellékletét képező névjegyzék tartalma: a) név; b) rendfokozat; c) beosztás; d) lakcím (tartózkodási hely); e) lakcím (tartózkodási hely) távbeszélő hívószáma (vonalas és mobil); f) értesítési körzet (gépjárműves értesítés esetén); g) szolgálati hely (szerv); h) továbbértesítési feladatai; i) felmentés jogcíme. MINTA"
+      "content": "3. melléklet a 17/2016. (VII. 29.) ORFK utasításhoz MINTA Szervezeti egység megnevezése Szám: NÉVJEGYZÉK a ………………………………………………… Megyei Rendőr-főkapitányság személyi állománya értesítésére és berendelésére Utolsó pontosítás dátuma: 201… év ………………… hó ……-n Pontosítást végrehajtotta: ………………………………… aláírás TIK elérhetősége: BM-vonal: Városi vonal: Mobilszám: Faxszám: A(z) ………………………………………………… Megyei Rendőr-főkapitányság Hivatala Fsz. Név, rf. Beosztás Lakcím (tart. hely) Telefon Értesítési körzet Szolgálati hely Továbbértesítési feladatai Felmentés jogcíme Vonalas Mobil 1. vezető A hivatal személyi áll. továbbértesítése 2. A hivatalvezető távolléte esetén a személyi áll. továbbértesítése 3. 4. Dátum: ………………………………… vezető aláírása Az értesítési terv mellékletét képező névjegyzék tartalma: a) név; b) rendfokozat; c) beosztás; d) lakcím (tartózkodási hely); e) lakcím (tartózkodási hely) távbeszélő hívószáma (vonalas és mobil); f) értesítési körzet (gépjárműves értesítés esetén); g) szolgálati hely (szerv); h) továbbértesítési feladatai; i) felmentés jogcíme. MINTA"
     },
     {
       "provision_ref": "s4mellklet",
       "section": "4. melléklet",
       "title": "4. melléklet",
-      "content": "4. melléklet a 17/2016. (VII. 29.) ORFK utasításhoz MINTA MEGÁLLAPODÁS Készült a Belügyminisztérium és a belügyminiszter által irányított szervek értesítési rendjéről szóló 2/2016. (II. 25.) BM utasítás 22. § (2) bekezdésében foglaltak alapján [állomány ill. pk. neve, rendfokozata, beosztása], valamint [állomány ill. pk. neve, rendfokozata, beosztása] között az alábbiak szerint: Értesítés elrendelése esetén bevonulásra kötelezett: Név, rendfokozat, beosztási hely, beosztás Értesítés elrendelése esetén bevonulás alól mentesített: Név, rendfokozat, beosztási hely, beosztás 6E03655_0 Dátum: Dátum: ………………………………… vezető aláírása ………………………………… vezető aláírása MINTA 1 Az 1. pont b) alpontja a 25/2016. (X. 6.) ORFK utasítás 94. pontjával megállapított, a 38/2016. (XII. 29.) ORFK utasítás 53. pont a) alpontja, a 40/2022. (XII. 30.) ORFK utasítás 126. pont a) pontja, a 17/2025. (VI. 30.) ORFK utasítás 41. pont a) alpontja szerint módosított szöveg. 2 A 2. pont d) alpontja a 6/2023. (II. 28.) ORFK utasítás 3. pontjával megállapított szöveg. 3 A 2. pont f) alpontját a 6/2023. (II. 28.) ORFK utasítás 4. pontja iktatta be. 4 A 3. pont a 6/2023. (II. 28.) ORFK utasítás 5. pontjával megállapított szöveg. 5 A 6. pont c) alpontja a 40/2022. (XII. 30.) ORFK utasítás 126. pont a) pontja szerint módosított szöveg. 6 A 12. pont e) alpontja a 6/2023. (II. 28.) ORFK utasítás 11. pont a) pontja szerint módosított szöveg. 7 A 24. pont a 29/2019. (VII. 12.) ORFK utasítás 1. pontjával megállapított szöveg. 8 A 25. pont a) alpont ac) pontja a 11/2025. (IV. 10.) ORFK utasítás 29. pont a) alpontja szerint módosított szöveg. 9 A 33. pont b) alpontja a 6/2023. (II. 28.) ORFK utasítás 11. pont b) pontja szerint módosított szöveg. 10 A 40. pontja a 25/2016. (X. 6.) ORFK utasítás 95. pontjával megállapított szöveg. 11 A 41. pont i) alpontját a 6/2023. (II. 28.) ORFK utasítás 6. pontja iktatta be. 12 A 43. pont b) alpontja a 40/2022. (XII. 30.) ORFK utasítás 126. pont a) pontja szerint módosított szöveg. 13 A 46. pont d) alpontja a 11/2025. (IV. 10.) ORFK utasítás 29. pont a) alpontja szerint módosított szöveg. 14 A 47. pont a) alpontja a 25/2016. (X. 6.) ORFK utasítás 96. pontjával megállapított, a 38/2016. (XII. 29.) ORFK utasítás 53. pont b) alpontja, a 17/2025. (VI. 30.) ORFK utasítás 41. pont b) alpontja szerint módosított szöveg. 15 Az 53. pont a 11/2025. (IV. 10.) ORFK utasítás 29. pont b) alpontja szerint módosított szöveg. 16 Az 54. pont a 11/2025. (IV. 10.) ORFK utasítás 29. pont b) alpontja szerint módosított szöveg. 17 A 60. pont a 6/2023. (II. 28.) ORFK utasítás 7. pontjával megállapított szöveg. 18 A 67. pont a 40/2022. (XII. 30.) ORFK utasítás 126. pont a) pontja, a 6/2023. (II. 28.) ORFK utasítás 11. pont c) pontja szerint módosított szöveg. 19 A 73. pont a 29/2019. (VII. 12.) ORFK utasítás 2. pontjával megállapított szöveg. 20 A 74. pont a 29/2019. (VII. 12.) ORFK utasítás 5. pont a) alpontja, az 5/2021. (II. 19.) ORFK utasítás 3. pont a) alpontja, a 6/2023. (II. 28.) ORFK utasítás 11. pont d) pontja szerint módosított szöveg. 21 A 77. pont a 6/2023. (II. 28.) ORFK utasítás 11. pont e) pontja szerint módosított szöveg. 22 A 82. pont c) alpontja a 29/2019. (VII. 12.) ORFK utasítás 3. pontjával megállapított szöveg. 23 A 82. pont d) alpontja a 29/2019. (VII. 12.) ORFK utasítás 3. pontjával megállapított, a 40/2022. (XII. 30.) ORFK utasítás 126. pont a) pontja szerint módosított szöveg. 24 A 83. pont az 5/2021. (II. 19.) ORFK utasítás 1. pontjával megállapított, a 6/2023. (II. 28.) ORFK utasítás 11. pont f) pontja, a 11/2025. (IV. 10.) ORFK utasítás 29. pont c) alpontja szerint módosított szöveg. 25 A 83. pont h) alpontja a 6/2023. (II. 28.) ORFK utasítás 8. pontjával megállapított szöveg. 26 A 83. pont k) alpontja a 6/2023. (II. 28.) ORFK utasítás 9. pontjával megállapított szöveg. 27 A 83. pont l) alpontja a 6/2023. (II. 28.) ORFK utasítás 9. pontjával megállapított szöveg. 28 A 83. pont o) alpontját a 28/2022. (VIII. 31.) ORFK utasítás 2. pont a) alpontja hatályon kívül helyezte, újonnan a 6/2023. (II. 28.) ORFK utasítás 10. pontja iktatta be. 29 A 83. pont p) alpontját a 17/2025. (VI. 30.) ORFK utasítás 41. pont c) alpontja hatályon kívül helyezte. 30 A 84. pont a 11/2025. (IV. 10.) ORFK utasítás 28. pontjával megállapított szöveg. 31 A 85. pont a 29/2019. (VII. 12.) ORFK utasítás 5. pont b) alpontja, a 40/2022. (XII. 30.) ORFK utasítás 126. pont a) pontja szerint módosított szöveg. 32 A 86. pont a 11/2025. (IV. 10.) ORFK utasítás 29. pont c) alpontja szerint módosított szöveg. 33 A 88. pontot a 29/2019. (VII. 12.) ORFK utasítás 7. pontja hatályon kívül helyezte. 34 A 89. pontot a 29/2019. (VII. 12.) ORFK utasítás 7. pontja hatályon kívül helyezte. 35 A 90. pont a 6/2023. (II. 28.) ORFK utasítás 11. pont f) pontja szerint módosított szöveg. 36 A 91. pont a 6/2023. (II. 28.) ORFK utasítás 11. pont f) pontja, a 11/2025. (IV. 10.) ORFK utasítás 29. pont d) alpontja szerint módosított szöveg. 37 A 92. pont a) alpont aa) pontja a 6/2023. (II. 28.) ORFK utasítás 11. pont f) alpontja szerint módosított szöveg. 38 A 92. pont a) alpont ae) pontja a 6/2023. (II. 28.) ORFK utasítás 11. pont f) pontja szerint módosított szöveg. 39 A 92. pont a) alpont af) pontja a 11/2025. (IV. 10.) ORFK utasítás 29. pont c) alpontja szerint módosított szöveg. 40 A 92. pont b) alpont ba) pontja a 6/2023. (II. 28.) ORFK utasítás 11. pont f) pontja szerint módosított szöveg. 41 A 92. pont b) alpont bb) pontja a 6/2023. (II. 28.) ORFK utasítás 11. pont f) pontja, a 11/2025. (IV. 10.) ORFK utasítás 29. pont e) pontja szerint módosított szöveg. 42 A 92. pont c) alpont nyitó szövegrésze a 6/2023. (II. 28.) ORFK utasítás 11. pont f) pontja szerint módosított szöveg. 43 A 92. pont c) alpont cb) pontja a 6/2023. (II. 28.) ORFK utasítás 11. pont f) pontja szerint módosított szöveg. 44 A 95. pont b) alpontja a 6/2023. (II. 28.) ORFK utasítás 11. pont f) pontja szerint módosított szöveg. 45 A 95. pont e) alpontja a 6/2023. (II. 28.) ORFK utasítás 11. pont f) pontja szerint módosított szöveg. 46 A 96. pont a) alpontja a 6/2023. (II. 28.) ORFK utasítás 11. pont f) pontja szerint módosított szöveg. 47 A 14. alcím címe a 11/2025. (IV. 10.) ORFK utasítás 29. pont c) alpontja szerint módosított szöveg. 48 A 99. pont az 5/2021. (II. 19.) ORFK utasítás 3. pont b) alpontja, a 6/2023. (II. 28.) ORFK utasítás 11. pont f) pontja, a 11/2025. (IV. 10.) ORFK utasítás 29. pont c) alpontja szerint módosított szöveg. 49 A 100. pont az 5/2021. (II. 19.) ORFK utasítás 2. pontjával megállapított, záró szövegrésze a 6/2023. (II. 28.) ORFK utasítás 11. pont f) alpontja szerint módosított szöveg. 50 A 100. pont a) alpontja a 11/2025. (IV. 10.) ORFK utasítás 29. pont c) alpontja szerint módosított szöveg. 51 A 100. pont b) alpontja a 11/2025. (IV. 10.) ORFK utasítás 29. pont c) alpontja szerint módosított szöveg. 52 A 100. pont c) alpontja a 40/2022. (XII. 30.) ORFK utasítás 126. pont a) pontja, a 11/2025. (IV. 10.) ORFK utasítás 29. pont c) alpontja szerint módosított szöveg. 53 A 101. pont a 6/2023. (II. 28.) ORFK utasítás 11. pont f) pontja, a 11/2025. (IV. 10.) ORFK utasítás 29. pont c) alpontja szerint módosított szöveg. 54 A 102. pont nyitó szövegrésze a 11/2025. (IV. 10.) ORFK utasítás 29. pont c) alpontja szerint módosított szöveg. 55 A 102. pont a) alpont aa) pontja a 6/2023. (II. 28.) ORFK utasítás 11. pont f) pontja, a 11/2025. (IV. 10.) ORFK utasítás 29. pont e) pontja szerint módosított szöveg. 56 A 102. pont a) alpont ab) pontja a 6/2023. (II. 28.) ORFK utasítás 11. pont f) pontja szerint módosított szöveg. 57 A 102. pont b) alpont ba) pontja a 6/2023. (II. 28.) ORFK utasítás 11. pont f) pontja szerint módosított szöveg. 58 A 102. pont f) alpont fa) pontja a 6/2023. (II. 28.) ORFK utasítás 11. pont a) pontja szerint módosított szöveg. 59 A 102. pont f) alpont fb) pontja a 6/2023. (II. 28.) ORFK utasítás 11. pont f) pontja, a 11/2025. (IV. 10.) ORFK utasítás 29. pont e) pontja szerint módosított szöveg. 60 A 102. pont g) alpontja a 6/2023. (II. 28.) ORFK utasítás 11. pont f) pontja szerint módosított szöveg. 61 A 102. pont h) alpont hc) pontja a 6/2023. (II. 28.) ORFK utasítás 11. pont f) pontja szerint módosított szöveg. 62 A 102. pont h) alpont hd) pontja a 6/2023. (II. 28.) ORFK utasítás 11. pont f) pontja szerint módosított szöveg. 63 A 103. pont nyitó szövegrésze a 11/2025. (IV. 10.) ORFK utasítás 29. pont c) alpontja szerint módosított szöveg. 64 A 104. pont a 11/2025. (IV. 10.) ORFK utasítás 29. pont c) és f) alpontja szerint módosított szöveg. 65 A 105. pontot a 6/2023. (II. 28.) ORFK utasítás 12. pontja hatályon kívül helyezte. 66 A 105/A. pontot a 25/2016. (X. 6.) ORFK utasítás 98. pontja iktatta be. 67 A 109. pont a 2010: CXXX. törvény 12. § (2) bekezdése alapján hatályát vesztette. 68 A 3. melléklet a 40/2022. (XII. 30.) ORFK utasítás 126. pont b) pontja szerint módosított szöveg."
+      "content": "4. melléklet a 17/2016. (VII. 29.) ORFK utasításhoz MINTA MEGÁLLAPODÁS Készült a Belügyminisztérium és a belügyminiszter által irányított szervek értesítési rendjéről szóló 2/2016. (II. 25.) BM utasítás 22. § (2) bekezdésében foglaltak alapján [állomány ill. pk. neve, rendfokozata, beosztása], valamint [állomány ill. pk. neve, rendfokozata, beosztása] között az alábbiak szerint: Értesítés elrendelése esetén bevonulásra kötelezett: Név, rendfokozat, beosztási hely, beosztás Értesítés elrendelése esetén bevonulás alól mentesített: Név, rendfokozat, beosztási hely, beosztás 6E03655_0 Dátum: Dátum: ………………………………… vezető aláírása ………………………………… vezető aláírása MINTA"
     }
   ]
 }

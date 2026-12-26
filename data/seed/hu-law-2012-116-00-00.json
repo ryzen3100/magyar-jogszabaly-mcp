@@ -2,9 +2,9 @@
   "id": "hu-law-2012-116-00-00",
   "type": "statute",
   "title": "2012. évi CXVI. törvény a pénzügyi tranzakciós illetékről",
-  "status": "in_force",
+  "status": "amended",
   "in_force_date": "2013-01-01",
-  "url": "https://njt.hu/jogszabaly/2012-116-00-00",
+  "url": "https://njt.jog.gov.hu/jogszabaly/2012-116-00-00",
   "description": "a pénzügyi tranzakciós illetékről",
   "provisions": [
     {
@@ -90,6 +90,12 @@
       "section": "12",
       "title": "12. §",
       "content": "12. § E törvénynek az egyes törvényeknek a távolléti díj számításával és a közpénzek szabályozásával összefüggő módosításáról szóló 2013. évi CIII. törvénnyel (a továbbiakban: Mód tv.) megállapított 3. § (4) bekezdés m) pontjának rendelkezését a Mód tv. hatálybalépését megelőzően, 2013. évben kezdeményezett átutalásokra is alkalmazni kell."
+    },
+    {
+      "provision_ref": "s13",
+      "section": "13",
+      "title": "13. §",
+      "content": "13. § E törvénynek az egyes adótörvények és azokkal összefüggő más törvények, valamint a Nemzeti Adó- és Vámhivatalról szóló 2010. évi CXXII. törvény módosításáról szóló 2014. évi LXXIV. törvénnyel a fizető fél által a kedvezményezett útján kezdeményezett fizetés esetére a 6. § (1) bekezdés h) pontja, a 6. § (3) bekezdése, valamint a 7. § (1) bekezdés e)–f) pontja szerint megállapított illetékkötelezettséget a pénzforgalmi szolgáltató első alkalommal 2015. január 20-ig, állapítja meg, vallja be és fizeti meg."
     }
   ],
   "definitions": [
@@ -172,6 +178,11 @@
       "term": "határon átnyúló szolgáltatás",
       "definition": "a Hpt. szerinti határon átnyúló szolgáltatás.",
       "source_provision": "s2"
+    },
+    {
+      "term": "ugyanazon készpénz-helyettesítő fizetési eszköz",
+      "definition": "a pénzügyi tranzakciós illeték kiszámításának alapjául szolgáló naptári évben a fizető fél számára kibocsátott olyan készpénz-helyettesítő fizetési eszköz, amely az alábbi okok valamelyikére tekintettel kerül kibocsátásra: a) lejáró készpénz-helyettesítő fizetési eszköz helyett, b) elveszett, ellopott készpénz-helyettesítő fizetési eszköz helyett, c) érintés nélküli készpénz-helyettesítő fizetési eszköz kibocsátása az érintés nélküli funkcióval nem rendelkező készpénz-helyettesítő fizetési eszkö",
+      "source_provision": "s6"
     }
   ]
 }

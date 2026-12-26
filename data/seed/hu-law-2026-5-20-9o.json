@@ -1,0 +1,1318 @@
+{
+  "id": "hu-law-2026-5-20-9o",
+  "type": "statute",
+  "title": "5/2026. (XII. 22.) VTM rendelet az ingatlan-nyilvántartási célú földmérési és térképészeti tevékenység részletes szabályairól",
+  "status": "in_force",
+  "in_force_date": "2026-12-23",
+  "url": "https://njt.jog.gov.hu/jogszabaly/2026-5-20-9O",
+  "description": "az ingatlan-nyilvántartási célú földmérési és térképészeti tevékenység részletes szabályairól",
+  "provisions": [
+    {
+      "provision_ref": "s1",
+      "chapter": "I. Fejezet VÁLTOZÁSI ÁLLOMÁNY KÉSZÍTÉSE, VIZSGÁLATA ÉS NYILVÁNTARTÁSA GML ADATCSERE FORMÁTUMBAN",
+      "section": "1",
+      "title": "1. §",
+      "content": "1. § E Fejezet alkalmazásában 1. alaprajz: a 9. melléklet szerinti tartalommal, az ingatlan-nyilvántartásba vagy e rendelet szerint előzetes nyilvántartásba felvett épületben lévő, az ingatlan-nyilvántartásról szóló 2021. évi C. törvény (a továbbiakban: Inytv.) 4. § (4) bekezdés b) és c) pontjában meghatározott önálló ingatlan, valamint 5. § (2) bekezdés a) és b) pontjában meghatározott egyéb önálló ingatlan ingatlan-nyilvántartási bejegyzéséhez vagy bejegyzésének módosításához szükséges, PDF formátumban előállított elektronikus okirat; 2. címkoordináta: címhez rendelt, méter élességű koordinátapár, amely az adott ingatlan és épület objektumokat azonosítja; 3. egymásra épülő változás: a változással érintett földrészletre vonatkozóan a korábban előzetes nyilvántartásba vett változásra épülő újabb változás feltüntetése; 4. elektronikus okirat: a digitális államról és a digitális szolgáltatások nyújtásának egyes szabályairól szóló törvény szerinti minősített elektronikus aláírással ellátott okirat; 5. EOTR: Egységes Országos Térképrendszer, az állami térképi adatbázisok magyarországi térképezési és szelvényezési rendszere; 6. EOV: Egységes Országos Vetület, az állami földmérési és ingatlan-nyilvántartási adatbázisok és térképek sík vetületi rendszere; 7. EÖI: az Inytv.-ben meghatározott és az ingatlan-nyilvántartásba vagy e rendelet szerint előzetes nyilvántartásba felvett épületben lévő egyéb önálló ingatlan; 8. építmény, épület: a magyar építészetről szóló 2023. évi C. törvény (a továbbiakban: Méptv.) szerinti építmény vagy épület és tartozékai, a nyomvonalas műszaki műtárgyak és tartozékaik kivételével; 9. épületazonosító: földrészleten belül épületenként képzett, 1-től kezdődő arab sorszám, amelyet az „ép” szöveg követ; 10. földrészlethatár-kitűzés: a földmérési tevékenységhez igényelt adatszolgáltatás időpontjában a hatályos állami ingatlan-nyilvántartási térképi adatbázisban tárolt földrészlet nyilvántartott határpontjainak helyszíni azonosítására, illetve kijelölésére irányuló földmérési tevékenység; 11. geometriai változással érintett objektum: a változással érintett és az ahhoz közvetlenül csatlakozó objektum, amelynek a változás bejegyzése során létrejövő új vagy megszűnő határpontok miatt a geometriája megváltozik; 12. GML adatcsere formátum: olyan az ISO 19136:2020 szabvány által definiált, nyílt digitális téradat leíró adatcsere formátum, mely az állami ingatlan-nyilvántartási térképi adatbázis változásvezetéséhez szükséges; 13. grafikus részletpont: a 22. pont alá nem tartozó, térképről mért koordinátákkal rendelkező vagy digitalizált részletpont; 14. használati megosztás: a földrészleten belüli használati rend tervezésére, rögzítésére, kitűzésére és dokumentálására irányuló földmérési tevékenység; 15. hasznos alapterület: a Méptv. szerinti hasznos alapterület; 16. kitűzési vázlat: a földrészlethatár-kitűzés során a határvonalak helyzetének ellenőrzése céljából végzett mérések, a részletmérés és a kitűzés eredményéről készített vázlat; 17. közigazgatási határ: a megyehatár, a település, a főváros és a kerületenkénti ingatlan-nyilvántartási egység esetében a kerület-, valamint a fekvéshatár együtt; 18. megbízó: a földmérési és térképészeti tevékenységről szóló 2012. évi XLVI. törvény (a továbbiakban: Fttv.) 28. § (1) bekezdésében meghatározott megbízólevéllel, földmérő vállalkozó vagy vállalkozás részére, ingatlan-nyilvántartási célú földmérési és térképészeti tevékenység végzésére megbízást adó személy; 19. megengedett eltérés vagy hibahatár: az állami ingatlan-nyilvántartási térképi adatbázis adatainak a természetbeni állapottal, más térképi adatbázisokkal vagy térképi munkarészekkel történő összehasonlítása során számított területi vagy távolsági, vagy helyzeti adatokban észlelt különbségek, e rendelet 2–4. mellékletében meghatározott mértéken belüli eltérése, mely eltérés esetén az összehasonlított adatok azonosnak tekintendők; 20. mérési vázlat: a határvonalak helyzetének ellenőrzése céljából végzett mérések és a részletmérés eredményéről készített vázlat, amely tartalmaz minden méretet és adatot, amely a változási állomány szerkesztéséhez szükséges; 21. műszaki terület: felületszerű objektumoknak az állami ingatlan-nyilvántartási térképi adatbázis adataiból számított területe; 22. numerikus részletpont: minden számszerűen meghatározott pont, amely újfelmérés esetén helyszíni adatgyűjtéssel, digitális átalakítás esetén a korábban terepi méréssel meghatározott részletpontok számítógépes feldolgozásával került meghatározásra, vagy korábbi földmérési munkarészek adataiból számítottak; 23. pontkód: a pont rendűségére és minőségére utaló kódszám az 1. melléklet szerint képezve; 24. területi gyűjtő: a fővárosi és megyei kormányhivatal által településenként, azon belül fekvésenként vezetett nyilvántartás, amely az ingatlan-nyilvántartásban feltüntetett földrészlet területe és az állami ingatlan-nyilvántartási térképi adatbázisban ábrázolt műszaki területének különbségéből számított területi eltérések kezelésére szolgál; 25. térképmásolat: az állami ingatlan-nyilvántartási térképi adatbázis az ingatlan-nyilvántartásról szóló 2021. évi C. törvény végrehajtásáról szóló 179/2023. (V. 15.) Korm. rendeletben (a továbbiakban: Inyvhr.) rögzített tartalommal való grafikus megjelenítése; 26. térkép-terepazonos pont: az állami ingatlan-nyilvántartási térképi adatbázis azon pontja, amely a 2. mellékletben megengedett eltérésen belül a természetben egyértelműen, pontszerűen azonosítható; 27. tömb: egymással szomszédos földrészletek összessége, amelyek külső határvonala közterülettel, közigazgatási határral vagy olyan földrészlettel érintkezik, amelyen nyomvonaljellegű építmény helyezkedik el; 28. változási állomány: az állami ingatlan-nyilvántartási térképi adatbázis tartalmát érintő változás utáni állapotot tartalmazó vektoros adatállomány, amely az objektumok koordinátáit milliméter élességgel tartalmazza; 29. változási vázrajz: az elektronikus ingatlan-nyilvántartási rendszer által generált, az állami ingatlan-nyilvántartási térképi adatbázis tartalmának tervezett megváltozását megjelenítő, PDF formátumban előállított elektronikus okirat; 30. vektoros állomány: a térképi objektumok helyzetét koordinátákkal meghatározott geometriai elemeket – pont, vonal, poligon, felület – tartalmazó adatállomány, amelyben az egyes objektumokat ábrázoló geometriai elemekhez az objektum leíró információit tartalmazó attribútum-adatok is kapcsolhatók."
+    },
+    {
+      "provision_ref": "s2",
+      "chapter": "I. Fejezet VÁLTOZÁSI ÁLLOMÁNY KÉSZÍTÉSE, VIZSGÁLATA ÉS NYILVÁNTARTÁSA GML ADATCSERE FORMÁTUMBAN",
+      "section": "2",
+      "title": "2. §",
+      "content": "2. § (1) Az ingatlanügyi hatóság az ingatlan-nyilvántartási, vagy egyéb célú földmérési tevékenységhez történő adatszolgáltatást megelőzően ellenőrzi az érintett földrészletek állami ingatlan-nyilvántartási térképi adatbázisban tárolt, az Fttv. 11. § (1) bekezdése szerinti állami alapadat objektumok és a tulajdoni lapon feltüntetett adatok, valamint az állami ingatlan-nyilvántartási térképi adatbázisból számítható műszaki területek és a tulajdoni lapokon feltüntetett területek összhangját. (2) Ha az (1) bekezdésben meghatározott ingatlanadatok nincsenek összhangban, vagy az ingatlan-nyilvántartásban feltüntetett területek és a műszaki területek közötti különbség meghaladja a 3. és 4. mellékletben megállapított hibahatárt, akkor a különbség okát az ingatlanügyi hatóság kivizsgálja. (3) Amennyiben az adatszolgáltatási kérelem tárgyát képező földrészleten az Fttv. 28. § (2a) bekezdése szerint földmérési munka nem végezhető, abban az esetben csak az Fttv. 28. § (2a) bekezdés a)–d) pontjában meghatározott földmérési tevékenységhez szolgáltatható adat. (4) Az Fttv. 5. § (8) bekezdésében meghatározott – teljes körű – adatszolgáltatás során – amennyiben azok rendelkezésre állnak, és a munka elvégzéséhez szükséges –, a következő adatokat, munkarészeket kell digitális másolatban az adatigénylő földmérő vállalkozó vagy vállalkozás részére szolgáltatni a munkával érintett földrészletek és azok közvetlen környezetének tekintetében: a) az állami ingatlan-nyilvántartási térképi adatbázisból a munkával érintett terület, valamint környezete hatályos és előzetes nyilvántartási adatait tartalmazó vektoros állományt GML adatcsere formátumban, b) a munka elvégzéséhez szükséges alappontok pontleírásait, c) a települési felmérések mérési munkarészeit, d) a fellelhető korábbi földmérési munkák munkarészeit, függetlenül attól, hogy az adatszolgáltatás időpontjában hatályos vagy a forgalomból kivont térképi állapot alapján készültek, e) jogosulti adatokkal kiegészített földkönyvet az érintett és szomszédos ingatlanokról, f) a telki szolgalmi és egyéb használati jogokkal, tényekkel kapcsolatos adatokat, munkarészeket, g) metaadatokat az 51. § szerinti tartalommal, h) a 25. § (1) bekezdése szerinti esetben az új állami földmérési alaptérképi adatbázisból kivágatot, valamint az ahhoz tartozó mérési adatokat, i) fekvéshatár és településhatár változás vagy új földrészleteket, illetve egyéb önálló ingatlanokat eredményező földmérési munka esetén a változás során felhasználható soron következő helyrajzi számokat, illetve alátöréseket, és j) a forgalomból kivont digitalizált térkép EOV rendszerbe transzformált raszteres állományát. (5) Igazságügyi földmérő és térképész szakértői vélemény, valamint felmérési, térképezési vagy területszámítási hiba bejelentéséhez szükséges szakvélemény készítéséhez nyújtandó adatszolgáltatás esetén a (4) bekezdésben felsorolt adatok mellett – amennyiben rendelkezésre állnak – másolatban szolgáltatni kell: a) a forgalomból kivont analóg térképekről készített másolatot, b) a korábbi felmérések mérési vázlatait, tömbrajzait, mérési jegyzeteit és a felvételi előrajzokat, c) az érintett ingatlanokkal kapcsolatos ingatlanügyi hatósági intézkedések, műszaki munkarészek iratait, d) szükség esetén a telekkönyvi betéteket, e) az egységes ingatlan-nyilvántartás szerkesztésekor készült tulajdoni lap tervezeteket, f) az irattárban rendelkezésre álló okiratokat, g) az azonosítási, valamint az azonosító jegyzékeket és h) a papíralapú tulajdoni lapokat. (6) Az ingatlanügyi hatóság a (4) és (5) bekezdés szerinti adatszolgáltatás részeként, külön díjfizetés nélkül szolgáltatja az Fttv. 29/A. §-a szerinti jogosulti adatokkal kiegészített földkönyvet."
+    },
+    {
+      "provision_ref": "s3",
+      "chapter": "I. Fejezet VÁLTOZÁSI ÁLLOMÁNY KÉSZÍTÉSE, VIZSGÁLATA ÉS NYILVÁNTARTÁSA GML ADATCSERE FORMÁTUMBAN",
+      "section": "3",
+      "title": "3. §",
+      "content": "3. § Analóg adathordozón lévő állami alapadatok elektronikus másolatként történő szolgáltatásakor a másolaton fel kell tüntetni a készítés vagy az adattartalom utolsó aktualizálásának időpontját."
+    },
+    {
+      "provision_ref": "s4",
+      "chapter": "I. Fejezet VÁLTOZÁSI ÁLLOMÁNY KÉSZÍTÉSE, VIZSGÁLATA ÉS NYILVÁNTARTÁSA GML ADATCSERE FORMÁTUMBAN",
+      "section": "4",
+      "title": "4. §",
+      "content": "4. § (1) A közigazgatási egységek határvonalának változásával összefüggő változási állományok: a) az államhatár és b) a közigazgatási határ változásával összefüggő változási állomány. (2) A földrészlethatár változásával összefüggő változási állományok: a) a telekalakítással összefüggő változási állományok, b) a felmérési, térképezési vagy területszámítási hiba kijavítására irányuló változási állomány, és c) az Fttv. 14. § (8) bekezdése szerinti kitűzéssel kapcsolatos változási állomány. (3) A földrészleten belüli adatok változásával összefüggő változási állományok: a) a jogok, tények, valamint jogi jellegek bejegyzésére, valamint ezek módosítására vagy törlésére szolgáló, b) az építmények feltüntetésével, változásával vagy megszüntetésével, illetve önálló ingatlanná alakításával összefüggő, c) a művelési ág, illetve minőségi osztály változásával összefüggő, és d) a felmérési, térképezési vagy területszámítási hiba kijavítására irányuló változási állomány. (4) A változási állományra vonatkozó általános előírások betartásával és az e rendeletben meghatározott egyedi előírások szerint kell elkészíteni a) a földrészlethatár-kitűzési vázrajzot, b) a használati megosztási vázrajzot, c) a vezetékjog előzetes engedélyezése iránti kérelemhez készített vázlatot, d) az igazságügyi földmérő és térképész szakvélemény, valamint a felmérési, térképezési vagy területszámítási hiba bejelentéséhez szükséges szakvélemény mellékleteként készített vázlatot, és e) a társas- vagy szövetkezeti házban lévő önálló ingatlanok, valamint ezen ingatlanokra vonatkozó jogok, tények, valamint jogi jellegek bejegyzésére, valamint ezek módosítására vagy törlésére szolgáló alaprajzot. (5) Az ingatlan-nyilvántartás tartalmában változást eredményező, kisajátítással kapcsolatos változási állományok készítésére és vizsgálatára vonatkozó előírásokat a kisajátítási terv elkészítéséről, felülvizsgálatáról, záradékolásáról, valamint a kisajátítással kapcsolatos értékkülönbözet megfizetésének egyes kérdéseiről szóló 178/2008. (VII. 3.) Korm. rendelet tartalmazza."
+    },
+    {
+      "provision_ref": "s5",
+      "chapter": "I. Fejezet VÁLTOZÁSI ÁLLOMÁNY KÉSZÍTÉSE, VIZSGÁLATA ÉS NYILVÁNTARTÁSA GML ADATCSERE FORMÁTUMBAN",
+      "section": "5",
+      "title": "5. §",
+      "content": "5. § A változási állományt előzetes nyilvántartásba vételre az e rendeletben meghatározott formátumban kell benyújtani az ingatlanügyi hatósághoz."
+    },
+    {
+      "provision_ref": "s6",
+      "chapter": "I. Fejezet VÁLTOZÁSI ÁLLOMÁNY KÉSZÍTÉSE, VIZSGÁLATA ÉS NYILVÁNTARTÁSA GML ADATCSERE FORMÁTUMBAN",
+      "section": "6",
+      "title": "6. §",
+      "content": "6. § (1) A 4. § szerinti változási állományok készítése az Fttv. 28. § (1) bekezdése szerinti szakképzettséghez kötött földmérési és térképészeti tevékenység. (2) A változási állomány minőségtanúsítása során az ingatlanrendező földmérő minősítéssel rendelkező földmérő a 45. § (3) bekezdésében foglaltak, továbbá kisajátítás esetén a kisajátítási jogszabályokban meghatározott tartalmi, formai és pontossági követelményeknek való megfelelést vizsgálja és tanúsítja. (3) A minőségtanúsító ellenőrzi és a műszaki leírásban dokumentálja a helyszíni munka, a számítások és a szerkesztés minőségét. (4) Földrészlethatár-kitűzési vázrajzot és az Fttv. 14. § (8) bekezdése szerinti kitűzéssel kapcsolatos változási állományt, valamint az ezekhez tartozó műszaki dokumentációt kizárólag ingatlanrendező földmérő minősítéssel rendelkező földmérő készíthet."
+    },
+    {
+      "provision_ref": "s7",
+      "chapter": "I. Fejezet VÁLTOZÁSI ÁLLOMÁNY KÉSZÍTÉSE, VIZSGÁLATA ÉS NYILVÁNTARTÁSA GML ADATCSERE FORMÁTUMBAN",
+      "section": "7",
+      "title": "7. §",
+      "content": "7. § (1) Ha a határvonal helye jogerős bírósági ítélettel került megállapításra, és az ingatlan-nyilvántartási térképi adatbázisban még nem került átvezetésre, csak olyan változási állomány készíthető, amely a bíróság által megállapított határvonalat és az ennek megfelelő területi adatokat tartalmazza. (2) Az ítélet másolatát – ha nem áll az ingatlanügyi hatóság rendelkezésére – csatolni kell a leadandó munkarészek közé. (3) A változási állományokat a 2. alcímben meghatározottak szerint, az ingatlanügyi hatóság által szolgáltatott hitelesített állami alapadatok alapján kell elkészíteni."
+    },
+    {
+      "provision_ref": "s8",
+      "chapter": "I. Fejezet VÁLTOZÁSI ÁLLOMÁNY KÉSZÍTÉSE, VIZSGÁLATA ÉS NYILVÁNTARTÁSA GML ADATCSERE FORMÁTUMBAN",
+      "section": "8",
+      "title": "8. §",
+      "content": "8. § (1) A 4. § (3) bekezdés b) pontja szerinti változási állomány, a 4. § (4) bekezdés e) pontja szerinti alaprajz, illetve földmérési jel elhelyezésére szolgáló közérdekű használati jog bejegyzéséhez készített változási állomány kivételével valamennyi változási állomány készítéséhez a 2. alcímben meghatározottak szerint, az ingatlanügyi hatóság által szolgáltatott, a) az Fttv. 10. § (3) bekezdés a), f) és h) pontjában rögzített alapponthálózati pontok, b) a korábbi felmérések során meghatározott és a természetben megtalálható ötödrendű vagy felmérési alappontok, c) az elsőrendű részletpontok, d) az Fttv. 10. § (3) bekezdés d) pontjában meghatározott referencia állomások korrekciós adatai alapján kell a helyszíni méréseket elvégezni. (2) Belterületen és zártkertben grafikus eljárást kell alkalmazni minden olyan esetben, amikor a térképi adatbázisban tárolt objektumadatok koordinátáit csak transzformációt követően lehet a helyszínen megjelölni, vagy a helyszínen mért objektum adatokat csak transzformációt követően lehet az ingatlan-nyilvántartási adatbázisban ábrázolni. (3) A földrészletek határvonalainak azonosításához és ellenőrzéséhez a terepi méréseken kívül fel kell használni a hatályos állami ingatlan-nyilvántartási térképi adatbázist, szükség esetén annak műszaki munkarészeit, valamint az időközi változások során keletkezett változási vázrajzokat. Ezen munkarészek másolatáról méretlevétellel megállapított adatok nem használhatók fel. (4) Ha a változással érintett területrész nem éri el az összterület 25%-át, és a) vonalas jellegű földrészletek esetében, annak a hosszúsága a 250 métert, vagy b) a földrészlet területe a 10 hektárt meghaladja, a földrészletek határvonalainak azonosítását csak a változással érintett területrészre kell elvégezni. (5) A helyszíni ellenőrző méréseket a változással érintett vagy a kitűzendő földrészlettel szomszédos földrészletek azonosítható határpontjai vonatkozásában is el kell végezni."
+    },
+    {
+      "provision_ref": "s9",
+      "chapter": "I. Fejezet VÁLTOZÁSI ÁLLOMÁNY KÉSZÍTÉSE, VIZSGÁLATA ÉS NYILVÁNTARTÁSA GML ADATCSERE FORMÁTUMBAN",
+      "section": "9",
+      "title": "9. §",
+      "content": "9. § (1) Az ingatlan-nyilvántartási célú földmérési tevékenység végzése során a rendelkezésre álló munkarészeket, a tulajdoni lap ingatlanra vonatkozó adatait, az állami ingatlan-nyilvántartási térképi adatbázis tartalmát és a helyszíni ellenőrző mérések eredményeit össze kell hasonlítani. (2) Ha az (1) bekezdésben meghatározott összehasonlítás olyan eltérést tár fel, amely felmérési, térképezési vagy területszámítási hiba kivizsgálását igényli, az eltérést az illetékes ingatlanügyi hatóságnál be kell jelenteni. (3) A (2) bekezdés szerinti bejelentés tartalmazza az ellentmondás leírását a vonatkozó munkarészekre utalással, helyszíni mérésekből megállapított hiba esetén az ellentmondást alátámasztó mérési eredményeket is a műszaki dokumentációra meghatározott előírások szerint. (4) A (2) bekezdésben meghatározott bejelentési kötelezettség alól kivételt jelent, ha a változási dokumentáció az e rendelet szerint megengedett mértéket meghaladó eltérés ingatlan-nyilvántartási bejegyzésének rendezésére szolgál. (5) A (2) bekezdés szerinti bejelentéssel egyidejűleg a földmérési munkálatokat fel kell függeszteni az ingatlanügy hatóság vizsgálatának eredményeképpen kiadott döntés véglegessé válásáig."
+    },
+    {
+      "provision_ref": "s10",
+      "chapter": "I. Fejezet VÁLTOZÁSI ÁLLOMÁNY KÉSZÍTÉSE, VIZSGÁLATA ÉS NYILVÁNTARTÁSA GML ADATCSERE FORMÁTUMBAN",
+      "section": "10",
+      "title": "10. §",
+      "content": "10. § (1) A földrészletek határvonalának azonosítását az érintett állami földmérési alaptérképi adatbázis eredeti felmérési technológiájának figyelembevételével kell végezni. (2) Az állami földmérési alaptérképi adatbázis előállítására vonatkozó jogszabályok és szabályzatok szerinti újfelméréssel, térképfelújítással vagy digitális átalakítással készült alaptérképi adatbázis adatait – ha a földrészlet határpontjainak azonosítása a 2. melléklet szerinti megengedett eltérésen belül van – azonosnak kell tekinteni a természetbeni állapottal."
+    },
+    {
+      "provision_ref": "s11",
+      "chapter": "I. Fejezet VÁLTOZÁSI ÁLLOMÁNY KÉSZÍTÉSE, VIZSGÁLATA ÉS NYILVÁNTARTÁSA GML ADATCSERE FORMÁTUMBAN",
+      "section": "11",
+      "title": "11. §",
+      "content": "11. § (1) A változási állomány a változással érintett teljes földrészletet tartalmazza. (2) A változási állományban a térképészetért és ingatlan-nyilvántartásért, valamint a földügyért felelős miniszter által üzemeltetett a földügyi szakigazgatás hivatalos honlapján (a továbbiakban: honlap) közzétett jelkulcsi elemeket kell használni. (3) Ha a 4. § (1) és (2) bekezdésében meghatározott változási állományok készítésekor megállapítható, hogy a változással érintett földrészletre vonatkozóan az állami ingatlan-nyilvántartási térképi adatbázisban a jog, tény vagy jogi jelleg állami alapadatként szerepel, a változási állományban és a területkimutatásban is rögzíteni szükséges, hogy a jog, tény vagy jogi jelleg mely földrészleteken, mekkora területi mértékkel kerül bejegyzésre. (4) Ha a (3) bekezdésben foglalt változás során az Fttv. 9. § (1) bekezdés d) pontja, az Fttv. 10. § (3) és (5) bekezdése szerinti földmérési jel új vagy másik földrészletbe kerül, akkor a térképészetért felelős miniszter felelősségi körébe tartozó állami alapadatok és térképi adatbázisok vonatkoztatási és vetületi rendszeréről, alapadat-tartalmáról, létrehozásának, felújításának, kezelésének és fenntartásának módjáról, és az állami átvétel rendjéről szóló 15/2013. (III. 11.) VM rendelet [a továbbiakban: 15/2013. (III. 11.) VM rendelet] 5. melléklete szerinti pontátadási jegyzőkönyv az ingatlanügyi hatósághoz benyújtandó műszaki dokumentáció részét képezi. (5) A (4) bekezdésben meghatározott földmérési jel földfeletti jelének megsemmisülése vagy rongálódása esetén a változási állomány készítője a megsemmisülés vagy rongálódás tényét köteles jelezni a műszaki leírásban. (6) Egy változási állományba összevonható változások: a) az építmények feltüntetése, változása vagy megszüntetése, b) építmények feltüntetése, változása vagy megszüntetése az érintett építménnyel összefüggő alrészlet kialakításával, módosításával vagy megszüntetésével, c) az önálló tulajdonú épület feltüntetése a hozzá tartozó földhasználati joggal, d) a kisajátítási eljárásban kialakult földrészletek végleges rendezése során a telekalakítás a művelési ág változásával, e) a telekalakítás a földrészletek megközelítését biztosító út, valamint közterületi földrészlet kialakítására irányuló művelési ág változással, f) a 4. § (1) bekezdés b) pontjában, a 4. § (2) bekezdésében és (3) bekezdés b)–d) pontjában meghatározott változások azon alrészlet kialakításával, amelyet Inytv. hatálybalépését megelőző szabályozás miatt nem lehetett önálló alrészletként vagy minőségi osztályként kialakítani. (7) A (6) bekezdés f) pontja szerinti esetekben minden alrészletet és minőségi osztály foltot ki kell alakítani a változási állományban, ha az állami ingatlan-nyilvántartási térképi adatbázisban kapcsolt alrészletként vagy minőségi osztály foltként fel vannak tüntetve, árok, közút, magánút vagy egyéb út esetében akkor, ha ez az objektum a természetben fellelhető. Az így önálló alrészletként vagy minőségi osztály foltként ki nem alakított, kapcsolt alrészlet vagy kapcsolt minőségi osztály folt objektumokat a változási állományban meg kell szüntetni."
+    },
+    {
+      "provision_ref": "s12",
+      "chapter": "I. Fejezet VÁLTOZÁSI ÁLLOMÁNY KÉSZÍTÉSE, VIZSGÁLATA ÉS NYILVÁNTARTÁSA GML ADATCSERE FORMÁTUMBAN",
+      "section": "12",
+      "title": "12. §",
+      "content": "12. § (1) A változási állományban a hatályos állami ingatlan-nyilvántartási térképi adatbázisnak megfelelő – egymásra épülő változások esetén az előzetes változásokkal kiegészített – tartalommal a változást követő állapotot kell ábrázolni. (2) Egymásra épülő változás esetén, a ráépülő változást tartalmazó változási állomány és a műszaki dokumentáció mellett a PDF formátumban készített változási vázrajzot és a területkimutatást is be kell nyújtani az ingatlanügyi hatósághoz. (3) A (2) bekezdés szerinti változási vázrajzot a honlapon közzétett minta szerint, a 47. § (2)–(4) bekezdése és (5) bekezdés a), b) és e) pontja szerinti tartalommal kell elkészíteni, úgy, hogy kiinduló adatként kell kezelni az előzmény változási vázrajz változás utáni adatait. (4) A (2) bekezdés szerinti területkimutatást, a változás típusától függően, a 18. § szerinti tartalommal kell elkészíteni, azzal a különbséggel, hogy a változás előtti részen a hatályos adatok alatt, az előzetes változással érintett ingatlan változott adatai tekintetében, az előzmény vázrajz területkimutatásának változás utáni adatait kell érteni."
+    },
+    {
+      "provision_ref": "s13",
+      "chapter": "I. Fejezet VÁLTOZÁSI ÁLLOMÁNY KÉSZÍTÉSE, VIZSGÁLATA ÉS NYILVÁNTARTÁSA GML ADATCSERE FORMÁTUMBAN",
+      "section": "13",
+      "title": "13. §",
+      "content": "13. § (1) Önálló címkoordinátát kell képezni a digitális szolgáltatások, a digitális állampolgárság szolgáltatások és támogató szolgáltatások részletes műszaki követelményeiről szóló 322/2024. (XI. 6.) Korm. rendelet [a továbbiakban: 322/2024. (XI. 6.) Korm. rendelet] XIX. Fejezetének hatálya alá tartozó valamennyi földrészletnek, pincének és épületnek. (2) Az Inytv. 61. § (2) bekezdésében meghatározott változásokhoz készített változási állományoknak és az abból generált változási vázrajzoknak tartalmazniuk kell a változás utáni földrészletek, épületek és pincék címkoordinátáinak beszúrási pontját és pontszámát. A változási állomány ezenfelül tartalmazza a beszúrási pontok 1. mellékletben meghatározott pontkódját. (3) Ha az ingatlan közterület felőli bejárattal nem rendelkezik vagy a tényleges bejárata egyértelműen nem határozható meg, akkor a helyrajzi szám beszúrási pontját kell címkoordinátaként megadni. (4) Ha egy földrészletnek több közterületről van bejárata, akkor minden közterület felőli bejáratnak címkoordinátát kell képezni. (5) Ha egy épületnek vagy pincének több főbejárata vagy több lépcsőháza van, akkor mindegyiknek önálló címkoordinátát kell képezni. (6) Az adatszolgáltatás során szolgáltatott, az 1. melléklet 2.1.3. pont 4.2. alpontja szerinti pontkóddal rendelkező címkoordináták kivételével a címkoordinátát helyszíni méréssel kell meghatározni, és azt a földrészlet, az épület vagy a pince objektumon belül, egyedi pontszámmal ellátva, az 1. melléklet 2.1.3. pont 4.2. alpontja szerinti pontkóddal fel kell tüntetni."
+    },
+    {
+      "provision_ref": "s14",
+      "chapter": "I. Fejezet VÁLTOZÁSI ÁLLOMÁNY KÉSZÍTÉSE, VIZSGÁLATA ÉS NYILVÁNTARTÁSA GML ADATCSERE FORMÁTUMBAN",
+      "section": "14",
+      "title": "14. §",
+      "content": "14. § (1) A címkoordináták pontszámait 1-gyel kezdődően növekvő sorrendben kell földrészletenként képezni. Az 1-es sorszámot mindig a földrészlet címkoordinátája kapja. (2) Egy földrészleten belül azonos pontszámú címkoordináta nem lehet. A címkoordináta helyét kitöltött nullkörrel kell jelölni, és a pontszámát fel kell tüntetni. (3) Mérésből levezetett címkoordináta akkor változtatható meg, ha időközben az ingatlan vagy épület bejárata áthelyezésre került, valamint, ha felmérési vagy térképezési hiba javításakor a földrészlet vagy az épület határvonala, helyzete megváltozik. (4) A címkoordináták 13. § (6) bekezdése szerinti meghatározását 1 hektárig a teljes ingatlan vonatkozásában, 1 hektár felett csak a változással érintett terület 25 méteres környezetében kell elvégezni. (5) A címkoordináta mérés útján történő meghatározása esetén a generált címkoordinátát törölni kell."
+    },
+    {
+      "provision_ref": "s15",
+      "chapter": "I. Fejezet VÁLTOZÁSI ÁLLOMÁNY KÉSZÍTÉSE, VIZSGÁLATA ÉS NYILVÁNTARTÁSA GML ADATCSERE FORMÁTUMBAN",
+      "section": "15",
+      "title": "15. §",
+      "content": "15. § Az ingatlan-nyilvántartásban feltüntetett terület és az állami ingatlan-nyilvántartási térképi adatbázisban ábrázolt földrészlet műszaki területe összhangban van, ha: a) az EOV rendszerű ingatlan-nyilvántartási térkép digitális átalakításával előállított állami ingatlan-nyilvántartási térképi adatbázis esetében az eltérésük nem lépi túl a 3. mellékletben megadott értékek másfélszeresét, b) a nem EOV rendszerű ingatlan-nyilvántartási térkép digitális átalakításával előállított állami ingatlan-nyilvántartási térképi adatbázis esetében az eltérésük nem haladja meg a 4. mellékletben feltüntetett értékek másfélszeresét, valamint c) alrészletek, termőföld minőségi osztályok és a bejegyzett jog, tény vagy jogi jelleg területszámítása esetén az eltérés nem haladja meg a vetületi rendszerük szerinti, a 3. vagy a 4. mellékletben feltüntetett értékek kétszeresét."
+    },
+    {
+      "provision_ref": "s16",
+      "chapter": "I. Fejezet VÁLTOZÁSI ÁLLOMÁNY KÉSZÍTÉSE, VIZSGÁLATA ÉS NYILVÁNTARTÁSA GML ADATCSERE FORMÁTUMBAN",
+      "section": "16",
+      "title": "16. §",
+      "content": "16. § Az állami ingatlan-nyilvántartási térképi adatbázisban és a változási állományokban a művelési ágak és a művelés alól kivett területek megírásait a 6. melléklet tartalmazza."
+    },
+    {
+      "provision_ref": "s17",
+      "chapter": "I. Fejezet VÁLTOZÁSI ÁLLOMÁNY KÉSZÍTÉSE, VIZSGÁLATA ÉS NYILVÁNTARTÁSA GML ADATCSERE FORMÁTUMBAN",
+      "section": "17",
+      "title": "17. §",
+      "content": "17. § (1) A 4. § (1)–(3) bekezdésében meghatározott változási állományokat GML adatcsere formátumban kell előzetes nyilvántartásba vételre benyújtani. (2) Az (1) bekezdésben meghatározott formátum adatbázis-szerkezetét, adattábláit, adatcsere-formátumát meghatározó műszaki dokumentációt a honlapon letölthető formában a térképészetért felelős miniszter teszi közzé."
+    },
+    {
+      "provision_ref": "s18",
+      "chapter": "I. Fejezet VÁLTOZÁSI ÁLLOMÁNY KÉSZÍTÉSE, VIZSGÁLATA ÉS NYILVÁNTARTÁSA GML ADATCSERE FORMÁTUMBAN",
+      "section": "18",
+      "title": "18. §",
+      "content": "18. § (1) Ezen alcím szerinti változási állományokhoz a kérelem benyújtásával egyidejűleg az ingatlan-nyilvántartási változásbejegyzés céljának megfelelő területkimutatást kell készíteni az ingatlan-nyilvántartás vezetését támogató informatikai rendszer ügyintézési felületén. (2) A 4. § (1) bekezdése szerinti államhatár, valamint a közigazgatási határ változásával összefüggő változási állomány esetén a területkimutatás tartalmazza a) a változás előtti részen a változás előtti földrészletek hatályos ingatlan-nyilvántartásnak megfelelő aa) helyrajzi számát növekvő sorrendben, ab) művelési ágát vagy a művelés alól kivett terület megnevezését és a földrészleten lévő építmények fő rendeltetés szerinti jellegét, ac) alrészleteinek betűjelét ábécérendben, termőföld minőségi osztályát, a földminősítési mintateret, ad) területi és kataszteri tiszta jövedelmi adatait, ae) alrészleteinek és a termőföld minőségi osztályok területi és kataszteri tiszta jövedelmi adatait, és af) területének és kataszteri tiszta jövedelmének összegét; b) a változás utáni részen az átvett területen kialakítandó földrészletek ba) helyrajzi számát növekvő sorrendben, bb) művelési ágát vagy a művelés alól kivett terület megnevezését és a földrészleten lévő építmények fő rendeltetés szerinti jellegét, bc) alrészleteinek betűjelét ábécérendben, termőföld minőségi osztályát, a földminősítési mintateret, bd) területi és kataszteri tiszta jövedelmi adatait, be) alrészleteinek és a termőföld minőségi osztályok területi és kataszteri tiszta jövedelmi adatait, és bf) területének és kataszteri tiszta jövedelmének összegét; c) az átvett földrészletet terhelő jogot, tényt vagy jogi jelleget tartalmazó, a 24. § (7) bekezdésében meghatározott vázlatra való hivatkozásokat; d) az állami ingatlan-nyilvántartási térképi adatbázisban meglévő épületekre vonatkozó épületazonosítókat, az újonnan kialakítandó földrészletek szerinti bontásban és e) az államhatár változásával összefüggő változási állomány esetén az átadott földrészlet helyrajzi számát. (3) A 4. § (2) bekezdése szerinti földrészlethatár változásával összefüggő változási állományok, valamint a 4. § (4) bekezdés b) pontjában meghatározott használati megosztási vázrajz esetén a területkimutatás tartalmazza a) a változás előtti részen a változás előtti földrészletek hatályos ingatlan-nyilvántartásnak megfelelő aa) helyrajzi számát növekvő sorrendben, ab) művelési ágát vagy a művelés alól kivett terület megnevezését és a földrészleten lévő építmények fő rendeltetés szerinti jellegét, ac) alrészleteinek betűjelét ábécérendben, termőföld minőségi osztályát, a földminősítési mintateret, ad) területi és kataszteri tiszta jövedelmi adatait, ae) alrészleteinek és a termőföld minőségi osztályok területi és kataszteri tiszta jövedelmi adatait, és af) területének és kataszteri tiszta jövedelmének összegét; b) a földrészlethatár változásával összefüggő változási állományok esetében a változás utáni részen a változás utáni földrészletek ba) helyrajzi számát növekvő sorrendben, bb) művelési ágát vagy a művelés alól kivett terület megnevezését és a földrészleten lévő építmények fő rendeltetés szerinti jellegét, bc) alrészleteinek betűjelét ábécérendben, termőföld minőségi osztályát, a földminősítési mintateret, bd) területi és kataszteri tiszta jövedelmi adatait, be) alrészleteinek és a termőföld minőségi osztályok területi és kataszteri tiszta jövedelmi adatait, és bf) területének és kataszteri tiszta jövedelmének összegét; c) a földrészlethatár változásával összefüggő változási állomány esetén a változással érintett földrészletet terhelő jogot, tényt vagy jogi jelleget tartalmazó, a 24. § (7) bekezdésében meghatározott vázlatra való hivatkozásokat, d) a 4. § (4) bekezdés b) pontja szerinti használati megosztási vázrajz esetén a jogosultakat és az általuk használt részek területét, valamint ezen területek azonosítóját, és e) a 4. § (2) bekezdés a)–c) pontjában meghatározott változási állományok esetében az állami ingatlan-nyilvántartási térképi adatbázisban meglévő épületekre vonatkozó épületazonosítókat, az újonnan kialakítandó földrészletek szerinti bontásban. (4) A 4. § (3) bekezdés a) pontja szerinti jogok, tények, valamint jogi jellegek módosítására vagy törlésére szolgáló változási állományok, valamint a 4. § (4) bekezdés c) pontjában meghatározott vázlat esetén a területkimutatás tartalmazza a) a változás előtti részen az érintett földrészletek hatályos ingatlan-nyilvántartásnak megfelelő aa) helyrajzi számát növekvő sorrendben, ab) tulajdoni lapjára bejegyzett jog, tény vagy jogi jelleg azonosítóját, nevét, típusát, fajtáját, bejegyzésének sorszámát és a bejegyző határozat számát, ac) tulajdoni lapjára bejegyzett jog, tény vagy jogi jelleg által elfoglalt terület mértékét, és b) a változás utáni részen az érintett földrészletek ba) helyrajzi számát növekvő sorrendben, bb) tulajdoni lapjára bejegyzendő jog, tény vagy jogi jelleg nevét, típusát, fajtáját, bc) tulajdoni lapjára bejegyzendő jog, tény vagy jogi jelleg által elfoglalt terület mértékét, és bd) tulajdoni lapjára bejegyzendő jog vagy tény jogosultjának nevét és címét. (5) A (4) bekezdésben meghatározott területkimutatás változás előtti részét új jog, tény vagy jogi jelleg bejegyzéséhez készített változási állomány esetén nem kell elkészíteni. (6) A 4. § (3) bekezdés b) pontjában meghatározott építmények feltüntetésével, változásával vagy megszüntetésével, illetve önálló ingatlanná alakításával összefüggő változási állomány esetén a területkimutatás tartalmazza a) a változás előtti részen az érintett földrészlet hatályos ingatlan-nyilvántartásnak megfelelő aa) helyrajzi számát, ab) művelési ágát vagy a művelés alól kivett terület megnevezését és a földrészleten lévő építmények fő rendeltetés szerinti jellegét, ac) alrészleteinek betűjelét ábécérendben, termőföld minőségi osztályát, a földminősítési mintateret, ad) területi és kataszteri tiszta jövedelmi adatait, és ae) alrészleteinek és a termőföld minőségi osztályok területi és kataszteri tiszta jövedelmi adatait, b) a változás utáni részen az érintett földrészlet ba) helyrajzi számát, bb) művelési ágát vagy a művelés alól kivett terület megnevezését és a földrészleten lévő, változás utáni építmények fő rendeltetés szerinti jellegét, bc) alrészleteinek betűjelét ábécérendben, termőföld minőségi osztályát, a földminősítési mintateret, bd) területi és kataszteri tiszta jövedelmi adatait, és be) alrészleteinek és a termőföld minőségi osztályok területi és kataszteri tiszta jövedelmi adatait. (7) A 4. § (4) bekezdés e) pontjában meghatározott, társas- vagy szövetkezeti házban lévő önálló ingatlanok bejegyzésére, valamint ezek módosítására vagy törlésére szolgáló alaprajz területkimutatása tartalmazza a változással érintett épület (6) bekezdés a) pontja szerinti adatait, valamint a) a változás előtti részen az érintett ingatlan aa) alaprajz szerinti azonosító számát, ab) az ingatlan-nyilvántartás szerinti helyrajzi számát, ac) ingatlan-nyilvántartás szerinti hasznos alapterületét, ad) ingatlan-nyilvántartás szerinti fő rendeltetés szerinti jellegét, ae) szintszámot, b) a változás utáni részen az érintett ingatlan ba) alaprajz szerinti azonosító számát, bb) az ingatlan-nyilvántartás szerinti helyrajzi számát, bc) ingatlan-nyilvántartás szerinti hasznos alapterületét, bd) ingatlan-nyilvántartás szerinti fő rendeltetés szerinti jellegét, be) szintszámot. (8) A (7) bekezdésben meghatározott területkimutatás változás előtti részét új EÖI bejegyzéséhez készített alaprajz esetén nem kell elkészíteni. (9) A (7) bekezdésben meghatározott területkimutatásban egy önálló ingatlant egyszer kell feltüntetni abban az esetben is, ha az érintett EÖI több szinten helyezkedik el. (10) A 4. § (3) bekezdés c) pontjában meghatározott művelési ág, illetve minőségi osztály változásával összefüggő változási állomány esetén a területkimutatás tartalmazza a) a változás előtti részen a változással érintett földrészletek hatályos ingatlan-nyilvántartásnak megfelelő aa) helyrajzi számát növekvő sorrendben, ab) művelési ágát vagy a művelés alól kivett terület megnevezését és a földrészleten lévő építmények fő rendeltetés szerinti jellegét, ac) alrészleteinek betűjelét ábécérendben, termőföld minőségi osztályát, a földminősítési mintateret, ad) területi és kataszteri tiszta jövedelmi adatait, és ae) alrészleteinek és a termőföld minőségi osztályok területi és kataszteri tiszta jövedelmi adatait, valamint b) a változás utáni részen a változás utáni földrészletek ba) helyrajzi számát növekvő sorrendben, bb) művelési ágát vagy a művelés alól kivett terület megnevezését és a földrészleten lévő építmények fő rendeltetés szerinti jellegét, bc) alrészleteinek betűjelét ábécérendben, termőföld minőségi osztályát, a földminősítési mintateret, bd) területi és kataszteri tiszta jövedelmi adatait, be) alrészleteinek és a termőföld minőségi osztályok területi és kataszteri tiszta jövedelmi adatait, és bf) területének és kataszteri tiszta jövedelmének összegét. (11) A 4. § (2) bekezdés b) pontjában és (3) bekezdés d) pontjában meghatározott felmérési, térképezési vagy területszámítási hiba kijavítására irányuló változási állományhoz tartozó területkimutatás készítésére a hibajavítás céljától függően a (3) és (6) bekezdésben meghatározott területkimutatásra vonatkozó rendelkezéseket kell alkalmazni."
+    },
+    {
+      "provision_ref": "s19",
+      "chapter": "I. Fejezet VÁLTOZÁSI ÁLLOMÁNY KÉSZÍTÉSE, VIZSGÁLATA ÉS NYILVÁNTARTÁSA GML ADATCSERE FORMÁTUMBAN",
+      "section": "19",
+      "title": "19. §",
+      "content": "19. § (1) A 18. § (6) bekezdésében meghatározott területkimutatáshoz a változás utáni, a (2) bekezdés szerinti épületek vagy egyéb önálló ingatlannak minősülő építmények adatait tartalmazó kimutatás tartozik, amely a sorszámok vagy helyrajzi számok növekvő sorrendjében tartalmazza a) az épület azonosítóját, vagy – önálló ingatlanná való alakítás esetén – az építmény helyrajzi számát, b) az épületek vagy egyéb önálló ingatlannak minősülő építmények fő rendeltetés szerinti jellegét, és c) az épületek vagy egyéb önálló ingatlannak minősülő építmények változási állományból számítható területét négyzetméter élességgel. (2) Az (1) bekezdésben meghatározott épületazonosítót a) lakóépület, b) üdülőépület, c) intézményi épület, d) üzemi épület, e) melléképület, f) gazdasági épület, g) vegyes rendeltetésű épület, h) rendezetlen funkciójú épület esetében kell képezni. (3) Földrészleten belül törölt épületazonosítót újból felhasználni, meglévőt megváltoztatni nem lehet."
+    },
+    {
+      "provision_ref": "s20",
+      "chapter": "I. Fejezet VÁLTOZÁSI ÁLLOMÁNY KÉSZÍTÉSE, VIZSGÁLATA ÉS NYILVÁNTARTÁSA GML ADATCSERE FORMÁTUMBAN",
+      "section": "20",
+      "title": "20. §",
+      "content": "20. § (1) Az Fttv. 24. § (1) bekezdése alapján a földmérési munka megkezdése előtt, az ingatlanra történő belépés érdekében a) ingatlanonként három tulajdonosig a tulajdonost vagy a vagyonkezelőt, valamint a használót személyesen, postai vagy elektronikus úton, b) ingatlanonként több mint három tulajdonos esetén a legnagyobb tulajdoni hányaddal rendelkező tulajdonost vagy a legnagyobb tulajdoni hányad szerinti vagyonkezelőt, valamint a használót az a) pont szerint, a többi tulajdonost vagy vagyonkezelőt a munkával érintett földrészlet szerinti települési önkormányzatnál kifüggesztett hirdetményi úton, és c) társas vagy szövetkezeti háznál – amennyiben ismert – a közös képviselőt postai vagy elektronikus úton kell értesíteni. (2) Az (1) bekezdésben foglalt értesítésnek tartalmaznia kell a mérés időpontját, a mérés célját és a jogosultságot, és a tűrési kötelezettséget biztosító jogszabályi hivatkozást."
+    },
+    {
+      "provision_ref": "s21",
+      "chapter": "I. Fejezet VÁLTOZÁSI ÁLLOMÁNY KÉSZÍTÉSE, VIZSGÁLATA ÉS NYILVÁNTARTÁSA GML ADATCSERE FORMÁTUMBAN",
+      "section": "21",
+      "title": "21. §",
+      "content": "21. § (1) A (2) bekezdés kivételével a változási állományok, valamint a 4. § (4) bekezdés b) és d) pontjában meghatározott vázrajz és vázlat készítéséhez szükséges részletmérés során a változással érintett területen az állami alapadatok tartalmában bekövetkezett változásokat be kell mérni és a mérési vázlaton kell ábrázolni. (2) A 4. § (2) bekezdés c) pontjában meghatározott változási állomány és a 4. § (4) bekezdés a) pontjában meghatározott földrészlethatár-kitűzési vázrajz elkészítéséhez szükséges részletmérés során a kitűzéssel érintett területen a természetbeni állapotot be kell mérni és a kitűzési vázlaton kell ábrázolni. (3) A részletpontok csoportosítását és a tűrési osztályok meghatározását a 2. melléklet F), G) és H) táblázata szerint kell végezni. A részletpontok kódolásánál az 1. mellékletben megadott pontkódokat kell alkalmazni."
+    },
+    {
+      "provision_ref": "s22",
+      "chapter": "I. Fejezet VÁLTOZÁSI ÁLLOMÁNY KÉSZÍTÉSE, VIZSGÁLATA ÉS NYILVÁNTARTÁSA GML ADATCSERE FORMÁTUMBAN",
+      "section": "22",
+      "title": "22. §",
+      "content": "22. § A részletmérést a 15/2013. (III. 11.) VM rendelet szerint kell elvégezni és dokumentálni."
+    },
+    {
+      "provision_ref": "s23",
+      "chapter": "I. Fejezet VÁLTOZÁSI ÁLLOMÁNY KÉSZÍTÉSE, VIZSGÁLATA ÉS NYILVÁNTARTÁSA GML ADATCSERE FORMÁTUMBAN",
+      "section": "23",
+      "title": "23. §",
+      "content": "23. § (1) A mérési vázlatot vektoros formában kell elkészíteni, és a műszaki dokumentáció részeként vektorosan és elektronikus okirattá alakítva, PDF formátumban is be kell nyújtani. (2) A PDF formátumú mérési vázlatot az 5. melléklet és a honlapon közzétett minta szerinti formában, a 6. melléklet szerinti jelölések használatával kell elkészíteni a változás jellegének megfelelő tartalommal. (3) A közterületek helyrajzi számait a változási állomány feliratában, a mérési vázlaton, valamint térképi megjelenítéskor minden esetben zárójelbe kell tenni."
+    },
+    {
+      "provision_ref": "s24",
+      "chapter": "I. Fejezet VÁLTOZÁSI ÁLLOMÁNY KÉSZÍTÉSE, VIZSGÁLATA ÉS NYILVÁNTARTÁSA GML ADATCSERE FORMÁTUMBAN",
+      "section": "24",
+      "title": "24. §",
+      "content": "24. § (1) A változás előtti és a változás utáni területek összegének azonosnak kell lenni, az Fttv. 17. § (1) bekezdésében foglalt hibakijavítás, valamint az Fttv. 14. § (8) bekezdésében foglalt kitűzéshez készített területkimutatás kivételével. (2) Amennyiben külterületi földrészlethatár-változással érintett földrészlet ingatlan-nyilvántartási területe megengedett hibahatáron belül eltér a hatályos állami ingatlan-nyilvántartási térképi adatbázisból származó területtől, a területi eltérést a változási állomány benyújtása során területi gyűjtőben kell elszámolni. (3) A belterületi vagy ingatlan-nyilvántartásban zártkertként nyilvántartott földrészletek változott területét a négyzetméterre kerekített műszaki területből kiindulva a területarányos ráosztás módszerével – a (4) bekezdés kivételével – úgy kell meghatározni, hogy területösszegük a változás előtti tulajdoni lapon szereplő területek összegével megegyező legyen. (4) A tulajdonosok jóváhagyásával belterületi vagy az ingatlan-nyilvántartásban zártkertként nyilvántartott földrészletek esetében a földrészlethatár változással érintett földrészlet hibahatáron belüli területi eltérése területi gyűjtőben is elszámolható. (5) A földrészleten belül az alrészletek területösszegének a földrészlet területével, termőföld esetében az alrészleteken belül a minőségi osztályok területösszegének az alrészlet területével kell megegyeznie. (6) Változási állományok készítése során az állami ingatlan-nyilvántartási térképi adatbázisban fel nem tüntetett, e rendelet hatálybalépése előtt bejegyzett, földrészleteket terhelő, az ingatlan-nyilvántartásba bejegyzett jog, tény vagy jogi jelleg módosulását kezelni kell, és az ennek megfelelő területi változások elszámolását úgy kell elkészíteni, hogy a változás előtti és a változás utáni területek összege egyező legyen. (7) A (6) bekezdésben meghatározott jog, tény vagy jogi jelleg esetében, amennyiben azok nem részei az állami ingatlan-nyilvántartási térképi adatbázisnak, az elszámolást a 7. mellékletben meghatározott tartalommal elkészített vázlaton kell kimutatni. (8) Az ingatlan-nyilvántartásba bejegyzett joghoz, tényhez vagy jogi jelleghez tartozó határvonal helyzetében, vagy területi adatában történő változás esetén új, a 4. § (3) bekezdés a) pontja szerinti változási állományt kell készíteni."
+    },
+    {
+      "provision_ref": "s25",
+      "chapter": "I. Fejezet VÁLTOZÁSI ÁLLOMÁNY KÉSZÍTÉSE, VIZSGÁLATA ÉS NYILVÁNTARTÁSA GML ADATCSERE FORMÁTUMBAN",
+      "section": "25",
+      "title": "25. §",
+      "content": "25. § (1) Az új állami földmérési alaptérképi adatbázis állami átvételre való alkalmasságára vonatkozó nyilatkozat kiadását követően az Inyvhr. 149. § (1) bekezdésében meghatározott közszemle napjáig a változási munkarészeket az új állami földmérési alaptérképi adatbázis és a hatályos állami ingatlan-nyilvántartási térképi adatbázis szerint is el kell készíteni. A kettős munkarészek közötti összhang biztosítása a készítő feladata. (2) A forgalomba adás napjától csak az új állami ingatlan-nyilvántartási térképi adatbázis szerint kell a változási munkarészeket elkészíteni. (3) A forgalomba nem adott munkarészekből történő adatszolgáltatás esetén tájékoztatni kell a földmérőt arról, hogy a szolgáltatott adatok az ingatlan-nyilvántartás tervezett átalakítása szerint még nem a hatályos állapotot tartalmazzák."
+    },
+    {
+      "provision_ref": "s26",
+      "chapter": "I. Fejezet VÁLTOZÁSI ÁLLOMÁNY KÉSZÍTÉSE, VIZSGÁLATA ÉS NYILVÁNTARTÁSA GML ADATCSERE FORMÁTUMBAN",
+      "section": "26",
+      "title": "26. §",
+      "content": "26. § (1) Az államhatár változásával kapcsolatos földmérési munkákat hatósági jogkörében eljárva a földmérési és térinformatikai államigazgatási szerv végzi az államhatárról szóló törvényben meghatározott határokmányok alapján. (2) A változási állományt és a kapcsolódó munkarészeket, a hatályos ingatlan-nyilvántartási adatokat felhasználva, a földmérési és térinformatikai államigazgatási szerv készíti el, a honlapon közzétett minta szerinti formában, amelyet megküld az illetékes ingatlanügyi hatóságnak vizsgálatra, záradékolásra és az Inytv. 30. § (2) bekezdése szerinti eljárásra. (3) A változási állomány az állami ingatlan-nyilvántartási térképi adatbázis alapadat-tartalmán túlmenően tartalmazza a változással érintett földrészleteken lévő államhatárjeleket, az érintett szomszédos állam nevének megírását."
+    },
+    {
+      "provision_ref": "s27",
+      "chapter": "I. Fejezet VÁLTOZÁSI ÁLLOMÁNY KÉSZÍTÉSE, VIZSGÁLATA ÉS NYILVÁNTARTÁSA GML ADATCSERE FORMÁTUMBAN",
+      "section": "27",
+      "title": "27. §",
+      "content": "27. § (1) A megyék és a főváros kerületeinek határváltozása (a továbbiakban: átcsatolás) esetén az Országgyűlés döntésének megfelelően kell a változási állományt elkészíteni. (2) Közigazgatási egységek és fekvések között közvetlenül csak egész földrészletek csatolhatóak át. Ha az átcsatolás csak a földrészlet egy részét érinti, akkor azt még az eredeti nyilvántartási egységben meg kell osztani. (3) Átcsatolás előtt az érintett ingatlanokra vonatkozó, 50. §-ban meghatározott nyilvántartásba vétel iránti kérelemre indult eljárásokat be kell fejezni."
+    },
+    {
+      "provision_ref": "s28",
+      "chapter": "I. Fejezet VÁLTOZÁSI ÁLLOMÁNY KÉSZÍTÉSE, VIZSGÁLATA ÉS NYILVÁNTARTÁSA GML ADATCSERE FORMÁTUMBAN",
+      "section": "28",
+      "title": "28. §",
+      "content": "28. § A Méptv. 89. § (1) bekezdése szerinti telekalakítások közül egy változási állományban egyfajta változást lehet kezelni."
+    },
+    {
+      "provision_ref": "s29",
+      "chapter": "I. Fejezet VÁLTOZÁSI ÁLLOMÁNY KÉSZÍTÉSE, VIZSGÁLATA ÉS NYILVÁNTARTÁSA GML ADATCSERE FORMÁTUMBAN",
+      "section": "29",
+      "title": "29. §",
+      "content": "29. § (1) Az építmény változásáról készített változási állomány az állami ingatlan-nyilvántartási térképi adatbázis alapadat-tartalmán túlmenően tartalmazza az új vagy változott, állandó jellegű építményt. A változási állomány a megszüntetett építményt nem tartalmazza. (2) Építmény vagy építményrész feltüntetésére akkor készíthető el a változási állomány, amikor a (14) bekezdésben meghatározott nyilatkozat rendelkezésre áll. (3) Építmény megszüntetésének ingatlan-nyilvántartási átvezetésére irányuló változási állományt csak az építmény fizikai elbontása után lehet az ingatlanügyi hatósághoz előzetes nyilvántartásba vételre benyújtani. (4) Terepszinten létesített építmény egy földrészleten térképezhető. (5) Az építményeket a homlokzat, a külső határoló szerkezet és terepcsatlakozásának külső vonalában, felületként kell térképezni. Az 1 m2 alatti területű építmény pontszerűen térképezhető, ha a 17. § (2) bekezdése szerint publikált dokumentáció az ábrázolandó építmény objektum jelkulcsát tartalmazza. (6) Ha a lábazat a felmenő falsíknál beljebb van, a felmenő falsíkot kell bemérni és térképezni. (7) A homlokzat síkjának (5) bekezdés szerint vonalában lévő ki- vagy beugrásait fel kell tüntetni, amennyiben a ki- vagy beugrás összességében a 20 centimétert meghaladja. (8) Ha valamely talajszint felett elhelyezkedő építményszinten az építmény jellemző homlokzati síkjainak és a rendezett terepnek a metszéspontján felvett vonal vízszintes vetülete az (5) bekezdésben meghatározott metszésvonalhoz képest legalább 50 centiméterrel túlnyúlik, akkor a túlnyúló építményrészt a terepszintre levetítve – vetített sík objektumként – kell ábrázolni. (9) Ha az építmény árkádja alatt közterület van, a közterület feletti építményrészt elkülönítve kell azonosítani és vetített sík objektumként kell térképezni. (10) Az önálló ingatlannak minősülő építményeket és azok betűjeleit az állami ingatlan-nyilvántartási térképi adatbázisban a változási állomány alapján kell feltüntetni. (11) Az Fttv. 11. § (1) bekezdés j) és k) pontjában meghatározott építmények közül azok ábrázolhatók véglegesen az állami ingatlan-nyilvántartási térképi adatbázisban, amelyek az Inyvhr. 102. § (1) bekezdése alapján az ingatlan-nyilvántartásba bejegyezhetők. (12) Az építménytartozékot az építményhez kell kapcsolni. Ha az építménytartozékot korábbi analóg térkép már ábrázolta, úgy az építménytartozékot az állami ingatlan-nyilvántartási térképi adatbázisban – erre irányuló kérelem esetén – a korábbi épületfeltüntetési vázrajz, használatbavételi engedély, fennmaradási engedély vagy korábbi analóg térkép alapján az ingatlanügyi hatóság átvezeti. (13) Az építmények fő rendeltetés szerinti jellegét a honlapon közzétett listából, az építési engedély vagy a megbízó nyilatkozata alapján kell rögzíteni a műszaki dokumentációban. (14) A változási állomány készítését megelőzően a megbízó nyilatkozik arról, hogy az új vagy változott építmény – az (5)–(9) bekezdésben meghatározottak szerint – térképezendő részeinek külső felülete végleges. (15) Amennyiben egy földrészletről vagy alrészletről az összes építményt elbontják, és ezek kivett megnevezését a megbízó nem határozza meg, abban az esetben a földrészlet vagy alrészlet kivett megnevezése „beépítetlen terület”. Ha az előbbi földrészleten vagy alrészleten csak olyan építmény marad, amelyek az ingatlan-nyilvántartásnak nem része, akkor a kivett megnevezés „beépített terület”."
+    },
+    {
+      "provision_ref": "s30",
+      "chapter": "I. Fejezet VÁLTOZÁSI ÁLLOMÁNY KÉSZÍTÉSE, VIZSGÁLATA ÉS NYILVÁNTARTÁSA GML ADATCSERE FORMÁTUMBAN",
+      "section": "30",
+      "title": "30. §",
+      "content": "30. § (1) A (2) bekezdés kivételével, ha a változási állomány művelési ág, valamint minőségi osztály változásának bejegyzéséhez készül, és földminősítési eljárást szükséges lefolytatni, akkor a földminősítési mintateret, a termőföld művelési ágát és minőségét – a minőségi osztályt és a kataszteri tiszta jövedelmet – a földminősítési eljárás eredményének megfelelően kell a változási állományban, valamint – a kataszteri tiszta jövedelemmel együtt – a területkimutatásban feltüntetni. (2) A 11. § (7) bekezdésében meghatározott alrészlet és minőségi osztály kialakítása során nem szükséges földminősítési eljárást lefolytatni, az alrészlet és minőségi osztály objektumok határait az állami ingatlan-nyilvántartási térképi adatbázisban tárolt objektumok – kapcsolt alrészlet és minőségi osztály – térbeni adataival kell térképezni. (3) Az Inyvhr. 103. § (2) bekezdés c) pontjában meghatározott esetekben a változásokat az ingatlanügyi hatóság – az ingatlan-nyilvántartási bejegyzéssel egyidőben – hivatalból vezeti át az állami ingatlan-nyilvántartási térképi adatbázisban. Az átvezetéshez nem szükséges az e rendelet szerinti műszaki dokumentáció elkészítése."
+    },
+    {
+      "provision_ref": "s31",
+      "chapter": "I. Fejezet VÁLTOZÁSI ÁLLOMÁNY KÉSZÍTÉSE, VIZSGÁLATA ÉS NYILVÁNTARTÁSA GML ADATCSERE FORMÁTUMBAN",
+      "section": "31",
+      "title": "31. §",
+      "content": "31. § (1) A joggal, ténnyel vagy jogi jelleggel érintett területrészeket egytől kezdődő római számmal kell megjelölni a változási állományban. A területet csak egyenes vonalak határolhatják, és nagysága nem lehet egy négyzetméternél kisebb. (2) A 4. § (4) bekezdés c) pontja alapján készített vázlatot az adatbázisokat kezelő szervek által szolgáltatott hitelesített állami alapadatok felhasználásával az igénybevétel jellegének megfelelően, a 8. melléklet szerinti tartalommal a honlapon közzétett minta szerint kell elkészíteni."
+    },
+    {
+      "provision_ref": "s32",
+      "chapter": "I. Fejezet VÁLTOZÁSI ÁLLOMÁNY KÉSZÍTÉSE, VIZSGÁLATA ÉS NYILVÁNTARTÁSA GML ADATCSERE FORMÁTUMBAN",
+      "section": "32",
+      "title": "32. §",
+      "content": "32. § (1) A 4. § (3) bekezdés a) pontja szerinti változási állományt úgy kell elkészíteni, hogy az egyes földrészletek esetében megállapítható legyen a joggal, ténnyel vagy jogi jelleggel érintett területrész. (2) Ha a vezetékjog vagy szolgalmi jog bejegyzéséhez a jogosult korábbi bemérések eredményeként vagy tervezési állapotként biztosítja a jog tárgyát képező objektum adatait, és a természetben beazonosítható az objektum, akkor az állami ingatlan-nyilvántartási térképi adatbázisba történő beillesztéshez szükséges ellenőrző méréseket a 8. § (1) bekezdésében foglaltak szerint kell a munka készítőjének elvégeznie. (3) A 2004. év előtt épült építmény esetén a vezetékjog vagy szolgalmi jog ingatlan-nyilvántartásba történő utólagos bejegyzéséhez szükséges változási állomány készítése során a (2) bekezdés szerinti mérések nem szükségesek, ha a jog adatai korábbi numerikus bemérés alapján kerültek meghatározásra. Ebben az esetben az előzetes nyilvántartásba vételi kérelemhez mellékelni kell a korábbi bemérések dokumentációit is."
+    },
+    {
+      "provision_ref": "s33",
+      "chapter": "I. Fejezet VÁLTOZÁSI ÁLLOMÁNY KÉSZÍTÉSE, VIZSGÁLATA ÉS NYILVÁNTARTÁSA GML ADATCSERE FORMÁTUMBAN",
+      "section": "33",
+      "title": "33. §",
+      "content": "33. § (1) Az EÖI alaprajza ábrázolja a) a társasházban levő, külön tulajdonban álló lakást és a nem lakás céljára szolgáló önálló rendeltetési egységet vagy helyiséget, b) társasháznál a tulajdonostársak közös tulajdonában álló épületrészeket és helyiségeket, c) a szövetkezeti házban levő szövetkezeti lakást és nem lakás céljára szolgáló önálló rendeltetési egységet vagy helyiséget, d) szövetkezeti háznál a szövetkezet tulajdonában álló épületrészeket és helyiségeket, valamint e) az alaprajzon fel kell tüntetni a település nevét, amennyiben létezik a közterület nevét, ennek hiányában az ingatlan helyrajzi számát, – amennyiben létezik – a központi címregiszter szerinti házszámot, továbbá az EÖI emelet és ajtószám szerinti megjelölését. (2) A szintenkénti alaprajzot az (1) bekezdésben meghatározottakon túl a 9. melléklet szerinti tartalommal, a honlapon közzétett minta szerinti formában kell elkészíteni. (3) Az EÖI azonosítóit úgy kell kialakítani, hogy társasházon vagy szövetkezeti házon belül egyediek legyenek. Törölt önálló ingatlanok arab számos azonosítóit és helyrajzi számait nem lehet felhasználni. (4) Az (5) bekezdés kivételével az EÖI hasznos alapterületeként az egyes helyiségek vektoros állományból számított, összesített hasznos alapterületét kell négyzetméterre kerekítve feltüntetni. (5) Az Inyvhr. 19. § (4) bekezdésében foglalt álláshely esetén a vektoros állományból számított, négyzetméterre kerekített hasznos alapterületet kell feltüntetni. (6) Az EÖI-n belüli szintek közötti közlekedést szolgáló, egy függőleges aknába eső szintkülönbség-áthidalók területét az EÖI hasznos alapterületébe egyszer kell beszámítani. (7) Az erkély, loggia, terasz, előlépcső, rakodó, rámpa és tetőterasz vektoros állományból számított, négyzetméterre kerekített területét külön kell feltüntetni, azok nem számítandók a (4) bekezdésben meghatározott hasznos alapterületbe. (8) Társasházban vagy szövetkezeti házban jog, tény vagy jogi jelleg bejegyzéséhez szükséges alaprajzot a 10. melléklet szerinti tartalommal, a honlapon közzétett minta szerinti formában kell elkészíteni."
+    },
+    {
+      "provision_ref": "s34",
+      "chapter": "I. Fejezet VÁLTOZÁSI ÁLLOMÁNY KÉSZÍTÉSE, VIZSGÁLATA ÉS NYILVÁNTARTÁSA GML ADATCSERE FORMÁTUMBAN",
+      "section": "34",
+      "title": "34. §",
+      "content": "34. § A helyiségek azonosító száma az EÖI arab sorszáma és az EÖI helyiségeinek arab eggyel kezdődő sorszáma tizedesponttal elválasztva."
+    },
+    {
+      "provision_ref": "s35",
+      "chapter": "I. Fejezet VÁLTOZÁSI ÁLLOMÁNY KÉSZÍTÉSE, VIZSGÁLATA ÉS NYILVÁNTARTÁSA GML ADATCSERE FORMÁTUMBAN",
+      "section": "35",
+      "title": "35. §",
+      "content": "35. § Az ingatlan-nyilvántartásba már korábban bejegyzett EÖI-ben történő időközi és építési engedély- vagy egyszerűbejelentés-köteles változás, átalakítás bejegyzéséhez, valamint az EÖI-ket érintő, az ingatlan-nyilvántartásba bejegyezhető jog, tény vagy jogi jelleg ábrázolásához készített alaprajzot csak a változással érintett EÖI-k vonatkozásában kell elkészíteni úgy, hogy az adott épületszinten történő beazonosíthatósága és megközelíthetősége egyértelmű legyen."
+    },
+    {
+      "provision_ref": "s36",
+      "chapter": "I. Fejezet VÁLTOZÁSI ÁLLOMÁNY KÉSZÍTÉSE, VIZSGÁLATA ÉS NYILVÁNTARTÁSA GML ADATCSERE FORMÁTUMBAN",
+      "section": "36",
+      "title": "36. §",
+      "content": "36. § (1) A használati megosztási vázrajzon az elkülönülő használati határokat 0,5 mm vastagságú, hosszú, szaggatott vonallal kell ábrázolni. Az elkülönülő használattal érintett területrészeket római számokkal kell megjelölni. (2) A vázrajzot a 11. melléklet szerinti tartalommal, a honlapon közzétett minta szerinti formában kell elkészíteni. (3) A vázrajzon fel kell tüntetni az egyes területrészek területét és jogosultját."
+    },
+    {
+      "provision_ref": "s37",
+      "chapter": "I. Fejezet VÁLTOZÁSI ÁLLOMÁNY KÉSZÍTÉSE, VIZSGÁLATA ÉS NYILVÁNTARTÁSA GML ADATCSERE FORMÁTUMBAN",
+      "section": "37",
+      "title": "37. §",
+      "content": "37. § (1) A földrészlethatár-kitűzés irányulhat a teljes földrészlet vagy a földrészlet egyes határpontjainak kitűzésére. (2) A kitűzésről a 12. melléklet szerinti tartalommal helyszíni jegyzőkönyvet kell felvenni. (3) Ha a kitűzéssel érintett vagy a szomszédos földrészlet kitűzése korábban már megtörtént, a korábbi munkarészek mérési adatait figyelembe kell venni a 2. mellékletben foglaltaknak megfelelően. (4) A kitűzendő földrészlet határvonalainak meghatározásához szükséges a szomszédos ingatlanok tekintetében is az ellenőrző mérések végrehajtása. (5) A kitűzött határpontokat vízszintes értelemben, centiméter élességgel azonosítható földmérési jellel kell megjelölni. (6) A kitűzés tényéről és időpontjáról a 20. § (1) bekezdésében foglaltak szerint értesíteni kell az érintett szomszéd földrészletek tulajdonosait vagy kezelőit."
+    },
+    {
+      "provision_ref": "s38",
+      "chapter": "I. Fejezet VÁLTOZÁSI ÁLLOMÁNY KÉSZÍTÉSE, VIZSGÁLATA ÉS NYILVÁNTARTÁSA GML ADATCSERE FORMÁTUMBAN",
+      "section": "38",
+      "title": "38. §",
+      "content": "38. § (1) A természetben már megjelölt határponthoz képest a 2. melléklet szerinti megengedett eltérésen belül újabb határjel nem helyezhető el. (2) Földrészlethatár kitűzésére irányuló munkának minősül a földrészlethatáron létesítendő új építmény kitűzése is. (3) Ha a kitűzött határvonal helyzete a tényleges használattól a 2. mellékletben meghatározott értéknél nagyobb mértékben tér el, akkor a természetbeni használat szerinti határvonalat be kell mérni, annak helyét és meghatározó méreteit a kitűzési vázlaton a hatályos állapottól eltérő módon fel kell tüntetni. A kitűzött hatályos állapot és a természetbeni használat közötti területeltérést ki kell mutatni. (4) A földrészlethatár-kitűzési vázrajzon a természetben kitűzött pontok közötti távolságot kell feltüntetni."
+    },
+    {
+      "provision_ref": "s39",
+      "chapter": "I. Fejezet VÁLTOZÁSI ÁLLOMÁNY KÉSZÍTÉSE, VIZSGÁLATA ÉS NYILVÁNTARTÁSA GML ADATCSERE FORMÁTUMBAN",
+      "section": "39",
+      "title": "39. §",
+      "content": "39. § (1) A 4. § (4) bekezdés a) pontja szerinti földrészlethatár-kitűzési vázrajzon a térképi és a természetbeni állapot közötti eltérésnek megfelelő területrészt meg kell jelölni. (2) A határvonalak helyzetének ellenőrzése céljából végzett mérések, a részletmérés és a kitűzés eredményéről kitűzési vázlatot kell készíteni, melyet nyilvántartásba vételre vektoros formában és elektronikus okirattá alakítva, PDF formátumban is be kell nyújtani. A kitűzési vázlatot a 13. melléklet és a honlapon közzétett minta szerinti formában kell elkészíteni. (3) A földrészlethatár-kitűzési vázrajzot a 14. melléklet szerinti tartalommal, a honlapon közzétett minta szerint kell elkészíteni. (4) A 43. § szerinti dokumentációt a kitűzést követően tizenöt napon belül be kell nyújtani az ingatlanügyi hatóságnak."
+    },
+    {
+      "provision_ref": "s40",
+      "chapter": "I. Fejezet VÁLTOZÁSI ÁLLOMÁNY KÉSZÍTÉSE, VIZSGÁLATA ÉS NYILVÁNTARTÁSA GML ADATCSERE FORMÁTUMBAN",
+      "section": "40",
+      "title": "40. §",
+      "content": "40. § (1) Az Fttv. 14. § (8) bekezdése szerinti kitűzést a 37. §-ban meghatározottak figyelembevételével kell elvégezni. (2) A 12. mellékletben meghatározottakon túl a jegyzőkönyv tartalmazza a kitűzött földrészlet tulajdonosainak és a szomszédos földrészletek tulajdonosainak nevét, lakcímét, ingatlanuk helyrajzi számát, aláírásukat és egyetértő nyilatkozatukat a változás természetbeni állapottal összhangban történő ingatlan-nyilvántartási bejegyzéséről."
+    },
+    {
+      "provision_ref": "s41",
+      "chapter": "I. Fejezet VÁLTOZÁSI ÁLLOMÁNY KÉSZÍTÉSE, VIZSGÁLATA ÉS NYILVÁNTARTÁSA GML ADATCSERE FORMÁTUMBAN",
+      "section": "41",
+      "title": "41. §",
+      "content": "41. § Az Fttv. 14. alcímében meghatározott felmérési, térképezési vagy területszámítási hiba bejelentéséhez készített szakvéleménynek tartalmaznia kell a szakmai ténymegállapításokat, a szakvélemény készítőjének szakmai véleményét a hiba kijavítására vonatkozó javaslattal együtt, valamint az azt megalapozó műszaki dokumentációt."
+    },
+    {
+      "provision_ref": "s42",
+      "chapter": "I. Fejezet VÁLTOZÁSI ÁLLOMÁNY KÉSZÍTÉSE, VIZSGÁLATA ÉS NYILVÁNTARTÁSA GML ADATCSERE FORMÁTUMBAN",
+      "section": "42",
+      "title": "42. §",
+      "content": "42. § Amennyiben az igazságügyi földmérő és térképész szakértő szakértői tevékenysége során kitűzési tevékenységet is végez vagy az állami ingatlan-nyilvántartási térképi adatbázis tartalmát érintő szakértői véleményt készít, abban az esetben a szakvélemény mellékletét képező műszaki dokumentációt az elkészítést követő tizenöt napon belül köteles az illetékes ingatlanügyi hatóságnak nyilvántartásba vétel céljából benyújtani."
+    },
+    {
+      "provision_ref": "s43",
+      "chapter": "I. Fejezet VÁLTOZÁSI ÁLLOMÁNY KÉSZÍTÉSE, VIZSGÁLATA ÉS NYILVÁNTARTÁSA GML ADATCSERE FORMÁTUMBAN",
+      "section": "43",
+      "title": "43. §",
+      "content": "43. § (1) A változási állományhoz tartozó műszaki dokumentáció – a változás fajtájától és az alkalmazott mérési módszertől függően – a következő elemeket tartalmazza: a) műszaki leírás a 15. melléklet szerint, elektronikus okirattá alakított PDF formátumban, b) mérési jegyzőkönyvek elektronikus okirattá alakított PDF formátumban, c) mérési vázlat vektoros és elektronikus okirattá alakított PDF formátumban, d) amennyiben szükséges, a 24. § (7) bekezdésében meghatározott vázlat elektronikus okirattá alakított PDF formátumban, e) elektronikus okirattá alakított PDF formátumban elkészített koordinátajegyzék, amely külön bontásban tartalmazza a felhasznált és újonnan meghatározott alappontok, valamint a mért és meghatározott részletpontok pontszámait, EOV koordinátáit milliméter élességgel, valamint a méter élességgel meghatározott címkoordinátákat, f) változási állomány vektoros formátumban, és g) GNSS technológia alkalmazása esetén a földmérési és térinformatikai államigazgatási szerv által kiadott igazolás (a továbbiakban: GNSS igazolás) elektronikus okirattá alakított PDF formátumban. (2) Az (1) bekezdésben foglaltakon túl a közigazgatási egységek és fekvések határvonalának változásáról szóló változási állományhoz tartozó műszaki dokumentációnak – ha a változás több tömböt, teljes fekvést vagy teljes településrészt érint – az ingatlan-nyilvántartási adatok felhasználásával a következő munkarészeket is el kell készíteni: a) az áttekintő vázlatot a változással érintett területről és b) az önálló ingatlanok helyrajzi számozásáról és az alrészletek megjelöléséről szóló miniszteri rendeletben meghatározott azonosító jegyzéket. (3) Építmény megszüntetés és építmény – geometriáját nem érintő – fő rendeltetés szerinti jellegének változása esetén az (1) bekezdés szerinti mérési vázlat, koordináta jegyzék és mérési jegyzőkönyv készítése nem szükséges. (4) Az Országos Erdőállomány Adattárban erdőként nyilvántartott földrészletek esetében erdő művelésiág-változás ingatlan-nyilvántartási bejegyzéséhez szükséges változási állományhoz tartozó műszaki dokumentációnak nem tartalma az (1) bekezdés szerinti mérési vázlat és mérési jegyzőkönyv. Ez esetben a 8. §-ban meghatározott helyszíni mérések nem szükségesek, és a változási állományt az erdészeti hatóság által az Országos Erdőállomány Adattárból szolgáltatott vektoros állományból készíti el az ingatlanügyi hatóság."
+    },
+    {
+      "provision_ref": "s44",
+      "chapter": "I. Fejezet VÁLTOZÁSI ÁLLOMÁNY KÉSZÍTÉSE, VIZSGÁLATA ÉS NYILVÁNTARTÁSA GML ADATCSERE FORMÁTUMBAN",
+      "section": "44",
+      "title": "44. §",
+      "content": "44. § (1) Földrészlethatár kitűzése esetén a műszaki dokumentáció a következő elemeket tartalmazza: a) műszaki leírás a 15. melléklet szerint, elektronikus okirattá alakított PDF formátumban, b) mérési jegyzőkönyvek elektronikus okirattá alakított PDF formátumban, c) kitűzési vázlat vektoros és elektronikus okirattá alakított PDF formátumban, d) földrészlethatár-kitűzési vázrajz elektronikus okirattá alakított PDF formátumban, e) kitűzési jegyzőkönyv elektronikus okirattá alakított PDF formátumban, f) GNSS technológia alkalmazása esetén a GNSS igazolás elektronikus okirattá alakított PDF formátumban. (2) Használati megosztási vázrajz műszaki dokumentációja a következő elemeket tartalmazza: a) műszaki leírás a 15. melléklet szerint, elektronikus okirattá alakított PDF formátumban, b) mérési jegyzőkönyvek elektronikus okirattá alakított PDF formátumban, c) mérési vázlat vektoros és elektronikus okirattá alakított PDF formátumban, d) használati megosztási vázrajz elektronikus okirattá alakított PDF formátumban, e) elektronikus okirattá alakított PDF formátumban elkészített koordinátajegyzék, amely külön bontásban tartalmazza a felhasznált és újonnan meghatározott alappontok, valamint a mért és meghatározott részletpontok pontszámait, EOV koordinátáit milliméter élességgel, és f) GNSS technológia alkalmazása esetén a GNSS igazolás elektronikus okirattá alakított PDF formátumban. (3) Vezetékjog előzetes engedélyezése iránti kérelemhez készített vázlat esetében a műszaki dokumentáció a) a műszaki leírást a 15. melléklet szerint, elektronikus okirattá alakított PDF formátumban, és b) a vezetékjog előzetes engedélyezése iránti kérelemhez készített vázlatot elektronikus okirattá alakított PDF formátumban tartalmazza. (4) Az Fttv. 14. alcímében meghatározott felmérési, térképezési vagy területszámítási hiba bejelentéséhez készített szakvéleményhez tartozó műszaki dokumentáció az észlelt hiba jellegének megfelelően tartalmazza a) a bejelentő javaslatát tartalmazó, változási állomány előírásai szerint készített vektoros állományt, b) a vektoros mérési vázlatot, c) a munka jellegétől függően a területszámítást elektronikus okirattá alakított PDF formátumban, d) a mérési jegyzőkönyvet elektronikus okirattá alakított PDF formátumban, és e) GNSS technológia alkalmazása esetén a GNSS igazolást elektronikus okirattá alakított PDF formátumban. (5) Az alaprajz nyilvántartásba vételéhez elektronikus úton benyújtandó kérelemhez mellékelt műszaki dokumentáció a következő elemeket tartalmazza: a) műszaki leírást elektronikus okirattá alakított PDF formátumban, b) szintenkénti alaprajzot elektronikus okirattá alakított PDF formátumban és c) vektoros állományt. (6) Az (5) bekezdés c) pontja szerinti vektoros állomány a szintenkénti alaprajz rajzi részét tartalmazza EOV rendszerben. A vektoros állományt – a változás típusától függően – a 9. vagy 10. melléklet 2. pontja szerinti tartalommal alpontonként elkülönülten megjeleníthető rétegben kell elkészíteni úgy, hogy az állami ingatlan-nyilvántartási térképi adatbázisban térképezett vagy előzetes nyilvántartásba vett épület kontúrjára a megengedett eltérésen belül illeszkedjen. (7) Az új részletpontok pontszámai a műszaki dokumentáción belül egyediek. Egy részletpont pontszámának a műszaki dokumentáció valamennyi munkarészében azonosnak kell lennie. (8) A műszaki dokumentáció része az Fttv. 28. § (1) bekezdésében meghatározott megbízólevél elektronikus okirattá alakított PDF formátumban."
+    },
+    {
+      "provision_ref": "s45",
+      "chapter": "I. Fejezet VÁLTOZÁSI ÁLLOMÁNY KÉSZÍTÉSE, VIZSGÁLATA ÉS NYILVÁNTARTÁSA GML ADATCSERE FORMÁTUMBAN",
+      "section": "45",
+      "title": "45. §",
+      "content": "45. § (1) A változási állományok, valamint a 4. § (4) bekezdésében meghatározott vázrajzok, vázlatok és alaprajzok (ezen alcím alkalmazásában a továbbiakban együtt: változási állományok) nyilvántartásba vagy előzetes nyilvántartásba vételére irányuló kérelmet az ingatlan-nyilvántartás vezetését támogató informatikai rendszer ügyintézési felületén keresztül, földmérési és térképészeti tevékenység végzésére jogosult nyújtja be. (2) A nyilvántartásba vagy előzetes nyilvántartásba vétel iránti kérelem benyújtásának feltétele a) a földmérési munkát végző és a minőségtanúsító személy jogosultságának megléte, b) az Fttv. 28. § (3) bekezdése szerinti minőségtanúsítás, c) a 4. § (1)–(3) bekezdésében meghatározott változási állományok esetén az adatszolgáltatás során szolgáltatott állományból készített és az adatszolgáltatáskor kiadott állomány adatformátumának megfelelő változási állomány, valamint d) az adatszolgáltatási és a vizsgálati igazgatási szolgáltatási díj megfizetése. (3) A földmérési szempontú vizsgálat során a) az alappont sűrítésre és a részletmérésre vonatkozó előírások betartását, b) a műszaki dokumentáció e rendeletben meghatározott alaki és tartalmi követelményeinek való megfelelőségét, c) a területszámítás és a helyrajzi számozás helyességét, d) a változási állomány geometriai és topológiai helyességét, az adatbázisba való beilleszthetőségét, e) kettős munkarész készítése esetén az új alaptérkép szerinti állapot szerint elkészített műszaki dokumentációt, valamint f) a leadott munkarészek összhangját kell vizsgálni."
+    },
+    {
+      "provision_ref": "s46",
+      "chapter": "I. Fejezet VÁLTOZÁSI ÁLLOMÁNY KÉSZÍTÉSE, VIZSGÁLATA ÉS NYILVÁNTARTÁSA GML ADATCSERE FORMÁTUMBAN",
+      "section": "46",
+      "title": "46. §",
+      "content": "46. § (1) A 4. § (4) bekezdés c) pontjában meghatározott, vezetékjog előzetes engedélyezése iránti kérelemhez készített vázlat és a 43. § (4) bekezdése szerint készült változási állomány esetében az ingatlanügyi hatóság kizárólag a vázlat vagy változási állomány állami alapadat tartalmának az állami ingatlan-nyilvántartási térképi adatbázis tartalmával való egyezőségét vizsgálja. (2) Termőföldet érintő változás esetén a műszaki dokumentációt földminősítési szempontból is vizsgálni kell. (3) A vizsgálat során feltárt hibák javítására irányuló hiánypótlási felhívást a minőséget tanúsító személy részére is meg kell küldeni."
+    },
+    {
+      "provision_ref": "s47",
+      "chapter": "I. Fejezet VÁLTOZÁSI ÁLLOMÁNY KÉSZÍTÉSE, VIZSGÁLATA ÉS NYILVÁNTARTÁSA GML ADATCSERE FORMÁTUMBAN",
+      "section": "47",
+      "title": "47. §",
+      "content": "47. § (1) A 45. § (3) és a 46. § (2) bekezdése szerinti vizsgálatot követően, amennyiben a változási állomány megfelel a jogszabályi követelményeknek, az ingatlanügyi hatóság a 4. § (1)–(3) bekezdésében meghatározott változási állományok esetében változási vázrajzot generál. (2) A változási vázrajz első része tartalmazza a) a változási állományt készítő földmérő vagy földmérési vállalkozás megnevezését, székhelyét és a munkaszámot, b) a változási állományt készítő földmérő igazolványa számát, valamint ingatlanrendező földmérő minősítésének számát, c) amennyiben a változási állomány készítőjének nincs ingatlanrendező földmérő minősítése, akkor a minőségtanúsító ingatlanrendező földmérő nevét és minősítésének számát, d) a változással érintett település megnevezését és a fekvés megjelölését, e) az ingatlan-nyilvántartási célú földmérési adatszolgáltatás iktatószámát, f) a „VÁLTOZÁSI VÁZRAJZ” feliratot, g) a változással érintett ingatlanok helyrajzi számát, valamint a 4. § (1)–(3) bekezdésében meghatározott változás fajtáját. (3) A változási vázrajz második része a rajzi rész, mely tartalmazza a) a változással érintett földrészletek és környezetének térképmásolatát, b) a megszűnő objektumokat kettős-, a feliratokat és jelkulcsokat szimpla áthúzással, c) az újonnan keletkező objektumokat, feliratokat és jelkulcsokat vastag kiemeléssel, illetve joggal, ténnyel vagy jogi jelleggel érintett területrészek határait 0,5 mm vastagságú, hosszú, szaggatott vonallal kell ábrázolni, d) a méréssel pontosított címkoordináták jelkulccsal történő ábrázolását, valamint pontszám megírását, e) a vázrajz méretarányát tájékoztató jelleggel, f) az „A méretarány tájékoztató jellegű, a vázrajz méretek levételére nem használható!” feliratot. (4) A változási vázrajz harmadik része tartalmazza a változás fajtájától függően a 18. §-ban meghatározott területkimutatás valamelyikét, továbbá a címkoordinátákat táblázatos formában helyrajzi szám szerinti bontásban, a pontszámok sorrendjében. (5) A változási vázrajz negyedik része tartalmazza a) a változás fajtájától függően a 48. §-ban meghatározott záradékszöveget vagy szövegeket, b) szükség esetén a megelőző vagy érvénytelenítendő vázrajz iktatószámára történő hivatkozást, c) a záradékolás helyét és időpontját, valamint a záradékoló ingatlanügyi hatóság nevét, d) a záradékoló nevét és ingatlanrendező földmérő minősítésének számát, e) elektronikus hitelesítést. (6) A változási vázrajz minden oldala tartalmazza a változási állomány előzetes nyilvántartásba vételére irányuló eljárás iktatószámát."
+    },
+    {
+      "provision_ref": "s48",
+      "chapter": "I. Fejezet VÁLTOZÁSI ÁLLOMÁNY KÉSZÍTÉSE, VIZSGÁLATA ÉS NYILVÁNTARTÁSA GML ADATCSERE FORMÁTUMBAN",
+      "section": "48",
+      "title": "48. §",
+      "content": "48. § (1) Az ingatlanügyi hatóság a 47. §-ban meghatározott változási vázrajzot „A változási vázrajz alapjául szolgáló … számon iktatott műszaki dokumentáció az ingatlan-nyilvántartási célú földmérési és térképészeti tevékenység részletes szabályairól szóló miniszteri rendelet előírásainak megfelel.” záradékszöveggel látja el. Ezen felül a 4. § (1) bekezdés a) pontja szerinti változási állomány esetében az „Ez a változási vázrajz megfelel a......... törvényben/rendeletben foglaltaknak.” záradékkal is ellátja, ahol a változást megalapozó jogszabály címét kell feltüntetni. Egymásra épülő változás esetén a később benyújtott változási állomány tekintetében a „Megelőzi az.../... iktatószámú változási vázrajz átvezetése.” záradékot is rávezeti az ingatlanügyi hatóság. (2) A (3) bekezdés kivételével, ha a változási vázrajz termőföldet érint, akkor az ingatlanügyi hatóság a következő földminősítési záradékkal is ellátja a változási vázrajzot: „A művelési ág és a minőségi osztály megjelölése és ábrázolása, a kataszteri tiszta jövedelem számítása helyes, az adatok a földminősítési eljárás eredményének megfelelően kerültek feltüntetésre.” (3) Ha a változási vázrajz olyan termőföldet érint, amelyen földminősítési mintatér is található, akkor az ingatlanügyi hatóság a „A művelési ág és a minőségi osztály megjelölése és ábrázolása, a kataszteri tiszta jövedelem számítása, valamint a földminősítési mintaterek feltüntetése helyes, az adatok a földminősítési eljárás eredményének megfelelően kerültek feltüntetésre.” földminősítési záradékkal is ellátja a vázrajzot. (4) Az (1)–(3) bekezdésben meghatározott záradékok a záradékolást követő egy évig érvényesek. (5) Ha a záradék érvényességi idején belül az ingatlan-nyilvántartási változásbejegyzésre már korábban benyújtott változási állománnyal érintett földrészletek adatai időközben megváltoztak, akkor – a változásbejegyzés előtt – a változás kezelése az ingatlanügyi hatóság feladata."
+    },
+    {
+      "provision_ref": "s49",
+      "chapter": "I. Fejezet VÁLTOZÁSI ÁLLOMÁNY KÉSZÍTÉSE, VIZSGÁLATA ÉS NYILVÁNTARTÁSA GML ADATCSERE FORMÁTUMBAN",
+      "section": "49",
+      "title": "49. §",
+      "content": "49. § (1) A változási vázrajz erre irányuló kérelem esetén újra záradékolható, ha a változási vázrajz változás előtti adatai megegyeznek a hatályos ingatlan-nyilvántartási adatokkal és a változási vázrajz alapjául szolgáló változási állományt még nem törölték az előzetes nyilvántartásból. Ebben az esetben a változási vázrajzot az „A záradék az újrazáradékolás keltezésétől számított egy évig érvényes.” záradékszöveggel kell ellátni. (2) Érvényes záradékkal rendelkező változási vázrajz alapját képező változási állomány előzetes nyilvántartásból való törlését a) bírósági végzés alapján készített változási állomány esetén a bíróság, b) kisajátítási dokumentáció esetén a kisajátítás megrendelője, c) a változási állomány elkészítésének megbízója, vagy d) amennyiben az nem közérdekű használati jog bejegyzéséhez készült, az ingatlan tulajdonosa kérheti. (3) A (2) bekezdés szerint törölt változási állományokból generált változási vázrajz záradéka az előzetes nyilvántartásból való törléssel egyidejűleg érvényét veszti."
+    },
+    {
+      "provision_ref": "s50",
+      "chapter": "I. Fejezet VÁLTOZÁSI ÁLLOMÁNY KÉSZÍTÉSE, VIZSGÁLATA ÉS NYILVÁNTARTÁSA GML ADATCSERE FORMÁTUMBAN",
+      "section": "50",
+      "title": "50. §",
+      "content": "50. § (1) Az ingatlanügyi hatóság a 48. § (1) bekezdésében meghatározott záradékolással egyidejűleg a változási állomány szerinti változásokat az ingatlan-nyilvántartás vezetését támogató informatikai rendszerben előzetes nyilvántartásba veszi. (2) A 48. § (1) és (2) bekezdése szerinti vizsgálatot követően, ha a műszaki dokumentáció megfelel a jogszabályi követelményeknek, az ingatlanügyi hatóság a 4. § (4) bekezdésében meghatározott vázrajzot, vázlatot vagy alaprajzot nyilvántartásba veszi. (3) Azonos kiinduló adatok felhasználásával különböző tartalmú változási állományokat a) a 4. § (3) bekezdés b) és c) pontjában meghatározott változási állományok, illetve b) folyamatban lévő bírósági ügyek esetében – a bírósági végzés egyidejű csatolásával – lehet benyújtani. (4) A változási állomány szerinti előzetes változás térképi átvezetése az ingatlan-nyilvántartási bejegyzés véglegessé válásával egyidejűleg válik véglegessé a térképi adatbázisban. (5) A (3) bekezdés b) pontjában meghatározott esetben a változási vázrajzot a „Véglegessé válásával érvényteleníti a(z).../... iktatószámú vázrajzot.” záradékszöveggel kell ellátni. Ezen változási állományokat egyidejűleg kell nyilvántartani. (6) Az ingatlanügyi hatóság törli az előzetes nyilvántartásból a változási állományt, amennyiben az abból generált változási vázrajz szerinti változás átvezetésére – a záradék érvényességi idején belül – ingatlan-nyilvántartási vagy újrazáradékolási kérelmet nem nyújtottak be. (7) Amennyiben a változási vázrajz érvényességének ideje alatt olyan hatósági vagy bírósági eljárást indítottak, melyben a változási vázrajz tartalmát figyelembe kell venni és a hatósági vagy bírósági eljárás végleges lezárultát megelőzően lejár a változási vázrajz érvényessége, abban az esetben a érvényességi idő lejártáról az ingatlanügyi hatóság tájékoztatja az érintett hatóságot vagy bíróságot és megkéri az állásfoglalását a változási vázrajz előzetes nyilvántartásból való törölhetőségéről. Az ingatlanügyi hatóság a hatóság vagy bíróság állásfoglalása alapján törli a változási állományt az előzetes nyilvántartásból vagy újrazáradékolja a változási vázrajzot. (8) A (6) és (7) bekezdés és a 49. § (2) bekezdése szerinti törléssel egyidejűleg a törléssel érintett változási állomány adataiból kiindulva készített – ráépülő – és előzetes nyilvántartásba vett változási állományt is törli az előzetes térképi nyilvántartásból az ingatlanügyi hatóság. (9) Az állami ingatlan-nyilvántartási térképi adatbázis változásvezetésének általános követelményei: a) a változások az állami ingatlan-nyilvántartási térképi adatbázisában folyamatosan, időrendi sorrendben nyomon követhetők legyenek, valamint b) az előzetesen és véglegesen átvezetett változások esetén a változás előtti állapot bármikor visszaállítható legyen."
+    },
+    {
+      "provision_ref": "s51",
+      "chapter": "I. Fejezet VÁLTOZÁSI ÁLLOMÁNY KÉSZÍTÉSE, VIZSGÁLATA ÉS NYILVÁNTARTÁSA GML ADATCSERE FORMÁTUMBAN",
+      "section": "51",
+      "title": "51. §",
+      "content": "51. § (1) Földmérési célú adatszolgáltatás esetén a metaadatokat PDF formátumban előállított elektronikus okiratként kell kiadni. (2) Az (1) bekezdésben meghatározott elektronikus okirat tartalmazza: 1. az adatkészlet elnevezését, 2. az eredeti adatkészlet előállítása során alkalmazott szabályozást, 3. az eredeti adatforrás vetületi rendszerét, 4. az eredeti adatforrás méretarányát, 5. az adat típusát, 6. a szolgáltatási formátumát, 7. az adatkészlet előállításának módszerét, 8. az adatkészlet vetületi rendszerét, 9. a forgalomba helyezés vagy forgalomba adás évét, 10. a felhasználási korlátozásokat, 11. a hozzáférés és használat feltételeit, 12. az adatállomány nyelvét, 13. az adatállomány kiterjedését (maximális és minimális Y és X koordinátát EOV-ban), 14. a kulcsszavakat, 15. az adatszolgáltató nevét, 16. az adatszolgáltató címét, 17. az adatszolgáltató internetes elérhetőségét. (3) A térképmásolatok kiadása esetén a (2) bekezdés szerinti metaadatok közül a 2–5. pontban meghatározottakat kell a térképmásolaton feltüntetni."
+    },
+    {
+      "provision_ref": "s52",
+      "chapter": "II. Fejezet",
+      "section": "52",
+      "title": "52. §",
+      "content": "52. §"
+    },
+    {
+      "provision_ref": "s53",
+      "chapter": "II. Fejezet",
+      "section": "53",
+      "title": "53. §",
+      "content": "53. §"
+    },
+    {
+      "provision_ref": "s54",
+      "chapter": "II. Fejezet",
+      "section": "54",
+      "title": "54. §",
+      "content": "54. §"
+    },
+    {
+      "provision_ref": "s55",
+      "chapter": "II. Fejezet",
+      "section": "55",
+      "title": "55. §",
+      "content": "55. §"
+    },
+    {
+      "provision_ref": "s56",
+      "chapter": "II. Fejezet",
+      "section": "56",
+      "title": "56. §",
+      "content": "56. §"
+    },
+    {
+      "provision_ref": "s57",
+      "chapter": "II. Fejezet",
+      "section": "57",
+      "title": "57. §",
+      "content": "57. §"
+    },
+    {
+      "provision_ref": "s58",
+      "chapter": "II. Fejezet",
+      "section": "58",
+      "title": "58. §",
+      "content": "58. §"
+    },
+    {
+      "provision_ref": "s59",
+      "chapter": "II. Fejezet",
+      "section": "59",
+      "title": "59. §",
+      "content": "59. §"
+    },
+    {
+      "provision_ref": "s60",
+      "chapter": "II. Fejezet",
+      "section": "60",
+      "title": "60. §",
+      "content": "60. §"
+    },
+    {
+      "provision_ref": "s61",
+      "chapter": "II. Fejezet",
+      "section": "61",
+      "title": "61. §",
+      "content": "61. §"
+    },
+    {
+      "provision_ref": "s62",
+      "chapter": "II. Fejezet",
+      "section": "62",
+      "title": "62. §",
+      "content": "62. §"
+    },
+    {
+      "provision_ref": "s63",
+      "chapter": "II. Fejezet",
+      "section": "63",
+      "title": "63. §",
+      "content": "63. §"
+    },
+    {
+      "provision_ref": "s64",
+      "chapter": "II. Fejezet",
+      "section": "64",
+      "title": "64. §",
+      "content": "64. §"
+    },
+    {
+      "provision_ref": "s65",
+      "chapter": "II. Fejezet",
+      "section": "65",
+      "title": "65. §",
+      "content": "65. §"
+    },
+    {
+      "provision_ref": "s66",
+      "chapter": "II. Fejezet",
+      "section": "66",
+      "title": "66. §",
+      "content": "66. §"
+    },
+    {
+      "provision_ref": "s67",
+      "chapter": "II. Fejezet",
+      "section": "67",
+      "title": "67. §",
+      "content": "67. §"
+    },
+    {
+      "provision_ref": "s68",
+      "chapter": "II. Fejezet",
+      "section": "68",
+      "title": "68. §",
+      "content": "68. §"
+    },
+    {
+      "provision_ref": "s69",
+      "chapter": "II. Fejezet",
+      "section": "69",
+      "title": "69. §",
+      "content": "69. §"
+    },
+    {
+      "provision_ref": "s70",
+      "chapter": "II. Fejezet",
+      "section": "70",
+      "title": "70. §",
+      "content": "70. §"
+    },
+    {
+      "provision_ref": "s71",
+      "chapter": "II. Fejezet",
+      "section": "71",
+      "title": "71. §",
+      "content": "71. §"
+    },
+    {
+      "provision_ref": "s72",
+      "chapter": "II. Fejezet",
+      "section": "72",
+      "title": "72. §",
+      "content": "72. §"
+    },
+    {
+      "provision_ref": "s73",
+      "chapter": "II. Fejezet",
+      "section": "73",
+      "title": "73. §",
+      "content": "73. §"
+    },
+    {
+      "provision_ref": "s74",
+      "chapter": "II. Fejezet",
+      "section": "74",
+      "title": "74. §",
+      "content": "74. §"
+    },
+    {
+      "provision_ref": "s75",
+      "chapter": "II. Fejezet",
+      "section": "75",
+      "title": "75. §",
+      "content": "75. §"
+    },
+    {
+      "provision_ref": "s76",
+      "chapter": "II. Fejezet",
+      "section": "76",
+      "title": "76. §",
+      "content": "76. §"
+    },
+    {
+      "provision_ref": "s77",
+      "chapter": "II. Fejezet",
+      "section": "77",
+      "title": "77. §",
+      "content": "77. §"
+    },
+    {
+      "provision_ref": "s78",
+      "chapter": "II. Fejezet",
+      "section": "78",
+      "title": "78. §",
+      "content": "78. §"
+    },
+    {
+      "provision_ref": "s79",
+      "chapter": "II. Fejezet",
+      "section": "79",
+      "title": "79. §",
+      "content": "79. §"
+    },
+    {
+      "provision_ref": "s80",
+      "chapter": "II. Fejezet",
+      "section": "80",
+      "title": "80. §",
+      "content": "80. §"
+    },
+    {
+      "provision_ref": "s81",
+      "chapter": "II. Fejezet",
+      "section": "81",
+      "title": "81. §",
+      "content": "81. §"
+    },
+    {
+      "provision_ref": "s82",
+      "chapter": "II. Fejezet",
+      "section": "82",
+      "title": "82. §",
+      "content": "82. §"
+    },
+    {
+      "provision_ref": "s83",
+      "chapter": "II. Fejezet",
+      "section": "83",
+      "title": "83. §",
+      "content": "83. §"
+    },
+    {
+      "provision_ref": "s84",
+      "chapter": "II. Fejezet",
+      "section": "84",
+      "title": "84. §",
+      "content": "84. §"
+    },
+    {
+      "provision_ref": "s85",
+      "chapter": "II. Fejezet",
+      "section": "85",
+      "title": "85. §",
+      "content": "85. §"
+    },
+    {
+      "provision_ref": "s86",
+      "chapter": "II. Fejezet",
+      "section": "86",
+      "title": "86. §",
+      "content": "86. §"
+    },
+    {
+      "provision_ref": "s87",
+      "chapter": "II. Fejezet",
+      "section": "87",
+      "title": "87. §",
+      "content": "87. §"
+    },
+    {
+      "provision_ref": "s88",
+      "chapter": "II. Fejezet",
+      "section": "88",
+      "title": "88. §",
+      "content": "88. §"
+    },
+    {
+      "provision_ref": "s89",
+      "chapter": "II. Fejezet",
+      "section": "89",
+      "title": "89. §",
+      "content": "89. §"
+    },
+    {
+      "provision_ref": "s90",
+      "chapter": "II. Fejezet",
+      "section": "90",
+      "title": "90. §",
+      "content": "90. §"
+    },
+    {
+      "provision_ref": "s91",
+      "chapter": "II. Fejezet",
+      "section": "91",
+      "title": "91. §",
+      "content": "91. §"
+    },
+    {
+      "provision_ref": "s92",
+      "chapter": "II. Fejezet",
+      "section": "92",
+      "title": "92. §",
+      "content": "92. §"
+    },
+    {
+      "provision_ref": "s93",
+      "chapter": "II. Fejezet",
+      "section": "93",
+      "title": "93. §",
+      "content": "93. §"
+    },
+    {
+      "provision_ref": "s94",
+      "chapter": "II. Fejezet",
+      "section": "94",
+      "title": "94. §",
+      "content": "94. §"
+    },
+    {
+      "provision_ref": "s95",
+      "chapter": "II. Fejezet",
+      "section": "95",
+      "title": "95. §",
+      "content": "95. §"
+    },
+    {
+      "provision_ref": "s96",
+      "chapter": "II. Fejezet",
+      "section": "96",
+      "title": "96. §",
+      "content": "96. §"
+    },
+    {
+      "provision_ref": "s97",
+      "chapter": "II. Fejezet",
+      "section": "97",
+      "title": "97. §",
+      "content": "97. §"
+    },
+    {
+      "provision_ref": "s98",
+      "chapter": "II. Fejezet",
+      "section": "98",
+      "title": "98. §",
+      "content": "98. §"
+    },
+    {
+      "provision_ref": "s99",
+      "chapter": "II. Fejezet",
+      "section": "99",
+      "title": "99. §",
+      "content": "99. §"
+    },
+    {
+      "provision_ref": "s100",
+      "chapter": "II. Fejezet",
+      "section": "100",
+      "title": "100. §",
+      "content": "100. §"
+    },
+    {
+      "provision_ref": "s101",
+      "chapter": "II. Fejezet",
+      "section": "101",
+      "title": "101. §",
+      "content": "101. §"
+    },
+    {
+      "provision_ref": "s102",
+      "chapter": "II. Fejezet",
+      "section": "102",
+      "title": "102. §",
+      "content": "102. §"
+    },
+    {
+      "provision_ref": "s103",
+      "chapter": "II. Fejezet",
+      "section": "103",
+      "title": "103. §",
+      "content": "103. §"
+    },
+    {
+      "provision_ref": "s104",
+      "chapter": "II. Fejezet",
+      "section": "104",
+      "title": "104. §",
+      "content": "104. §"
+    },
+    {
+      "provision_ref": "s105",
+      "chapter": "II. Fejezet",
+      "section": "105",
+      "title": "105. §",
+      "content": "105. §"
+    },
+    {
+      "provision_ref": "s106",
+      "chapter": "II. Fejezet",
+      "section": "106",
+      "title": "106. §",
+      "content": "106. §"
+    },
+    {
+      "provision_ref": "s107",
+      "chapter": "II. Fejezet",
+      "section": "107",
+      "title": "107. §",
+      "content": "107. §"
+    },
+    {
+      "provision_ref": "s108",
+      "chapter": "II. Fejezet",
+      "section": "108",
+      "title": "108. §",
+      "content": "108. §"
+    },
+    {
+      "provision_ref": "s109",
+      "chapter": "II. Fejezet",
+      "section": "109",
+      "title": "109. §",
+      "content": "109. §"
+    },
+    {
+      "provision_ref": "s110",
+      "chapter": "II. Fejezet",
+      "section": "110",
+      "title": "110. §",
+      "content": "110. §"
+    },
+    {
+      "provision_ref": "s111",
+      "chapter": "II. Fejezet",
+      "section": "111",
+      "title": "111. §",
+      "content": "111. §"
+    },
+    {
+      "provision_ref": "s112",
+      "chapter": "II. Fejezet",
+      "section": "112",
+      "title": "112. §",
+      "content": "112. §"
+    },
+    {
+      "provision_ref": "s113",
+      "chapter": "II. Fejezet",
+      "section": "113",
+      "title": "113. §",
+      "content": "113. §"
+    },
+    {
+      "provision_ref": "s114",
+      "chapter": "III. Fejezet ZÁRÓ RENDELKEZÉSEK",
+      "section": "114",
+      "title": "114. §",
+      "content": "114. § (1) Ez a rendelet – a (2) bekezdésben foglalt kivétellel – a kihirdetését követő napon lép hatályba. (2) Az I. Fejezet, valamint a 124. § az e rendelet kihirdetését követő harmadik napon lép hatályba."
+    },
+    {
+      "provision_ref": "s115",
+      "chapter": "III. Fejezet ZÁRÓ RENDELKEZÉSEK",
+      "section": "115",
+      "title": "115. §",
+      "content": "115. § E rendeletet a hatálybalépésekor folyamatban levő eljárások során is alkalmazni kell."
+    },
+    {
+      "provision_ref": "s116",
+      "chapter": "III. Fejezet ZÁRÓ RENDELKEZÉSEK",
+      "section": "116",
+      "title": "116. §",
+      "content": "116. § (1) Az ingatlan-nyilvántartási célú földmérési és térképészeti tevékenység részletes szabályairól szóló 8/2018. (VI. 29.) AM rendelet (a továbbiakban: AM rendelet) vagy a II. Fejezet szerint elkészített és az I. Fejezet hatálybalépését megelőzően az ingatlanügyi hatósághoz záradékolásra vagy nyilvántartásba vételre benyújtott vázrajzokkal és az AM rendelet vagy a II. Fejezet szerinti adatszolgáltatásokkal kapcsolatos, az I. Fejezet hatálybalépéséig le nem zárult eljárásokat az I. Fejezet hatálybalépését követően az ingatlanügyi hatóság hivatalból lefolytatja. (2) Az AM rendelet vagy a II. Fejezet szerint vázrajzkészítéshez kiadott, de fel nem használt adatokat az I. Fejezet hatálybalépését követően az ingatlanügyi hatóság kérelemre, térítésmentesen, az I. Fejezet szerinti változási állomány, vázrajz, vázlat vagy alaprajz készítéséhez alkalmas adatokra cseréli."
+    },
+    {
+      "provision_ref": "s117",
+      "chapter": "III. Fejezet ZÁRÓ RENDELKEZÉSEK",
+      "section": "117",
+      "title": "117. §",
+      "content": "117. § Ez a rendelet a belső piaci szolgáltatásokról szóló, 2006. december 12-i 2006/123/EK európai parlamenti és tanácsi irányelvnek való megfelelést szolgálja."
+    },
+    {
+      "provision_ref": "s118",
+      "chapter": "III. Fejezet ZÁRÓ RENDELKEZÉSEK",
+      "section": "118",
+      "title": "118. §",
+      "content": "118. §"
+    },
+    {
+      "provision_ref": "s119",
+      "chapter": "III. Fejezet ZÁRÓ RENDELKEZÉSEK",
+      "section": "119",
+      "title": "119. §",
+      "content": "119. §"
+    },
+    {
+      "provision_ref": "s120",
+      "chapter": "III. Fejezet ZÁRÓ RENDELKEZÉSEK",
+      "section": "120",
+      "title": "120. §",
+      "content": "120. §"
+    },
+    {
+      "provision_ref": "s121",
+      "chapter": "III. Fejezet ZÁRÓ RENDELKEZÉSEK",
+      "section": "121",
+      "title": "121. §",
+      "content": "121. §"
+    },
+    {
+      "provision_ref": "s122",
+      "chapter": "III. Fejezet ZÁRÓ RENDELKEZÉSEK",
+      "section": "122",
+      "title": "122. §",
+      "content": "122. §"
+    },
+    {
+      "provision_ref": "s123",
+      "chapter": "III. Fejezet ZÁRÓ RENDELKEZÉSEK",
+      "section": "123",
+      "title": "123. §",
+      "content": "123. §"
+    },
+    {
+      "provision_ref": "s124",
+      "chapter": "III. Fejezet ZÁRÓ RENDELKEZÉSEK",
+      "section": "124",
+      "title": "124. §",
+      "content": "124. § Hatályát veszti a) a II. Fejezet, b) a 16–41. melléklet."
+    },
+    {
+      "provision_ref": "s1mellklet",
+      "chapter": "III. Fejezet ZÁRÓ RENDELKEZÉSEK",
+      "section": "1. melléklet",
+      "title": "1. melléklet",
+      "content": "1. melléklet az 5/2026. (XII. 22.) VTM rendelethez PONTKÓDOKaz ingatlan-nyilvántartási térképi adatbázisban A pont Az állandósítás Határpont Sorszám kódja módja kódja jellege kódja megjegyzés rendűsége karakterhelyek 1. (2.) 2. (3.) 3. (4.) A B C D E F G H 1. ALAPPONTOK 1.1. Vízszintes alappontok 1.1.1. OGPSH 20 1.1.2. I–III. rendű 5 1.1.3. IV. rendű 1 1.1.4. V. rendű 2 1.1.5. felmérési, földi 3 1.1.6. felmérési, fotós 4 ideiglenes jelölés 0 kő 1 kő, halom 2 vb. mérőtorony 3 templomtorony 4 vasszekrény 5 gyárkémény 6 egyéb 7 csap, szeg 8 egyéb felszíni 9 nem határpont 0 államhatár pont 1 megyehatár pont 2 községhatár pont 3 fekvéshatár pont 4 földrészlet határpont 5 egyéb részletpont 6 1.2. Magassági alappontok 1.2.1. gravimetriai alappont 6 0 0 1.2.2. kéregmozgási 6 föld alatti jel 0 1.2.3. I. rendű 7 1.2.4. II. rendű 8 1.2.5. III. rendű 9 1.2.6. IV. rendű 10 1.2.7. építményben lévő I. rendű alappont 11 1.2.8. építményben lévő II. rendű alappont 12 1.2.9. építményben lévő III. rendű alappont 13 1.2.10. építményben lévő VI. rendű alappont 14 1.2.11. integrált geodéziai pont 15 kőben gomb 1 csap 2 tárcsa 3 gomb 4 egyéb 5 Balti 1 EOMA 2 A pont Az állandósítás Határpont Sorszám kódja módja kódja jellege kódja megjegyzés rendűsége karakterhelyek 1–2. 3. 4. A B C D E F G H 2. RÉSZLETPONTOK 2.1. Vízszintes részletpontok 2.1.1. Numerikus részletpontok 1. I. rendű a) újfelmérés 31 b) digitális átalakítás 36 2. II. rendű a) újfelmérés 32 b) digitális átalakítás 37 3. III. rendű a) újfelmérés 33 b) digitális átalakítás 38 4. IV. rendű a) újfelmérés 34 b) digitális átalakítás 39 5. V. rendű 35 terepen nem jelölt 1 ideiglenes jelölés 2 építmény domináns pontja 3 kő 4 csap 5 festés 6 szeg 7 határdomb 8 egyéb azonosító jelölés 9 államhatár pont 1 megyehatár pont 2 községhatár pont 3 fekvéshatár pont 4 földrészlet határpont 5 egyéb részletpont 6 2.1.2. Grafikus (digitalizált) részletpontok 1. I. rendű 41 2. II. rendű 42 3. III. rendű 43 4. IV. rendű 44 terepen nem jelölt 1 építmény domináns pontja 3 kő 4 csap 5 határdomb 8 egyéb azonosító jelölés 9 államhatár pont 1 megyehatár pont 2 községhatár pont 3 fekvéshatár pont 4 földrészlet határpont 5 egyéb részletpont 6 5. V. rendű 45 terepen nem jelölt 1 6 2.1.3. Elméleti részletpontok 1. páros pontokból 51 2. egyéb elméleti 52 terepen nem jelölt 1 államhatár pont 1 megyehatár pont 2 községhatár pont 3 fekvéshatár pont 4 földrészlet határpont 5 egyéb részletpont 6 3. jelkulcs beszúrási pontja 53 terepen nem jelölt 1 1 4. címkoordináta 54 4.1. terepen nem jelölt 1 generált pont 1 4.2. mérésből levezetett 2 5. létrehozáskor nem kódolt részletpont 55 nem meghatározható 1 részletpont 1 generált 2.2. Magassági részletpontok 2.2.1. Mért részletpontok 2.2.1.1. Balti alapszint 1. I. rendű a) belterületen M1 61 b) külterületen M1 66 2. II. rendű a) belterületen M1 62 b) külterületen M1 67 3. III. rendű a) belterületen M1 63 b) külterületen M1 68 állandósított vízszintes alappont 4 egyéb azonosító jelölés 9 megyehatár pont 2 községhatár pont 3 fekvéshatár pont 4 földrészlet határpont 5 egyéb részletpont 6 2.2.1.2. EOMA 1. I. rendű a) belterületen M1 71 b) külterületen M1 76 2. II. rendű a) belterületen M1 72 b) külterületen M1 77 3. III. rendű a) belterületen M1 73 b) külterületen M1 78 állandósított vízszintes alappont 4 egyéb azonosító jelölés 9 megyehatár pont 2 községhatár pont 3 fekvéshatár pont 4 földrészlet határpont 5 egyéb részletpont 6 2.2.2. Grafikus részletpontok 2.2.2.1. Balti alapszint 1. fő- és alapszintvonal 81 1 0 2. mellékszintvonal (felező, negyedelő) 82 1 0 3. domborzati idom 83 1 0 4. kótált pont 84 1 0 2.2.2.2. EOMA 1. fő- és alapszintvonal 91 1 0 2. mellékszintvonal (felező, negyedelő) 92 1 0 3. domborzati idom 93 1 0 4. kótált pont 94 1 0"
+    },
+    {
+      "provision_ref": "s2mellklet",
+      "chapter": "III. Fejezet ZÁRÓ RENDELKEZÉSEK",
+      "section": "2. melléklet",
+      "title": "2. melléklet",
+      "content": "2. melléklet az 5/2026. (XII. 22.) VTM rendelethez Megengedett eltérések A térképi és természetbeni állapotot azonosnak kell tekinteni és a terepi munkához a természetbeni állapotot, az irodai feldolgozáshoz a térképi állapotot, valamint a nyilvántartott területi adatokat kell kiinduló adatként elfogadni, ha: a) a numerikus módon felmért területen a térképi és természetbeni állapot között az eltérés nem haladja meg aa) a szabatosan megjelölt földrészlethatár helyzetében a ± 0,1 métert, ab) szabatosan meg nem jelölt földrészlethatár helyzetében a ± 0,2 métert, b) a földrészletről korábbi földmérési munkarészekben számszerű mérési vagy kitűzési adatok állnak rendelkezésre, az eredeti számszerű méretek és az ellenőrző méretek közötti eltérés nem nagyobb ± 0,3 méternél, c) az EOV rendszerű földmérési alaptérkép terepi kiegészítő mérések nélküli digitális átalakításával készült térképi adatbázis esetén az A) táblázatában megadott értéknél nem nagyobb az eltérés, vagy d) a nem EOV rendszerű alaptérkép terepi kiegészítő mérések nélküli digitális átalakításával készült adatbázis esetén a B) táblázatában megadott értéknél nem nagyobb az eltérés. Szabatosan megjelölt és meghatározott részletpontok esetében a koordinátákból vagy a mérési eredményekből számított és a helyszínen mért távolságok közötti eltérés nem haladhatja meg az E) táblázatában megadott értéket. Tömbkontúros felmérések esetében, a tömbkontúr pontokra az F), G) és H) táblázatban foglaltak, míg a tömbbelső pontokra az A), B), C), D) és E) táblázatban foglaltak az irányadók. Megengedett eltérések a határvonalak nyilvántartott és természetbeni állapotának összehasonlítására A) EOTR földmérési alaptérkép alapú adatbázis Méretarány Megengedett eltérés egy-egy határvonal helyzetében Megengedett eltérés a földrészlet szélességében 1:1 000 ± 0,35 m ± 0,45 m 1:2 000 ± 0,65 m ± 0,90 m 1:4 000 ± 1,30 m ± 1,80 m B) Régi vetületi rendszerű alaptérkép alapú adatbázis Méretarány Megengedett eltérés egy-egy határvonal helyzetében Megengedett eltérés a földrészlet szélességében 1 1:1 000 ± 0,45 m ± 0,60 m 2 1:2 000 ± 0,90 m ± 1,20 m 3 1:2 880 ± 1,30 m ± 1,70 m 4 1:4 000 ± 1,75 m ± 2,40 m 5 1:2 880* ± 3,78 m * 207/1962 (T.6.) ÁFTH (Állami Földmérési és Térképészeti Hivatal) utasítása alapján készült alaptérkép Megengedett eltérések több földrészlet töréspontjainak folyamatos összemérésénél C) EOTR földmérési alaptérkép alapú adatbázis Eredeti méretarány Egy földrészlet határvonalában Megengedett eltérések a mérési vonal hosszára vonatkoztatva 50 m 100 m 200 m 300 m 1:1 000 ± 0,35 m ± 0,40 m ± 0,45 m ± 0,50 m ± 0,55 m 1:2 000 ± 0,65 m ± 0,80 m ± 0,85 m ± 0,90 m ± 0,95 m 1:4 000 ± 1,30 m ± 1,55 m ± 1,65 m ± 1,75 m ± 1,90 m D) Régi vetületi rendszerű alaptérkép alapú adatbázis Eredeti méretarány Egy földrészlet határvonalában A mérési vonal hossza 50 m 100 m 200 m 300 m 1:1 000 ± 0,45 m ± 0,50 m ± 0,55 m ± 0,60 m ± 0,65 m 1:2 000 ± 0,90 m ± 1,00 m ± 1,10 m ± 1,15 m ± 1,20 m 1:2 880 ± 1,30 m ± 1,45 m ± 1,55 m ± 1,65 m ± 1,75 m 1:4 000 ± 1,75 m ± 2,00 m ± 2,20 m ± 2,30 m ± 2,45 m E) Szabatosan megjelölt és meghatározott részletpontok koordinátákból (mérési eredményekből) számított és a terepen mért távolságai közötti eltérés Fekvés A mérési vonal hossza méterben 50 m 100 m 200 m 300 m Szabatosan felmért belterület ± 0,20 m ± 0,25 m ± 0,35 m ± 0,45 m Egyéb módszerrel felmért belterület ± 0,30 m ± 0,40 m ± 0,55 m ± 0,65 m Külterület ± 0,40 m ± 0,55 m ± 0,80 m ± 0,95 m Megengedett eltérések a határvonalak nyilvántartott és természetbeni állapotának összehasonlítására digitális alaptérképek esetén F) A részletpontok meghatározott helyzete és az ellenőrző mérésből számított helyzet közötti megengedett eltérés Tűrési osztály Részletpontok rendűsége T11 T21 R1 ± 9 cm ± 15 cm R2 ± 15 cm ± 21 cm R3 ± 18 cm ± 30 cm R4 ± 24 cm ± 57 cm G) A méretek megengedett eltérése belterületen T11 tűrési osztály Részletpontok rendűsége R1 R2 R3 R4 R1 ± 12 cm ± 18 cm ± 21 cm ± 27 cm R2 ± 21 cm ± 24 cm ± 27 cm R3 ± 24 cm ± 30 cm R4 ± 33 cm H) A méretek megengedett eltérése külterületen T21 tűrési osztály Részletpontok rendűsége R1 R2 R3 R4 R1 ± 21 cm ± 27 cm ± 33 cm ± 39 cm R2 ± 30 cm ± 36 cm ± 42 cm R3 ± 39 cm ± 45 cm R4 ± 51 cm A tűrési osztályok jelentése: T1 belterület T11: digitális újfelméréssel és térképfelújítással történő térképkészítés, valamint kiegészítő terepi felmérésekkel végzett digitális átalakítás T2 külterület T21: digitális újfelméréssel és térképfelújítással történő térképkészítés, valamint kiegészítő terepi felmérésekkel végzett digitális átalakítás A részletpontok rendűsége: R1: a közigazgatási egységek és fekvések határvonalának töréspontjai, valamint a belterületi földrészletek közterülettel érintkező valamennyi határpontja. Ezeket állandó módon, szabatosan kell megjelölni úgy, hogy belterületen legalább ± 3 cm, míg külterületen legalább ± 5 cm pontossággal azonosíthatók legyenek, és fennmaradásuk biztosított legyen. R2: a közigazgatási egységek és fekvések, valamint a belterületi földrészletek előbb fel nem sorolt határpontjai, a külterületi földrészletetek állandó módon megjelölt határpontjai, továbbá az épületek és a vezetékek felszíni létesítményeinek belterületen legalább ± 5 cm, míg külterületen legalább ± 7 cm pontossággal azonosítható töréspontjai. R3: a külterületi földrészletek előzőekben fel nem sorolt határpontjai, az épületeknek és a vezeték felszíni létesítményeinek minden további töréspontja, valamint a közlekedési és vízügyi létesítményeknek, függőpályáknak és műtárgyainak belterületen legalább ± 6 cm, míg külterületen legalább ± 10 cm pontossággal azonosítható töréspontjai. R4: azon részletpontok mindegyike, amelyek az előző három rendbe nem sorolhatók be. Különösen a melléképületek sarokpontjai, alrészlet határok pontjai és a különféle létesítmények előző rendűségekbe be nem sorolható töréspontjai (pl. árok, töltés stb.), amelyeket belterületen legalább ± 8 cm, míg külterületen legalább ± 19 cm pontossággal lehet azonosítani."
+    },
+    {
+      "provision_ref": "s3mellklet",
+      "chapter": "III. Fejezet ZÁRÓ RENDELKEZÉSEK",
+      "section": "3. melléklet",
+      "title": "3. melléklet",
+      "content": "3. melléklet az 5/2026. (XII. 22.) VTM rendelethez A területszámítás hibahatárai EOTR ingatlan-nyilvántartási térkép digitális átalakításával készült adatbázis esetén A digitalizált térkép méretaránya A digitalizált térkép méretaránya Terület 1:500 1:1 000 1:2 000 1:4 000 Terület 1:500 1:1 000 1:2 000 1:4 000 m² Megengedett eltérés ha Megengedett eltérés 200 m² alatt 2,5% 5% 10% 200 m² ± 5 m² ± 10 m² ± 19 m² 7,5 ha ± 140 m² ± 230 m² ± 410 m² 400 m² ± 7 m² ± 13 m² ± 26 m² 8,0 ha ± 146 m² ± 240 m² ± 426 m² 600 m² ± 9 m² ± 17 m² ± 33 m² 8,5 ha ± 152 m² ± 248 m² ± 441 m² 800 m² ± 10 m² ± 19 m² ± 37 m² 9,0 ha ± 158 m² ± 257 m² ± 455 m² 1 000 m² ± 11 m² ± 22 m² ± 43 m² 9,5 ha ± 164 m² ± 266 m² ± 470 m² 1 200 m² ± 12 m² ± 24 m² ± 46 m² 10 ha ± 170 m² ± 275 m² ± 483 m² 1 400 m² ± 13 m² ± 25 m² ± 51 m² 11 ha ± 182 m² ± 292 m² ± 510 m² 1 600 m² ± 14 m² ± 28 m² ± 54 m² 12 ha ± 194 m² ± 308 m² ± 537 m² 1 800 m² ± 15 m² ± 30 m² ± 57 m² 13 ha ± 205 m² ± 323 m² ± 562 m² 2 000 m² ± 17 m² ± 32 m² ± 61 m² 14 ha ± 216 m² ± 339 m² ± 586 m² 2 500 m² ± 19 m² ± 35 m² ± 68 m² 15 ha ± 227 m² ± 354 m² ± 610 m² 3 000 m² ± 20 m² ± 39 m² ± 75 m² 16 ha ± 238 m² ± 370 m² ± 634 m² 3 500 m² ± 22 m² ± 42 m² ± 80 m² 17 ha ± 249 m² ± 384 m² ± 657 m² 4 000 m² ± 23 m² ± 44 m² ± 86 m² 18 ha ± 259 m² ± 399 m² ± 679 m² 4 500 m² ± 25 m² ± 47 m² ± 91 m² 19 ha ± 270 m² ± 414 m² ± 701 m² 5 000 m² ± 26 m² ± 50 m² ± 97 m² 20 ha ± 279 m² ± 427 m² ± 723 m² 5 500 m² ± 29 m² ± 53 m² ± 101 m² 25 ha ± 330 m² ± 495 m² ± 825 m² 6 000 m² ± 30 m² ± 55 m² ± 107 m² 30 ha ± 378 m² ± 560 m² ± 921 m² 6 500 m² ± 31 m² ± 57 m² ± 111 m² 35 ha ± 426 m² ± 621 m² ± 1 012 m² 7 000 m² ± 32 m² ± 59 m² ± 113 m² 40 ha ± 447 m² ± 681 m² ± 1 099 m² 7 500 m² ± 33 m² ± 62 m² ± 119 m² 45 ha ± 528 m² ± 739 m² ± 1 183 m² 8 000 m² ± 35 m² ± 64 m² ± 123 m² 50 ha ± 563 m² ± 796 m² ± 1 264 m² 8 500 m² ± 36 m² ± 66 m² ± 128 m² 55 ha ± 853 m² ± 1 342 m² 9 000 m² ± 37 m² ± 68 m² ± 131 m² 60 ha ± 907 m² ± 1 419 m² 9 500 m² ± 39 m² ± 70 m² ± 133 m² 65 ha ± 961 m² ± 1 493 m² 10 000 m² ± 40 m² ± 73 m² ± 139 m² 70 ha ± 1 014 m² ± 1 566 m² 12 500 m² ± 45 m² ± 82 m² ± 156 m² 75 ha ± 1 067 m² ± 1 648 m² 15 000 m² ± 51 m² ± 90 m² ± 172 m² 80 ha ± 1 119 m² ± 1 708 m² 17 500 m² ± 55 m² ± 99 m² ± 186 m² 85 ha ± 1 169 m² ± 1 778 m² 20 000 m² ± 59 m² ± 107 m² ± 200 m² 90 ha ± 1 220 m² ± 1 846 m² 22 500 m² ± 65 m² ± 114 m² ± 213 m² 95 ha ± 1 270 m² ± 1 914 m² 25 000 m² ± 68 m² ± 121 m² ± 226 m² 100 ha ± 1 320 m² ± 1 980 m² 27 500 m² ± 73 m² ± 128 m² ± 237 m² 120 ha ± 1 515 m² ± 2 239 m² 30 000 m² ± 77 m² ± 134 m² ± 249 m² 140 ha ± 1 705 m² ± 2 486 m² 32 500 m² ± 81 m² ± 141 m² ± 260 m² 160 ha ± 1 891 m² ± 2 726 m² 35 000 m² ± 85 m² ± 156 m² ± 270 m² 180 ha ± 2 074 m² ± 2 959 m² 37 500 m² ± 89 m² ± 157 m² ± 280 m² 200 ha ± 2 254 m² ± 3 187 m² 40 000 m² ± 92 m² ± 158 m² ± 290 m² 250 ha ± 3 737 m² 42 500 m² ± 96 m² ± 164 m² ± 300 m² 300 ha ± 4 266 m² 45 000 m² ± 100 m² ± 169 m² ± 310 m² 350 ha ± 4 779 m² 47 500 m² ± 104 m² ± 173 m² ± 320 m² 400 ha ± 5 280 m² 50 000 m² ± 107 m² ± 180 m² ± 330 m² 450 ha ± 5 771 m² 55 000 m² ± 113 m² ± 191 m² ± 346 m² 500 ha ± 6 251 m² 60 000 m² ± 120 m² ± 201 m² ± 363 m² 600 ha ± 7 193 m² 65 000 m² ± 126 m² ± 211 m² ± 379 m² 700 ha ± 8 113 m² 70 000 m² ± 133 m² ± 221 m² ± 395 m² 800 ha ± 9 003 m²"
+    },
+    {
+      "provision_ref": "s4mellklet",
+      "chapter": "III. Fejezet ZÁRÓ RENDELKEZÉSEK",
+      "section": "4. melléklet",
+      "title": "4. melléklet",
+      "content": "4. melléklet az 5/2026. (XII. 22.) VTM rendelethez A területszámítás hibahatárai EOTR előtti vetületi rendszerű ingatlan-nyilvántartási térkép digitális átalakításával készült térképi adatbázis esetén A digitalizált térkép méretaránya Terület 1:1 000 1:2 000 1:2 880 1:4 000 Megengedett eltérés a terület %-ában és m2-ben % ± m² % ± m² % ± m² % ± m² 1 000 m² alatt 2,00% 2,75% 3,30% 4,40% 1 000 m² 2,00% ± 20 m² 2,75% ± 28 m² 3,30% ± 33 m² 4,40% ± 40 m² 1 200 m² ± 24 m² ± 33 m² ± 40 m² ± 48 m² 1 400 m² ± 28 m² ± 39 m² ± 46 m² ± 55 m² 1 500 m² ± 30 m² ± 41 m² ± 50 m² ± 59 m² 1 600 m² ± 32 m² ± 44 m² ± 53 m² ± 63 m² 1 800 m² ± 36 m² ± 50 m² ± 59 m² ± 71 m² 2 000 m² ± 40 m² ± 55 m² 3,20% ± 64 m² 3,85% ± 77 m² 2 200 m² ± 44 m² ± 61 m² ± 70 m² ± 85 m² 2 400 m² ± 48 m² ± 66 m² ± 77 m² ± 92 m² 2 600 m² ± 52 m² ± 72 m² ± 83 m² ± 100 m² 2 800 m² ± 56 m² ± 77 m² ± 89 m² ± 108 m² 3 000 m² ± 60 m² ± 83 m² ± 96 m² ± 116 m² 3 250 m² ± 65 m² ± 89 m² ± 104 m² ± 125 m² 3 500 m² ± 70 m² ± 96 m² ± 112 m² ± 135 m² 3 750 m² ± 75 m² ± 103 m² ± 120 m² ± 144 m² 4 000 m² ± 80 m² ± 110 m² ± 128 m² ± 154 m² 4 500 m² ± 90 m² ± 124 m² ± 144 m² ± 173 m² 5 000 m² 1,90% ± 95 m² 2,65% ± 132 m² 3,10% ± 155 m² 3,75% ± 188 m² 5 500 m² ± 104 m² ± 146 m² ± 170 m² 3,60% ± 198 m² 6 000 m² ± 114 m² 2,55% ± 153 m² 3,00% ± 180 m² ± 216 m² 6 500 m² ± 124 m² ± 166 m² ± 195 m² 3,50% ± 228 m² 7 000 m² ± 133 m² ± 178 m² ± 210 m² ± 245 m² 7 500 m² 1,80% ± 135 m² 2,40% ± 180 m² 2,85% ± 214 m² ± 262 m² 8 000 m² ± 144 m² ± 192 m² ± 228 m² 3,40% ± 272 m² 8 500 m² ± 149 m² ± 204 m² ± 242 m² ± 289 m² 9 000 m² ± 154 m² ± 216 m² ± 256 m² ± 306 m² 9 500 m² ± 159 m² ± 228 m² ± 271 m² ± 323 m² 1,0 ha 1,65% ± 165 m² 2,30% ± 230 m² 2,75% ± 275 m² 3,30% ± 330 m² 1,5 ha ± 206 m² ± 345 m² ± 412 m² 2,75% ± 412 m² 2,0 ha ± 247 m² 1,75% ± 350 m² 2,10% ± 420 m² ± 550 m² 2,5 ha ± 288 m² 1,65% ± 412 m² ± 525 m² 2,30% ± 575 m² 3,0 ha 1,10% ± 330 m² ± 495 m² ± 630 m² 2,20% ± 660 m² 4,0 ha ± 415 m² ± 660 m² ± 840 m² 2,10% ± 840 m² 5,0 ha 1,00% ± 500 m² 1,45% ± 725 m² 1,65% ± 980 m² 2,00% ± 1 000 m² 10 ha 0,75% ± 750 m² 1,10% ± 1 100 m² 1,30% ± 1 300 m² 1,55% ± 1 550 m² 15 ha 0,65% ± 975 m² 1,00% ± 1 500 m² 1,10% ± 1 650 m² 1,30% ± 1 950 m² 30 ha 0,45% ± 1 350 m² 0,65% ± 1 950 m² 0,80% ± 2 400 m² 0,90% ± 2 700 m² 60 ha 0,35% ± 2 100 m² 0,45% ± 2 700 m² 0,55% ± 3 300 m² 0,65% ± 3 900 m² 100 ha – – 0,35% ± 3 500 m² 0,45% ± 4 500 m² 0,55% ± 5 500 m² 200 ha – – 0,20% ± 4 000 m² 0,35% ± 7 000 m² 0,45% ± 9 000 m² 400 ha-tól – – – – 0,20% ± 8 000 m² ± 18 000 m²"
+    },
+    {
+      "provision_ref": "s5mellklet",
+      "chapter": "III. Fejezet ZÁRÓ RENDELKEZÉSEK",
+      "section": "5. melléklet",
+      "title": "5. melléklet",
+      "content": "5. melléklet az 5/2026. (XII. 22.) VTM rendelethez Az elektronikus okirattá alakított, PDF formátumú mérési vázlat tartalma 1. A fejlécnek tartalmaznia kell: a) a készítő földmérő vagy földmérési vállalkozás megnevezését, a munkaszámot; b) a „MÉRÉSI VÁZLAT” feliratot. 2. A változással érintett térképi kivágatnak tartalmaznia kell: a) az állami ingatlan-nyilvántartási térképi adatbázis adataival egyezően a változás előtti állapotot, b) az újonnan meghatározott objektumokat és természetbeni méreteit, c) a változással érintett és a szomszédos földrészletekre vonatkozó természetbeni és térképi méreteket, d) a terepen rögzített házszámokat és utcaneveket, e) a korábbi munkarészekből átvett térképezési adatokat az adat eredetére való hivatkozással, f) a meghatározás vagy bemérés módját, mérési vonalakat, g) az ellenőrző mérés adatait, h) a részletpontok pontszámait, i) a változás előtti és a változás utáni helyrajzi számokat, j) a művelési ágak, alrészletek és minőségi osztályok jelölését, k) a megszűnt határvonalakat, épületeket kettős áthúzással érvénytelenítve, l) szükség szerint az északi irány megjelölését, m) a 6. melléklet szerinti jelöléseket. 3. A lábrésznek tartalmaznia kell: a) előzmény vázrajz adatainak átvétele esetén az „A ………… sz. záradékolt munkából átvett méretek.” feliratot; b) telekalakításhoz készített mérési vázlat esetében – amennyiben új határpont keletkezik – az „A változással érintett földrészlet új határpontjait ………… jelöltem meg.” záradékot; c) a készítő nevét, földmérő igazolványa számát, valamint – amennyiben van – ingatlanrendező földmérő minősítésének számát; d) amennyiben a készítőnek nincs ingatlanrendező földmérő minősítése, akkor a minőségtanúsító nevét és ingatlanrendező földmérő minősítésének számát."
+    },
+    {
+      "provision_ref": "s6mellklet",
+      "chapter": "III. Fejezet ZÁRÓ RENDELKEZÉSEK",
+      "section": "6. melléklet",
+      "title": "6. melléklet",
+      "content": "6. melléklet az 5/2026. (XII. 22.) VTM rendelethez A mérési és a kitűzési vázlaton alkalmazandó jelölések, valamint a művelési ágak és művelés alól kivett területek megírásai 1. A mérési és a kitűzési vázlaton alkalmazandó jelölések 2. A művelési ágak és művelés alól kivett területek megírásai 2.1. Művelési ágak rövidítései a) Szántó: „Sz”, b) Rét: „R”, c) Legelő: „L”, d) Szőlő: „Sző”, e) Kert: „K”, f) Gyümölcsös: „Gy”, g) Nádas: „N”, h) Erdő: „E”, i) Fásított terület: „Ft”, j) Halastó: „Ht”. 2.2. Külterületen a művelés alól kivett területek jellegét teljes megírással kell feltüntetni, bizonytalan jellegű művelés alól kivett területekbe “mk” betűjelzést kell írni. 2.3. Belterületen és zártkertben fekvő művelés alól kivett területek esetében a közterületek nevét és jellegét, továbbá az Inyvhr. 15. §-ában meghatározott kivett területek megnevezéseit kell feltüntetni, árok, közút, magánút vagy egyéb út esetében az „árok” vagy „közút”, „magánút” vagy „út” megírást kell alkalmazni."
+    },
+    {
+      "provision_ref": "s7mellklet",
+      "chapter": "III. Fejezet ZÁRÓ RENDELKEZÉSEK",
+      "section": "7. melléklet",
+      "title": "7. melléklet",
+      "content": "7. melléklet az 5/2026. (XII. 22.) VTM rendelethez Vázlat tartalma jog, tény vagy jogi jelleg továbbvezetéséhez 1. A fejlécnek tartalmaznia kell: a) a készítő földmérő vagy földmérési vállalkozás megnevezését, székhelyét és a munkaszámot; b) a változással érintett település megnevezését és a fekvés megjelölését; c) a „Vázlat” feliratot; d) a vázlat méretarányát tájékoztató jelleggel. 2. A változással érintett térképi kivágatnak tartalmaznia kell: a) az érintett földrészletek és környezetének térképmásolatát; b) a joggal, ténnyel vagy jogi jelleggel érintett területek földrészlet-határvonaltól eltérő határvonalát vastag, szaggatott vonallal; c) a joggal, ténnyel vagy jogi jelleggel érintett terület természetbeni méreteit és a területszámítás szerinti azonosítóját. 3. A 24. § (7) bekezdése szerinti elszámolást. 4. A lábrésznek tartalmaznia kell: a) az „A méretarány tájékoztató jellegű, a vázlat méretek levételére nem használható!” feliratot; b) a készítő nevét, földmérő igazolványa számát, valamint – amennyiben van – ingatlanrendező földmérő minősítésének számát; c) amennyiben a készítőnek nincs ingatlanrendező földmérő minősítése, akkor a minőségtanúsító nevét és az ingatlanrendező földmérő minősítésének számát; d) a készítés helyét és időpontját."
+    },
+    {
+      "provision_ref": "s8mellklet",
+      "chapter": "III. Fejezet ZÁRÓ RENDELKEZÉSEK",
+      "section": "8. melléklet",
+      "title": "8. melléklet",
+      "content": "8. melléklet az 5/2026. (XII. 22.) VTM rendelethez A vezetékjog előzetes engedélyezése iránti kérelemhez készített vázlat tartalma 1. A fejlécnek tartalmaznia kell: a) a készítő földmérő vagy földmérési vállalkozás megnevezését, székhelyét és a munkaszámot; b) a változással érintett település megnevezését és a fekvés megjelölését; c) az ingatlan-nyilvántartási célú földmérési adatszolgáltatás iktatószámát; d) a „VÁZLAT vezetékjog előzetes engedélyezése iránti kérelemhez” feliratot az érintett helyrajzi számok megjelölésével; e) a vázlat méretarányát tájékoztató jelleggel. 2. A változással érintett térképi kivágatnak tartalmaznia kell: a) az érintett földrészletek és környezetének térképmásolatát; b) a vezetékjoggal érintett területek földrészlet-határvonaltól eltérő határvonalát vastag, szaggatott vonallal; c) a vezetékjoggal érintett terület természetbeni szélességét és a területszámítás szerinti azonosítóját. 3. A lábrésznek tartalmaznia kell: a) az „A méretarány tájékoztató jellegű, a vázlat méretek levételére nem használható!” feliratot; b) a készítő nevét, földmérő igazolványa számát, valamint – amennyiben van – ingatlanrendező földmérő minősítésének számát; c) amennyiben a készítőnek nincs ingatlanrendező földmérő minősítése, akkor a minőségtanúsító nevét és ingatlanrendező földmérő minősítésének számát; d) a készítés helyét és időpontját."
+    },
+    {
+      "provision_ref": "s9mellklet",
+      "chapter": "III. Fejezet ZÁRÓ RENDELKEZÉSEK",
+      "section": "9. melléklet",
+      "title": "9. melléklet",
+      "content": "9. melléklet az 5/2026. (XII. 22.) VTM rendelethez A társasház, illetve szövetkezeti ház alaprajzának tartalma 1. A fejlécnek tartalmaznia kell: a) a készítő földmérő vagy földmérési vállalkozás megnevezését, székhelyét és a munkaszámot; b) a település megnevezését és a fekvés megjelölését; c) az ingatlan-nyilvántartási célú földmérési adatszolgáltatás iktatószámát; d) a változás jellegétől függően az „Alaprajz társasház/szövetkezeti ház bejegyzéséhez” vagy „Alaprajz társasház/szövetkezeti ház módosításához” feliratot; e) a társasház vagy szövetkezeti ház törzslapjának helyrajzi számát és címét; f) az épület 19. § (1) bekezdés a) pontja szerinti azonosítóját; g) a szintmegjelölést. 2. A rajzi résznek tartalmaznia kell: a) az épület pilléreit és falazatát a falvastagságok ábrázolásával, b) az EÖI-k határait és az okirattal egyező arab számos azonosítóit, az EÖI-k helyrajzi számát, hasznos alapterületét négyzetméter élességgel, továbbá az egyéb épületrészek római számos azonosítóját és funkcióját, c) szintenként a padlószint relatív magasságát a főbejárat szerinti terepcsatlakozáshoz képest; több, eltérő szinten lévő főbejárat esetén a föld felszínéhez legközelebb eső szinthez tartozó főbejárat szerinti terepcsatlakozáshoz képest, d) az épület címkoordinátáját azokon a szinteken, ahol az épület bejárata van, e) a nyílászárókat a nyílási irány feltüntetése nélkül és az álláshelyek kivételével az EÖI főbejáratát, f) a szintkülönbség-áthidalókat emelkedési irányuk feltüntetésével együtt, g) az egy helyiségből álló EÖI, továbbá az épület gépjárműtároló helyiségében kialakított álláshely kivételével az EÖI-n belüli helyiségek funkciójának megnevezését, hasznos alapterületét négyzetdeciméter élességgel, h) rajzon kívüli megírásként a települést, helyrajzi számot – amelyen a társasház elhelyezkedik –, az épület 19. § (1) bekezdés a) pontja szerinti azonosítóját, a szintmegjelölést, i) az álláshelyek kivételével az EÖI emelet, ajtószám szerinti megjelölését az EÖI főbejáratánál, j) a hasznos alapterületnél a figyelembe veendő belmagasság határát, k) a terület lemérésére alkalmas, zárt elemtípussal a területi lehatárolást, a helyiség 34. § szerinti azonosító számát, l) a 33. § (7) bekezdése szerinti épülettartozékokat, funkciójukat és azok területét négyzetméter élességgel. 3. A lábrésznek tartalmaznia kell: a) a készítő nevét, földmérő igazolványa számát, valamint – amennyiben van – ingatlanrendező földmérő minősítésének számát; b) amennyiben a készítőnek nincs ingatlanrendező földmérő minősítése, akkor a minőségtanúsító nevét és ingatlanrendező földmérő minősítésének számát; c) a készítés helyét és időpontját."
+    },
+    {
+      "provision_ref": "s10mellklet",
+      "chapter": "III. Fejezet ZÁRÓ RENDELKEZÉSEK",
+      "section": "10. melléklet",
+      "title": "10. melléklet",
+      "content": "10. melléklet az 5/2026. (XII. 22.) VTM rendelethez Társasházban vagy szövetkezeti házban jog, tény vagy jogi jelleg bejegyzéséhez szükséges alaprajz 1. A fejlécnek tartalmaznia kell: a) a készítő földmérő vagy földmérési vállalkozás megnevezését, székhelyét és a munkaszámot; b) a változással érintett település megnevezését és a fekvés megjelölését; c) az ingatlan-nyilvántartási célú földmérési adatszolgáltatás iktatószámát; d) a változás jellegétől függően az „Alaprajz jog/tény/jogi jelleg bejegyzéséhez” vagy „Alaprajz jog/tény/jogi jelleg módosításához” feliratot; e) a társasház vagy szövetkezeti ház törzslapjának helyrajzi számát és címét; f) az épület 19. § (1) bekezdés a) pontja szerinti azonosítóját; g) a szintmegjelölést. 2. A rajzi résznek tartalmaznia kell: a) a változással érintett EÖI alaprajzát; b) a joggal, ténnyel vagy jogi jelleggel érintett területek földrészlet-határvonaltól eltérő határvonalát vastag, szaggatott vonallal; c) a joggal, ténnyel vagy jogi jelleggel érintett terület azonosítóját. 3. A lábrésznek tartalmaznia kell: a) a készítő nevét, földmérő igazolványa számát, valamint – amennyiben van – ingatlanrendező földmérő minősítésének számát; b) amennyiben a készítőnek nincs ingatlanrendező földmérő minősítése, akkor a minőségtanúsító nevét és ingatlanrendező földmérő minősítésének számát; c) a készítés helyét és időpontját."
+    },
+    {
+      "provision_ref": "s11mellklet",
+      "chapter": "III. Fejezet ZÁRÓ RENDELKEZÉSEK",
+      "section": "11. melléklet",
+      "title": "11. melléklet",
+      "content": "11. melléklet az 5/2026. (XII. 22.) VTM rendelethez Használati megosztáshoz szükséges vázrajz tartalma 1. A fejlécnek tartalmaznia kell: a) a készítő földmérő vagy földmérési vállalkozás megnevezését, székhelyét és a munkaszámot; b) a változással érintett település megnevezését és a fekvés megjelölését; c) az ingatlan-nyilvántartási célú földmérési adatszolgáltatás iktatószámát; d) a „HASZNÁLATI MEGOSZTÁSI VÁZRAJZ”, valamint az „Ez a vázrajz ingatlan-nyilvántartási átvezetésre nem használható!” feliratot az érintett helyrajzi számok megjelölésével; e) a vázrajz méretarányát tájékoztató jelleggel. 2. A változással érintett térképi kivágatnak tartalmaznia kell: a) az érintett helyrajzi számok és környezetük térképmásolatát; b) a 37. § (1) bekezdésében foglaltak szerinti ábrázolást és számozást. 3. Területkimutatás a 18. § (3) bekezdése szerinti tartalommal. 4. A lábrésznek tartalmaznia kell: a) a „Használati megosztás akaratunknak megfelelően történt:” záradékot, az érintett tulajdonosok aláírásával; b) az „A méretarány tájékoztató jellegű, a vázrajz méretek levételére nem használható!” feliratot; c) a készítő nevét, földmérő igazolványa számát, valamint – amennyiben van – ingatlanrendező földmérő minősítésének számát; d) amennyiben a készítőnek nincs ingatlanrendező földmérő minősítése, akkor a minőségtanúsító nevét és ingatlanrendező földmérő minősítésének számát; e) a készítés helyét és időpontját."
+    },
+    {
+      "provision_ref": "s12mellklet",
+      "chapter": "III. Fejezet ZÁRÓ RENDELKEZÉSEK",
+      "section": "12. melléklet",
+      "title": "12. melléklet",
+      "content": "12. melléklet az 5/2026. (XII. 22.) VTM rendelethez Jegyzőkönyv tartalma a földrészlet határának kitűzéséről 1. A fejlécnek tartalmaznia kell: a) a készítő földmérő, vagy földmérési vállalkozás megnevezését, székhelyét és a munkaszámot; b) a kitűzéssel érintett település megnevezését és a fekvés megjelölését; c) a „Jegyzőkönyv a..... helyrajzi számú földrészlet(ek) kitűzéséről” feliratot; d) a kitűzéssel érintett földrészlet helyrajzi számát; e) a kitűzés időpontját. 2. A jegyzőkönyvi résznek tartalmaznia kell: a) a megbízó nevét és lakcímét, elérhetőségét; b) a nyilatkozatokat: ba) a kitűzött földrészlet tulajdonosának nyilatkozatát, az „A kitűzés jelenlétemben megtörtént, a kitűzött határpontokat elfogadom – nem fogadom el” szöveggel, valamint a kitűzött földrészlet tulajdonosának aláírásával; bb) a kitűzéssel érintett szomszédos ingatlanok tulajdonosainak, illetve megbízottjainak nevét – kitűzéssel kapcsolatos – nyilatkozatát, az „A kitűzés jelenlétemben megtörtént, a kitűzött határpontokat elfogadom – nem fogadom el” szöveggel, valamint a szomszédok aláírásával; c) amennyiben kiértesített nem jelenik meg, illetve nem írja alá a jegyzőkönyvet, ennek tényét. 3. A lábrésznek tartalmaznia kell a készítő nevét, földmérő igazolványa számát és ingatlanrendező földmérő minősítésének számát."
+    },
+    {
+      "provision_ref": "s13mellklet",
+      "chapter": "III. Fejezet ZÁRÓ RENDELKEZÉSEK",
+      "section": "13. melléklet",
+      "title": "13. melléklet",
+      "content": "13. melléklet az 5/2026. (XII. 22.) VTM rendelethez Földrészlethatár kitűzéséről készítendő vázlat tartalma 1. A fejlécnek tartalmaznia kell: a) a készítő földmérő vagy földmérési vállalkozás megnevezését, székhelyét és a munkaszámot; b) a kitűzéssel érintett település megnevezését és a fekvés megjelölését; c) az ingatlan-nyilvántartási célú földmérési adatszolgáltatás iktatószámát; d) a „KITŰZÉSI VÁZLAT” feliratot; e) az „a..... helyrajzi számú földrészlet kitűzéséről” feliratot; f) a vázlat méretarányát tájékoztató jelleggel. 2. A kitűzéssel érintett földrészlet térképi kivágatának tartalmaznia kell: a) a kitűzéssel érintett földrészletek és környezetük térképmásolatát; b) a 6. melléklet szerinti jelöléseket; c) a kitűzött és szomszédos földrészletek helyrajzi számait, az alrészletek betűjelét és művelési ágak megírását; d) a kitűzött és a szomszédos földrészleteknek a 6. mellékletben meghatározott méreteit; e) a korábbi munkarészekből átvett térképezési adatokat az adat eredetére való hivatkozással; f) a mérési vonalakat; g) az ellenőrző mérés adatait; h) a részletpontok pontszámait. 3. A lábrésznek tartalmaznia kell: a) az „A méretarány tájékoztató jellegű, a vázlat méretek levételére nem használható!” feliratot; b) a készítő nevét, valamint ingatlanrendező földmérő minősítésének számát; c) a készítés helyét és időpontját."
+    },
+    {
+      "provision_ref": "s14mellklet",
+      "chapter": "III. Fejezet ZÁRÓ RENDELKEZÉSEK",
+      "section": "14. melléklet",
+      "title": "14. melléklet",
+      "content": "14. melléklet az 5/2026. (XII. 22.) VTM rendelethez Földrészlethatár kitűzéséről készítendő vázrajz tartalma 1. A fejlécnek tartalmaznia kell: a) a készítő földmérő vagy földmérési vállalkozás megnevezését, székhelyét és a munkaszámot; b) a kitűzéssel érintett település megnevezését és a fekvés megjelölését; c) az ingatlan-nyilvántartási célú földmérési adatszolgáltatás iktatószámát; d) a „KITŰZÉSI VÁZRAJZ” feliratot; e) a vázrajz méretarányát tájékoztató jelleggel; f) az „a..... helyrajzi számú földrészlet kitűzéséről” feliratot. 2. A kitűzéssel érintett földrészlet térképi kivágatának tartalmaznia kell: a) a kitűzéssel érintett földrészletek és környezetének térképmásolatát; b) a kitűzött földrészlet-határpontokat a 6. melléklet szerinti jelöléssel; c) a kitűzött és szomszédos földrészletek helyrajzi számait, alrészletek betűjelét és a művelési ágak megírását; d) a kitűzött földrészlet kitűzött pontjai közötti távolságot; e) a 39. § (1) bekezdésben meghatározott területhez tartozó területi adatok és jelölések megírását. 3. A lábrésznek tartalmaznia kell: a) a kitűzés eredményének megfelelő feliratot a következők szerint: aa) „A ………… helyrajzi számú földrészlet tulajdonosa a vázrajzon... számmal jelölt területrészt nem használja, azt csak a szomszédos ………… helyrajzi számú földrészlet tulajdonosának hozzájárulásával vagy véglegessé vált közigazgatási határozat vagy jogerős bírósági ítélet (egyezséget jóváhagyó végzés) alapján veheti birtokba.” ab) „A ………… helyrajzi számú földrészletből a vázrajzon... számmal jelölt területrész az állami ingatlan-nyilvántartási térképi adatbázis szerint nem tartozik a kitűzött földrészlethez.” b) a részletpontok megjelölésének módját; c) az „A méretarány tájékoztató jellegű, a vázrajz méretek levételére nem használható!” feliratot; d) a készítő nevét, valamint ingatlanrendező földmérő minősítésének számát; e) a készítés helyét és időpontját."
+    },
+    {
+      "provision_ref": "s15mellklet",
+      "chapter": "III. Fejezet ZÁRÓ RENDELKEZÉSEK",
+      "section": "15. melléklet",
+      "title": "15. melléklet",
+      "content": "15. melléklet az 5/2026. (XII. 22.) VTM rendelethez A műszaki leírás tartalma 1. A fejléc tartalma: a) a készítő földmérő vagy földmérési vállalkozás megnevezése, székhelye és a munkaszáma; b) a változással érintett település és annak fekvésének megnevezése; c) a változási állomány készítéséhez igényelt ingatlan-nyilvántartási célú földmérési adatszolgáltatás iktatószáma; d) a „MŰSZAKI LEÍRÁS” megnevezés. 2. A földmérési munka megnevezése. 3. Megbízó neve és címe. 4. Felhasznált alapadatok jegyzéke. 5. A földmérési munkához használt mérőműszer típusa és gyári száma. 6. A földmérési munka elvégzésének rövid leírása. 7. A munkavégzéskor tapasztalt eltérések és dokumentációhivatkozások. 8. A helyszíni munkavégzés időpontja. 9. A műszaki dokumentáció készítésével kapcsolatos további feljegyzések. 10. A minőségtanúsító nyilatkozata a 6. § (3) bekezdés szerinti vizsgálatról. 11. A munka minőségét tanúsító neve, valamint ingatlanrendező földmérő minősítésének a száma. 12. A műszaki dokumentáció készítésének helye és időpontja."
+    },
+    {
+      "provision_ref": "s16mellklet",
+      "chapter": "III. Fejezet ZÁRÓ RENDELKEZÉSEK",
+      "section": "16. melléklet",
+      "title": "16. melléklet",
+      "content": "16. melléklet az 5/2026. (XII. 22.) VTM rendelethez"
+    },
+    {
+      "provision_ref": "s17mellklet",
+      "chapter": "III. Fejezet ZÁRÓ RENDELKEZÉSEK",
+      "section": "17. melléklet",
+      "title": "17. melléklet",
+      "content": "17. melléklet az 5/2026. (XII. 22.) VTM rendelethez"
+    },
+    {
+      "provision_ref": "s18mellklet",
+      "chapter": "III. Fejezet ZÁRÓ RENDELKEZÉSEK",
+      "section": "18. melléklet",
+      "title": "18. melléklet",
+      "content": "18. melléklet az 5/2026. (XII. 22.) VTM rendelethez"
+    },
+    {
+      "provision_ref": "s19mellklet",
+      "chapter": "III. Fejezet ZÁRÓ RENDELKEZÉSEK",
+      "section": "19. melléklet",
+      "title": "19. melléklet",
+      "content": "19. melléklet az 5/2026. (XII. 22.) VTM rendelethez"
+    },
+    {
+      "provision_ref": "s20mellklet",
+      "chapter": "III. Fejezet ZÁRÓ RENDELKEZÉSEK",
+      "section": "20. melléklet",
+      "title": "20. melléklet",
+      "content": "20. melléklet az 5/2026. (XII. 22.) VTM rendelethez"
+    },
+    {
+      "provision_ref": "s21mellklet",
+      "chapter": "III. Fejezet ZÁRÓ RENDELKEZÉSEK",
+      "section": "21. melléklet",
+      "title": "21. melléklet",
+      "content": "21. melléklet az 5/2026. (XII. 22.) VTM rendelethez"
+    },
+    {
+      "provision_ref": "s22mellklet",
+      "chapter": "III. Fejezet ZÁRÓ RENDELKEZÉSEK",
+      "section": "22. melléklet",
+      "title": "22. melléklet",
+      "content": "22. melléklet az 5/2026. (XII. 22.) VTM rendelethez"
+    },
+    {
+      "provision_ref": "s23mellklet",
+      "chapter": "III. Fejezet ZÁRÓ RENDELKEZÉSEK",
+      "section": "23. melléklet",
+      "title": "23. melléklet",
+      "content": "23. melléklet az 5/2026. (XII. 22.) VTM rendelethez"
+    },
+    {
+      "provision_ref": "s24mellklet",
+      "chapter": "III. Fejezet ZÁRÓ RENDELKEZÉSEK",
+      "section": "24. melléklet",
+      "title": "24. melléklet",
+      "content": "24. melléklet az 5/2026. (XII. 22.) VTM rendelethez"
+    },
+    {
+      "provision_ref": "s25mellklet",
+      "chapter": "III. Fejezet ZÁRÓ RENDELKEZÉSEK",
+      "section": "25. melléklet",
+      "title": "25. melléklet",
+      "content": "25. melléklet az 5/2026. (XII. 22.) VTM rendelethez"
+    },
+    {
+      "provision_ref": "s26mellklet",
+      "chapter": "III. Fejezet ZÁRÓ RENDELKEZÉSEK",
+      "section": "26. melléklet",
+      "title": "26. melléklet",
+      "content": "26. melléklet az 5/2026. (XII. 22.) VTM rendelethez"
+    },
+    {
+      "provision_ref": "s27mellklet",
+      "chapter": "III. Fejezet ZÁRÓ RENDELKEZÉSEK",
+      "section": "27. melléklet",
+      "title": "27. melléklet",
+      "content": "27. melléklet az 5/2026. (XII. 22.) VTM rendelethez"
+    },
+    {
+      "provision_ref": "s28mellklet",
+      "chapter": "III. Fejezet ZÁRÓ RENDELKEZÉSEK",
+      "section": "28. melléklet",
+      "title": "28. melléklet",
+      "content": "28. melléklet az 5/2026. (XII. 22.) VTM rendelethez"
+    },
+    {
+      "provision_ref": "s29mellklet",
+      "chapter": "III. Fejezet ZÁRÓ RENDELKEZÉSEK",
+      "section": "29. melléklet",
+      "title": "29. melléklet",
+      "content": "29. melléklet az 5/2026. (XII. 22.) VTM rendelethez"
+    },
+    {
+      "provision_ref": "s30mellklet",
+      "chapter": "III. Fejezet ZÁRÓ RENDELKEZÉSEK",
+      "section": "30. melléklet",
+      "title": "30. melléklet",
+      "content": "30. melléklet az 5/2026. (XII. 22.) VTM rendelethez"
+    },
+    {
+      "provision_ref": "s31mellklet",
+      "chapter": "III. Fejezet ZÁRÓ RENDELKEZÉSEK",
+      "section": "31. melléklet",
+      "title": "31. melléklet",
+      "content": "31. melléklet az 5/2026. (XII. 22.) VTM rendelethez"
+    },
+    {
+      "provision_ref": "s32mellklet",
+      "chapter": "III. Fejezet ZÁRÓ RENDELKEZÉSEK",
+      "section": "32. melléklet",
+      "title": "32. melléklet",
+      "content": "32. melléklet az 5/2026. (XII. 22.) VTM rendelethez"
+    },
+    {
+      "provision_ref": "s33mellklet",
+      "chapter": "III. Fejezet ZÁRÓ RENDELKEZÉSEK",
+      "section": "33. melléklet",
+      "title": "33. melléklet",
+      "content": "33. melléklet az 5/2026. (XII. 22.) VTM rendelethez"
+    },
+    {
+      "provision_ref": "s34mellklet",
+      "chapter": "III. Fejezet ZÁRÓ RENDELKEZÉSEK",
+      "section": "34. melléklet",
+      "title": "34. melléklet",
+      "content": "34. melléklet az 5/2026. (XII. 22.) VTM rendelethez"
+    },
+    {
+      "provision_ref": "s35mellklet",
+      "chapter": "III. Fejezet ZÁRÓ RENDELKEZÉSEK",
+      "section": "35. melléklet",
+      "title": "35. melléklet",
+      "content": "35. melléklet az 5/2026. (XII. 22.) VTM rendelethez"
+    },
+    {
+      "provision_ref": "s36mellklet",
+      "chapter": "III. Fejezet ZÁRÓ RENDELKEZÉSEK",
+      "section": "36. melléklet",
+      "title": "36. melléklet",
+      "content": "36. melléklet az 5/2026. (XII. 22.) VTM rendelethez"
+    },
+    {
+      "provision_ref": "s37mellklet",
+      "chapter": "III. Fejezet ZÁRÓ RENDELKEZÉSEK",
+      "section": "37. melléklet",
+      "title": "37. melléklet",
+      "content": "37. melléklet az 5/2026. (XII. 22.) VTM rendelethez"
+    },
+    {
+      "provision_ref": "s38mellklet",
+      "chapter": "III. Fejezet ZÁRÓ RENDELKEZÉSEK",
+      "section": "38. melléklet",
+      "title": "38. melléklet",
+      "content": "38. melléklet az 5/2026. (XII. 22.) VTM rendelethez"
+    },
+    {
+      "provision_ref": "s39mellklet",
+      "chapter": "III. Fejezet ZÁRÓ RENDELKEZÉSEK",
+      "section": "39. melléklet",
+      "title": "39. melléklet",
+      "content": "39. melléklet az 5/2026. (XII. 22.) VTM rendelethez"
+    },
+    {
+      "provision_ref": "s40mellklet",
+      "chapter": "III. Fejezet ZÁRÓ RENDELKEZÉSEK",
+      "section": "40. melléklet",
+      "title": "40. melléklet",
+      "content": "40. melléklet az 5/2026. (XII. 22.) VTM rendelethez"
+    },
+    {
+      "provision_ref": "s41mellklet",
+      "chapter": "III. Fejezet ZÁRÓ RENDELKEZÉSEK",
+      "section": "41. melléklet",
+      "title": "41. melléklet",
+      "content": "41. melléklet az 5/2026. (XII. 22.) VTM rendelethez"
+    }
+  ],
+  "definitions": [
+    {
+      "term": "§ E Fejezet alkalmazásában 1. alaprajz",
+      "definition": "a 9. melléklet szerinti tartalommal, az ingatlan-nyilvántartásba vagy e rendelet szerint előzetes nyilvántartásba felvett épületben lévő, az ingatlan-nyilvántartásról szóló 2021. évi C. törvény (a továbbiakban: Inytv.) 4. § (4) bekezdés b) és c) pontjában meghatározott önálló ingatlan, valamint 5. § (2) bekezdés a) és b) pontjában meghatározott egyéb önálló ingatlan ingatlan-nyilvántartási bejegyzéséhez vagy bejegyzésének módosításához szükséges, PDF formátumban előállított elektronikus okirat",
+      "source_provision": "s1"
+    },
+    {
+      "term": "címkoordináta",
+      "definition": "címhez rendelt, méter élességű koordinátapár, amely az adott ingatlan és épület objektumokat azonosítja",
+      "source_provision": "s1"
+    },
+    {
+      "term": "egymásra épülő változás",
+      "definition": "a változással érintett földrészletre vonatkozóan a korábban előzetes nyilvántartásba vett változásra épülő újabb változás feltüntetése",
+      "source_provision": "s1"
+    },
+    {
+      "term": "elektronikus okirat",
+      "definition": "a digitális államról és a digitális szolgáltatások nyújtásának egyes szabályairól szóló törvény szerinti minősített elektronikus aláírással ellátott okirat",
+      "source_provision": "s1"
+    },
+    {
+      "term": "EOTR",
+      "definition": "Egységes Országos Térképrendszer, az állami térképi adatbázisok magyarországi térképezési és szelvényezési rendszere",
+      "source_provision": "s1"
+    },
+    {
+      "term": "EOV",
+      "definition": "Egységes Országos Vetület, az állami földmérési és ingatlan-nyilvántartási adatbázisok és térképek sík vetületi rendszere",
+      "source_provision": "s1"
+    },
+    {
+      "term": "EÖI",
+      "definition": "az Inytv.-ben meghatározott és az ingatlan-nyilvántartásba vagy e rendelet szerint előzetes nyilvántartásba felvett épületben lévő egyéb önálló ingatlan",
+      "source_provision": "s1"
+    },
+    {
+      "term": "építmény, épület",
+      "definition": "a magyar építészetről szóló 2023. évi C. törvény (a továbbiakban: Méptv.) szerinti építmény vagy épület és tartozékai, a nyomvonalas műszaki műtárgyak és tartozékaik kivételével",
+      "source_provision": "s1"
+    },
+    {
+      "term": "épületazonosító",
+      "definition": "földrészleten belül épületenként képzett, 1-től kezdődő arab sorszám, amelyet az „ép” szöveg követ",
+      "source_provision": "s1"
+    },
+    {
+      "term": "földrészlethatár-kitűzés",
+      "definition": "a földmérési tevékenységhez igényelt adatszolgáltatás időpontjában a hatályos állami ingatlan-nyilvántartási térképi adatbázisban tárolt földrészlet nyilvántartott határpontjainak helyszíni azonosítására, illetve kijelölésére irányuló földmérési tevékenység",
+      "source_provision": "s1"
+    },
+    {
+      "term": "geometriai változással érintett objektum",
+      "definition": "a változással érintett és az ahhoz közvetlenül csatlakozó objektum, amelynek a változás bejegyzése során létrejövő új vagy megszűnő határpontok miatt a geometriája megváltozik",
+      "source_provision": "s1"
+    },
+    {
+      "term": "GML adatcsere formátum",
+      "definition": "olyan az ISO 19136:2020 szabvány által definiált, nyílt digitális téradat leíró adatcsere formátum, mely az állami ingatlan-nyilvántartási térképi adatbázis változásvezetéséhez szükséges",
+      "source_provision": "s1"
+    },
+    {
+      "term": "grafikus részletpont",
+      "definition": "a 22. pont alá nem tartozó, térképről mért koordinátákkal rendelkező vagy digitalizált részletpont",
+      "source_provision": "s1"
+    },
+    {
+      "term": "használati megosztás",
+      "definition": "a földrészleten belüli használati rend tervezésére, rögzítésére, kitűzésére és dokumentálására irányuló földmérési tevékenység",
+      "source_provision": "s1"
+    },
+    {
+      "term": "hasznos alapterület",
+      "definition": "a Méptv. szerinti hasznos alapterület",
+      "source_provision": "s1"
+    },
+    {
+      "term": "kitűzési vázlat",
+      "definition": "a földrészlethatár-kitűzés során a határvonalak helyzetének ellenőrzése céljából végzett mérések, a részletmérés és a kitűzés eredményéről készített vázlat",
+      "source_provision": "s1"
+    },
+    {
+      "term": "közigazgatási határ",
+      "definition": "a megyehatár, a település, a főváros és a kerületenkénti ingatlan-nyilvántartási egység esetében a kerület-, valamint a fekvéshatár együtt",
+      "source_provision": "s1"
+    },
+    {
+      "term": "megbízó",
+      "definition": "a földmérési és térképészeti tevékenységről szóló 2012. évi XLVI. törvény (a továbbiakban: Fttv.) 28. § (1) bekezdésében meghatározott megbízólevéllel, földmérő vállalkozó vagy vállalkozás részére, ingatlan-nyilvántartási célú földmérési és térképészeti tevékenység végzésére megbízást adó személy",
+      "source_provision": "s1"
+    },
+    {
+      "term": "megengedett eltérés vagy hibahatár",
+      "definition": "az állami ingatlan-nyilvántartási térképi adatbázis adatainak a természetbeni állapottal, más térképi adatbázisokkal vagy térképi munkarészekkel történő összehasonlítása során számított területi vagy távolsági, vagy helyzeti adatokban észlelt különbségek, e rendelet 2–4. mellékletében meghatározott mértéken belüli eltérése, mely eltérés esetén az összehasonlított adatok azonosnak tekintendők",
+      "source_provision": "s1"
+    },
+    {
+      "term": "mérési vázlat",
+      "definition": "a határvonalak helyzetének ellenőrzése céljából végzett mérések és a részletmérés eredményéről készített vázlat, amely tartalmaz minden méretet és adatot, amely a változási állomány szerkesztéséhez szükséges",
+      "source_provision": "s1"
+    },
+    {
+      "term": "műszaki terület",
+      "definition": "felületszerű objektumoknak az állami ingatlan-nyilvántartási térképi adatbázis adataiból számított területe",
+      "source_provision": "s1"
+    },
+    {
+      "term": "numerikus részletpont",
+      "definition": "minden számszerűen meghatározott pont, amely újfelmérés esetén helyszíni adatgyűjtéssel, digitális átalakítás esetén a korábban terepi méréssel meghatározott részletpontok számítógépes feldolgozásával került meghatározásra, vagy korábbi földmérési munkarészek adataiból számítottak",
+      "source_provision": "s1"
+    },
+    {
+      "term": "pontkód",
+      "definition": "a pont rendűségére és minőségére utaló kódszám az 1. melléklet szerint képezve",
+      "source_provision": "s1"
+    },
+    {
+      "term": "területi gyűjtő",
+      "definition": "a fővárosi és megyei kormányhivatal által településenként, azon belül fekvésenként vezetett nyilvántartás, amely az ingatlan-nyilvántartásban feltüntetett földrészlet területe és az állami ingatlan-nyilvántartási térképi adatbázisban ábrázolt műszaki területének különbségéből számított területi eltérések kezelésére szolgál",
+      "source_provision": "s1"
+    },
+    {
+      "term": "térképmásolat",
+      "definition": "az állami ingatlan-nyilvántartási térképi adatbázis az ingatlan-nyilvántartásról szóló 2021. évi C. törvény végrehajtásáról szóló 179/2023. (V. 15.) Korm. rendeletben (a továbbiakban: Inyvhr.) rögzített tartalommal való grafikus megjelenítése",
+      "source_provision": "s1"
+    },
+    {
+      "term": "térkép-terepazonos pont",
+      "definition": "az állami ingatlan-nyilvántartási térképi adatbázis azon pontja, amely a 2. mellékletben megengedett eltérésen belül a természetben egyértelműen, pontszerűen azonosítható",
+      "source_provision": "s1"
+    },
+    {
+      "term": "tömb",
+      "definition": "egymással szomszédos földrészletek összessége, amelyek külső határvonala közterülettel, közigazgatási határral vagy olyan földrészlettel érintkezik, amelyen nyomvonaljellegű építmény helyezkedik el",
+      "source_provision": "s1"
+    },
+    {
+      "term": "változási állomány",
+      "definition": "az állami ingatlan-nyilvántartási térképi adatbázis tartalmát érintő változás utáni állapotot tartalmazó vektoros adatállomány, amely az objektumok koordinátáit milliméter élességgel tartalmazza",
+      "source_provision": "s1"
+    },
+    {
+      "term": "változási vázrajz",
+      "definition": "az elektronikus ingatlan-nyilvántartási rendszer által generált, az állami ingatlan-nyilvántartási térképi adatbázis tartalmának tervezett megváltozását megjelenítő, PDF formátumban előállított elektronikus okirat",
+      "source_provision": "s1"
+    },
+    {
+      "term": "vektoros állomány",
+      "definition": "a térképi objektumok helyzetét koordinátákkal meghatározott geometriai elemeket – pont, vonal, poligon, felület – tartalmazó adatállomány, amelyben az egyes objektumokat ábrázoló geometriai elemekhez az objektum leíró információit tartalmazó attribútum-adatok is kapcsolhatók.",
+      "source_provision": "s1"
+    }
+  ]
+}

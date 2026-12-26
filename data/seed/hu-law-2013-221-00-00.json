@@ -4,7 +4,7 @@
   "title": "2013. évi CCXXI. törvény a hitelbiztosítéki nyilvántartásról",
   "status": "in_force",
   "in_force_date": "2014-03-15",
-  "url": "https://njt.hu/jogszabaly/2013-221-00-00",
+  "url": "https://njt.jog.gov.hu/jogszabaly/2013-221-00-00",
   "description": "a hitelbiztosítéki nyilvántartásról",
   "provisions": [
     {
@@ -179,7 +179,7 @@
       "provision_ref": "s26",
       "section": "26",
       "title": "26. §",
-      "content": "26. § (1) A hitelbiztosítéki rendszer nyilvántartásban nem szereplő adatairól közigazgatási hatóság, közigazgatási szerv, bíróság, bírósági végrehajtó, családi vagyonfelügyelő, Családi Csődvédelmi Szolgálat, ügyész, nyomozó hatóság, terrorizmust elhárító szerv, nemzetbiztonsági szolgálat, továbbá a közjegyző tevékenységének szakmai felügyeletét ellátó szerv (a továbbiakban együtt: közfeladatot ellátó szerv) a MOKK-tól jogszabályban meghatározott módon, közvetlen hozzáféréssel, elektronikus úton adatot igényelhet. Az adatigénylés feltétele, hogy az adatigénylő az igényelt adat tekintetében a törvényi rendelkezés megjelölésével igazolja, hogy törvény az ügy elbírálásához, továbbá jogosultság, illetve kötelezettség fennállásának ellenőrzéséhez feljogosította az adat kezelésére. A hitelbiztosítéki rendszer nyilvántartásban szereplő adatairól a közfeladatot ellátó szerv adatot akkor igényelhet, ha ahhoz a hitelbiztosítéki rendszer regisztrált felhasználójaként nem férhet hozzá. (2) Az adatigénylés megkezdésekor az annak alapjául szolgáló ügy tárgyát és számát, az igényelt adat tekintetében az adatigénylőt, az ügy elbírálásához, továbbá jogosultság, illetve kötelezettség fennállásának ellenőrzéséhez az adatkezelésre feljogosító törvényi rendelkezést, valamint az adott személy beazonosításához szükséges valamennyi adatot elektronikus úton a MOKK rendszere számára rendelkezésre kell bocsátani. (3) Ha az adatigénylés nem felel meg az (1) és (2) bekezdésben rögzített követelményeknek, a MOKK az adatigénylés teljesítését elutasítja."
+      "content": "26. § (1) A hitelbiztosítéki rendszer nyilvántartásban nem szereplő adatairól közigazgatási hatóság, közigazgatási szerv, bíróság, bírósági végrehajtó, családi vagyonfelügyelő, Családi Csődvédelmi Szolgálat, ügyészség, Nemzeti Vagyonvisszaszerzési és Vagyonvédelmi Hivatal, nyomozó hatóság, az általános rendőrségi feladatok ellátására létrehozott szerv a Rendőrségről szóló 1994. évi XXXIV. törvény 1. § (2) bekezdés 15a. pontjában meghatározott, valamint személyvédelmi és létesítménybiztosítási feladatai ellátása érdekében, nemzetbiztonsági szolgálat, továbbá a közjegyző tevékenységének szakmai felügyeletét ellátó szerv (a továbbiakban együtt: közfeladatot ellátó szerv) a MOKK-tól jogszabályban meghatározott módon, közvetlen hozzáféréssel, elektronikus úton adatot igényelhet. Az adatigénylés feltétele, hogy az adatigénylő az igényelt adat tekintetében a törvényi rendelkezés megjelölésével igazolja, hogy törvény az ügy elbírálásához, továbbá jogosultság, illetve kötelezettség fennállásának ellenőrzéséhez feljogosította az adat kezelésére. A hitelbiztosítéki rendszer nyilvántartásban szereplő adatairól a közfeladatot ellátó szerv adatot akkor igényelhet, ha ahhoz a hitelbiztosítéki rendszer regisztrált felhasználójaként nem férhet hozzá. (2) Az adatigénylés megkezdésekor az annak alapjául szolgáló ügy tárgyát és számát, az igényelt adat tekintetében az adatigénylőt, az ügy elbírálásához, továbbá jogosultság, illetve kötelezettség fennállásának ellenőrzéséhez az adatkezelésre feljogosító törvényi rendelkezést, valamint az adott személy beazonosításához szükséges valamennyi adatot elektronikus úton a MOKK rendszere számára rendelkezésre kell bocsátani. (3) Ha az adatigénylés nem felel meg az (1) és (2) bekezdésben rögzített követelményeknek, a MOKK az adatigénylés teljesítését elutasítja."
     },
     {
       "provision_ref": "s27",
@@ -264,7 +264,19 @@
       "section": "39",
       "title": "39. §",
       "content": "39. §"
+    },
+    {
+      "provision_ref": "s40",
+      "section": "40",
+      "title": "40. §",
+      "content": "40. §"
     }
   ],
-  "definitions": []
+  "definitions": [
+    {
+      "term": "gépjármű",
+      "definition": "a közúti közlekedésre vonatkozó szabályok szerinti gépjármű, továbbá az egyedi azonosítóval (alvázszámmal) ellátott mezőgazdasági vontató, lassú jármű, pótkocsi, villamos és segédmotoros kerékpár. Zálogtárgy megjelölése történhet egyedileg vagy körülírással. Zálogtárgy egyedi megjelölése gépjármű egyedi elzálogosítása esetén – a nyilatkozat tételekor erre a célra biztosított mezőben – egyedi azonosító megadásával is történhet. Az igazságügyért felelős miniszter által kiadott rendelet lehetővé te",
+      "source_provision": "s11"
+    }
+  ]
 }

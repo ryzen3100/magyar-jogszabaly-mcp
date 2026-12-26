@@ -70,7 +70,7 @@ func NewFetcher() *Fetcher {
 
 // defaultHTTPClient stands in for http.DefaultClient (which has no Timeout)
 // so a stalled njt.hu connection cannot hang ingestion forever.
-var defaultHTTPClient = &http.Client{Timeout: 60 * time.Second}
+var defaultHTTPClient = &http.Client{Timeout: 180 * time.Second}
 
 func (f *Fetcher) client() *http.Client {
 	if f.Client != nil {
@@ -138,10 +138,14 @@ func retryAfter(h string) time.Duration {
 }
 
 // maxBodyBytes caps how much of a response body is read into memory.
-// ponytail: 20MB is ~20x the largest real njt.hu act page; a bigger body is
-// a broken/hostile origin, so it errors instead of OOMing the pipeline.
+// ponytail: act pages stay near 1MB, but one request for the deferred blocks
+// of a decree with embedded images exceeds 20MB. Beyond 100MB the origin is
+// broken/hostile, so it errors instead of OOMing the pipeline.
 // Upgrade path: stream to disk if a legitimate page ever outgrows this.
-const maxBodyBytes = 20 << 20
+const maxBodyBytes = 100 << 20
+
+// errBodyTooLarge reports a response over maxBodyBytes.
+var errBodyTooLarge = errors.New("response body too large")
 
 // Fetch fetches a URL with rate limiting and retries on transient failures.
 // The User-Agent is applied unless overridden via opt.Headers.
@@ -191,7 +195,7 @@ func (f *Fetcher) Fetch(ctx context.Context, rawURL string, opt *RequestOptions)
 			return FetchResult{}, fmt.Errorf("read response body from %s: %w", rawURL, readErr)
 		}
 		if len(body) > maxBodyBytes {
-			return FetchResult{}, fmt.Errorf("response body from %s exceeds the %d MB limit", rawURL, maxBodyBytes>>20)
+			return FetchResult{}, fmt.Errorf("%w: %s exceeds the %d MB limit", errBodyTooLarge, rawURL, maxBodyBytes>>20)
 		}
 
 		if (resp.StatusCode == http.StatusTooManyRequests || resp.StatusCode >= 500) && attempt < f.MaxRetries {

@@ -17,48 +17,90 @@
       "provision_ref": "s2",
       "section": "2",
       "title": "2",
-      "content": "Belföldi gépjárműadó"
+      "content": "Jármű hajtómotorjának teljesítménye (kW) Jármű gyártási évétől számított kora 0–3 év 4–8 év 8 év felett 0–40 550 Ft/kW 450 Ft/kW 300 Ft/kW 41–80 750 Ft/kW 550 Ft/kW 450 Ft/kW 81–120 850 Ft/kW 750 Ft/kW 550 Ft/kW 120 felett 950 Ft/kW 850 Ft/kW 750 Ft/kW"
     },
     {
       "provision_ref": "s3",
       "section": "3",
       "title": "3",
-      "content": "Az ideiglenesen forgalomban tartott gépjármű után személyszállító gépjármű esetében 10 000 Ft, tehergépjármű esetében pedig 50 000 Ft adót kell fizetni. A rendszámtábla próbajárműre való kiadása esetén 25 000 Ft adót kell fizetni."
+      "content": "Pótkocsi megengedett legnagyobb össztömege (kg) 0–2500 9 000 Ft 2500 felett 24 000 Ft"
     },
     {
       "provision_ref": "s4",
       "section": "4",
       "title": "4",
-      "content": "Külföldi gépjárműadó"
+      "content": "Belföldi gépjárműadó"
     },
     {
       "provision_ref": "s5",
       "section": "5",
       "title": "5",
-      "content": "Cégautóadó"
+      "content": "Az adó mértéke a gépjárműadóról szóló 1991. évi LXXXII. törvény 6. § (1) bekezdése szerint megállapított adóalap után a gyártási évben és az azt követő 3 naptári évben 375 Ft/kW a gyártási évet követő 4–7. naptári évben 325 Ft/kW a gyártási évet követő 8–11. naptári évben 250 Ft/kW a gyártási évet követő 12–15. naptári évben 205 Ft/kW a gyártási évet követő 16. naptári évben és az azt követő naptári években 150 Ft/kW"
     },
     {
       "provision_ref": "s6",
       "section": "6",
       "title": "6",
-      "content": "Regisztrációs adó"
+      "content": "Az adó mértéke az adóalap minden megkezdett 100 kilogrammja után a) a légrugós vagy azzal egyenértékű rugózási rendszerű tehergépjármű, nyergesvontató, autóbusz esetén 925 Ft b) az a) pont alá nem tartozó tehergépjármű, nyergesvontató, autóbusz esetén 1495 Ft"
     },
     {
       "provision_ref": "s7",
       "section": "7",
       "title": "7",
-      "content": "A regisztrációs adóról szóló 2003. évi CX. törvény Melléklet I. részének nyitó szövegrészében szereplő forintérték a 2026. évre 47 000 forintban kerül megállapításra."
+      "content": "Az ideiglenesen forgalomban tartott gépjármű után személyszállító gépjármű esetében 10 000 Ft, tehergépjármű esetében pedig 50 000 Ft adót kell fizetni. A rendszámtábla próbajárműre való kiadása esetén 25 000 Ft adót kell fizetni."
     },
     {
       "provision_ref": "s8",
       "section": "8",
       "title": "8",
-      "content": "Jövedéki adó"
+      "content": "Külföldi gépjárműadó"
     },
     {
       "provision_ref": "s9",
       "section": "9",
       "title": "9",
+      "content": "Az adó mértéke a gépjárműadóról szóló 1991. évi LXXXII. törvény 15. § (1) bekezdése szerint megállapított rendelkezés alapján 12 tonna össztömeget meg nem haladó, loco célra használt fuvarozási engedéllyel közlekedő gépjármű vagy járműszerelvény oda-, illetve a visszaútra 10 000 Ft 12 tonna össztömeget meghaladó, loco célra használt fuvarozási engedéllyel közlekedő gépjármű vagy járműszerelvény oda-, illetve a visszaútra 32 000 Ft 12 tonna össztömeget meg nem haladó, tranzit vagy harmadik országos fuvarozási célra használt fuvarozási engedéllyel közlekedő gépjármű vagy járműszerelvény oda-, illetve a visszaútra 22 000 Ft 12 tonna össztömeget meg nem haladó, tranzit vagy harmadik országos fuvarozási célra használt fuvarozási engedéllyel közlekedő gépjármű vagy járműszerelvény oda-, illetve a visszaútra 65 000 Ft"
+    },
+    {
+      "provision_ref": "s10",
+      "section": "10",
+      "title": "10",
+      "content": "Cégautóadó"
+    },
+    {
+      "provision_ref": "s11",
+      "section": "11",
+      "title": "11",
+      "content": "Teljesítmény (kW) Környezetvédelmi osztályjelzés „0–4” „6–10” „5”; „14–15” 0–50 38 500 Ft 20 000 Ft 17 500 Ft 51–90 51 000 Ft 25 000 Ft 20 000 Ft 91–120 76 000 Ft 51 000 Ft 25 000 Ft 120 felett 101 000 Ft 76 000 Ft 51 000 Ft"
+    },
+    {
+      "provision_ref": "s12",
+      "section": "12",
+      "title": "12",
+      "content": "Regisztrációs adó"
+    },
+    {
+      "provision_ref": "s13",
+      "section": "13",
+      "title": "13",
+      "content": "A regisztrációs adóról szóló 2003. évi CX. törvény Melléklet I. részének nyitó szövegrészében szereplő forintérték a 2026. évre 47 000 forintban kerül megállapításra."
+    },
+    {
+      "provision_ref": "s14",
+      "section": "14",
+      "title": "14",
+      "content": "Jövedéki adó"
+    },
+    {
+      "provision_ref": "s15",
+      "section": "15",
+      "title": "15",
+      "content": "A jövedéki adóról szóló 2016. évi LXVIII. törvény (a továbbiakban: Jöt.) 110. § (5) bekezdése, 132/A. §-a, illetve 145. § (1a) bekezdése alapján megállapított, valorizált jövedéki adómértékek Megállapított összege Mértékegysége Jövedéki termék Adómérték hivatkozása a Jöt.-ben 6 230 Ft / ezer kg fűtőolajra [Jöt. 3. § (2) bek. 17. pont] tüzelő-, fűtőanyagkénti kínálás, értékesítés vagy felhasználás esetén 110. § (1) bek. d) pont 125 950 Ft / ezer kg fűtőolaj [Jöt. 3. § (2) bek. 17. pont] üzemanyagkénti kínálása, értékesítése, felhasználása 110. § (1) bek. d) pont 17 020 Ft / ezer kg LPG [Jöt. 3. § (2) bek. 26. pont] egyéb motorikus célú kínálása, értékesítése vagy felhasználása 110. § (1) bek. e) pont 104 020 Ft / ezer kg LPG [Jöt. 3. § (2) bek. 26. pont] közúti járművek üzemanyagakénti kínálása, értékesítése vagy felhasználása 110. § (1) bek. e) pont 0,4046 Ft/kWh földgáz [Jöt. 3. § (2) bek. 14. pont] nem üzemanyagcélra 110. § (1) bek. f) pont 38 Ft/nm3 földgáz [Jöt. 3. § (2) bek. 14. pont] közúti járművek üzemanyagakénti kínálása, értékesítése vagy felhasználása 110. § (1) bek. f) pont 415 Ft/megawattóra villamos energia [Jöt. 3. § (2) bek. 41. pont] 110. § (1) bek. g) pont 3 370 Ft / ezer kg szén [Jöt. 3. § (2) bek. 36. pont] 110. § (1) bek. h) pont E85 üzemanyag [Jöt. 3. § (2) bek. 5. pont] komponenseinek térfogatra számított mennyiségi részaránya és adómértékük szorzatának együttes összege alapján kell az adót kiszámítani 110. § (1) bek. i) pont a benzin tárgynegyedévre megállapított adómértéke alapján Ft / ezer liter az E85 esetében a termék bioetanolon kívüli komponenseinek térfogatra számított mennyiségi részarányára [a Jöt. 110. § (1) bek. a) pontja szerinti adómérték] 76 000 Ft / ezer liter az E85 bioetanol tartalmának térfogatra számított mennyiségi részarányára 980 Ft/HLF kisüzemi sörfőzdében előállított sör [Jöt. 3. § (3) bek. 22. pont] 125. § (2) bek. a) pont 1 950 Ft/HLF sör [Jöt. 3. § (3) bek. 22. pont] 125. § (2) bek. b) pont 0 Ft/hl csendes bor [Jöt. 3. § (3) bek. 8. pont a) alpont] 127. § (2) bek. 0 Ft/hl csendes bor [Jöt. 3. § (3) bek. 8. pont b) alpont] 127. § (2) bek. 19 650 Ft/hl habzóbor [Jöt. 3. § (3) bek. 13. pont] 128. § (2) bek. 0 Ft/hl egyéb csendes erjesztett ital [Jöt. 3. § (3) bek. 10. pont b) alpont] 129. § (2) bek. a) pont 11 840 Ft/hl egyéb csendes erjesztett ital [Jöt. 3. § (3) bek. 10. pont a)–b) alpont] 129. § (2) bek. b) pont 19 650 Ft/hl egyéb habzó erjesztett ital [Jöt. 3. § (3) bek. 11. pont] 130. § (2) bek. 30 510 Ft/hl köztes alkoholtermék [Jöt. 3. § (3) bek. 18. pont] 131. § (2) bek. 0 Ft/hl tiszta alkohol bérfőzött párlat legfeljebb 50 liter/év/fő (háztartás) mennyiségig, abban az esetben is, ha a bérfőzető adóraktárnak kívánja értékesíteni [Jöt. 3. § (3) bek. 4. pont] 132. § (2) bek. a) pont aa) alpont 614 370 Ft/hl tiszta alkohol bérfőzött párlat 50 l/év/fő (háztartás) mennyiség felett vagy a nem adóraktárnak értékesítésre szánt mennyiség [Jöt. 3. § (3) bek. 4. pont] 132. § (2) bek. a) pont ab) alpont 614 370 Ft/hl tiszta alkohol alkoholtermék [Jöt. 3. § (3) bek. 1a. pont a)–c) alpont] 132. § (2) bek. b) pont cigaretta [Jöt. 3. § (4) bek. 1. pont a)–b) alpont] 145. § (1) bek. a) pont 33 690 Ft / ezer db az adó mértéke 24 % a kiskereskedelmi eladási ár %-a 47 140 Ft / ezer db de legalább (minimum adómérték) szivar, szivarka [Jöt. 3. § (4) bek. 12. pont a)–b) alpont] 145. § (1) bek. b) pont 14 % a kiskereskedelmi eladási ár %-a 5 450 Ft / ezer db de legalább (minimum adómérték) 29 270 Ft/kg finomra vágott fogyasztási dohány [Jöt. 3. § (4) bek. 8. pont a) alpont] 145. § (1) bek. c) pont 29 270 Ft/kg egyéb fogyasztási dohány [Jöt. 3. § (4) bek. 5. pont a) alpont] 145. § (1) bek. c) pont 38 Ft/ml töltőfolyadék [Jöt. 3. § (4) bek. 13. pont] 145. § (1) bek. d) pont 40 Ft/db (szál) új dohánytermék-kategóriák dohányt tartalmazó vagy dohánnyal együtt fogyasztott egyszer használatos termékei [Jöt. 3. § (4) bek. 14. pont] 145. § (1) bek e) pont ea) alpont 79 Ft/ml új dohánytermék-kategóriák dohányt tartalmazó vagy dohánnyal együtt fogyasztott folyadéka [Jöt. 3. § (4) bek. 14. pont] 145. § (1) bek e) pont eb) alpont 29 270 Ft/kg füst nélküli dohánytermék [Jöt. 3. § (4) bek. 9a. pont] 145. § (1) bek. f) pont 29 270 Ft/kg dohányzást helyettesítő nikotintartalmú termék [Jöt. 3. § (4) bek. 4a. pont] 145. § (1) bek. g) pont 40 Ft/db (szál) hevített termék [Jöt. 3. § (4) bek. 9b. pont a) alpont] 145. § (1) bek. h) pont"
+    },
+    {
+      "provision_ref": "s16",
+      "section": "16",
+      "title": "16",
       "content": "Nemzeti Adó- és Vámhivatal"
     }
   ]

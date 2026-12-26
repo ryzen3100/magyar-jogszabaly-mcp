@@ -144,7 +144,29 @@
       "section": "23",
       "title": "23. §",
       "content": "23. § (1) Ez a törvény a kihirdetését követő harmadik hónap első napján lép hatályba, rendelkezéseit a hatálybalépését követően kötött szerződésekre kell alkalmazni. (2) 2003. január 1-jétől a törvény rendelkezéseit a hatálybalépése előtt megkötött, még fennálló szerződésekre is alkalmazni kell, kivéve, ha a szerződésből eredő jogok és kötelezettségek esedékességét eredményező tények 2003. január 1-jét megelőzően következtek be. Az e bekezdés hatálya alá eső szerződések esetében az e törvény alapján a kereskedelmi ügynöki szerződés megkötéséhez kapcsolódó kötelezettségek 2003. január 1-jén állnak be; a szerződés írásba foglalásának elmulasztása esetén a szerződés a jövőre nézve válik érvénytelenné. (3)"
+    },
+    {
+      "provision_ref": "s24",
+      "section": "24",
+      "title": "24. §",
+      "content": "24. § Ez a törvény a Magyar Köztársaság és az Európai Közösségek és azok tagállamai között társulás létesítéséről szóló, Brüsszelben, 1991. december 16-án aláírt Európai Megállapodás tárgykörében, a megállapodást kihirdető 1994. évi I. törvény 3. §-ával összhangban az Európai Közösségek Tanácsának az önálló kereskedelmi ügynökökre vonatkozó tagállami jogszabályok összehangolásáról szóló 86/653/EGK irányelvével összeegyeztethető szabályozást tartalmaz."
     }
   ],
-  "definitions": []
+  "definitions": [
+    {
+      "term": "áru",
+      "definition": "minden birtokba vehető dolog. (7) Az e törvényben nem szabályozott kérdésekben a Polgári Törvénykönyv rendelkezései irányadóak. (8) Az e törvény alapján kötött olyan megállapodásokra, amelyek a gazdasági versenyt korlátozzák, a tisztességtelen piaci magatartás és a versenykorlátozás tilalmáról szóló 1996. évi LVII. törvény rendelkezéseit is megfelelően alkalmazni kell.",
+      "source_provision": "s1"
+    },
+    {
+      "term": "jutalék",
+      "definition": "a díjnak minden olyan eleme, amely a közvetített ügyletek száma vagy értéke szerint változik. Ha a kereskedelmi ügynök nem jutalék formájában részesül díjazásban, a 9–13. § rendelkezései nem alkalmazhatók. (3) A kereskedelmi ügynök a díjon felül – ellenkező megállapodás hiányában – készkiadásainak, illetve általános üzleti kiadásainak megtérítését nem követelheti. (4) A kereskedelmi ügynök a harmadik szerződő féltől a megbízó hozzájárulása nélkül díjazást nem fogadhat el, illetve nem köthet ki.",
+      "source_provision": "s8"
+    },
+    {
+      "term": "versenykizáró megállapodás",
+      "definition": "az olyan megállapodás, amely a kereskedelmi ügynököt a kereskedelmi ügynöki szerződés megszűnése utáni időre a kereskedelmi ügynöki tevékenységében korlátozza. (2) Versenykizáró megállapodás érvényesen csak írásban, legfeljebb a kereskedelmi ügynöki szerződés megszűnése utáni két évre, külön díjazás ellenében, és csak a kereskedelmi ügynöki szerződéssel azonos tevékenységi területre korlátozottan köthető. (3) Ha a kereskedelmi ügynök a szerződést a megbízó súlyos szerződésszegése miatt azonnali",
+      "source_provision": "s22"
+    }
+  ]
 }

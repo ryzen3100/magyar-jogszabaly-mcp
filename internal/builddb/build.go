@@ -96,6 +96,11 @@ func Build(outPath, seedDir, euMappingsPath string, logf func(format string, arg
 	if _, err := db.Exec(`PRAGMA journal_mode = WAL`); err != nil {
 		return fmt.Errorf("journal_mode pragma: %w", err)
 	}
+	// The default 2 MB page cache makes a multi-gigabyte build spill and
+	// re-read pages constantly.
+	if _, err := db.Exec(`PRAGMA cache_size = -262144`); err != nil {
+		return fmt.Errorf("cache_size pragma: %w", err)
+	}
 	if _, err := db.Exec(schema); err != nil {
 		return fmt.Errorf("apply schema: %w", err)
 	}
@@ -111,6 +116,11 @@ func Build(outPath, seedDir, euMappingsPath string, logf func(format string, arg
 	if len(seedFiles) == 0 {
 		logf("No seed files found. Database created with empty schema.")
 		return publish(db, tmpPath, outPath)
+	}
+
+	ftsTriggers, err := beginBulkLoad(db)
+	if err != nil {
+		return err
 	}
 
 	var totalDocs, totalProvisions, totalDefs, totalEUDocuments, totalEUReferences, euRefFailures int
@@ -266,6 +276,10 @@ func Build(outPath, seedDir, euMappingsPath string, logf func(format string, arg
 	if err := tx.Commit(); err != nil {
 		return fmt.Errorf("commit seed transaction: %w", err)
 	}
+	logf("  Building full-text indexes...")
+	if err := finishBulkLoad(db, ftsTriggers); err != nil {
+		return err
+	}
 
 	euDocs, euRefs, err := applyEUMappings(db, euMappingsPath, logf)
 	if err != nil {
@@ -292,6 +306,40 @@ func Build(outPath, seedDir, euMappingsPath string, logf func(format string, arg
 	logf("\nBuild complete: %d documents, %d provisions, %d definitions, %d EU documents, %d EU references",
 		totalDocs, totalProvisions, totalDefs, totalEUDocuments, totalEUReferences)
 	logf("Output: %s (%.1f MB)", outPath, float64(info.Size())/1024/1024)
+	return nil
+}
+
+// beginBulkLoad drops the triggers that index each inserted row and returns
+// their definitions. Through a trigger, FTS5 flushes its index to disk once
+// per inserted row, which dominated the build time of the full corpus.
+func beginBulkLoad(db *sql.DB) ([]string, error) {
+	var definitions []string
+	for _, name := range []string{"provisions_ai", "definitions_ai"} {
+		var definition string
+		if err := db.QueryRow(`SELECT sql FROM sqlite_master WHERE type = 'trigger' AND name = ?`, name).Scan(&definition); err != nil {
+			return nil, fmt.Errorf("read trigger %s: %w", name, err)
+		}
+		if _, err := db.Exec("DROP TRIGGER " + name); err != nil {
+			return nil, fmt.Errorf("drop trigger %s: %w", name, err)
+		}
+		definitions = append(definitions, definition)
+	}
+	return definitions, nil
+}
+
+// finishBulkLoad indexes everything loaded since beginBulkLoad in one pass and
+// restores the triggers.
+func finishBulkLoad(db *sql.DB, triggers []string) error {
+	for _, table := range []string{"provisions_fts", "definitions_fts"} {
+		if _, err := db.Exec("INSERT INTO " + table + "(" + table + ") VALUES ('rebuild')"); err != nil {
+			return fmt.Errorf("index %s: %w", table, err)
+		}
+	}
+	for _, trigger := range triggers {
+		if _, err := db.Exec(trigger); err != nil {
+			return fmt.Errorf("restore trigger: %w", err)
+		}
+	}
 	return nil
 }
 

@@ -343,7 +343,8 @@ func finishSearch(ctx context.Context, db *sql.DB, ftsQuery string, deduped []ra
 // rerankPool scores every candidate by its document's relevance and sorts the
 // pool best-first. Document score = sum of idf over the distinct query terms
 // the document matches anywhere in its text (rare terms count more), plus the
-// doc-type / in-force / title-match boosts. Ties break on per-provision bm25.
+// doc-type / in-force / title-match boosts. Ties go to sections over annexes,
+// whose tables repeat words without regulating them, then to per-provision bm25.
 // Both the term-coverage scan and the document frequencies (fts.TermDocFreq,
 // fts.DocTermHits) are restricted to the pool's document IDs: pool-restricted
 // df preserves the idf ORDERING between terms — the only thing the re-rank
@@ -397,12 +398,23 @@ func rerankPool(ctx context.Context, db *sql.DB, pool []tierCandidate, terms []s
 		if c := cmp.Compare(b.s, a.s); c != 0 {
 			return c
 		}
+		if annexA, annexB := isAnnex(a.cand.row), isAnnex(b.cand.row); annexA != annexB {
+			if annexB {
+				return -1
+			}
+			return 1
+		}
 		return cmp.Compare(a.cand.row.relevance, b.cand.row.relevance)
 	})
 	for i := range pool {
 		pool[i] = scoredPool[i].cand
 	}
 	return nil
+}
+
+// isAnnex reports whether the row is an annex provision ("s4mellklet").
+func isAnnex(row rankedRow) bool {
+	return strings.HasSuffix(row.provisionRef, "mellklet")
 }
 
 // typeBoost promotes acts and decrees over utasítás/határozat-style documents;

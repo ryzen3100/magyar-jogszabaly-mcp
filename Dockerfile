@@ -12,13 +12,16 @@ COPY internal ./internal
 RUN CGO_ENABLED=0 GOOS=linux go build -trimpath -ldflags="-s -w" -o /out/hungarian-law-mcp ./cmd/hungarian-law-mcp
 
 # ---- run ----
-FROM alpine:3.24
+FROM alpine:3.24 AS runtime
 
 ENV PORT=3000 \
     HOST=0.0.0.0 \
     HUNGARIAN_LAW_DB_PATH=/data/database.db
 
-RUN apk add --no-cache ca-certificates su-exec \
+# The base image tag lags behind Alpine security updates, and the publish
+# workflow refuses images with fixable HIGH/CRITICAL findings.
+RUN apk upgrade --no-cache \
+    && apk add --no-cache ca-certificates su-exec \
     && addgroup -S mcp \
     && adduser -S mcp -G mcp \
     && mkdir -p /data /app/dist/bin /app/dist/data \
