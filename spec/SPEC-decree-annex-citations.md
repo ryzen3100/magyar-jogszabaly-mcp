@@ -27,7 +27,7 @@ Measured on 2026-12-26 on the database of #47 (74,496 documents):
 
 ## New behaviour
 
-**D1. The document that carries the identifier wins.** A text that starts with an identifier (`45/2014. (II. 26.) Korm. rendelet`) finds the document whose title starts with it. Only if there is none does the search inside titles apply, as today.
+**D1. The document that carries the identifier wins.** A text that starts with an identifier (`45/2014. (II. 26.) Korm. rendelet`) finds the document whose title starts with it. Only if there is none does the search inside titles apply, as today. If the document exists but the typed text goes on differently from its title (`45/2014. (II. 26.) Korm. rendelet végrehajtásáról`), the answer is "not found", as today.
 
 **D2. Never guess between two.** If several titles start with the same identifier (3 cases with a full date, more without one), the document whose title is exactly the typed text wins. Otherwise the answer is "not found".
 
@@ -41,12 +41,18 @@ Measured on 2026-12-26 on the database of #47 (74,496 documents):
 
 **D6. More than one section: a warning.** `2012. évi I. törvény 3. § és 9999. §` still reports on `3. §`, and a warning says that only this one was checked.
 
+**D7. Resolutions and instructions are read like decrees.** Sections and annexes are read after a `határozat` or `utasítás`: `23/2006. (MK 120.) GKM utasítás 1. melléklet`, `… 1. §`. D2 to D6 apply to them too.
+
+**D8. A law that is not in the database is "not found".** `1992. évi I. törvény 1. §` is not valid for `1992. évi II. törvény`, whose title only mentions the cited law. The same holds for the law cited without a section. A law whose title writes its number differently (`1959. IV. TÖRVÉNY`) is still found.
+
 ## Success criteria
 
 - [ ] All 67,579 identifiers find a document whose title starts with them; the 3 shared ones find none.
 - [ ] Every row of "Current behaviour" gives the right document and an honest result.
 - [ ] In a sample of at least 500 documents with annexes, an existing annex is valid and an invented one is not, by reference and by database ID.
 - [ ] `tools/citation-eval/compare.py`, the comparison of old and new server used for #47, shows no correct citation that became wrong.
+- [ ] In a sample of resolutions and instructions, an existing section or annex is valid and an invented one is not.
+- [ ] No citation by year and number of a law that is missing from the database is valid.
 - [ ] A lookup by identifier is not slower than today.
 - [ ] `go test ./...` passes with no database test skipped. No stored data changes, so no rebuild and no new search scores are needed.
 
@@ -69,3 +75,4 @@ Measured on 2026-12-26 on the database of #47 (74,496 documents):
 ## Decisions
 
 1. D6 warns; it does not make the citation not valid (2026-12-26).
+2. Added while building: the last sentence of D1, D7 and D8 (2026-12-26).
