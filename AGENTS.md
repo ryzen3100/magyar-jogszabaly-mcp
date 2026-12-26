@@ -36,8 +36,9 @@ normalized Hungarian output, and EU directive/regulation cross-reference data.
   (TS side runs from the pre-port tree on the `dev` branch) and
   `python3 tools/parity/compare_db.py` for DB logical parity.
 - Search quality: `go run ./tools/search-eval tools/search-eval/questions.json
-  tools/search-eval/unseen.json`. Run it before and after any change to ranking, stemming or
-  the word list. Tune on `questions.json` only and check just the totals of `unseen.json`.
+  tools/search-eval/tuning.json tools/search-eval/unseen.json`. Run it before and after any change to ranking, stemming or
+  the word list. Tune on `questions.json` and `tuning.json` only and check just the totals of `unseen.json`.
+  Check new question files with `python3 tools/search-eval/check_questions.py <file>`.
   Changes to stemming or to the ranking prior need a database rebuild first; the word list
   does not.
 - Whole answers: `tools/answer-eval/answer_eval.py` has an AI client answer questions with the

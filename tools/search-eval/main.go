@@ -3,14 +3,16 @@
 //
 // Usage: go run ./tools/search-eval [-db path] [-j n] [-v] questions.json...
 //
-// questions.json is the set the ranking was tuned on; unseen.json is the
-// control set. Check the control set's totals only, and never tune against
+// questions.json and tuning.json are the sets to tune on; unseen.json is the
+// control set. check_questions.py verifies new questions against the database.
+// Check the control set's totals only, and never tune against
 // its individual questions. The same author wrote both sets and the word list, so
 // even the control set flatters the word list somewhat.
 package main
 
 import (
 	"context"
+	"database/sql"
 	"encoding/json"
 	"flag"
 	"fmt"
@@ -28,6 +30,29 @@ type question struct {
 	Q   string `json:"q"`
 	Doc string `json:"doc"`
 	Sec string `json:"sec"`
+	// Also lists other sections of the same law that answer the question.
+	Also []string `json:"also"`
+	// docs holds Doc and the other copies of the same law: a few laws are
+	// stored under two IDs.
+	docs []string
+}
+
+func sameLaw(db *sql.DB, doc string) ([]string, error) {
+	rows, err := db.Query(`SELECT id FROM legal_documents
+		WHERE title = (SELECT title FROM legal_documents WHERE id = ?)`, doc)
+	if err != nil {
+		return nil, err
+	}
+	defer rows.Close()
+	docs := []string{doc}
+	for rows.Next() {
+		var id string
+		if err := rows.Scan(&id); err != nil {
+			return nil, err
+		}
+		docs = append(docs, id)
+	}
+	return docs, rows.Err()
 }
 
 // outcome holds 1-based ranks; 0 means not found in the top 50.
@@ -57,6 +82,11 @@ func main() {
 		if err := json.Unmarshal(data, &questions); err != nil {
 			log.Fatalf("%s: %v", path, err)
 		}
+		for i := range questions {
+			if questions[i].docs, err = sameLaw(db, questions[i].Doc); err != nil {
+				log.Fatal(err)
+			}
+		}
 		outcomes := make([]outcome, len(questions))
 		var wg sync.WaitGroup
 		slots := make(chan struct{}, max(*workers, 1))
@@ -82,13 +112,13 @@ func rank(search func() (any, error), q question) outcome {
 	out := outcome{elapsed: time.Since(start), err: err}
 	rows, _ := results.([]tools.SearchLegislationResult)
 	for i, row := range rows {
-		if row.DocumentID != q.Doc {
+		if !slices.Contains(q.docs, row.DocumentID) {
 			continue
 		}
 		if out.law == 0 {
 			out.law = i + 1
 		}
-		if row.Section == q.Sec {
+		if row.Section == q.Sec || slices.Contains(q.Also, row.Section) {
 			out.section = i + 1
 			break
 		}

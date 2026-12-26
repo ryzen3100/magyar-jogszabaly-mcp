@@ -33,7 +33,33 @@ func matches(terms []Term) []string {
 	return out
 }
 
-func TestSearchTerms(t *testing.T) {
+// corpus counts stems like an index of these words.
+func corpus(s *Stemmer, text string) CountFunc {
+	counts := map[string]int{}
+	for _, w := range Words(text) {
+		counts[Fold(s.Word(w))] = 100
+	}
+	return func(stem string) (int, error) { return counts[Fold(stem)], nil }
+}
+
+func queryTerms(t *testing.T, query string) []Term {
+	t.Helper()
+	s := NewStemmer()
+	q, err := ParseQuery(s, query, corpus(s, "visszautasítás visszautasít érvényes lakás pénz"))
+	if err != nil {
+		t.Fatal(err)
+	}
+	var terms []Term
+	for _, g := range q.Groups {
+		terms = append(append(terms, g.Forms...), g.Legal...)
+	}
+	if len(q.Phrase.Stems) > 0 {
+		terms = append(terms, q.Phrase)
+	}
+	return terms
+}
+
+func TestParseQuery(t *testing.T) {
 	t.Parallel()
 	s := NewStemmer()
 	tests := []struct {
@@ -49,35 +75,42 @@ func TestSearchTerms(t *testing.T) {
 			[]string{`"` + s.Word("bankjegy") + `"`}, []string{`"20"`, `"000"`}},
 		{"short query is also a phrase", "késedelmi kamat",
 			[]string{`"` + s.Text("késedelmi kamat") + `"`}, nil},
+		{"other forms of a verb", "Visszautasíthatom a műtétet?",
+			[]string{`"` + s.Word("visszautasítás") + `"`, `"` + s.Word("visszautasít") + `"`}, nil},
+		{"a noun has no verb forms", "pénz kérdése", []string{`"pénz"`}, []string{`"` + s.Word("pénzés") + `"`}},
+		{"accents are restored", "meddig ervenyes a lakast",
+			[]string{`"lakás"`, `"lakástulaj"`}, []string{`"meddig"`, `"lakast"`}},
 		{"only question words are searched as typed", "hogy kell", []string{`"` + s.Word("hogy") + `"`}, nil},
 	}
 	for _, tt := range tests {
 		t.Run(tt.name, func(t *testing.T) {
-			got := matches(SearchTerms(NewStemmer(), tt.query))
+			got := matches(queryTerms(t, tt.query))
 			for _, w := range tt.want {
 				if !slices.Contains(got, w) {
-					t.Errorf("SearchTerms(%q) = %v, missing %s", tt.query, got, w)
+					t.Errorf("ParseQuery(%q) = %v, missing %s", tt.query, got, w)
 				}
 			}
 			for _, w := range tt.not {
 				if slices.Contains(got, w) {
-					t.Errorf("SearchTerms(%q) = %v, must not hold %s", tt.query, got, w)
+					t.Errorf("ParseQuery(%q) = %v, must not hold %s", tt.query, got, w)
 				}
 			}
 		})
 	}
-	if got := SearchTerms(s, ` ?!"' `); len(got) != 0 {
-		t.Errorf("SearchTerms(punctuation) = %v, want none", got)
+	if got := queryTerms(t, ` ?!"' `); len(got) != 0 {
+		t.Errorf("ParseQuery(punctuation) = %v, want none", got)
 	}
 }
 
 func TestLegalTermsLookup(t *testing.T) {
 	t.Parallel()
-	list := parseLegalTerms("# note\n\n=kata, túlór = a b; c\ntúlórapénz = d\n")
+	s := NewStemmer()
+	list := parseLegalTerms("# note\n\n=kata, túlór = a b; c\ntúlórapénz = d\n=apa = e\napának = f\n=gaz = g\n")
 	for word, want := range map[string]string{
 		"kata": "a b|c", "katasztrófa": "", "túlórát": "a b|c", "túlórapénzt": "d", "óra": "",
+		"apát": "e", "apának": "f", "gazt": "g", "gazdaság": "",
 	} {
-		if got := strings.Join(list.lookup(word), "|"); got != want {
+		if got := strings.Join(list.lookup(word, s.Word(word)), "|"); got != want {
 			t.Errorf("lookup(%q) = %q, want %q", word, got, want)
 		}
 	}
