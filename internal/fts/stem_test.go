@@ -45,6 +45,8 @@ func TestSearchTerms(t *testing.T) {
 			[]string{`"` + s.Word("túlóra") + `"`, `"` + s.Text("rendkívüli munkaidő") + `"`}, []string{`"hány"`, `"lehet"`}},
 		{"separated verb prefix", "Mikor évül el a követelés?",
 			[]string{`"` + s.Word("elévül") + `"`}, []string{`"` + s.Word("évül") + `"`, `"el"`}},
+		{"amounts are ignored", "Bevonták a 20 000 forintos bankjegyet?",
+			[]string{`"` + s.Word("bankjegy") + `"`}, []string{`"20"`, `"000"`}},
 		{"short query is also a phrase", "késedelmi kamat",
 			[]string{`"` + s.Text("késedelmi kamat") + `"`}, nil},
 		{"only question words are searched as typed", "hogy kell", []string{`"` + s.Word("hogy") + `"`}, nil},

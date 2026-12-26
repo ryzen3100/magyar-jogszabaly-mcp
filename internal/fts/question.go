@@ -39,6 +39,13 @@ var verbPrefixes = map[string]bool{
 	"meg": true, "el": true, "ki": true, "be": true, "le": true, "fel": true, "vissza": true,
 }
 
+// isAmount reports whether word i belongs to an amount like "20 000". Amounts
+// describe the case of the person asking, and would find laws that happen to
+// name the same amount.
+func isAmount(words []string, i int) bool {
+	return words[i] == "000" || i+1 < len(words) && words[i+1] == "000" && unicode.IsDigit([]rune(words[i])[0])
+}
+
 // maxPhraseWords is the longest query that is also tried as one phrase.
 const maxPhraseWords = 4
 
@@ -49,7 +56,7 @@ func SearchTerms(s *Stemmer, query string) []Term {
 	words := Words(query)
 	kept := make([]string, 0, len(words))
 	for i, w := range words {
-		if questionWords[w] {
+		if questionWords[w] || isAmount(words, i) {
 			continue
 		}
 		if i+1 < len(words) && verbPrefixes[words[i+1]] && !unicode.IsDigit([]rune(w)[0]) {
