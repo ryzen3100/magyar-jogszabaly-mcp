@@ -1,0 +1,433 @@
+# Words the Snowball stemmer cuts although they are already the base form:
+# it reads the end of "munka" or "adat" as a case ending, while "munkák" and
+# "adatot" still reach "munka" and "adat". Each word here is kept whole.
+#
+# A second column is the stem the word was cut to, when nearly every word with
+# that stem is a form of this word ("munkát" gives "mun"). That stem is then
+# replaced by the word as well.
+#
+# Derived from a 1/12 sample of the laws in force: words whose stem differs
+# from the word while at least 4 other forms, 20 occurrences together, stem to
+# the word. The second column needs 90 % of the other words with that stem to
+# begin with the word. Changing this file needs a database rebuild.
+adat
+adószám adósza
+ajánlat
+akarat
+alapadat
+alapfeladat
+alapterület alapterül
+alcím alcí
+alkalmasságvizsgálat alkalmasságvizsgál
+alkalmazott alkalmazot
+alpont alpon
+alábbi
+anyavállalat anyavállal
+baleset bales
+bejárat bejár
+beosztott
+betét
+beállt
+birt
+bizonylat bizonyl
+bizonyíték bizonyíte
+biztosít
+biztosított biztosítot
+biztosíték biztosíte
+budapest
+bányafelügyelet
+bányászat
+bélyegzőlenyomat bélyegzőleny
+bérlet
+bírálat
+cikk cik
+család csala
+csatolt
+csoport csopor
+célterület
+cím cí
+címzett
+dokumentum dokumentu
+dun
+dátum dátu
+egyed
+egyesület
+egyet
+egyetem
+egyén
+elem
+eljárásrend eljárásren
+ellen
+ellátott
+eltelt
+elítélt
+előbbi
+előirányzat
+előtt
+előélet előél
+előírt
+eredet
+eset
+export expor
+fajt
+fajta fajt
+fedezet
+fejezet
+feladat
+felirat
+felsorolt
+felszín
+felügyelet
+felül
+felület
+felülvizsgálat
+fenti
+fin
+foglalkoztatott foglalkoztatot
+foglalt
+fogvatartott fogvatartot
+fokozat fokoz
+folyamat
+fordul
+fordulat
+forint forin
+form
+forma form
+formátum formátu
+fórum fóru
+föld
+földrészlet földrészl
+földterület
+garancia garanc
+gyakorlat gyakorl
+gyerm
+gyermek gyerm
+gyermekotthon
+gyógyintézet
+halott halot
+használ
+használat
+határozat
+határérték határérte
+haza haz
+helyszín helyszí
+helyzet helyz
+hiba
+hitelintézet hitelintéz
+hozam
+hozzájárul
+hulladék hullade
+hálózat
+hányad
+hét
+ide
+időpont időpon
+időszak idősz
+időtartam időtart
+iktatószám iktatósza
+illeték illete
+ilyen
+import impor
+indok ind
+indokolt
+ingatlan ingatl
+intézet
+irat
+iroda irod
+ismeret
+javaslat javasl
+javítóintézet
+jegyzék jegyze
+jelen
+jelenlét jelenl
+jelent
+jelölt
+jogcím jogcí
+jogcímcsoport jogcímcsopor
+jogelőd jogelő
+joggyakorlat joggyakorl
+jognyilatkozat jognyilatkoz
+jogorvoslat jogorvosl
+jogosult jogosul
+jogrend jogren
+jogutód jogutó
+járat
+jólét
+kabinet
+kamara
+kamat
+kapcsolat
+kategória kategór
+kedvezményezett kedvezményezet
+kelt
+kereset
+kereszt
+keret
+kerül
+kerület
+kezd
+kezdet
+kifejtett
+kivonat
+kockázat kockáz
+kollégium kollégiu
+kompetencia kompetenc
+konferencia konferenc
+konzul
+korlát korl
+kormányhatározat kormányhatároz
+kormányrendelet kormányrendel
+kritérium kritériu
+károsult károsul
+kártya kárty
+képviselet
+készenlét készenl
+készlet készl
+készülék készüle
+kétharmad
+kínál
+kíséret
+kísérlet
+kód kó
+kölcsön kölcs
+könyvvizsgálat
+környezet környez
+körzet körz
+kötelezett kötelezet
+kötet
+követ
+közalkalmazott
+közfeladat közfel
+közokirat közokir
+központ közpon
+közt
+közterület közterül
+köztestület
+közút közú
+küld
+küldött
+külföldi külföld
+külképviselet külképvisel
+külszolgálat külszolgál
+különbözet
+külügyminisztérium külügyminisztériu
+laboratórium laboratóriu
+lakcím lakcí
+lakásszövetkezet
+lakóingatlan
+lakóépület
+lejárat
+lejárt
+lelet
+lenyomat
+letelt
+letét
+level
+leányvállalat leányvállal
+leírt
+list
+lista list
+légijárat
+lét
+létrejött
+létszám létsza
+létszámkeret
+magyarázat
+magánokirat magánokir
+magánélet
+megbízott megbízot
+meghatalmazott
+meghatározott meghatározot
+meghívott
+megküld
+megtörtént
+megállapított
+melléklet mellékl
+melléktermék mellékterme
+menekült
+menet
+menetrend menetren
+min
+minden
+minisztérium minisztériu
+mint
+minta mint
+modul
+mondat
+munka mun
+munkabaleset munkabales
+munkacsoport munkacsopor
+munkafolyamat
+munkaterület
+munkálat
+másolat
+méret
+mérte
+mód mó
+módozat
+módszertan módszert
+múlt
+műtét műt
+művelet
+művészet
+nagykövet
+napirend napiren
+nemzet
+norma norm
+nyilatkozat
+nyilvánít
+nézet
+objektum objektu
+okirat
+otthon
+part
+pecsét pecs
+politika polit
+pont pon
+post
+preambulum preambulu
+probléma problém
+program progr
+projekt proj
+projektjavaslat projektjavasl
+pályázat pályáz
+párt
+pénzintézet
+pénznem pénzn
+reform refor
+rend
+rendelet
+rendfokozat rendfokoz
+rendszám rendsza
+rokon
+román
+rovat
+részlet
+rögzített
+sorozat
+sorrend sorren
+sorszám sorsza
+sport
+szabályzat szabályz
+szakszervezet
+szakszolgálat szakszolgál
+szakterület szakterül
+szakágazat
+szavazat
+szempont
+személyzet személyz
+szerkezet szerkez
+szervezet
+sziget
+szint szin
+szolgálat
+számla száml
+számlaszám számlasza
+szín szí
+szövetkezet szövetkez
+szükséglet szükségl
+szünet szün
+szűrővizsgálat
+sértett sértet
+tagozat
+tagállam tagáll
+tanfolyam tanfoly
+tapasztalat
+tart
+tartalék tartale
+tartam
+tartozék tartoze
+technológia technológ
+tekint
+tekintet tekint
+telefonszám telefonsza
+tenyészet
+terhelt
+terme
+termék terme
+természet termész
+tervezet
+terület terül
+test
+testület testül
+teszt
+tiszt
+tisztelet
+tit
+tud tu
+tulajdon tulaj
+táblázat
+társul
+távollét távoll
+téma tém
+típusvizsgálat típusvizsgál
+tölt
+történet
+vadászat
+vagyon
+vagyonelem vagyonel
+vagyonnyilatkozat vagyonnyilatkoz
+vasut
+vasút vasú
+veszélyhelyzet veszélyhelyz
+viszonylat
+vita
+vizsga vizsg
+vizsgaszabályzat
+vizsgálat
+volt
+vonat
+vádlott vádlot
+vállal
+vállalat
+változat
+vámtarifaszám vámtarifasza
+védőterület
+védőövezet
+végpont
+végrendelet végrendel
+zárlat
+zárt
+zóna zón
+zöldfelület zöldfelül
+ágazat ágaz
+áldozat
+állam
+államtit
+állapot
+állat
+állománycsoport
+álláspont álláspon
+árfolyam árfoly
+élet
+élethelyzet
+életkor
+épül
+épület
+érd
+érdek érd
+érdekelt
+érdekképviselet érdekképvisel
+érint
+érintett érintet
+érte
+értekezlet
+érték érte
+írt
+ítélet
+óra ór
+óvod
+önkormányzat önkormányz
+övezet
+ügyelet
+ügyfélszolgálat ügyfélszolgál
+ügyirat ügyir
+ügylet ügyl
+ügyrend ügyren
+ügyvéd ügyve
+ütem üt
+üzem üz
+üzenet üzen
+üzlet üzl
+üzletszabályzat üzletszabályz
+őrizet

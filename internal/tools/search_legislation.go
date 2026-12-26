@@ -20,10 +20,11 @@ import (
 )
 
 // SearchLegislationResult is one search hit — JSON field order matches the
-// TypeScript SearchLegislationResult interface.
+// TypeScript SearchLegislationResult interface, which had no status.
 type SearchLegislationResult struct {
 	DocumentID    string  `json:"document_id"`
 	DocumentTitle string  `json:"document_title"`
+	Status        string  `json:"status"`
 	ProvisionRef  string  `json:"provision_ref"`
 	Chapter       *string `json:"chapter"`
 	Section       string  `json:"section"`
@@ -58,7 +59,7 @@ const (
 	// candidates the final ranking prefers.
 	docTypeBoost   = 3.0  // törvény/rendelet titles
 	noiseTypeBoost = -3.0 // utasítás/határozat/közlemény/helyesbítés titles
-	inForceBoost   = 2.0  // status = in_force
+	inForceBoost   = 2.0  // status = in_force, or amended (in force as well)
 
 	// boostSQL demotes noise document types (utasítás, határozat, közlemény,
 	// helyesbítés) and promotes acts and decrees (törvény, rendelet) plus
@@ -71,7 +72,7 @@ const (
              WHEN lower(ld.title) LIKE '%törvény%' OR lower(ld.title) LIKE '%rendelet%'
              THEN 3.0
              ELSE 0 END
-        + CASE WHEN ld.status = 'in_force' THEN 2.0 ELSE 0 END)`
+        + CASE WHEN ld.status IN ('in_force', 'amended') THEN 2.0 ELSE 0 END)`
 
 	searchRankSQL = `
       SELECT
@@ -119,7 +120,7 @@ const (
 	// the scored set ~5x. Combined with dropping ≤3-rune terms from OR
 	// variants (fts.orTerms), this brings per-tier cost from ~5-10 s to
 	// well under a second on the 72k corpus.
-	searchPoolSQLFilter = ` AND ld.status = 'in_force'
+	searchPoolSQLFilter = ` AND ld.status IN ('in_force', 'amended')
         AND NOT (lower(ld.title) LIKE '%utasítás%' OR lower(ld.title) LIKE '%határozat%'
               OR lower(ld.title) LIKE '%közlemény%' OR lower(ld.title) LIKE '%helyesbítés%')`
 )
@@ -176,6 +177,19 @@ func runSearch(ctx context.Context, db *sql.DB, args searchArgs) (any, ResponseM
 		resolvedDocID = resolved
 	}
 
+	if useStemmedSearch(ctx, db, args) {
+		rows, err := searchStemmed(ctx, db, args, resolvedDocID, limit)
+		if err == nil && len(rows) > 0 {
+			results := make([]SearchLegislationResult, 0, len(rows))
+			for _, row := range rows {
+				results = append(results, toResult(row))
+			}
+			return results, GenerateResponseMetadata(ctx, db), nil
+		}
+		// Nothing found or the index failed: the exact index covers repealed
+		// laws and queries typed without accents, and reports a failing database.
+	}
+
 	// lastErr + cleanTierRan separate "every tier failed" from "legitimately
 	// empty": a tier that completes without error (even with zero hits)
 	// proves the pipeline works, so the note only appears when no tier did.
@@ -186,7 +200,7 @@ func runSearch(ctx context.Context, db *sql.DB, args searchArgs) (any, ResponseM
 	// final deduped rows — snippet over every match dominates high-fanout
 	// queries. Phase B reuses the SAME MATCH expression (plain-rowid lookup
 	// loses highlight context) except for the broad OR tiers, whose MATCH
-	// re-pays the full prefix-index setup and gets plain excerpts instead;
+	// re-pays the full prefix-index setup and gets its excerpts from the text;
 	// never re-MATCH unbounded.
 	//
 	// Tier merging: the first tier with any hit is NOT returned immediately —
@@ -222,8 +236,7 @@ func runSearch(ctx context.Context, db *sql.DB, args searchArgs) (any, ResponseM
 		}
 
 		if args.Status != nil && *args.Status != "" {
-			query += " AND ld.status = ?"
-			params = append(params, *args.Status)
+			query += statusFilterSQL(*args.Status)
 		}
 
 		if isOR {
@@ -432,7 +445,7 @@ func typeBoost(title string) float64 {
 }
 
 func statusBoost(status string) float64 {
-	if status == "in_force" {
+	if status == "in_force" || status == "amended" {
 		return inForceBoost
 	}
 	return 0
@@ -473,6 +486,18 @@ func commonPrefixLen(a, b string) int {
 	return n
 }
 
+// statusFilterSQL returns the condition for a status filter that passed
+// checkEnum. A law marked "amended" is in force as well.
+func statusFilterSQL(status string) string {
+	switch status {
+	case "in_force":
+		return " AND ld.status IN ('in_force', 'amended')"
+	case "amended":
+		return " AND ld.status = 'amended'"
+	}
+	return " AND ld.status = 'repealed'"
+}
+
 // tierCandidate is one merged-tier candidate row: which variant produced it
 // (tier 0 is the exact-phrase tier) and that variant's MATCH expression, kept
 // for the phase-B snippet query.
@@ -507,8 +532,7 @@ func runLikeFallback(ctx context.Context, db *sql.DB, args searchArgs, resolvedD
 		params = append(params, resolvedDocID)
 	}
 	if args.Status != nil && *args.Status != "" {
-		query += " AND ld.status = ?"
-		params = append(params, *args.Status)
+		query += statusFilterSQL(*args.Status)
 	}
 	query += " LIMIT ?"
 	params = append(params, fetchLimit)
@@ -604,20 +628,31 @@ func queryLikeRows(ctx context.Context, db *sql.DB, query string, params []any) 
 //
 // The OR tiers are excluded from the re-MATCH: their broad MATCH expressions
 // re-pay the full prefix-index setup (~1 s per broad term, measured) just to
-// highlight rows we already have. Those tiers get the provision's opening
-// text instead — no highlight markers, but no information lost.
+// highlight rows we already have. Those tiers get their excerpts from the text
+// itself (addExcerpts).
 func fetchSnippets(ctx context.Context, db *sql.DB, ftsQuery string, deduped []rankedRow) (map[int64]string, error) {
 	if fts.HasORVariant(ftsQuery) {
-		return fetchPlainExcerpts(ctx, db, deduped)
+		stemmer := fts.NewStemmer()
+		weights := map[string]float64{}
+		for _, word := range fts.Words(strings.ReplaceAll(ftsQuery, " OR ", " ")) {
+			weights[stemmer.Word(word)] = 1
+		}
+		if err := addExcerpts(ctx, db, stemmer, deduped, weights); err != nil {
+			return nil, err
+		}
+		excerpts := make(map[int64]string, len(deduped))
+		for _, row := range deduped {
+			excerpts[row.provisionID] = row.snippet
+		}
+		return excerpts, nil
 	}
-	placeholders := strings.TrimSuffix(strings.Repeat("?,", len(deduped)), ",")
 	params := make([]any, 0, len(deduped)+1)
 	params = append(params, ftsQuery)
 	for _, row := range deduped {
 		params = append(params, row.provisionID)
 	}
 
-	rows, err := db.QueryContext(ctx, searchSnippetSQL+placeholders+")", params...)
+	rows, err := db.QueryContext(ctx, searchSnippetSQL+placeholders(len(deduped))+")", params...)
 	if err != nil {
 		return nil, fmt.Errorf("fetch snippets: %w", err)
 	}
@@ -636,37 +671,6 @@ func fetchSnippets(ctx context.Context, db *sql.DB, ftsQuery string, deduped []r
 		return nil, fmt.Errorf("fetch snippets: %w", err)
 	}
 	return snippets, nil
-}
-
-// fetchPlainExcerpts returns each provision's opening text, replacing the
-// highlighted snippet for OR-tier results (see fetchSnippets).
-func fetchPlainExcerpts(ctx context.Context, db *sql.DB, deduped []rankedRow) (map[int64]string, error) {
-	placeholders := strings.TrimSuffix(strings.Repeat("?,", len(deduped)), ",")
-	params := make([]any, 0, len(deduped))
-	for _, row := range deduped {
-		params = append(params, row.provisionID)
-	}
-	rows, err := db.QueryContext(ctx,
-		"SELECT id, substr(content, 1, 200) FROM legal_provisions WHERE id IN ("+placeholders+")",
-		params...)
-	if err != nil {
-		return nil, fmt.Errorf("fetch excerpts: %w", err)
-	}
-	defer rows.Close()
-
-	excerpts := map[int64]string{}
-	for rows.Next() {
-		var rowid int64
-		var excerpt string
-		if err := rows.Scan(&rowid, &excerpt); err != nil {
-			return nil, fmt.Errorf("fetch excerpts: %w", err)
-		}
-		excerpts[rowid] = excerpt
-	}
-	if err := rows.Err(); err != nil {
-		return nil, fmt.Errorf("fetch excerpts: %w", err)
-	}
-	return excerpts, nil
 }
 
 // dedupeRanked deduplicates by document_title + provision_ref, keeping the
@@ -694,6 +698,7 @@ func toResult(r rankedRow) SearchLegislationResult {
 	return SearchLegislationResult{
 		DocumentID:    r.documentID,
 		DocumentTitle: r.documentTitle,
+		Status:        r.status,
 		ProvisionRef:  r.provisionRef,
 		Chapter:       nullStringPtr(r.chapter),
 		Section:       r.section,

@@ -96,13 +96,16 @@ func toolDefs() []toolDef {
 	return []toolDef{
 		{
 			name: "search_legislation",
-			description: "Search Hungarian statutes and regulations by keyword using full-text " +
-				"search (FTS5 with BM25 ranking). " +
-				"Returns matching provisions with document context, snippets with >>> <<< " +
-				"markers around matched terms, and relevance scores. " +
-				"Supports FTS5 syntax: quoted phrases (\"exact match\"), boolean operators " +
-				"(AND, OR, NOT), and prefix wildcards (term*). " +
-				"Results are in English. Default limit is 10 results. For broad topics, increase the limit. " +
+			description: "Search the text of Hungarian statutes and regulations. " +
+				"The corpus is Hungarian: search in Hungarian, with the terms the law uses if you know them " +
+				"(\"rendkívüli munkaidő\" rather than \"túlóra\"); a full Hungarian question works too. " +
+				"Inflected forms match each other, and common everyday words also find their legal terms. " +
+				"Returns the best matching provisions with the matching part of the text (>>> <<< around matched words), " +
+				"the status of the law, and a relevance score (lower is better). " +
+				"Laws in force are searched; pass status \"repealed\" for repealed ones. " +
+				"If you know which law applies, pass its document_id: this finds the right section fastest. " +
+				"Quoted phrases (\"exact match\"), AND, OR, NOT and term* search the exact words instead. " +
+				"Default limit is 10 results. " +
 				"Do NOT use this for retrieving a known provision — use get_provision instead.",
 			title:  "Search legislation",
 			schema: searchLegislationSchema,

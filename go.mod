@@ -3,6 +3,7 @@ module github.com/ryzen3100/magyar-jogszabaly-mcp/v2
 go 1.26.12
 
 require (
+	github.com/blevesearch/snowballstem v0.9.0
 	github.com/google/jsonschema-go v0.4.3
 	github.com/modelcontextprotocol/go-sdk v1.7.0
 	modernc.org/sqlite v1.57.0

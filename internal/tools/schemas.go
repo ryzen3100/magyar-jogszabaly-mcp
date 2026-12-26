@@ -119,12 +119,12 @@ var emptyObjectSchema = &jsonschema.Schema{
 var searchLegislationSchema = &jsonschema.Schema{
 	Type: "object",
 	Properties: map[string]*jsonschema.Schema{
-		"query": str("Search query in English. Supports FTS5 syntax: "+
-			"\"personal information\" for exact phrase, privacy* for prefix.", maxQueryLength),
-		"document_id": str("Optional: filter results to a specific statute by its document ID.", maxDocumentIDLength),
+		"query": str("Search query in Hungarian: legal terms (e.g., felmondási idő) or a full question. "+
+			"\"személyes adat\" in quotes finds the exact phrase, adatkezel* a prefix.", maxQueryLength),
+		"document_id": str("Optional: search only this statute (document ID or title, e.g., \"2012. évi I. törvény\").", maxDocumentIDLength),
 		"status": {
 			Type:        "string",
-			Description: "Optional: filter by legislative status.",
+			Description: "Optional: filter by legislative status. \"in_force\" includes \"amended\", which marks a law in force with a recorded change.",
 			Enum:        []any{"in_force", "amended", "repealed"},
 			MaxLength:   new(maxEnumLength),
 		},
