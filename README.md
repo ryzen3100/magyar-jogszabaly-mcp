@@ -138,7 +138,30 @@ nyelvi modell és internetkapcsolat nélkül:
 
 ## KKV-k jogi skillkönyvtára
 
-Ez az MCP-szerver együtt használható a **[KKV Jogi Csapat](https://github.com/gergototh1/kkv-jogi-csapat)** skillrendszerével. A 11 Claude Code-skill a magyar KKV-k leggyakoribb jogi kérdéseire ad gyakorlati iránymutatást.
+A [`skills/`](./skills) mappa 11 skillt tartalmaz, amelyek a magyar KKV-k leggyakoribb jogi kérdéseire adnak gyakorlati iránymutatást. A **[KKV Jogi Csapat](https://github.com/gergototh1/kkv-jogi-plugin)** skillrendszerén alapulnak, ehhez a szerverhez igazítva és javítva.
+
+### Skillek telepítése
+
+A telepítéshez Node.js szükséges. A parancs a [`skills`](https://github.com/vercel-labs/skills) CLI-vel az összes skillt telepíti az aktuális projektbe:
+
+```bash
+npx skills add ryzen3100/magyar-jogszabaly-mcp --skill '*'
+```
+
+Hasznos kapcsolók:
+
+```bash
+# telepítés felhasználói szinten, minden projekthez, Claude Code-hoz
+npx skills add ryzen3100/magyar-jogszabaly-mcp --skill '*' --global --agent claude-code
+
+# az elérhető skillek listázása telepítés nélkül
+npx skills add ryzen3100/magyar-jogszabaly-mcp --list
+
+# a telepített skillek frissítése
+npx skills update
+```
+
+Egyszerre telepítsd mind a 11 skillt: a szakterületi skillek a `kkv-jogi-router` közös segédfájljait használják. A skillekhez a `magyar-jogszabaly` MCP-szervernek is elérhetőnek kell lennie (lásd: [MCP-kliensek konfigurálása](#mcp-kliensek-konfigurálása)).
 
 ### Hogyan működik
 
@@ -166,8 +189,6 @@ Felhasználó kérdése
 | **kkv-szellemi-tulajdon** | Védjegy, szerzői jog, szoftverek szellemi tulajdona és domainviták (Szjt. + Vt.) |
 | **kkv-ingatlan** | Székhelyszolgáltatás, bérleti szerződés, telephely (Ptk. + Ctv.) |
 | **kkv-engedelyek** | Működési engedély, vendéglátás, NTAK, HACCP (Kertv.) |
-
-**Telepítés:** [github.com/gergototh1/kkv-jogi-csapat](https://github.com/gergototh1/kkv-jogi-csapat)
 
 ---
 
@@ -292,7 +313,7 @@ Ez a fork az [Ansvar Systems Hungarian Law MCP](https://github.com/Ansvar-System
 
 ## Licenc
 
-Apache License 2.0. A részleteket lásd a [LICENSE](./LICENSE) fájlban.
+Apache License 2.0. A részleteket lásd a [LICENSE](./LICENSE) fájlban. A `skills/` mappa tartalma MIT licencű ([skills/LICENSE](./skills/LICENSE)).
 
 ### Adatlicencek
 
