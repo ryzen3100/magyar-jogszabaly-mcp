@@ -76,18 +76,21 @@ A csatlakozás után természetes nyelven is felteheted a kérdéseidet:
 
 ### Keresési tippek
 
-A teljes szövegű keresés a **magyar nyelvű** jogszabályi szövegen fut, szótövezés
-(stemming) nélkül, ezért a keresőszavakra az alábbiak igazak:
+A teljes szövegű keresés a **magyar nyelvű** jogszabályi szövegen fut, helyben,
+nyelvi modell és internetkapcsolat nélkül:
 
-- **Magyar alanyesetű kulcsszavakkal** a legjobb a találat: a `szabadság munkavállaló`
-  kifejezés pontosabb, mint a `szabadságot a munkavállalónak`. A természetes nyelvű
-  kérdések is működnek (a központozás és a gyakori kötőszavak — *hány, milyen, kell,
-  hogy* — automatikusan kiszűrésre kerülnek, minden szó prefix-kereséssel és egy
-  egyszerű szótő-approximációval is próbálkozik), de a 2–4 kulcsszó pontosabb találatot ad.
+- **Teljes kérdéssel és kulcsszavakkal** is kereshetsz. A ragozott alakok megtalálják
+  egymást (`felmondásról` → `felmondási`), a kérdőszavak kimaradnak a keresésből.
+- A **törvény kifejezései** adják a legjobb találatot (`rendkívüli munkaidő`), de a gyakori
+  hétköznapi szavak (`túlóra`, `webshop`) a jogi megfelelőjükre is keresnek.
+- Ha tudod, melyik jogszabályról van szó, add meg a `document_id` mezőben.
+- Alapesetben a nem hatályon kívül helyezett jogszabályok között keres; a hatályon kívül
+  helyezettekhez `status: "repealed"` kell.
 - Az uniós jogi aktusok címei **angolul** vannak tárolva — az `search_eu_implementations`
   keresőben angolul érdemes keresni.
 - A `search_legislation` támogatja a `AND` / `OR` / `NOT` logikai operátorokat és a
-  szóvégi `*` prefix-keresést is.
+  szóvégi `*` prefix-keresést is; ezek és az idézőjeles kifejezések a szavak pontos
+  alakját keresik.
 
 ---
 

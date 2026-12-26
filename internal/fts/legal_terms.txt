@@ -1,0 +1,242 @@
+# Everyday Hungarian words and the wording the law uses for them.
+#
+# Format: beginnings of everyday words, comma separated = legal terms,
+# semicolon separated. A question word that starts with one of the beginnings
+# also searches for the legal terms; when several beginnings fit, the longest
+# wins. "=word" matches that exact word only. Verbs and nouns whose last vowel
+# lengthens are cut before the ending: "kuty" covers kutya and kutyám.
+#
+# Add only wording that occurs in the corpus, and check with tools/search-eval.
+
+# --- Munka ---
+kirúg, elbocsát, kiraktak, felmondt, felmondha = felmondás; munkaviszony megszüntetése
+kilép = felmondás; munkaviszony megszüntetése
+főnök, munkaadó = munkáltató
+munkahely, meló, =állás, állásom = munkaviszony; munkáltató
+dolgozó, alkalmazott, beosztott = munkavállaló
+dolgozo, dolgozi, dolgozn, dolgozt = munkaviszony; munkavégzés
+túlór = rendkívüli munkaidő
+fizetés, bérem, béremet = munkabér
+fizetésemből, béremből, fizetéséből = munkabérből; letiltás
+minimálbér = kötelező legkisebb munkabér; minimálbér
+terhes, kismama, babát = várandós; várandósság
+apának, apasági, apák = apasági szabadság
+szülési = szülési szabadság
+betegállomány, lebetegedt, megbetegedt = táppénz; keresőképtelenség; betegszabadság
+pihenő, pihenés = pihenőidő; napi pihenőidő
+műszak = műszak; napi munka befejezése
+ebédszünet = munkaközi szünet
+éjszak, éjjel = éjszakai
+vasárnap = vasárnapi
+ünnepnap = munkaszüneti nap
+home, otthonról = távmunkavégzés
+részmunkaidő, félállás = részmunkaidő
+munkanélküli, állástalan = álláskeresési járadék; álláskereső
+diákmunk = iskolaszövetkezet
+idénymunk, alkalmi = egyszerűsített foglalkoztatás; alkalmi munka
+bejelentés, feketén, feketemunk = bejelentés nélküli foglalkoztatás
+leltárhiány = leltárfelelősség
+versenytilalmi, konkurenci = versenytilalmi megállapodás
+
+# --- Társadalombiztosítás, családtámogatás ---
+nyugdíj = öregségi nyugdíj; öregségi nyugdíjkorhatár
+csed = csecsemőgondozási díj
+gyed = gyermekgondozási díj
+gyes = gyermekgondozást segítő ellátás
+gyet = gyermeknevelési támogatás
+=tb, tébé, =taj, tajsz = társadalombiztosítás
+rokkant, leszázalékol = megváltozott munkaképességű; rokkantsági ellátás
+=csok, csokot, csokra = otthonteremtési kedvezmény; családi otthonteremtési
+gyerek, gyermek = gyermek
+gyerekek = gyermek; családi kedvezmény
+özvegy = özvegyi nyugdíj
+ápol = ápolási díj
+
+# --- Szerződés, pénz, követelés ---
+tartozás, tartozik, tartozom = követelés; tartozás
+elévül = elévülés; elévül
+kölcsönad, kölcsönkér = kölcsönszerződés
+késve, késik, késedelm = késedelmi kamat; késedelembe
+számlát, számla, számlán = számla
+partner = vállalkozások közötti; vállalkozás
+céges = vállalkozás; gazdasági társaság
+magánszemély = természetes személy; magánszemély
+átver, becsap = megtévesztés; tévedésbe ejt
+visszalép, eláll = elállás; elállási jog
+felbont = felmondás; elállás
+előleg = előleg
+kötbér = kötbér
+kezes = kezesség
+inkasszó, behajt = végrehajtás; követelés behajtása
+letilt, levon, vonhat = letiltás; levonás
+végrehajt = végrehajtás; végrehajtói
+csőd, felszámol = csődeljárás; felszámolási eljárás
+kártérít, megtérít = kártérítés; kártérítési felelősség
+hibás, elromlott, elromlik, tönkrement = hibás teljesítés; kellékszavatosság
+garanci = jótállás
+szavatos = kellékszavatosság; termékszavatosság
+=vett, vásárolt = vásárolt; adásvétel
+
+# --- Fogyasztó, kereskedelem ---
+webshop, webáruház, netes, online, internetes, neten = távollevők között kötött szerződés; távollévők között kötött szerződés
+visszaküld, küldhetem, visszaad, visszavisz = elállási jog; visszaküldés
+vásárló, vevő = fogyasztó; vevő
+panasz, reklamá = panasz; fogyasztói panasz
+bolt, üzlet = üzlet; kereskedelmi tevékenység
+nyissak, nyitni, nyitok, nyithat = bejelentés; működési engedély; kereskedelmi tevékenység
+kávézó, étterem, büfé, kocsma, kocsmá, éttermet, kávézót = vendéglátó üzlet; vendéglátás; kereskedelmi tevékenység
+airbnb, szállásad, apartman = szálláshely-szolgáltatás; magánszálláshely
+árcédul, árkiír = eladási ár; egységár feltüntetése
+akció, leértékel = árengedmény; kedvezményes ár
+reklám = gazdasági reklámtevékenység
+spam, hírlevél = elektronikus hirdetés; hozzájárulás
+
+# --- Adó, számvitel ---
+áfa, áfá, áfe = általános forgalmi adó; adó mértéke
+áfamentes, áfakör, alanyi = alanyi adómentesség
+bevétel = alanyi adómentesség; bevétel; ellenérték
+szja, jövedelemad = személyi jövedelemadó
+tao = társasági adó
+=kata, katás = kisadózó vállalkozások tételes adója
+=kiva, kivás = kisvállalati adó
+szocho = szociális hozzájárulási adó
+iparűzési, hipa = helyi iparűzési adó
+adókulcs, kulcsa = adó mértéke; adókulcs
+adókedvezmény = családi kedvezmény; adókedvezmény; adóalapkedvezmény
+adóhivatal, =nav, navt = állami adó- és vámhatóság; adóhatóság
+adótartozás = adótartozás; fizetési könnyítés
+részletfiz, részletek = részletfizetés; fizetési halasztás
+adóbevall = adóbevallás
+számlázás, számlának = számla; számla kötelező adattartalma
+könyvel = könyvvezetés; számviteli bizonylat
+papír, papírok, papírokat = okirat; bizonylat
+beszámoló = éves beszámoló; letétbe helyezés
+egyéni = egyéni vállalkozó
+nyugt = nyugta
+pénztárgép = pénztárgép; nyugtaadás
+
+# --- Cég ---
+kft = korlátolt felelősségű társaság; törzstőke
+=bt = betéti társaság
+zrt, nyrt, =rt = részvénytársaság; alaptőke
+cégalap, alapítás, alapítan, alapítok = társaság alapítása; létesítő okirat
+ügyvezető, cégvezető = vezető tisztségviselő; ügyvezető
+tulajdonostárs, =tag, tagok = tag
+üzletrész = üzletrész
+cégbíróság = cégbíróság; cégbejegyzés
+székhely = székhely; székhelyszolgáltatás
+osztalék = osztalék; nyereségből
+
+# --- Ingatlan, lakás ---
+főbérlő, háztulajdonos = bérbeadó
+albérl, bérlő = bérlő; lakásbérlet
+albérlet, =kiad, kiadom, kiadni, kiadná = lakásbérleti szerződés; lakásbérlet
+lakbér, bérleti = lakbér; bérleti díj
+kaució = óvadék
+kilakoltat, kirak, kidob = lakás kiürítése; bérleti szerződés felmondása
+rezsi = közüzemi díj; külön szolgáltatás
+társasház = társasház; közös képviselő
+szomszéd = szomszéd; szükségtelen zavarás
+hangoskod, zajong, zajos, bulizik = csendháborítás; zaj
+építkez, építési = építési engedély; egyszerű bejelentés
+kerítés = kerítés; mezsgye
+lakást, lakásvásárl, házat, ingatlant = lakástulajdon; ingatlan
+=tulajdoni = ingatlan-nyilvántartás; tulajdoni lap
+elbirtok = elbirtoklás
+költöz, elköltöz, átköltöz, lakcím = lakóhely; lakcímbejelentés
+illeték = illeték mértéke; illeték
+
+# --- Család, öröklés ---
+válás, válni, elvál = házasság felbontása; házastársi közös vagyon
+összeházasod, esküvő, házasod = házasságkötés
+élettárs = élettársi kapcsolat
+gyerektartás, gyermektartás, tartásdíj = gyermektartásdíj; tartásdíj
+láthatás = kapcsolattartás
+gyerekelhely = szülői felügyelet
+örökség, örököl, örökl = öröklés; hagyaték
+örökségből = öröklés; kötelesrész
+kitagad = kitagadás; kötelesrész
+végrendelet = végrendelet
+nagyszül, unok = leszármazó
+szüleim, szülőm = egyenes ági rokon; szülő
+névváltoz = névváltoztatás
+örökbefogad = örökbefogadás
+
+# --- Büntető, szabálysértés ---
+lopás, ellop, lopt = lopás
+büntetés, börtön, lecsuk = büntetés; szabadságvesztés
+csalás, csaló = csalás
+rabl, kirabol = rablás
+verek, megver, megüt, bántalmaz = testi sértés
+önvédel, megvédhet = jogos védelem
+támad = támadás
+fenyeget = kényszerítés; zsarolás
+zaklat, hívogat, =követ, leskel = zaklatás
+drog, =fű, füvez, marihuán = kábítószer birtoklása
+rongál = rongálás
+részeg, ittas, piásan, alkohol = ittas állapot; ittas állapotban járművezetés; szeszes ital
+rendőr, őrizet = őrizet; rendőrség
+feljelent = feljelentés
+ügyvéd = védő; jogi képviselő
+büntethető = büntethetőség; büntethetőséget kizáró
+gyanúsít = gyanúsított
+rágalm, sérteget = rágalmazás; becsületsértés
+hekker, feltör = információs rendszer felhasználásával; információs rendszer megsértése
+
+# --- Közlekedés ---
+gyorshajt, sebesség = sebességhatár; legfeljebb sebességgel szabad közlekedni
+=menni, mehet = sebességgel közlekedni
+lakott = lakott területen
+autó, kocsi, kocsim = személygépkocsi; gépjármű
+motor, motoroz = motorkerékpár
+bicikl, bicaj, bring, kerékpár = kerékpár; kerékpáros
+járd = járda
+jogsi, jogosítvány = vezetői engedély
+parkol = várakozás; várakozási díj
+kresz = közúti közlekedés szabályai
+baleset = közlekedési baleset
+bekötn, =öv, övet = biztonsági öv
+bliccel = pótdíj; menetjegy
+kgfb = kötelező gépjármű-felelősségbiztosítás
+műszakiz = műszaki vizsga
+forgalmim = forgalmi engedély
+buszmegáll, megálló = megállóhely
+
+# --- Adatvédelem, szellemi tulajdon ---
+gdpr = általános adatvédelmi rendelet; személyes adat
+kiszivárog, adatlop, adatszivárg = adatvédelmi incidens
+ügyfelek, ügyféladat = személyes adat; érintett
+fotó, fényképez, lefényképez, lefotóz, videó = képmás; hangfelvétel
+kamer, térfigyel = elektronikus megfigyelőrendszer; képfelvétel
+cookie, süti = elektronikus hírközlő végberendezés; tárolás hozzáférés
+szerzői, író, zeneszerz = szerzői jog; szerző
+=könyv, könyvet, könyvem = irodalmi mű; szerzői jog
+védjegy = védjegyoltalom
+logó, márk = védjegy; védjegyoltalom
+szabadalom, szabadalm, feltalál = szabadalmi oltalom; találmány
+szoftver, =program, programom, programot = szoftver; számítógépi programalkotás
+másol, letölt = többszörözés; magáncélú másolat
+
+# --- Hatósági ügyek, bíróság ---
+hivatal, önkormányzat = hatóság; ügyintézési határidő
+fellebbez = fellebbezés; fellebbezési határidő
+elintéz = ügyintézési határidő
+bírság = bírság; közigazgatási bírság
+perel, beperel, pereln = kereset; keresetlevél
+bíróság = bíróság; polgári per
+fmh = fizetési meghagyás
+személyim = személyazonosító igazolvány
+útlevél = útlevél
+szavaz = választójog; szavazás
+
+# --- Egyéb ---
+kuty, =eb, macsk, harap = állattartás; állat tartója; eb
+cigi, cigarett, dohány, dohányoz = dohányzás; dohányozni; dohányzóhely
+orvos, kórház = egészségügyi szolgáltató; beteg
+iskol = köznevelési intézmény; tanuló
+=egyetem, egyetemi, egyetemre, egyetemen = felsőoktatási intézmény; hallgató
+külföldi = harmadik országbeli állampolgár; külföldi
+drón = pilóta nélküli légijármű
+fegyver = lőfegyver
+bankjegy, papírpénz = bankjegy
+összeragaszt, elszakít, elszakad, celluxsz = sérült bankjegy; hiányos bankjegy

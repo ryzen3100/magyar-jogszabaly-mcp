@@ -124,6 +124,7 @@ func Build(outPath, seedDir, euMappingsPath string, logf func(format string, arg
 	}
 
 	var totalDocs, totalProvisions, totalDefs, totalEUDocuments, totalEUReferences, euRefFailures int
+	citedBy := map[string]int{}      // lawKey -> number of current documents citing it
 	primarySeen := map[string]bool{} // "docID:euDocumentID" -> already has its first 'implements' ref
 
 	tx, err := db.Begin()
@@ -187,7 +188,12 @@ func Build(outPath, seedDir, euMappingsPath string, logf func(format string, arg
 		}
 		totalDocs++
 
+		cites := map[string]bool{}
+		countCitations := currentLaw(s.Status) && !isNoiseTitle(strings.ToLower(s.Title))
 		for _, p := range dedupeProvisions(s.Provisions) {
+			if countCitations {
+				collectCitations(p.Content, cites)
+			}
 			var metadata any
 			if p.Metadata != nil {
 				b, err := json.Marshal(p.Metadata)
@@ -266,6 +272,10 @@ func Build(outPath, seedDir, euMappingsPath string, logf func(format string, arg
 			}
 		}
 
+		for key := range cites {
+			citedBy[key]++
+		}
+
 		for _, d := range s.Definitions {
 			if _, err := insertDefinition.Exec(s.ID, d.Term, nil, d.Definition, nullIfEmpty(d.SourceProvision)); err != nil {
 				return fmt.Errorf("insert definition %s:%s: %w", s.ID, d.Term, err)
@@ -278,6 +288,11 @@ func Build(outPath, seedDir, euMappingsPath string, logf func(format string, arg
 	}
 	logf("  Building full-text indexes...")
 	if err := finishBulkLoad(db, ftsTriggers); err != nil {
+		return err
+	}
+
+	logf("  Building stemmed search index...")
+	if err := buildSearchIndex(db, citedBy); err != nil {
 		return err
 	}
 
