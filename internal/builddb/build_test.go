@@ -413,3 +413,26 @@ func TestDedupeProvisions(t *testing.T) {
 		t.Errorf("out[1] = %#v, want first-occurrence order preserved", got[1])
 	}
 }
+
+// A law promulgating a treaty has sections and articles with the same numbers;
+// the section must keep its ref even when the article is longer.
+func TestSeparateArticles(t *testing.T) {
+	provisions, moved := separateArticles([]seed.ProvisionSeed{
+		{ProvisionRef: "s1", Section: "1", Title: "1. §", Content: "1. § Kihirdeti."},
+		{ProvisionRef: "s1", Section: "1", Title: "1. Cikk", Content: "1. cikk Az egyezmény célja hosszabban."},
+		{ProvisionRef: "s2", Section: "2", Title: "2. Cikk", Content: "2. cikk Nincs ilyen szakasz."},
+	})
+	got := dedupeProvisions(provisions)
+	want := [][3]string{{"s1", "1", "1. §"}, {"s1cikk", "1. cikk", "1. Cikk"}, {"s2", "2", "2. Cikk"}}
+	if len(got) != len(want) {
+		t.Fatalf("got %d provisions, want %d: %#v", len(got), len(want), got)
+	}
+	for i, w := range want {
+		if g := [3]string{got[i].ProvisionRef, got[i].Section, got[i].Title}; g != w {
+			t.Errorf("provision %d = %q, want %q", i, g, w)
+		}
+	}
+	if len(moved) != 1 || moved["s1"].ProvisionRef != "s1cikk" {
+		t.Errorf("moved = %#v, want s1 only", moved)
+	}
+}

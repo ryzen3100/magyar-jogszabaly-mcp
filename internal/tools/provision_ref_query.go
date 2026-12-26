@@ -2,6 +2,8 @@ package tools
 
 import (
 	"strings"
+
+	"github.com/ryzen3100/magyar-jogszabaly-mcp/v2/internal/statute"
 )
 
 // provisionRefQuery builds the parameterized exact-match WHERE fragment for a
@@ -18,5 +20,12 @@ func provisionRefQuery(documentID string, candidates []string) (string, []any) {
 	for _, c := range candidates {
 		args = append(args, c)
 	}
-	return "document_id = ? AND (provision_ref IN (" + placeholders + ") OR section IN (" + placeholders + "))", args
+	where := "provision_ref IN (" + placeholders + ") OR section IN (" + placeholders + ")"
+	// An article whose number no section shares is stored under the bare
+	// number; its title tells it from a section.
+	if number, ok := statute.ArticleNumber(candidates[0]); ok {
+		where += " OR (section = ? AND title LIKE '%. cikk')"
+		args = append(args, number)
+	}
+	return "document_id = ? AND (" + where + ")", args
 }
