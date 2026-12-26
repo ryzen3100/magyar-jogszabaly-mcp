@@ -8,6 +8,7 @@ import (
 	"net/http/httptest"
 	"os"
 	"path/filepath"
+	"slices"
 	"strings"
 	"sync"
 	"testing"
@@ -48,26 +49,25 @@ func TestParseSourceCacheKey(t *testing.T) {
 	}
 }
 
-func TestExtractDeferredBlockStarts(t *testing.T) {
+func TestExtractDeferredBlocks(t *testing.T) {
 	tests := []struct {
 		name string
 		html string
-		want []int
+		want string
 	}{
-		{"single", `<div class="pH borderStart"data-show-order="12">`, []int{12}},
-		{"sorted ascending", `<div class="pH borderStart"data-show-order="30"><div class="pH borderStart"data-show-order="4">`, []int{4, 30}},
-		{"none", `nothing here`, nil},
+		{"single", `<div class="pH borderStart"data-show-order="12">`, `[{"start":12}]`},
+		{"sorted ascending", `<div class="pH borderStart"data-show-order="30"><div class="pH borderStart"data-show-order="4">`, `[{"start":4},{"start":30}]`},
+		{"final slice states its last block", `<div id="a" class="pH borderStart" data-show-order="7266" data-last-show-order="7306" data-b-n="79">`, `[{"start":7266,"last":7306}]`},
+		{"none", `nothing here`, `null`},
 	}
 	for _, tt := range tests {
 		t.Run(tt.name, func(t *testing.T) {
-			got := ExtractDeferredBlockStarts(tt.html)
-			if len(got) != len(tt.want) {
-				t.Fatalf("ExtractDeferredBlockStarts(%q) = %v, want %v", tt.html, got, tt.want)
+			got, err := json.Marshal(ExtractDeferredBlocks(tt.html))
+			if err != nil {
+				t.Fatal(err)
 			}
-			for i := range got {
-				if got[i] != tt.want[i] {
-					t.Errorf("start %d = %d, want %d", i, got[i], tt.want[i])
-				}
+			if string(got) != tt.want {
+				t.Errorf("ExtractDeferredBlocks(%q) = %s, want %s", tt.html, got, tt.want)
 			}
 		})
 	}
@@ -93,7 +93,7 @@ func TestHydrateDeferredBlocks(t *testing.T) {
 	p.BaseURL = ts.URL
 
 	act := ActIndexEntry{ID: "act-x", URL: "https://njt.hu/jogszabaly/2000-1-00-00"}
-	html := `page<div class="pH borderStart"data-show-order="5">mid<div class="pH borderStart"data-show-order="9">`
+	html := `page<div class="pH borderStart"data-show-order="5">mid<div class="pH borderStart" data-show-order="9" data-last-show-order="11">`
 
 	got, err := p.HydrateDeferredBlocks(t.Context(), html, act, true)
 	if err != nil {
@@ -110,10 +110,10 @@ func TestHydrateDeferredBlocks(t *testing.T) {
 	if req.DocumentID != "2000-1-00-00" {
 		t.Errorf("documentId = %q, want 2000-1-00-00", req.DocumentID)
 	}
-	// Starts [5, 9] become the ranges {start:5,last:9} and {start:9}.
-	if len(req.Data) != 2 || req.Data[0].Start != 5 || req.Data[0].Last == nil || *req.Data[0].Last != 9 ||
-		req.Data[1].Start != 9 || req.Data[1].Last != nil {
-		t.Errorf("data = %+v, want [{5 9} {9 <nil>}]", req.Data)
+	// Only the final slice names its last block.
+	if len(req.Data) != 2 || req.Data[0].Start != 5 || req.Data[0].Last != nil ||
+		req.Data[1].Start != 9 || req.Data[1].Last == nil || *req.Data[1].Last != 11 {
+		t.Errorf("data = %+v, want [{5 <nil>} {9 11}]", req.Data)
 	}
 	if !strings.HasSuffix(got, "\n"+`<span class="jhId" id="SZ200B"></span><div class="bekezdes">Hidratált blokk 1.</div>`) {
 		t.Errorf("hydrated html = %q", got)
@@ -129,7 +129,7 @@ func TestHydrateDeferredBlocks(t *testing.T) {
 
 func TestHydrateDeferredBlocksChunking(t *testing.T) {
 	var sizes []int
-	var finalLast *int
+	var starts []int
 	mux := http.NewServeMux()
 	mux.HandleFunc("/ajax/njtGetBlock.json", func(w http.ResponseWriter, r *http.Request) {
 		buf := make([]byte, r.ContentLength)
@@ -140,10 +140,7 @@ func TestHydrateDeferredBlocksChunking(t *testing.T) {
 		json.Unmarshal(buf, &req)
 		sizes = append(sizes, len(req.Data))
 		for _, d := range req.Data {
-			if d.Last == nil {
-				v := d.Start
-				finalLast = &v
-			}
+			starts = append(starts, d.Start)
 		}
 		w.Write([]byte("x"))
 	})
@@ -165,8 +162,8 @@ func TestHydrateDeferredBlocksChunking(t *testing.T) {
 	if len(sizes) != 2 || sizes[0] != 20 || sizes[1] != 5 {
 		t.Errorf("chunk sizes = %v, want [20 5]", sizes)
 	}
-	if finalLast == nil || *finalLast != 25 {
-		t.Errorf("final range last = %v, want 25", finalLast)
+	if len(starts) != 25 || !slices.IsSorted(starts) {
+		t.Errorf("requested starts = %v, want 1..25 in order", starts)
 	}
 }
 

@@ -16,8 +16,8 @@ import (
 // 2026) that ends in an annex table, and trailing editorial footnotes.
 const longActPage = `<div id="jogszab"><h1 class="jogszabalyMainTitle mainTitle">2013. évi V. törvény</h1>
 <span class="jhId" id="SZ1"></span><div id="a1" class="szakasz"><p><span class="szakasz-jel">1. §</span> Az első szabály.</p></div>
-<div id="b1" class="pH borderStart"
- data-show-order="60" data-b-n="1"></div>
+<div id="a8" class="pH borderStart"
+ data-show-order="60" data-last-show-order="62" data-b-n="1"><div id="a9" class="pH" data-b-n="1"></div></div>
 <div class="footnote" id="fnr_1"><sup>1</sup><p>A 2023. évi XCVI. törvény iktatta be.</p></div></div><div class="clbo"></div>`
 
 const deferredAnnex = `
@@ -30,7 +30,7 @@ func TestIngestLongAct(t *testing.T) {
 	ts := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
 		if r.URL.Path == ajaxBlockPath {
 			blockRequests++
-			w.Write([]byte(`<span class="jhId" id="SZ2"></span><div id="a9" class="szakasz"><p><span class="szakasz-jel">2. §</span> A második szabály.</p></div>` + deferredAnnex))
+			w.Write([]byte(`<div id="a8" class="alcim"></div><span class="jhId" id="SZ2"></span><div id="a9" class="szakasz"><p><span class="szakasz-jel">2. §</span> A második szabály.</p></div>` + deferredAnnex))
 			return
 		}
 		w.Write([]byte(longActPage))
@@ -76,6 +76,20 @@ func TestHydrateRejectsUnreadableMarkers(t *testing.T) {
 	html := `<div class="pH borderStart" data-order="60"></div>`
 	act := ActIndexEntry{ID: "x", URL: p.BaseURL + "/jogszabaly/2013-5-00-00"}
 	if _, err := p.HydrateDeferredBlocks(t.Context(), html, act, false); err == nil || !strings.Contains(err.Error(), "layout changed") {
+		t.Errorf("err = %v", err)
+	}
+}
+
+func TestHydrateRejectsMissingBlocks(t *testing.T) {
+	ts := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+		w.Write([]byte(`<div id="a1" class="szakasz">8:2. §</div>`))
+	}))
+	defer ts.Close()
+	p := newFastPipeline(t.TempDir(), t.TempDir())
+	p.BaseURL = ts.URL
+	html := `<div id="a1" class="pH borderStart" data-show-order="60"><div id="a2" class="pH" data-b-n="1"></div></div>`
+	act := ActIndexEntry{ID: "x", URL: ts.URL + "/jogszabaly/2013-5-00-00"}
+	if _, err := p.HydrateDeferredBlocks(t.Context(), html, act, false); err == nil || !strings.Contains(err.Error(), "1 of 1 deferred blocks missing") {
 		t.Errorf("err = %v", err)
 	}
 }
