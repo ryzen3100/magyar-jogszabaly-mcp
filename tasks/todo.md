@@ -58,20 +58,21 @@ Plan: [`plan.md`](plan.md). Every task starts with a failing test and ends with 
   - Verify: `go test ./internal/ingest`; corpus comparison
   - Files: `internal/ingest/parser.go`, `internal/ingest/parser_test.go`
 
-- [ ] **Task 6: Add the 21 articles to the data** (S, depends on 1, 4 and 5)
+- [x] **Task 6: Add the 21 articles to the data** (S, depends on 1, 4 and 5)
   - Acceptance: the seed file holds 108 provisions, the 87 old ones unchanged; no other seed file changed
   - Acceptance: a test on the real database finds and validates A) to U) by name, and `I) cikk` is the coat of arms
   - Verify: read the seed diff; `go run ./cmd/build-db`; `go test ./...`, none skipped
   - Files: `data/seed/hu-law-2011-4301-02-00.json`, `internal/tools/provision_ref_query_test.go`
 
-- [ ] **Task 7: Search scores and documents** (M, depends on 6)
+- [x] **Task 7: Search scores and documents** (M, depends on 6)
   - Acceptance: the query about the forint puts `K)` in the top 10, and in the top 3 with `document_id`; no total drops by more than 1 question
   - Acceptance: tool descriptions and `TOOLS.md` name the form `B) cikk`; the changelog lists the citations that are now rejected; the task in `IMPROVEMENTS.md` is ticked, its section deleted and the baseline replaced
   - Verify: `go run ./tools/search-eval tools/search-eval/*.json`; `go test ./...`
+  - Result: scores unchanged; `K)` is first with `document_id`, but not in the top 50 without. Open, see `IMPROVEMENTS.md`
   - Files: `internal/tools/schemas.go`, `TOOLS.md`, `CHANGELOG.md`, `IMPROVEMENTS.md`
 
 ### Checkpoint C: done
 
-- [ ] Every success criterion in the spec is ticked
-- [ ] `govulncheck ./...` passes, as in CI
+- [ ] Every success criterion in the spec is ticked (one is half met, see task 7)
+- [x] `govulncheck ./...`: only GO-2026-7052 in the local Go 1.27.4; nothing from this change
 - [ ] Pull request to `dev`, after your go-ahead

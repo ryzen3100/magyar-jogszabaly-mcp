@@ -53,7 +53,7 @@ Retrieve the full text of a specific provision from a statute.
 | Name | Type | Required | Description |
 |------|------|----------|-------------|
 | `document_id` | string | Yes | Statute identifier or title |
-| `section` | string | No | Section/article number; citation-style input is normalized (`"3"`, `"3. §"`, `"116/A"`, `"6:272. §"`, `"s13"`). Name a treaty article as `"3. cikk"`: the law promulgating it can have its own `3. §`. Omit to get all provisions. |
+| `section` | string | No | Section/article number; citation-style input is normalized (`"3"`, `"3. §"`, `"116/A"`, `"6:272. §"`, `"s13"`). Name a treaty article as `"3. cikk"`: the law promulgating it can have its own `3. §`. The Fundamental Law (`"Alaptörvény"`) has lettered articles, `"B) cikk"`; its `"I) cikk"` and `"I. cikk"` are different articles. Omit to get all provisions. |
 | `provision_ref` | string | No | Direct provision reference (e.g., `"s13"`); alternative to `section`, normalized the same way |
 
 **Returns:** Full provision text with its `chapter` and `heading`, and document metadata.
@@ -76,9 +76,9 @@ Validate a legal citation against the database (zero-hallucination check).
 
 | Name | Type | Required | Description |
 |------|------|----------|-------------|
-| `citation` | string | Yes | Citation string to validate, e.g. `"2012. évi I. törvény 116. §"` or `"2005. évi CXXXIV. törvény 3. cikk"` |
+| `citation` | string | Yes | Citation string to validate, e.g. `"2012. évi I. törvény 116. §"` `"2005. évi CXXXIV. törvény 3. cikk"` or `"Alaptörvény B) cikk"`. The title, or a short name in parentheses, can stand between the law and the section. |
 
-**Returns:** Whether the cited document and provision exist, with warnings.
+**Returns:** Whether the cited document and provision exist, with warnings. A citation whose section cannot be read, such as a range (`116-118. §`), is not valid.
 
 ---
 

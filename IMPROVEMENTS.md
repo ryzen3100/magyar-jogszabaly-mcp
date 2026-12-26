@@ -7,7 +7,9 @@ What is open and what is done, as of 2026-12-26. Open tasks have a section below
 Most useful first:
 
 - [ ] [Semantic search](#semantic-search): planned for its own session
-- [ ] [Missing articles of the Fundamental Law](#missing-articles-of-the-fundamental-law): A) to U) cannot be found at all
+- [ ] [Citations that find another document](#citations-that-find-another-document): 2 of 60 government decrees in a sample
+- [ ] [Annexes and references in citations](#annexes-and-references-in-citations): `99. melléklet` counts as valid
+- [ ] [Fundamental Law in the search results](#fundamental-law-in-the-search-results): short articles are not in the top 50
 - [ ] [Tests that need the database](#tests-that-need-the-database): run them in CI, so that a wrong section or ranking is caught before a release
 - [ ] [Conversations with 25 search rounds](#conversations-with-25-search-rounds): waits for a query log from daily use
 - [ ] [Searches in repealed laws](#searches-in-repealed-laws): still use the older search
@@ -15,6 +17,7 @@ Most useful first:
 - [ ] [Size of the Docker image](#size-of-the-docker-image): the second copy of the database first (2.4 GB for little work)
 - [ ] [Speed](#speed): load the ranking table at startup, fewer index queries
 - [ ] [Headings of older laws](#headings-of-older-laws)
+- [ ] [Rest of the Fundamental Law](#rest-of-the-fundamental-law): preamble, closing provisions, chapter titles
 - [ ] [Laws stored twice](#laws-stored-twice): needs a decision about the old IDs
 
 ## Done
@@ -28,6 +31,7 @@ Most useful first:
 - [x] Clients are told to search inside a law when the law is right but the section is not (#40)
 - [x] Right chapters, and the headings above the sections (#41)
 - [x] `get_provision` and `validate_citation` no longer confuse sections of the Civil Code: 699 of 1,602 were affected (#42)
+- [x] Articles A) to U) of the Fundamental Law; a citation is no longer valid when its section was not read ([spec](spec/SPEC-fundamental-law-articles.md), pull request not opened yet)
 - [x] Better section ranking with keywords: tried, see [Search ideas that did not help](#search-ideas-that-did-not-help)
 
 ## Semantic search
@@ -66,9 +70,21 @@ The keyword row predates the current ranking and word list.
   4. Measure the time and memory of one question on the server hardware, and the size the vectors add to the 2.4 GB database.
   5. Compare whole answers with `tools/answer-eval` before and after. AI clients already search with legal wording (2 searches per question with Haiku), so better ranking may change little for them.
 
-## Missing articles of the Fundamental Law
+## Citations that find another document
 
-Articles A) to U) of the Fundamental Law (`hu-law-2011-4301-02-00`) are not in the seed file, which starts at article I. The importer probably does not recognize lettered articles; this has not been investigated.
+A law or decree that is not found by its ID is looked up as a part of any title, and the first hit wins (`ResolveDocumentID`). `45/2014. (II. 26.) Korm. rendelet 1. §` therefore finds `1084/2014. (II. 26.) Korm. határozat`, whose title names that decree, and is called valid for it. In a sample of 60 government decrees cited with their date, 2 found another document. The search anchored at the start of the title (`resolveDecreeRef`) already exists, but runs only when the first one finds nothing; running it first may be enough.
+
+## Annexes and references in citations
+
+`validate_citation` does not read annexes (`2012. évi I. törvény 99. melléklet`) or references with a letter after the database ID (`hu-law-2012-1-00-00 s9999a`). It then checks the law only and calls the citation valid. For `§` and `cikk` this is solved: a section that was not read makes the citation not valid. 54,968 provisions are annexes.
+
+## Fundamental Law in the search results
+
+`Magyarország hivatalos pénzneme a forint` is article K) nearly word for word, but K) is not in the top 50. It is first when the search is limited to the Fundamental Law, and 9th for `hivatalos pénznem`. `Magyarország címere` does not find article I) either. The reason has not been investigated. The scores of the question sets did not change with the 21 new articles.
+
+## Rest of the Fundamental Law
+
+The preamble (Nemzeti hitvallás) and the closing provisions are not stored as provisions of their own. The title of the next chapter stands at the end of the article before it: XXXI ends with "AZ ÁLLAM Az Országgyűlés", U) with "SZABADSÁG ÉS FELELŐSSÉG".
 
 ## Sections that share a reference
 

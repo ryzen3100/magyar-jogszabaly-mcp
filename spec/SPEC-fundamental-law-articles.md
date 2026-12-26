@@ -1,6 +1,6 @@
 # Spec: Fundamental Law articles A) to U) (V1)
 
-Status: approved (2026-12-26)
+Status: implemented on `fix/fundamental-law-articles` (2026-12-26), one search criterion open
 Module: `fundamental-law-articles` in [`capability-map.md`](capability-map.md)
 
 ## Objective
@@ -105,15 +105,15 @@ Standard `testing`, next to the code, failing test first.
 
 ## Success criteria
 
-- [ ] The Fundamental Law has 108 provisions: the 87 of today, with reference, section, title and text unchanged, and 21 new ones.
-- [ ] The corpus comparison shows a difference in that one law only.
-- [ ] `get_provision` finds each of `A) cikk` to `U) cikk`, and `I) cikk` returns the coat of arms.
-- [ ] No row of "Current behaviour" gives a wrong law, a wrong article or a false "valid".
-- [ ] `Alaptörvény B) cikk (1) bekezdés` is valid; `Alaptörvény Z) cikk` and `Alaptörvény 999. cikk` are not.
-- [ ] Every form in R7 is valid for a section that exists and not valid for one that does not.
-- [ ] Searching `Magyarország hivatalos pénzneme a forint` puts article `K)` in the top 10, and in the top 3 with `document_id`.
-- [ ] No `search-eval` total drops by more than 1 question. The new totals replace the baseline in `IMPROVEMENTS.md`, for `semantic-rerank`.
-- [ ] Build, vet and tests pass with a fresh database, with no database test skipped.
+- [x] The Fundamental Law has 108 provisions: the 87 of today, with reference, section, title and text unchanged, and 21 new ones.
+- [x] The corpus comparison shows a difference in that one law only.
+- [x] `get_provision` finds each of `A) cikk` to `U) cikk`, and `I) cikk` returns the coat of arms.
+- [x] No row of "Current behaviour" gives a wrong law, a wrong article or a false "valid".
+- [x] `Alaptörvény B) cikk (1) bekezdés` is valid; `Alaptörvény Z) cikk` and `Alaptörvény 999. cikk` are not.
+- [x] Every form in R7 is valid for a section that exists and not valid for one that does not.
+- [ ] Searching `Magyarország hivatalos pénzneme a forint` puts article `K)` in the top 10, and in the top 3 with `document_id`. **Half met:** first with `document_id`, not in the top 50 without. Moved to `IMPROVEMENTS.md`.
+- [x] No `search-eval` total drops by more than 1 question. All totals are unchanged, so the baseline in `IMPROVEMENTS.md` still holds for `semantic-rerank`.
+- [x] Build, vet and tests pass with a fresh database, with no database test skipped.
 
 ## Boundaries
 
