@@ -60,8 +60,10 @@ var (
 	// "…rendelet a kereskedelmi tevékenységek végzésének feltételeiről 1. §".
 	// Greedy group 1 keeps everything up to the LAST trailing "N. §" (decree
 	// titles are long and carry the promulgation date); the section grammar
-	// matches hungarianFullRe.
-	decreeFullRe   = regexp.MustCompile(`(?i)^(\d{1,4}/\d{4}\.?.*rendelet.*)\s+(\d+(?::\d+)?(?:\/[A-Za-z])?)\s*\.?\s*(§|cikk)$`)
+	// matches hungarianFullRe. Resolutions and instructions are read the same
+	// way; their numbers can have more digits ("107027/1989. (XI. 22.) MM
+	// határozat").
+	decreeFullRe   = regexp.MustCompile(`(?i)^(\d+/\d{4}\.?.*` + decreeTypePattern + `.*)\s+(\d+(?::\d+)?(?:\/[A-Za-z])?)\s*\.?\s*(§|cikk)$`)
 	dbIDWithSecRe  = regexp.MustCompile(`(?i)^(hu-law-\d{4}-\d+-\d{2}-\d{2})\s+s?(\d+(?::\d+)?(?:\/[A-Za-z])?)$`)
 	dbIDOnlyRe     = regexp.MustCompile(`^(hu-law-\d{4}-\d+-\d{2}-\d{2})$`)
 	sectionFirstRe = regexp.MustCompile(`(?i)^Section\s+(\d+[A-Za-z]*(?:\(\d+\))?)\s*[,;]?\s+(.+)$`)
@@ -78,7 +80,7 @@ var (
 	// módosításáról").
 	sectionAfterNameRe = regexp.MustCompile(`(?i)^[,;]?\s+(\S.*?)[,;]?\s+(?:` + sectionPattern + suffixPattern + `|` + articlePattern + `)` + subsectionPattern + `$`)
 	// "210/2009. Korm. rendelet 1. § (2) bekezdés"
-	decreeSubsectionRe = regexp.MustCompile(`(?i)^(\d{1,4}/\d{4}\.?.*rendelet.*\s\d+(?::\d+)?(?:/[A-Za-z])?\s*\.?\s*(?:§|cikk))` + subsectionPattern + `$`)
+	decreeSubsectionRe = regexp.MustCompile(`(?i)^(\d+/\d{4}\.?.*` + decreeTypePattern + `.*\s\d+(?::\d+)?(?:/[A-Za-z])?\s*\.?\s*(?:§|cikk))` + subsectionPattern + `$`)
 
 	// A section or an article is mentioned. "törvénycikk" is a kind of law.
 	sectionMarkRe = regexp.MustCompile(`(?i)§|(?:^|\P{L})cikk`)
@@ -86,6 +88,9 @@ var (
 )
 
 const (
+	// What is cited by number and year: decrees, resolutions, instructions.
+	decreeTypePattern = `(?:rendelet|határozat|utasítás)`
+
 	sectionPattern = `(\d+(?::\d+)?(?:/[A-Za-z])?)\s*\.?\s*§`
 	suffixPattern  = `(?:-\p{L}+)?`
 	// Three groups: a letter, a number, a Roman numeral.
@@ -182,7 +187,7 @@ func ParseCitation(citation string) *ParsedCitation {
 		return &ParsedCitation{DocumentRef: strings.TrimSpace(m[1]), Structured: true}
 	}
 
-	// Decree + section: "210/2009. Korm. rendelet 1. §"
+	// Decree, resolution or instruction + section: "210/2009. Korm. rendelet 1. §"
 	if m := decreeFullRe.FindStringSubmatch(trimmed); m != nil {
 		return &ParsedCitation{DocumentRef: strings.TrimSpace(m[1]), SectionRef: typedSection(m[2], m[3]), Structured: true}
 	}

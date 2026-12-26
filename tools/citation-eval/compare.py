@@ -3,8 +3,9 @@
 
 Usage: python3 tools/citation-eval/compare.py [--db path] [--laws n] old-binary new-binary
 
-Cites a random sample of laws, decrees and annexes, each with a provision that
-exists and with an invented one, and all titles that mention "§" or "cikk".
+Cites a random sample of laws, decrees, resolutions, instructions and their
+annexes, each with a provision that exists and with an invented one, and all
+titles that mention "§" or "cikk".
 Prints a table of the answers, and the first cases of each kind where the new
 build is wrong. Takes about a minute. Exits with 1 if the new build is wrong
 where the old one was right.
@@ -58,6 +59,23 @@ def sample_cases(db, laws):
         if "§" in title or "cikk" in title:
             yield "title", title, doc, ""
 
+    # Few resolutions have sections or annexes, so only those that do are drawn.
+    has_section, has_annex = ({doc for doc, in con.execute(
+        f"SELECT DISTINCT document_id FROM legal_provisions WHERE {where}")}
+        for where in ("title LIKE '%§'", "section LIKE '%. melléklet'"))
+    for kind, word in (("resolution", "határozat"), ("instruction", "utasítás")):
+        found = [(i, t, m[0]) for i, t in docs
+                 if (m := re.match(rf"\d+/\d{{4}}\. \([^)]*\) (?:[^\s\d]+ ){{1,3}}?{word}\b", t))]
+        shared = collections.Counter(ref for _, _, ref in found)  # these find none
+        for name, having, where, mark in (
+                (kind, has_section, "title LIKE '%§' AND section NOT GLOB '*[^0-9:/A-Z]*'", ". §"),
+                (f"{kind}-annex", has_annex, "section LIKE '%. melléklet'", ". melléklet")):
+            group = [d for d in found if d[0] in having and shared[d[2]] == 1]
+            for doc, title, ref in rng.sample(group, min(laws // 15, len(group))):
+                if provision := one(doc, where):
+                    for form, prefix in (("ref", ref), ("title", title), ("id", doc)):
+                        yield from cite(f"{name}-{form}", prefix, doc, provision, mark)
+
 
 def ask(binary, db, cases):
     env = {**os.environ, "HUNGARIAN_LAW_DB_PATH": db}
@@ -97,10 +115,11 @@ def main():
     parser.add_argument("new")
     parser.add_argument("--db", default="data/database.db")
     parser.add_argument("--laws", type=int, default=600)
-    parser.add_argument("-j", type=int, default=6, help="servers for each build")
+    parser.add_argument("-j", type=int, default=8, help="servers for each build")
     args = parser.parse_args()
 
     cases = [c for c in sample_cases(args.db, args.laws) if len(c[1]) <= MAX_LENGTH]
+    random.Random(7).shuffle(cases)  # so that every server gets as many slow ones
     answers = {}
     threads = [threading.Thread(target=lambda b=b, j=j: answers.__setitem__((b, j), ask(b, args.db, cases[j::args.j])))
                for b in {args.old, args.new} for j in range(args.j)]
@@ -119,9 +138,9 @@ def main():
                 shown[kind] += 1
                 print(f"{kind}: {citation[:120]!r} means {doc} {ref}, new answer: {new['valid']} "
                       f"{new.get('document_id')} {new.get('provision_ref')}")
-    print(f"\n{'kind':28}{'old':8}{'new':8}{'count':>6}")
+    print(f"\n{'kind':35}{'old':8}{'new':8}{'count':>6}")
     for (kind, before, after), n in sorted(table.items()):
-        print(f"{kind:28}{before:8}{after:8}{n:6}")
+        print(f"{kind:35}{before:8}{after:8}{n:6}")
     print(f"{worse} answers got worse")
     return 1 if worse else 0
 

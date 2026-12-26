@@ -168,3 +168,22 @@ func TestFormatCitationAnnex(t *testing.T) {
 		}
 	}
 }
+
+func TestFormatCitationInstruction(t *testing.T) {
+	t.Parallel()
+	db := storetest.NewTestDb(t)
+	mustInsert(t, db, `INSERT INTO legal_documents (id, type, title, status) VALUES
+		('hu-law-2006-23-b0-0l', 'statute', '23/2006. (MK 120.) GKM utasítás a Szabályzatról', 'in_force')`)
+	for citation, want := range map[string]string{
+		"23/2006. GKM utasítás 1. §":         "23/2006. (MK 120.) GKM utasítás a Szabályzatról 1. §",
+		"23/2006. GKM utasítás 1. melléklet": "23/2006. (MK 120.) GKM utasítás a Szabályzatról 1. melléklet",
+	} {
+		got, _, err := FormatCitation(t.Context(), db, map[string]any{"citation": citation, "format": "full"})
+		if err != nil {
+			t.Fatal(err)
+		}
+		if r := got.(FormatCitationResult); r.Formatted != want {
+			t.Errorf("%q = %q, want %q", citation, r.Formatted, want)
+		}
+	}
+}

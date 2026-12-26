@@ -562,3 +562,81 @@ func TestValidateCitationAnnex(t *testing.T) {
 		t.Errorf("normalized = %q, want %q", r.Normalized, want)
 	}
 }
+
+// Resolutions and instructions are read like decrees.
+func TestValidateCitationResolution(t *testing.T) {
+	t.Parallel()
+	db := storetest.NewTestDb(t)
+	annexFixtures(t, db)
+	const (
+		energy   = "hu-law-2006-23-b0-0l"
+		church   = "hu-law-1989-107027-30-2b"
+		ferry    = "hu-law-2020-1936-30-22"
+		amending = "hu-law-2011-4-b0-0a"
+		court    = "hu-law-2012-25-30-75"
+
+		amendingTitle = "4/2011. (V. 6.) BM utasítás a 2/2010. (I. 5.) BM utasítás módosításáról és az Egyezmény 1. melléklete, 3. §-a végrehajtásáról"
+		courtTitle    = "25/2012. (V. 18.) AB határozat a 2006. évi LXV. törvény 1. § (6) bekezdéséről"
+	)
+	mustInsert(t, db, `INSERT INTO legal_documents (id, type, title, status) VALUES
+		('`+energy+`', 'statute', '23/2006. (MK 120.) GKM utasítás a Magyar Energia Hivatal Szabályzatáról', 'in_force'),
+		('`+church+`', 'statute', '107027/1989. (XI. 22.) MM határozat az Evangéliumi Szabad Eklézsiáról', 'in_force'),
+		('`+ferry+`', 'statute', 'A Kormány 1936/2020. (XII. 17.) Korm. határozata a kompkapcsolatról', 'in_force'),
+		('`+amending+`', 'statute', '`+amendingTitle+`', 'in_force'),
+		('`+court+`', 'statute', '`+courtTitle+`', 'in_force')`)
+	for _, doc := range []string{energy, church, ferry, amending, court} {
+		mustInsert(t, db, `INSERT INTO legal_provisions (document_id, provision_ref, section, title, content) VALUES
+			('`+doc+`', 's1', '1', '1. §', 'x'),
+			('`+doc+`', 's5a', '5/A', '5/A. §', 'x'),
+			('`+doc+`', 's1mellklet', '1. melléklet', '1. melléklet', 'x')`)
+	}
+
+	for _, law := range []struct{ name, doc string }{
+		{"23/2006. (MK 120.) GKM utasítás", energy},
+		{"23/2006. GKM utasítás", energy},
+		{"23/2006. (MK 120.) GKM utasítás a Magyar Energia Hivatal Szabályzatáról", energy},
+		{energy, energy},
+		{"107027/1989. (XI. 22.) MM határozat", church},
+		{"107027/1989. MM HATÁROZAT", church},
+		{"107027/1989. (XI. 22.) MM határozat az Evangéliumi Szabad Eklézsiáról", church},
+		{church, church},
+		{"1936/2020. (XII. 17.) Korm. határozat", ferry}, // the issuer comes first in the title
+		{"4/2011. (V. 6.) BM utasítás", amending},
+		{amendingTitle, amending},
+		{courtTitle, court},
+	} {
+		for section, ref := range map[string]string{
+			"1. §": "s1", "5/A. §": "s5a", "1. § (2) bekezdés a) pont": "s1", "98. §": "", "98. § (2) bekezdés": "",
+			"1. melléklet": "s1mellklet", "1. számú melléklete 2. pont": "s1mellklet", "98. melléklet": "",
+		} {
+			citation := law.name + " " + section
+			if r := validate(t, db, citation); r.Valid != (ref != "") || r.DocumentID != law.doc || r.ProvisionRef != ref {
+				t.Errorf("%q: %+v, want %s %q", citation, r, law.doc, ref)
+			}
+		}
+	}
+
+	// The section or annex in a title is not the cited one, not even at its end.
+	for citation, doc := range map[string]string{
+		amendingTitle: amending,
+		courtTitle:    court,
+	} {
+		if r := validate(t, db, citation); !r.Valid || r.DocumentID != doc || r.ProvisionRef != "" {
+			t.Errorf("%q: %+v, want only the document", citation, r)
+		}
+	}
+	const undated = "25/2012. AB határozat a 2006. évi LXV. törvény 1. § (6) bekezdéséről"
+	if r := validate(t, db, undated); r.DocumentID != court || r.ProvisionRef != "" {
+		t.Errorf("%q: %+v, want no section of %s", undated, r, court)
+	}
+	// Not in the database. The section is not one of the document that
+	// mentions the instruction.
+	for _, citation := range []string{
+		"2/2010. (I. 5.) BM utasítás 1. §", "2/2010. (I. 5.) BM utasítás 1. § (2) bekezdés",
+		"2/2010. (I. 5.) BM utasítás 1. melléklet", "73/2016. (XII. 2.) Korm. határozat 1. §",
+	} {
+		if r := validate(t, db, citation); r.Valid || r.DocumentID != "" {
+			t.Errorf("%q: %+v, want not found", citation, r)
+		}
+	}
+}

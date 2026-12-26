@@ -20,7 +20,7 @@ Plan: [`plan.md`](plan.md). Every task starts with a failing test and ends with 
   - Verify: `go test ./internal/tools`; `compare.py`: all annex kinds right
   - Files: `internal/tools/validate_citation.go`, `internal/tools/validate_citation_test.go`, `internal/tools/format_citation_test.go`
 
-- [ ] **Task 2b: Resolutions and instructions are read like decrees** (S, depends on 2) (D7)
+- [x] **Task 2b: Resolutions and instructions are read like decrees** (S, depends on 2) (D7)
   - Acceptance: an existing section or annex after a `határozat` or `utasítás` is valid, an invented one is not; `23/2006. (MK 120.) GKM utasítás 1. melléklet` is valid
   - Acceptance: titles that mention a section or an annex give the same result as before
   - Verify: `go test ./internal/tools`; `compare.py`, extended with resolutions and instructions: all right, 0 answers got worse
