@@ -62,6 +62,9 @@ jobs:
         with:
           context: .
           load: true
+          pull: true
+          # A cached "apk upgrade" layer would freeze OS packages.
+          no-cache-filters: runtime
           tags: magyar-jogszabaly-mcp:smoke
           labels: ${{ steps.meta.outputs.labels }}
           cache-from: type=gha,scope=docker-image
