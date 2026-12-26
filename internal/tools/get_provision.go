@@ -87,13 +87,9 @@ func GetProvision(ctx context.Context, db *sql.DB, args map[string]any) (any, Re
 		ref = parsed.Section
 	}
 	if ref != nil && *ref != "" {
-		candidates := statute.SectionRefCandidates(*ref)
-		if len(candidates) > 0 {
-			where, args := provisionRefQuery(resolvedID, candidates)
+		if where, args, ok := provisionRefQuery(resolvedID, *ref); ok {
 			row := db.QueryRowContext(ctx,
-				"SELECT "+provisionColumns+" FROM legal_provisions WHERE "+where+
-					" ORDER BY id LIMIT 1",
-				args...)
+				"SELECT "+provisionColumns+" FROM legal_provisions WHERE "+where, args...)
 			provision, err := scanProvision(row.Scan, resolvedID, docTitle, docURL)
 			if err != nil {
 				return nil, ResponseMetadata{}, fmt.Errorf("query provision: %w", err)

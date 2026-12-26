@@ -64,13 +64,11 @@ func GetProvisionEUBasis(ctx context.Context, db *sql.DB, args map[string]any) (
 
 	// Exact-match candidates from the typed ref (statute.SectionRefCandidates:
 	// "3. §" → section "3" / provision_ref "s3"); no fuzzy tier.
-	candidates := statute.SectionRefCandidates(*parsed.ProvisionRef)
 	var provisionID int64
-	if len(candidates) > 0 {
-		where, args := provisionRefQuery(resolvedID, candidates)
+	if where, args, ok := provisionRefQuery(resolvedID, *parsed.ProvisionRef); ok {
 		err = db.QueryRowContext(
 			ctx,
-			"SELECT id FROM legal_provisions WHERE "+where+" ORDER BY id LIMIT 1",
+			"SELECT id FROM legal_provisions WHERE "+where,
 			args...,
 		).Scan(&provisionID)
 	} else {
