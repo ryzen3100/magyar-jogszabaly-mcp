@@ -7,7 +7,7 @@ package builddb
 
 // schema is the database DDL, copied verbatim from the SCHEMA const in
 // scripts/build-db.ts:70-232 (7 tables, 8 indexes, 2 FTS5 external-content
-// tables, 6 sync triggers).
+// tables, 6 sync triggers), plus the stemmed search index.
 const schema = `
 -- Legal documents (statutes)
 CREATE TABLE legal_documents (
@@ -65,6 +65,26 @@ CREATE TRIGGER provisions_au AFTER UPDATE ON legal_provisions BEGIN
   INSERT INTO provisions_fts(rowid, content, title)
   VALUES (new.id, new.content, new.title);
 END;
+
+-- Search index over the stemmed text of the laws that are not repealed. It
+-- stores no text (content=''), so excerpts come from legal_provisions. Filled
+-- by buildSearchIndex; rowid is legal_provisions.id.
+CREATE VIRTUAL TABLE provisions_stem_fts USING fts5(
+  law, chapter, content,
+  content='',
+  tokenize='unicode61'
+);
+
+-- Number of provisions per stem, read from the index itself
+CREATE VIRTUAL TABLE provisions_stem_vocab USING fts5vocab(provisions_stem_fts, 'row');
+
+-- Query-independent part of the search score; provisions of one document share
+-- a law number, which means nothing else (VACUUM can renumber rowids)
+CREATE TABLE provision_rank (
+  provision_id INTEGER PRIMARY KEY,
+  law INTEGER NOT NULL,
+  prior REAL NOT NULL
+);
 
 -- Cross-references between provisions/documents
 CREATE TABLE cross_references (

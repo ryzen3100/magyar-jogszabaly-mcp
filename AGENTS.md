@@ -35,6 +35,11 @@ normalized Hungarian output, and EU directive/regulation cross-reference data.
 - TS↔Go parity harness (historical, for the port): `node tools/parity/parity.mjs`
   (TS side runs from the pre-port tree on the `dev` branch) and
   `python3 tools/parity/compare_db.py` for DB logical parity.
+- Search quality: `go run ./tools/search-eval tools/search-eval/questions.json
+  tools/search-eval/unseen.json`. Run it before and after any change to ranking, stemming or
+  the word list. Tune on `questions.json` only and check just the totals of `unseen.json`.
+  Changes to stemming or to the ranking prior need a database rebuild first; the word list
+  does not.
 - HTTP smoke test: `python3 scripts/http-smoke.py http://127.0.0.1:<port>`.
 
 ## Architecture
@@ -61,13 +66,18 @@ Shared logic in `internal/` (no `src/`):
   `search_eu_implementations`, `get_provision_eu_basis`, `validate_eu_compliance`).
   Parameter contracts are documented in `TOOLS.md`.
 - `store` — SQLite access layer, metadata, capabilities; `storetest` holds test helpers.
-- `fts` — FTS5 query construction; `statute` — Hungarian statute/section reference parsing.
+- `fts` — FTS5 query construction, Hungarian stemming (`stem_exceptions.txt`) and the
+  everyday → legal word list (`legal_terms.txt`); `statute` — Hungarian statute/section reference parsing.
 - `builddb` — DB schema and build pipeline incl. EU reference extraction (`eurefs.go`);
   `ingest` — njt.hu discovery/fetch/parse; `seed` — seed-file access.
 
 Data inputs: `data/seed/*.json` (one JSON per statute, from njt.hu HTML),
 `data/census.json` (corpus census), `data/eu-mappings.json` (EU cross-references),
 `sources.yml` (provenance metadata served by `list_sources`).
+
+`skills/` holds the Hungarian SME legal skills (MIT, see `skills/LICENSE`), installed with
+`npx skills add ryzen3100/magyar-jogszabaly-mcp`. The domain skills refer to files in
+`skills/kkv-jogi-router/references/`. Verify statute references in them against the DB.
 
 ## Data updates
 

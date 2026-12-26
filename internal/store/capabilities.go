@@ -37,9 +37,9 @@ func CoreTablesReady(ctx context.Context, db *sql.DB) bool {
 	return true
 }
 
-// euCache backs EUAvailable, keyed per db then per table name; see the
+// tableCache backs TableAvailable, keyed per db then per table name; see the
 // comment on cacheMu in store.go for the WeakMap equivalence.
-var euCache = map[*sql.DB]map[string]bool{}
+var tableCache = map[*sql.DB]map[string]bool{}
 
 // EUAvailable probes whether an EU table can be queried — port of euAvailable
 // in src/capabilities.ts. Callers pass compile-time table names only
@@ -49,8 +49,14 @@ var euCache = map[*sql.DB]map[string]bool{}
 // (db, table): the database is read-only, so presence never changes. The
 // probe runs outside cacheMu and the result is published under it.
 func EUAvailable(ctx context.Context, db *sql.DB, table string) bool {
+	return TableAvailable(ctx, db, table)
+}
+
+// TableAvailable probes whether a table can be queried, with the rules and the
+// cache described at EUAvailable.
+func TableAvailable(ctx context.Context, db *sql.DB, table string) bool {
 	cacheMu.Lock()
-	if byTable, ok := euCache[db]; ok {
+	if byTable, ok := tableCache[db]; ok {
 		if available, cached := byTable[table]; cached {
 			cacheMu.Unlock()
 			return available
@@ -61,12 +67,15 @@ func EUAvailable(ctx context.Context, db *sql.DB, table string) bool {
 	var one int
 	err := db.QueryRowContext(ctx, "SELECT 1 FROM "+table+" LIMIT 1").Scan(&one)
 	available := err == nil || errors.Is(err, sql.ErrNoRows)
+	if !available && ctx.Err() != nil {
+		return false // the request was cancelled, which says nothing about the table
+	}
 
 	cacheMu.Lock()
-	byTable, ok := euCache[db]
+	byTable, ok := tableCache[db]
 	if !ok {
 		byTable = make(map[string]bool)
-		euCache[db] = byTable
+		tableCache[db] = byTable
 	}
 	byTable[table] = available
 	cacheMu.Unlock()

@@ -15,25 +15,30 @@ Full-text search across all Hungarian statutes and regulations.
 | `query` | string | Yes | Search query |
 | `document_id` | string | No | Optional: filter results to a specific statute by its document ID |
 | `limit` | number | No | Max results (default 10, max 50) |
-| `status` | string | No | Filter: `in_force`, `amended`, `repealed` |
+| `status` | string | No | Filter: `in_force` (includes `amended`), `amended`, `repealed` |
 
 **Query guidance** (also applies to `build_legal_stance`):
 
-- The statute corpus is **Hungarian**; queries in other languages return empty results.
-  Use Hungarian keywords.
-- The FTS tokenizer has **no Hungarian stemming**. Prefer **base (nominative) forms** —
-  `szabadság munkavállaló` beats `szabadságot a munkavállalónak`. Natural-language
-  questions still work (punctuation is stripped, function words like *hány/milyen/kell/hogy*
-  are ignored, every term is prefix-matched, and common inflection suffixes are
-  stemmed as a fallback tier), but keyword-style queries rank better.
-- 2–4 content words beat full sentences.
-- Results are merged across query tiers and re-ranked by how many query terms
-  each provision matches, so a provision matching most of the question beats
-  one matching a single generic word.
-- Boolean operators (`AND`, `OR`, `NOT`) and trailing `*` prefixes are supported.
+- The statute corpus is **Hungarian**; search in Hungarian.
+- Inflected forms match each other (*felmondásról* finds *felmondási*), so base
+  forms are not needed. Question words (*hány*, *milyen*, *kell*) are ignored.
+- The wording of the law works best (*rendkívüli munkaidő*). Common everyday
+  words (*túlóra*, *webshop*) also search for their legal terms, from
+  `internal/fts/legal_terms.txt`.
+- Results are ranked by how well the provision matches, how well its law
+  matches elsewhere, and how often other laws cite that law.
+- When you know the law, pass `document_id`.
+- Only laws that are not repealed are searched. Repealed laws are searched with
+  `status: "repealed"`, with the `document_id` of a repealed law, or when
+  nothing else matches.
+- Queries with quotes, boolean operators (`AND`, `OR`, `NOT`) or a trailing `*`
+  search the exact words, without stemming or legal terms. A quoted phrase that
+  does not occur widens to its single words.
 - Reverse case: `search_eu_implementations` searches **English** EU document titles.
 
-**Returns:** Matching provisions with document context, snippets, and relevance scores.
+**Returns:** Matching provisions with document context, the status of the law, the best
+matching part of the text with `>>> <<<` around matched words, and a relevance score
+(lower is better). `amended` marks a law that is in force and has a recorded change.
 
 ---
 

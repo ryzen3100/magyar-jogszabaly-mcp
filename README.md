@@ -76,18 +76,21 @@ A csatlakozás után természetes nyelven is felteheted a kérdéseidet:
 
 ### Keresési tippek
 
-A teljes szövegű keresés a **magyar nyelvű** jogszabályi szövegen fut, szótövezés
-(stemming) nélkül, ezért a keresőszavakra az alábbiak igazak:
+A teljes szövegű keresés a **magyar nyelvű** jogszabályi szövegen fut, helyben,
+nyelvi modell és internetkapcsolat nélkül:
 
-- **Magyar alanyesetű kulcsszavakkal** a legjobb a találat: a `szabadság munkavállaló`
-  kifejezés pontosabb, mint a `szabadságot a munkavállalónak`. A természetes nyelvű
-  kérdések is működnek (a központozás és a gyakori kötőszavak — *hány, milyen, kell,
-  hogy* — automatikusan kiszűrésre kerülnek, minden szó prefix-kereséssel és egy
-  egyszerű szótő-approximációval is próbálkozik), de a 2–4 kulcsszó pontosabb találatot ad.
+- **Teljes kérdéssel és kulcsszavakkal** is kereshetsz. A ragozott alakok megtalálják
+  egymást (`felmondásról` → `felmondási`), a kérdőszavak kimaradnak a keresésből.
+- A **törvény kifejezései** adják a legjobb találatot (`rendkívüli munkaidő`), de a gyakori
+  hétköznapi szavak (`túlóra`, `webshop`) a jogi megfelelőjükre is keresnek.
+- Ha tudod, melyik jogszabályról van szó, add meg a `document_id` mezőben.
+- Alapesetben a nem hatályon kívül helyezett jogszabályok között keres; a hatályon kívül
+  helyezettekhez `status: "repealed"` kell.
 - Az uniós jogi aktusok címei **angolul** vannak tárolva — az `search_eu_implementations`
   keresőben angolul érdemes keresni.
 - A `search_legislation` támogatja a `AND` / `OR` / `NOT` logikai operátorokat és a
-  szóvégi `*` prefix-keresést is.
+  szóvégi `*` prefix-keresést is; ezek és az idézőjeles kifejezések a szavak pontos
+  alakját keresik.
 
 ---
 
@@ -135,7 +138,30 @@ A teljes szövegű keresés a **magyar nyelvű** jogszabályi szövegen fut, sz�
 
 ## KKV-k jogi skillkönyvtára
 
-Ez az MCP-szerver együtt használható a **[KKV Jogi Csapat](https://github.com/gergototh1/kkv-jogi-csapat)** skillrendszerével. A 11 Claude Code-skill a magyar KKV-k leggyakoribb jogi kérdéseire ad gyakorlati iránymutatást.
+A [`skills/`](./skills) mappa 11 skillt tartalmaz, amelyek a magyar KKV-k leggyakoribb jogi kérdéseire adnak gyakorlati iránymutatást. A **[KKV Jogi Csapat](https://github.com/gergototh1/kkv-jogi-plugin)** skillrendszerén alapulnak, ehhez a szerverhez igazítva és javítva.
+
+### Skillek telepítése
+
+A telepítéshez Node.js szükséges. A parancs a [`skills`](https://github.com/vercel-labs/skills) CLI-vel az összes skillt telepíti az aktuális projektbe:
+
+```bash
+npx skills add ryzen3100/magyar-jogszabaly-mcp --skill '*'
+```
+
+Hasznos kapcsolók:
+
+```bash
+# telepítés felhasználói szinten, minden projekthez, Claude Code-hoz
+npx skills add ryzen3100/magyar-jogszabaly-mcp --skill '*' --global --agent claude-code
+
+# az elérhető skillek listázása telepítés nélkül
+npx skills add ryzen3100/magyar-jogszabaly-mcp --list
+
+# a telepített skillek frissítése
+npx skills update
+```
+
+Egyszerre telepítsd mind a 11 skillt: a szakterületi skillek a `kkv-jogi-router` közös segédfájljait használják. A skillekhez a `magyar-jogszabaly` MCP-szervernek is elérhetőnek kell lennie (lásd: [MCP-kliensek konfigurálása](#mcp-kliensek-konfigurálása)).
 
 ### Hogyan működik
 
@@ -163,8 +189,6 @@ Felhasználó kérdése
 | **kkv-szellemi-tulajdon** | Védjegy, szerzői jog, szoftverek szellemi tulajdona és domainviták (Szjt. + Vt.) |
 | **kkv-ingatlan** | Székhelyszolgáltatás, bérleti szerződés, telephely (Ptk. + Ctv.) |
 | **kkv-engedelyek** | Működési engedély, vendéglátás, NTAK, HACCP (Kertv.) |
-
-**Telepítés:** [github.com/gergototh1/kkv-jogi-csapat](https://github.com/gergototh1/kkv-jogi-csapat)
 
 ---
 
@@ -289,7 +313,7 @@ Ez a fork az [Ansvar Systems Hungarian Law MCP](https://github.com/Ansvar-System
 
 ## Licenc
 
-Apache License 2.0. A részleteket lásd a [LICENSE](./LICENSE) fájlban.
+Apache License 2.0. A részleteket lásd a [LICENSE](./LICENSE) fájlban. A `skills/` mappa tartalma MIT licencű ([skills/LICENSE](./skills/LICENSE)).
 
 ### Adatlicencek
 
