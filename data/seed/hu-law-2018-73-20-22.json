@@ -9,60 +9,70 @@
   "provisions": [
     {
       "provision_ref": "s1",
+      "heading": "1. Értelmező rendelkezések",
       "section": "1",
       "title": "1. §",
       "content": "1. § E rendelet alkalmazásában 1. alapinfrastruktúra: a helyi közszolgáltatás információs rendszer működését biztosító adatközponti és hálózati informatikai infrastruktúra, különösen a fizikai szerverek, hálózati eszközök és a virtualizációs platform; 2. alkalmazásüzemeltetés: a helyi közszolgáltatás információs rendszer alkalmazásoldali működtetése, ide nem értve a helyi közszolgáltatás információs rendszer működéséhez szükséges – nem informatikai jellegű – szakmai alkalmazástámogatói feladatokat (például az önkormányzati felhasználók napi szintű támogatása, önkormányzati és ágazati oldalról érkező fejlesztési igények meghatározása); 3. helyi közszolgáltatás: törvényben meghatározott helyi közügy, valamint helyben biztosítható közfeladat; 4. IKIR: helyi közszolgáltatás információs rendszer, amely a települési önkormányzatok által biztosított helyi közszolgáltatások tervezésének, valamint az operatív feladatellátás szervezésének és fejlesztésének támogatását szolgáló elektronikus információs és vezetői döntéstámogató rendszer; 5. központi szolgáltató: a NISZ Nemzeti Infokommunikációs Szolgáltató Zártkörűen Működő Részvénytársaság (a továbbiakban: NISZ Zrt.) és az IdomSoft Informatikai Zártkörűen Működő Részvénytársaság (a továbbiakban: IdomSoft Zrt.)."
     },
     {
       "provision_ref": "s2",
+      "heading": "2. A helyi közszolgáltatás információs rendszer működtetése és üzemeltetése",
       "section": "2",
       "title": "2. §",
       "content": "2. § (1) Az IKIR-t a helyi önkormányzatokért felelős miniszter (a továbbiakban: miniszter) működteti. (2) Az IKIR elemei: a) adattárház, b) szakmai modulok, c) karbantartó, adatátviteli és támogató funkciók. (3) Az IKIR a felhasználói adatigényeket strukturált adattárolást biztosító, az 1. mellékletben meghatározott forrásrendszerekből (a továbbiakban: forrásrendszerek) átvett adatokra épülő adattárházi funkció segítségével szolgálja ki. (4) Az IKIR szakmai moduljai: a) elemzési modul, b) feladatellátás-tervezési és -elemzési modul, c) felmérés modul, d) okosváros modul, e) lakossági modul. (5) Az IKIR működéséhez szükséges – nem informatikai jellegű – szakmai alkalmazástámogatói feladatokat a miniszter által irányított minisztérium hivatali szervezetében működő IKIR Kompetencia Központ (a továbbiakban: Központ) látja el. A Központ feladata különösen a) a felhasználási feltételek kialakítása, b) a rendszerhasználathoz szükséges regisztráció menedzselése, támogatása, c) az ügyfélszolgálati feladatok ellátása, d) a központi forrásrendszerekből származó adatok ellenőrzése, tesztelése, betöltése és a rendszer belső adatösszhangjával kapcsolatos feladatok ellátása, e) az alkalmazástámogatás, f) a működés ellenőrzése és a fejlesztési irányok meghatározása, g) az incidenskezelés, hibaelhárítás koordinációja. h) a lakossági modul komponenseinek koordinálása."
     },
     {
       "provision_ref": "s3",
+      "heading": "2. A helyi közszolgáltatás információs rendszer működtetése és üzemeltetése",
       "section": "3",
       "title": "3. §",
       "content": "3. § (1) Az IKIR alapinfrastruktúra üzemeltetője és továbbfejlesztője a NISZ Zrt. (2) Az IKIR alkalmazásüzemeltetésének és az alkalmazás továbbfejlesztésének feladatait – a 2. § (5) bekezdés a)–h) pontja szerinti szakmai alkalmazástámogatói feladatok kivételével – az IdomSoft Zrt. látja el. (3) Az IKIR működési környezetét a Kormányzati Adatközpontban kell biztosítani. (4) A központi szolgáltatók által ellátott feladatokra vonatkozóan a Digitális Magyarország Ügynökség Zártkörűen Működő Részvénytársaság a központosított informatikai és elektronikus hírközlési szolgáltatásokról szóló 309/2011. (XII. 23.) Korm. rendelet 4. § (1) bekezdése és 4/A. §-a alapján közszolgáltatási szerződést köt, és a központi szolgáltatók által ellátott feladatok finanszírozása e közszolgáltatási szerződés keretein belül történik. Az egyes szolgáltatási szintek részletes tartalmáról a közszolgáltatási szerződés rendelkezik. (5) A (4) bekezdés szerinti közszolgáltatási szerződés megkötéséhez szükséges források rendelkezésre állásáról – a közszolgáltatási szerződések finanszírozását biztosító fejezeti kezelésű előirányzat javára történő átcsoportosításáról – a miniszter gondoskodik."
     },
     {
       "provision_ref": "s4",
+      "heading": "3. Csatlakozási feltételek",
       "section": "4",
       "title": "4. §",
       "content": "4. § (1) Az IKIR szolgáltatásait a) a helyi önkormányzatok és regisztrált felhasználója, b) a helyi önkormányzatok és a helyi közszolgáltatások központi szakmai tervezését, koordinációját, a feladatellátás szakmai irányítását és felügyeletét, szabályozását és finanszírozását végző központi államigazgatási szerv, valamint szakirányú képzést biztosító felsőoktatási intézmény és szakirányú kutatást végző kutatóintézet, illetve az országos önkormányzati érdekszövetségek (a továbbiakban: központi szerv) regisztrált felhasználója és c) a lakossági modul vonatkozásában – regisztráció nélkül – bárki igénybe veheti. (2) Az (1) bekezdésben megjelölteken kívüli szervezet részére az IKIR szolgáltatásainak igénybevételére a miniszterrel kötött szerződés alapján van lehetőség. (3) Az (1)–(2) bekezdés szerinti szervek vezetői az IKIR-hez való csatlakozást a miniszternél önkéntes regisztráció útján kezdeményezhetik. A regisztráció az elektronikus ügyintézés és a bizalmi szolgáltatások általános szabályairól szóló 2015. évi CCXXII. törvény 35. § (1) bekezdés a)–d) pontja szerinti elektronikus azonosítási szolgáltatás igénybevételével történik. (4) A csatlakozás feltétele a miniszter által meghatározott adatkezelési tájékoztató és felhasználási feltételek elfogadása. (5) A regisztráció és az IKIR szolgáltatásainak igénybevétele térítésmentes."
     },
     {
       "provision_ref": "s5",
+      "heading": "4. IKIR adattárház",
       "section": "5",
       "title": "5. §",
       "content": "5. § (1) Az IKIR forrásadatai: a) a forrásrendszerek, adatbázisok aggregált átadott adatai, b) az IKIR felhasználói által rögzített adatok és c) a felmérés modulban anonim módon megadott adatok. (2) Az IKIR működtetésének biztosításához a forrásrendszerek az 1. mellékletben meghatározott közérdekű vagy közérdekből nyilvános adatokat rendszeresen szolgáltatják. (3) A Központ szakmai vezetője és a forrásrendszer működtetéséért felelős szerv vezetője által kijelölt kapcsolattartó adatlap kitöltésével és aláírásával az alábbiakról rendelkezik: a) az átadott adatok leírása, jellemzése (adattartalom felsorolása, az egyes adatmezők leírása, a kötött értékkészlettel bíró adatkörök értékkészletének listázása és ismertetése), b) az átadott adatok formátumának specifikálása, c) az adatátadások rendszeressége, időzítése, d) a korábbi évek adatainak visszamenőleges átadhatósága, e múltbeli adatok esetleges strukturális átvezetéseinek specifikálása, e) az átadás technológiája (adathordozó, állomány le-, illetve feltöltések, online nézetek meghívása, illetve mindezek technikai paraméterei), f) normál üzemviteli, tesztelési, hibakezelési kapcsolattartók megadása és g) az átadott adatok láthatóságának esetleges speciális feltételei."
     },
     {
       "provision_ref": "s6",
+      "heading": "5. Adatkezelés és nyilvánosság",
       "section": "6",
       "title": "6. §",
       "content": "6. § (1) A forrásrendszerekből átadott adatok tartalmáért a forrásrendszer adatkezelője felel. (2) Az IKIR-t úgy kell kialakítani, hogy a feladatellátás-tervezési és -elemzési modulban és a felmérési modulban rögzített adatokhoz csak adatkezelő helyi önkormányzatok férhetnek hozzá, azokat más helyi önkormányzat kizárólag az adatkezelő helyi önkormányzat engedélyével ismerheti meg. (3) Az IKIR adattárházban lévő, a közérdekű és közérdekből nyilvános adatoknak az információs önrendelkezési jogról és az információszabadságról szóló 2011. évi CXII. törvény szerinti megismerését a miniszter által irányított minisztérium biztosítja, a forrásrendszerekből származó adat esetén a forrásrendszer adatkezelőjének, a feladatellátás-tervezési és -elemzési modulban és a felmérési modulban rögzített adat esetén az adatkezelő helyi önkormányzat segítségével. (4) Az IKIR lakossági modulját úgy kell kialakítani, hogy abban az 1. melléklet 1. táblázat 2., 15. pontja és 2. táblázat 3. pontja szerinti adatkörök egyes, meghatározott statisztikai adataiból készült diagramok, az IKIR-be betöltött önkormányzati törzsadattár közérdekből nyilvános adatai jelenjenek meg és legyenek bárki számára elérhetőek. A lakossági modulban a regisztrált felhasználó helyi önkormányzat jogosult felhívni a lakosság figyelmét az általa indított felmérésekben való részvételre. (5) Az IKIR felmérés moduljában indított, illetve indítandó felméréseket az adatkezelő önkormányzat nyilvánossá teheti saját nyilvános felületein."
     },
     {
       "provision_ref": "s7",
+      "heading": "6. Záró rendelkezések",
       "section": "7",
       "title": "7. §",
       "content": "7. § (1) Ez a rendelet – a (2) bekezdésben meghatározott kivétellel – a kihirdetését követő napon lép hatályba. (2) Az 1–6. § és a 8–9. § 2018. április 25. napján lép hatályba."
     },
     {
       "provision_ref": "s8",
+      "heading": "6. Záró rendelkezések",
       "section": "8",
       "title": "8. §",
       "content": "8. § (1) A 3. § a belső piaci szolgáltatásokról szóló 2006. december 12-i 2006/123/EK európai parlamenti és tanácsi irányelvnek való megfelelést szolgálja. (2) A 3. § tervezetének a belső piaci szolgáltatásokról szóló 2006. december 12-i 2006/123/EK európai parlamenti és tanácsi irányelv 15. cikk (7) bekezdése szerinti előzetes bejelentése megtörtént."
     },
     {
       "provision_ref": "s9",
+      "heading": "6. Záró rendelkezések",
       "section": "9",
       "title": "9. §",
       "content": "9. §"
     },
     {
       "provision_ref": "s10",
+      "heading": "6. Záró rendelkezések",
       "section": "10",
       "title": "10. §",
       "content": "10. §"

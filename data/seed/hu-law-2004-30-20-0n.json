@@ -9,114 +9,133 @@
   "provisions": [
     {
       "provision_ref": "s1",
+      "heading": "A rendelet hatálya",
       "section": "1",
       "title": "1. §",
       "content": "1. § A rendelet hatálya a) a felszín alatti víztestek (a továbbiakban: víztest) aa) kijelölésével, ab) állapotának jellemzésével, értékelésével és a változások vizsgálatával, ac) monitorozásával, ad) az aa)–ac) pontban meghatározottak felülvizsgálatával, b) a felszín alatti vizek vizsgálatával és monitorozásával, c) az a)–b) pontok szerinti feladatok végrehajtásához szükséges adatok gyűjtésével, feldolgozásával, szolgáltatásával összefüggő jogokra és kötelezettségekre terjed ki."
     },
     {
       "provision_ref": "s2",
+      "heading": "A víztest kijelölése",
       "section": "2",
       "title": "2. §",
       "content": "2. § (1) A víztest kijelölése magában foglalja annak térbeli lehatárolását, elhelyezkedésének térképi rögzítését, továbbá azonosítását. (2) Az országhatárral osztott víztest kijelölését egyeztetni kell az érintett országgal, amelyről az állami földtani feladatokat ellátó Szabályozott Tevékenységek Felügyeleti Hatósága bevonásával a vízvédelemért felelős miniszter (a továbbiakban: miniszter) gondoskodik az irányítása alá tartozó szervezetek révén, a külön jogszabályban meghatározottakra tekintettel. (3) A víztestet a földrajzi elhelyezkedésre utaló névvel és azonosító kóddal kell ellátni. (4) A víztest síkbeli határait, valamint – ahol ismert – a vertikális elhatárolást jelentő felületeket térinformatikai rendszerben, legalább M = 1:500 000 méretaránynak megfelelő felbontású és tartalmú digitális térképi adatbázisban kell megadni. (5) A víztest határait és azonosítását tartalmazó dokumentum a nyilvánosság, a (4) bekezdés szerinti digitális térképi adatbázis az adatforgalomban részt vevő költségvetési szerv, továbbá a miniszter, valamint más érintett miniszter irányítása alá tartozó szerv számára hozzáférhető."
     },
     {
       "provision_ref": "s3",
+      "heading": "A víztest kijelölése",
       "section": "3",
       "title": "3. §",
       "content": "3. § (1) A víztest kijelölését a) a víztartó képződmény típusa és előfordulása alapján aa) a karsztos, ab) a medence területek porózus és nem karsztos, ac) az aa)–ab) pontok szerinti vizek kivételével a hegyvidéki területek kőzeteiben lévő vizek, b) a víztartó képződményből felszínre kerülő víz hőmérséklete alapján ba) a 30 °C-ot meg nem haladó hőmérsékletű, hideg bb) a 30 °C-nál magasabb hőmérsékletű, termál vizek, c) az a) és b) víztartó képződményeken belül a felszín alatti vízgyűjtők, az áramlási viszonyok, a földtani felépítés és a természetes vízkémiai összetétel, valamint a felszín alatti víz állapota szempontjából külön jogszabály szerinti érzékenység alapján kell elvégezni. (2) Az (1) bekezdés szerinti víztartó képződmény olyan felszín alatti kőzetréteg vagy kőzetrétegek együttese, amely porozitása és áteresztőképessége lehetővé teszi a 10 m3/napot meghaladó vízkitermelést vagy több mint 50 személy ivóvízellátását. (3) A kijelölés folyamán figyelembe kell venni, hogy a) a (2) bekezdésben meghatározott víztartó képződménynek, és b) minden, napi 100 m3-nél több víz kivételére alkalmas víztartó képződménynek valamely kijelölt víztesthez kell tartoznia. (4) A kijelölést felül kell vizsgálni, és szükség esetén módosítani kell az alábbiak szerint: a) a külön jogszabály szerinti veszélyeztetett helyzetűnek azonosított víztestek 7. § szerinti értékelése során, amennyiben a víztest egyes, azonos tulajdonságú részei jól elkülöníthetők egymástól, vagy b) az országhatárokkal osztott víztestek esetében a 2. § (2) bekezdése szerinti egyeztetés keretében, vagy c) amennyiben a víztest egyes részein a 9. § szerinti értékelés olyan mértékű különbségeket mutat, amely miatt a 11. § szerinti minősítés már nem végezhető el a víztestre összegzett formában, vagy d) a kijelölés során felhasznált mennyiségi vagy minőségi alapinformációk változása miatt, vagy e) a vízgyűjtő-gazdálkodási tervek készítéséhez kapcsolódóan a részletesebb tartalmú további jellemzés, illetve az állapotértékelés alkalmával."
     },
     {
       "provision_ref": "s4",
+      "heading": "A víztest állapotának jellemzése",
       "section": "4",
       "title": "4. §",
       "content": "4. § A kijelölést követően a víztestek állapotát jellemezni kell, kiemelt figyelemmel: a) a külön jogszabályban kijelölt és nyilvántartott védelem alatt álló területekre, b) a veszélyeztetett helyzetű víztestekre, c) az országhatárral osztott víztest azon részére, amelyre a tevékenységből származó hatások az országhatáron átterjedhetnek, d) a víztest azon részére, amelytől felszíni víztest utánpótlódása vagy szárazföldi élővilág fennmaradása közvetlenül függ."
     },
     {
       "provision_ref": "s5",
+      "heading": "A víztest állapotának jellemzése",
       "section": "5",
       "title": "5. §",
       "content": "5. § (1) Az első jellemzést valamennyi víztestre vonatkozóan el kell végezni, melynek során a rendelkezésre álló, egyéb céllal gyűjtött hidrológiai, hidrogeológiai, földtani, talajtani, területhasználati információkra, a felszín alatti vizek terhelésére és igénybevételére vonatkozó ismeretekre, az ökoszisztémák megfigyelésére, a meglévő monitoring adatokra, továbbá a nagyobb térségeket felölelő, különböző szempontok szerint készített országos szintű feldolgozások felhasználhatóak. Az első jellemzés során a veszélyeztetett helyzetű víztesteket azonosítani kell. (2) Az első jellemzés tartalmi és formai követelményeit e rendelet 1. mellékletének 1. pontja tartalmazza. (3) Az első jellemzés során a veszélyeztetett helyzetű víztestet a következő szempontok szerint kell azonosítani: a) víz(nyomás)szint kedvezőtlen változása; b) a vízkivételek és a külön jogszabály szerinti hasznosítható felszín alatti vízkészlet összehasonlítása; c) vízkivételeknek és a bizonyított és a valószínűsíthető terheléseknek, ezen belül a diffúz és a pontszerű szennyező forrásoknak ca) a felszín alatti vizek mennyiségére és minőségére, cb) a felszíni víz állapotára, cc) a felszín alatti vizektől függő vízi vagy szárazföldi ökoszisztémákra gyakorolt hatása; d) a fedőréteg jellege, az áramlási viszonyok és a hidrogeológiai védettség; e) a víztest minőségi állapota, illetve a szennyezettség bekövetkeztének veszélye különösen a tartós környezet- károsodások, szennyezett területek következtében; f) az a)–e) pontokban foglalt bármely szempont szerinti értékeléshez szükséges rendelkezésre álló adat elégtelensége."
     },
     {
       "provision_ref": "s6",
+      "heading": "A víztest állapotának jellemzése",
       "section": "6",
       "title": "6. §",
       "content": "6. § (1) Az első jellemzésre alapozva további jellemzést kell készíteni valamennyi veszélyeztetett helyzetű víztest, valamint az országhatárral osztott víztest esetében. (2) Az (1) bekezdésben meghatározott víztestek közé nem tartozó víztestre kiterjedően a további jellemzést a vízgyűjtő-gazdálkodási tervek készítésekor kell elvégezni. (3) A további jellemzés célja, hogy a) pontosabban lehessen mérlegelni azt, hogy a külön jogszabály szerinti jó állapotot a víztest az ott meghatározott határidőre eléri-e, b) meg lehessen határozni a környezeti célkitűzések elérése érdekében teendő intézkedéseket, c) a veszélyeztetett helyzetű víztestek azonosítása a 5. § (3) bekezdésében foglalt szempontok szerint megtörténjen, amennyiben az az első jellemzés során nem valósult meg, d) az 4. §-ban, a 5. § (1) és (3) bekezdésben meghatározottak elemzése, a víztest természetes állapottól való eltérésének mértéke, valamint ezek okainak vizsgálata megvalósuljon. (4) A további jellemzést a külön jogszabályban foglaltak, valamint az 1. számú melléklet 2. pontja szerinti tartalmi követelmények alapján kell elvégezni. A további jellemzés során felhasználhatók a talajok minőségével összefüggő adatok, nyilvántartások és a monitoring rendszer, az erdőgazdálkodási tevékenységgel összefüggő adatok, a hulladékgazdálkodással kapcsolatos nyilvántartások és információs rendszerek, a mezőgazdasági és vidékfejlesztési támogatásokra vonatkozó adatok és monitoring rendszerek, a vízgazdálkodással, a felszín alatti vizekkel, valamint a földtani közeggel kapcsolatos adatok, nyilvántartások, a természetes gyógytényezőkre vonatkozó nyilvántartások, illetve az állami földtani feladatokat ellátó Szabályozott Tevékenységek Felügyeleti Hatósága által gyűjtött adatok. A további jellemzés során szükség szerint kiegészítő feltárást és adatgyűjtést lehet végezni."
     },
     {
       "provision_ref": "s7",
+      "heading": "A víztest állapotának jellemzése",
       "section": "7",
       "title": "7. §",
       "content": "7. § (1) A veszélyeztetett helyzetűnek azonosított víztestek esetében a további jellemzés keretében részletesen kell elemezni a természetes állapottól való eltérés mértékét, a veszélyeztetett helyzetet előidéző okokat és hatásokat a víztesten belül azokra a területekre összpontosítva, ahol a) a kedvezőtlen víznyomás-, illetve vízszintváltozás tartósan tapasztalható, b) a felszín alatti vizektől függő ökoszisztémák sérültek, c) a felszín alatti víz elszennyeződött vagy tartós minőségromlás, tartós környezeti károsodás alakult ki, d) a szennyezőforrások, illetve szennyezett területek hatására a víztest állapotát befolyásoló, pontszerű szennyezőforrásokból és szennyezett területekről elszivárgó szennyezőanyagok által érintett felszín alatti térrészek (szennyeződési csóvák) vannak vagy azok jelenléte valószínűsíthető. (2) A minőségi szempontból veszélyeztetett helyzetű felszín alatti víztesteken tendencia vizsgálatot kell végezni a 4. számú melléklet A) részében meghatározott követelmények szerint. (3) A szennyező anyag, szennyezőanyag-csoport vagy szennyezési indikátor koncentrációjának jelentős és tartósan emelkedő tendenciák megfordítási pontját – figyelembe véve a 4. számú melléklet B) részében foglaltakat is – a növekvő szennyezettség esetén a felszín alatti vizekre vonatkozó minőségi előírások szintjének és a külön jogszabály alapján megállapított küszöbérték százalékában kell meghatározni az azonosított tendencia és a hozzá kapcsolódó környezeti veszély alapján úgy, hogy a küszöbértéknek, illetve a felszín alatti vizekre vonatkozó minőségi előírásnak a) a Magyarország vízgyűjtő-gazdálkodási tervének kihirdetéséről szóló miniszteri rendeletben meghatározott sekély porózus, sekély hegyvidéki és a hideg karsztvíztestek esetében legfeljebb 75%-a, b) az egyéb víztestek esetében legfeljebb 30%-a legyen. (4) Amennyiben a küszöbérték szigorúbb a minőségi előírásnál, akkor a küszöbértékeket kell alapul venni a megfordítási pont meghatározása során."
     },
     {
       "provision_ref": "s8",
+      "heading": "Veszélyeztetett helyzetű felszín alatti víztest",
       "section": "8",
       "title": "8. §",
       "content": "8. § (1) (2) Veszélyeztetett helyzetű víztestek felülvizsgálata a környezeti célkitűzések ellenőrzése a külön jogszabályban meghatározott vízgyűjtő-gazdálkodási tervben a) a felszín alatti vizek jó minőségi állapotának megállapítására szolgáló követelmények, és b) a jelentős és tartósan romló tendenciák azonosítására és a tendenciák megfordítási pontjának meghatározására szolgáló kritériumok, továbbá c) a 16. § (5) bekezdés e) pontja szerinti módszertan alapján történik. (3) A (2) bekezdés alapján meg kell határozni a veszélyeztetett helyzetű a) víztesteken belül azokat a területeket, ahol tevékenység következményeként a földtani közeg, illetve a felszín alatti víz tartósan károsodott, így a jó minőségi állapot egyáltalán nem vagy a tervidőszak végéig nem érhető el, illetőleg elérése aránytalanul költséges; b) víztestek közül azokat a víztesteket, illetve víztestrészeket, ahol a jó mennyiségi állapot megvalósítása kedvezőtlen következményekkel járna ba) a vízrendezés, az árvízvédelem és a lecsapolás eredményessége, vagy bb) a jogos vízkivételek szempontjából."
     },
     {
       "provision_ref": "s9",
+      "heading": "A víztest állapotának értékelése és minősítése",
       "section": "9",
       "title": "9. §",
       "content": "9. § (1) A felszín alatti víztestek, illetve víztest csoportok állapotát értékelni és minősíteni kell a 2. számú mellékletben foglaltak alapján. (2) Az (1) bekezdés szerinti értékelést és minősítést első alkalommal az első vízgyűjtő-gazdálkodási terv megalapozása keretében kell elkészíteni. (3) Az értékelésnek valamennyi, a felszín alatti víz állapotára és az azt befolyásoló hatásra vonatkozóan rendelkezésre álló adaton és ismereten kell alapulnia. (4) A minősítéshez a 14. § szerinti víztest monitoring adatait kell használni."
     },
     {
       "provision_ref": "s10",
+      "heading": "A víztest állapotának értékelése és minősítése",
       "section": "10",
       "title": "10. §",
       "content": "10. § A felszín alatti víz állapotát befolyásoló folyamatok és tevékenységek felszín alatti vizekre gyakorolt hatását folyamatosan figyelemmel kell kísérni. A területi monitoring keretében mért, illetve szolgáltatott adatokat legalább évente a felszín alatti víz és a földtani közeg környezetvédelmi nyilvántartási rendszerre, illetve a vízgazdálkodási információs rendszerre (a továbbiakban: nyilvántartások) vonatkozó előírások figyelembevételével kell ellenőrizni."
     },
     {
       "provision_ref": "s11",
+      "heading": "A víztest állapotának értékelése és minősítése",
       "section": "11",
       "title": "11. §",
       "content": "11. § (1) A víztest minősítését e rendelet 2. mellékletének 2. pontjában meghatározottak szerint kell elvégezni. A víztest minősítésének adatait térinformatikai rendszerben, legalább M=1:500 000 méretaránynak megfelelő felbontású és tartalmú digitális térképi adatbázisban kell megadni és ez alapján ábrázolni. (2) A víztest állapotának minősítését indokolással, továbbá térképes bemutatását a vízgyűjtő-gazdálkodási tervben közzé kell tenni. (3) Az (1) bekezdés szerinti minősítés keretében: a) a víztest jó állapotára vonatkozó előírások teljesülését ellenőrizni kell, a 8. § (2) bekezdésében foglaltak figyelembevételével, b) amennyiben a jó állapot kritériumai nem teljesülnek, az okokat részletesen indokolni kell és meg kell határozni azokat a feltételeket, amelyek mellett a jó állapot 2015-ig elérhető, c) amennyiben a jó állapot nem érhető el 2015. december 22-ig, a külön jogszabály alapján módosított követelmények teljesülését ellenőrizni kell, d) a c) pontban foglaltak fennállása esetében a 8. § (3) bekezdés szerinti meghatározást el kell végezni."
     },
     {
       "provision_ref": "s12",
+      "heading": "Felszín alatti vizek állapotának monitorozása",
       "section": "12",
       "title": "12. §",
       "content": "12. § (1) A felszín alatti vizek mennyiségi és minőségi állapotának változását monitorozással kell nyomon követni. (2) Az (1) bekezdés szerinti monitoring rendszer magában foglalja a víztestek mennyiségi, valamint a természetes tényezők és a diffúz (nem-pontszerű) emberi hatások következtében kialakuló minőségi állapotát észlelő, mérő, megfigyelő és ellenőrző rendszerét (területi monitoring), továbbá a pontszerű tevékenységek felszín alatti víz mennyiségére és minőségére gyakorolt hatásának ismeretét megalapozó monitoringot (környezethasználati monitoring)."
     },
     {
       "provision_ref": "s13",
+      "heading": "Felszín alatti vizek állapotának monitorozása",
       "section": "13",
       "title": "13. §",
       "content": "13. § (1) A természeti hatásokra vonatkozó meteorológiai, hidro-meteorológiai adatokat (így például a csapadék mennyisége és minősége, párolgási adatok) a miniszter irányítása alá tartozó szervezetek biztosítják. (2) A tevékenység felszín alatti vízre gyakorolt hatásának ismeretét megalapozó adatok megállapítása a területi és a környezethasználati monitoring alapján történik. (3) A területi monitoring rendszer magában foglalja: a) a miniszter, a vízügyi igazgatási szervek irányításáért felelős miniszter, valamint a környezetvédelemért felelős miniszter irányítása alá tartozó szervek által folyamatosan üzemeltetett monitoring rendszereket aa) a mennyiségi állapotot ellenőrző rendszereket, így különösen a talaj-, réteg-, karszt- és termálvíznyomás, illetve vízszint észleléseket, továbbá a forrásmegfigyeléseket, ab) a felszín alatti víztestek állapotára jellemző, ugyanakkor a felszín alatti víztestekkel összefüggő felszíni vizek mennyiségére vonatkozó monitoringot, ac) ad) speciális, egy adott térség megfigyelésére kialakított monitoring rendszereket, így különösen a távlati vízbázisok területén végzett megfigyeléseket; b) más állami szervezet által folyamatosan üzemeltetett monitoring rendszereket, azaz ba) az állami földtani feladatokat ellátó Szabályozott Tevékenységek Felügyeleti Hatósága által folytatott felszín alatti víz(nyomás)szint észleléseket, bb) a növény és talajvédelmi szolgálatok által működtetett Talajvédelmi Információs és Monitoring Rendszert; c) a külön jogszabály szerint a települési önkormányzatok által, a település közigazgatási területén lévő felszín alatti víz mennyiségi és minőségi állapotára kiterjedő monitorozást; d) állami szervek, tudományos intézmények, szervezetek által időszakosan végzett, illetve expedíciós felméréseket; e) a környezetvédelmi és természetvédelmi hatósági és igazgatási feladatokat ellátó szervek kijelöléséről szóló jogszabály előírása szerinti mérő-, észlelő-, ellenőrző hálózat működtetését végző környezetvédelmi igazgatási szerv által a felszín alatti víz minőségi állapotára és a felszín alatti víztestekkel összefüggő felszíni vizek minőségére vonatkozóan rendszeresen végzett mintavételeket és méréseket, továbbá a nagy vízfolyások mentén a felszín alatti víz állapotára gyakorolt hatás megfigyelésére kialakított havária monitoringot. (4) A környezethasználati monitoring rendszer magában foglalja: a) a felszín alatti víz mennyiségi, illetve minőségi állapotát érintő tevékenységet folytató által, a külön jogszabály szerint végzett megfigyelések, így különösen a víziközművek – a hulladéklerakók üzemeltetéséhez, a bányatavak hasznosításához –, az ivó-, ásvány- és gyógyvízhasználatok vízbázisvédelmi tevékenységéhez kapcsolódó monitorozást; b) a szennyezett, tartósan károsodott területeken külön jogszabály szerinti kármentesítési monitoring rendszereket. (5) Az (1) bekezdés és a (3) bekezdés b)–d) pont, valamint a (4) bekezdés szerinti mérések, megfigyelések eredményeit a külön jogszabályban meghatározottak alapján kell biztosítani."
     },
     {
       "provision_ref": "s14",
+      "heading": "Víztest monitoring",
       "section": "14",
       "title": "14. §",
       "content": "14. § (1) A külön jogszabály szerinti monitoring program a 12. § szerinti monitoring rendszerből kiválasztott objektumokon végzett monitorozásból (víztest monitoring) áll, amelyek észlelő és mérőhelyeit a vízgyűjtő-gazdálkodási tervben rögzíteni kell. (2) Az (1) bekezdés szerinti víztest-monitoring a 13. § (3) bekezdés a) pontja, b) pont ba) alpontja és e) pontja, valamint a 13. § (4) bekezdés a) pontja szerinti monitoring rendszerekből kiválasztott észlelő és mérőhelyekből és azok értékeléséből áll. (3) A víztest-monitoring részei: a) a mennyiségi monitoring, b) a minőségi monitoring, ezen belül ba) a kémiai felügyeleti, bb) a kémiai operatív monitoring. (4) A víztest-monitoring eseti jellegű feltárásokkal kiegészíthető; kialakításának szempontjait e rendelet 3. melléklete határozza meg. (5) A mennyiségi monitoring a víztestek víznyomásszintjében, nyomásállapotában, illetve forráshozamban bekövetkezett hosszú idejű változások megfigyelésére szolgál, figyelembe véve az utánpótlódás rövid és hosszú idejű változásait és az ökoszisztémákra és az ivóvízbázisokra gyakorolt hatásokat is. (6) A minőségi monitoring összefüggő és átfogó képet ad a felszín alatti vizek minőségi állapotáról és az ökoszisztémákra és az ivóvízbázisokra gyakorolt hatásról."
     },
     {
       "provision_ref": "s15",
+      "heading": "Víztest monitoring",
       "section": "15",
       "title": "15. §",
       "content": "15. § (1) A víztest monitoringba bevont kutak alapadatait egyeztetni kell a külön jogszabály szerinti országos kútkataszterrel, illetve a források adatait az országos forráskataszterrel. (2) A monitoring programba tartozó objektumok alapadataiban történő változásokat és a tárgyévi észlelési adatokat az objektumok üzemeltetőinek a tárgyévet követő év március 31. napjáig kell a miniszter által kijelölt, a nyilvántartásokat vezető szervezet részére megküldeni. (3) A monitoring objektum alapadatainak minősülnek a monitoring rendszer objektumai térbeli azonosítására szolgáló és műszaki kialakítását leíró adatok (így különösen: földrajzi koordináták, kút kiépítésének, forrás foglalásának legfontosabb műszaki adatai). (4) A monitoring objektum észlelési adatainak minősülnek a monitoring rendszer objektumain meghatározott időszakonként mért, észlelt, időben változó adatatok (így különösen: vízminőség, vízszint, vízhozam)."
     },
     {
       "provision_ref": "s16",
+      "heading": "Adatszolgáltatás és koordináció",
       "section": "16",
       "title": "16. §",
       "content": "16. § (1) A víztestek jellemzését, illetve a felszín alatti vizek állapotvizsgálatát a monitoring rendszerekre, a víztestek értékelését és minősítését a 14. § szerinti monitoring program észlelő és mérőhelyeinek adataira támaszkodva a külön jogszabály szerinti vízgyűjtő-gazdálkodási tervezés során kell elvégezni. (2) Az (1) bekezdésben meghatározott feladat ellátásához szükséges, feladatkörükhöz tartozó adatokat a területi vízügyi igazgatóságok és a környezetvédelmi laboratóriumi feladatok ellátására kijelölt környezetvédelmi feladatkörükben eljáró megyei kormányhivatalok tartják nyilván és azokat a miniszter által kijelölt, a nyilvántartásokat vezető szervezet részére a tárgyévet követő év március 31. napjáig szolgáltatják. (3) Az (1) bekezdésben foglalt feladat ellátásához szükséges, a feladat- és hatáskör gyakorlásával érintett miniszter irányítása alá tartozó szerveknél rendelkezésre álló, földtani, bányászati, mezőgazdasági, talajvédelmi, közegészségügyi adatokat e szervek szolgáltatják a (2) bekezdés szerinti, miniszter által kijelölt szervezet részére. (4) (5) A (2) bekezdés szerinti miniszter által kijelölt szervezet az (1) bekezdéshez kapcsolódóan: a) ellátja a 13. § (3) bekezdés a), d) és e) szerinti adatbázisok szakmai rendszergazdai feladatait, továbbá a 13. § (5) bekezdése szerinti információk, adatszolgáltatások, valamint a víztest monitoring adatainak nyilvántartását; b) javaslatot dolgoz ki a 14. § szerinti víztest monitoring meghatározásához, valamint az (1) bekezdés szerinti vizsgálatokhoz, ezen belül ba) a módszertani útmutatókra, üzemeltetési szabályzatra, tervezési segédletekre, adatlapokra, adatszolgáltatási rendre, bb) az érintett monitoring rendszerek fejlesztésére, így különösen a 13. § (2) bekezdés szerinti monitoring szükséges módosítására, bc) a különböző szervezetek által működtetett monitoring rendszerek adatforgalmának eljárási rendjére, bd) az információs rendszerek fejlesztésére, be) a kiegészítő mérésekre és bf) a bevonandó szervezetek körére; c) elkészíti a 14. § szerinti víztest monitoring javaslati tervét a 13. § (3) bekezdés b) és e) pontjában meghatározott intézményekkel együttműködésben; d) részt vesz a külön jogszabály szerinti intézkedési programok kidolgozásában; e) kidolgozza a víztestek minősítésére, a monitoring program üzemeltetésére vonatkozó műszaki előírásokat és a szabványosított módszereket."
     },
     {
       "provision_ref": "s17",
+      "heading": "Vegyes, záró és átmeneti intézkedések",
       "section": "17",
       "title": "17. §",
       "content": "17. § (1) E rendelet a kihirdetését követő 30. napon lép hatályba. (2)–(4) (5)"
     },
     {
       "provision_ref": "s18",
+      "heading": "Vegyes, záró és átmeneti intézkedések",
       "section": "18",
       "title": "18. §",
       "content": "18. §"
     },
     {
       "provision_ref": "s19",
+      "heading": "Vegyes, záró és átmeneti intézkedések",
       "section": "19",
       "title": "19. §",
       "content": "19. § Ez a rendelet a következő uniós jogi aktusoknak való megfelelést szolgálja: a) az Európai Parlament és a Tanács 2000/60/EK (2000. október 23.) irányelve a vízpolitika terén a közösségi fellépés kereteinek meghatározásáról 5., 7. és 8. cikk, valamint II. és V. számú melléklet, b) az Európai Parlament és a Tanács 2006/118/EK (2006. december 12.) irányelve a felszín alatti vizek szennyezés és állapotromlás elleni védelméről, 2. cikk (6) bekezdés, 4. cikk (1) és (3) bekezdés, 5. cikk (3) bekezdés, 6. cikk (3) bekezdésének második albekezdése, III–IV. melléklet."

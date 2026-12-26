@@ -7,108 +7,126 @@
   "provisions": [
     {
       "provision_ref": "s1",
+      "heading": "1. Általános rendelkezések",
       "section": "1",
       "title": "1. §",
       "content": "1. § (1) Az utasítás hatálya kiterjed a Honvédelmi Minisztériumra (a továbbiakban: HM), a honvédelmi miniszter (a továbbiakban: miniszter) közvetlen alárendeltségébe tartozó szervezetekre, a Magyar Honvédség (a továbbiakban: MH) hadrendje szerinti szervezetekre (a továbbiakban együtt: honvédségi szervezetek), továbbá a honvédségi szervezetek személyi állományára. (2) Nemzetközi szerződés eltérő rendelkezése hiányában az utasítást alkalmazni kell a külföldön szolgálatot teljesítő honvédségi szervezetek adatkezelésekkel kapcsolatos eljárására is. (3) Az utasítás hatálya nem terjed ki a minősített adatokra és a közhitelű nyilvántartásból történő adatszolgáltatásra, valamint különleges jogrend ideje alatt folytatott adatkezelésekre."
     },
     {
       "provision_ref": "s2",
+      "heading": "1. Általános rendelkezések",
       "section": "2",
       "title": "2. §",
       "content": "2. § (1) A Magyar Honvédség Adatvédelmi, Adatbiztonsági és Közérdekű adatok kezelésére vonatkozó Szabályzatát (a továbbiakban: Szabályzat) az 1. mellékletben foglaltak szerint határozom meg. (2) Az adatvédelmi és információszabadsággal összefüggő feladatok szakmai irányítását ellátó szervezeti egység (a továbbiakban: szakmai irányító) a Szabályzatot szükség szerint, de legalább évente felülvizsgálja."
     },
     {
       "provision_ref": "s3",
+      "heading": "1. Általános rendelkezések",
       "section": "3",
       "title": "3. §",
       "content": "3. § Az utasítást a kapcsolódó jogszabályokkal és közjogi szervezetszabályozó eszközökkel együtt kell alkalmazni. Az utasítás alkalmazásában az információs önrendelkezési jogról és az információszabadságról szóló 2011. évi CXII. törvény (a továbbiakban: Infotv.) 3. §-ában meghatározott fogalmak az irányadók."
     },
     {
       "provision_ref": "s4",
+      "heading": "2. Az adatvédelem felsőszintű irányítása",
       "section": "4",
       "title": "4. §",
       "content": "4. § (1) A honvédségi szervezetek adatkezelésével, adattovábbításával és adatfeldolgozásával kapcsolatos tevékenységének szakirányítását és felügyeletét a közigazgatási államtitkár gyakorolja. (2) Az (1) bekezdés szerinti jogkörgyakorlás szakmai előkészítése és végrehajtása érdekében a szakmai irányító az 5. §-ban meghatározott szakmai irányítási és felügyeleti jogkörrel rendelkezik. (3) A miniszter által a szakmai irányító állományából kijelölt jogász végzettségű személy a HM belső adatvédelmi felelőseként ellátja az Infotv. 24. §-ában meghatározott feladatokat."
     },
     {
       "provision_ref": "s5",
+      "heading": "2. Az adatvédelem felsőszintű irányítása",
       "section": "5",
       "title": "5. §",
       "content": "5. § (1) A szakmai irányító az 5. § (2) bekezdésében meghatározott szakmai irányítási jogkörében a) összeállítja és november 15-ig jóváhagyásra felterjeszti a közigazgatási államtitkár részére az éves adatvédelmi ellenőrzési tervet, b) összeállítja és a tárgyévet követő február 28-ig felterjeszti a közigazgatási államtitkár részére az éves adatvédelmi összefoglaló jelentést, c) közreműködik az adatvédelemmel kapcsolatos vezetői döntések meghozatalában, valamint az érintett jogainak biztosításában, d) állást foglal a honvédségi szervezetek belső vagy helyi adatvédelmi felelőseinek szakmai véleményével ellátott, részére megküldött, adatvédelemmel kapcsolatos megkeresések tekintetében, e) jóváhagyja az adatkezelési hozzájárulást tartalmazó és az adatfeldolgozási szerződéseket, f) összesíti a honvédségi szervezetek adatvédelmi és adattovábbítási nyilvántartását. (2) A szakmai irányító az 5. § (2) bekezdésében meghatározott szakmai felügyeleti jogkörében az utasításban foglaltak szerint adatvédelmi ellenőrzéseket és adatvédelmi vizsgálatokat folytat."
     },
     {
       "provision_ref": "s6",
+      "heading": "2. Az adatvédelem felsőszintű irányítása",
       "section": "6",
       "title": "6. §",
       "content": "6. § (1) A szakmai irányító feladatainak végrehajtása érdekében folyamatosan kapcsolatot tart a Nemzeti Adatvédelmi és Információszabadság Hatósággal (a továbbiakban: NAIH), a központi államigazgatási szervek belső adatvédelmi felelőseivel, a Szabályzatban meghatározott belső és helyi adatvédelmi felelősökkel, valamint az adatvédelmi kapcsolattartókkal. (2) Az (1) bekezdésben meghatározott kapcsolattartás keretében kizárólag a szakmai irányító jogosult a NAIH-tól szakmai véleményt kérni a honvédségi szervezetek adatvédelmi tárgyú megkeresése vonatkozásában."
     },
     {
       "provision_ref": "s7",
+      "heading": "3. Adatvédelmi ellenőrzés",
       "section": "7",
       "title": "7. §",
       "content": "7. § (1) Az adatvédelmi ellenőrzés célja a (2) bekezdésben meghatározott szempontrendszer figyelembevételével annak megállapítása, hogy az ellenőrzött honvédségi szervezet adatkezelése megfelel-e a jogszabályoknak és egyéb szabályozók előírásainak. (2) Az adatvédelmi ellenőrzés főbb szempontjai a) az adatkezelés személyi feltételeinek megléte, az adatkezelést végző személyek felkészültsége, leterheltsége, b) az adatkezelés tárgyi feltételei rendelkezésre állása, c) az adatkezelési feladatok technikai lebonyolítása ügyfélforgalom mellett vagy anélkül, d) az elektronikus és papíralapú adathordozók tárolása, biztonsága, e) az adatkezelés módja, f) a honvédségi szervezetekhez érkezett adatvédelmi megkeresésekre adott válaszok jogszerűsége, g) egyéb, adatvédelmet érintő rendszerek, különösen a beléptető, a zárt láncú kamera, valamint az elektronikus nyilvántartási rendszerek üzemeltetésének jogszerűsége. (3) Az adatvédelmi ellenőrzést az éves adatvédelmi ellenőrzési terv szerint kell végrehajtani. (4) Adatvédelmi ellenőrzést rendelhet el eseti jelleggel a miniszter, a 4. § (1) bekezdés szerinti jogkörében eljárva a közigazgatási államtitkár. Az eseti adatvédelmi ellenőrzést írásban kell elrendelni, amelyben meg kell határozni különösen a) az ellenőrzés alá vont honvédségi szervezetet, b) a 8. § (2) bekezdése szerint azt, aki az adatvédelmi ellenőrzés lefolytatására kötelezett, c) az (5)–(6) bekezdésre figyelemmel az adatvédelmi ellenőrzésre nyitva álló időtartamot, d) a (7) bekezdésre figyelemmel az adatvédelmi ellenőrzés tárgyát. (5) Az adatvédelmi ellenőrzést az elrendeléstől számított 60 napon belül be kell fejezni. E határidőbe nem számít bele az az időtartam, amely alatt az ellenőrzés alá vont honvédségi szervezet az adatvédelmi ellenőrzést végző felhívására a 9. § (1) bekezdés c) pontja szerinti írásbeli felvilágosítást készíti, feltéve, hogy enélkül az ellenőrzés nem folytatható. Az adatvédelmi ellenőrzést végző javaslatára az adatvédelmi ellenőrzés időtartamát, annak lejárta előtt, az azt elrendelő állami vezető egy alkalommal, legfeljebb 30 nappal meghosszabbíthatja. (6) Az (5) bekezdésben meghatározottaktól a miniszter az általa elrendelt eseti adatvédelmi ellenőrzés esetén eltérhet. (7) Az adatvédelmi ellenőrzés – eltérő rendelkezés hiányában – kiterjed az ellenőrzés alá vont honvédségi szervezet minden adatkezelésére. (8) Az adatvédelmi ellenőrzés megkezdését az ellenőrzés alá vont honvédségi szervezetnek előzetesen nem kell bejelenteni."
     },
     {
       "provision_ref": "s8",
+      "heading": "3. Adatvédelmi ellenőrzés",
       "section": "8",
       "title": "8. §",
       "content": "8. § (1) Az éves adatvédelmi ellenőrzési terv szerinti adatvédelmi ellenőrzést a szakmai irányító végzi. (2) Eseti adatvédelmi ellenőrzést végezhet az adatvédelmi ellenőrzést elrendelő döntése alapján a) a miniszter által írásban kijelölt személy, b) a szakmai irányító, c) az adatkezelő honvédségi szervezet belső vagy helyi adatvédelmi felelőse, ezek hiányában az adatkezelő honvédségi szervezet állományába tartozó, írásban kijelölt más személy, az adatkezelő honvédségi szervezetre kiterjedően (a továbbiakban együtt: adatvédelmi ellenőrzést végző). (3) Az (1) bekezdés szerinti esetben, illetve amennyiben az adatvédelmi ellenőrzést a (2) bekezdés alapján a szakmai irányító folytatja le, a szakmai irányító állományából a konkrét adatvédelmi ellenőrzés elvégzésére kötelezett személyt a szakmai irányító osztályvezetője jelöli ki. A szakmai irányító állományába tartozó, adatvédelmi ellenőrzést végző személy jogosultságát az ellenőrzés megkezdésekor az MH Katonai Igazgatási és Központi Nyilvántartó Parancsnokság által kiállított igazolvány felmutatásával igazolja. A (2) bekezdés a) és c) pontja szerinti adatvédelmi ellenőrzést végzőnek ezen jogköre igazolása érdekében írásbeli kijelölését fel kell mutatnia. (4) A szakmai irányító állományába tartozó, adatvédelmi ellenőrzést végző személy adatvédelmi ellenőrzése során, e tevékenysége tekintetében nem utasítható. E rendelkezést megfelelően alkalmazni kell a (2) bekezdés a) és c) pontja szerint adatvédelmi ellenőrzést végző szolgálati elöljárójára és hivatali felettesére is."
     },
     {
       "provision_ref": "s9",
+      "heading": "3. Adatvédelmi ellenőrzés",
       "section": "9",
       "title": "9. §",
       "content": "9. § (1) Az adatvédelmi ellenőrzést végző a szükséges személyi biztonsági feltételek megléte esetén a) az ellenőrzés alá vont honvédségi szervezet kezelésében levő, a vizsgált üggyel összefüggésbe hozható összes iratba betekinthet, azokról másolatot kérhet, b) az ellenőrzés során az üggyel összefüggésbe hozható adatkezelést megismerheti, az adatkezelés helyszínéül szolgáló helyiségbe beléphet és c) az ellenőrzés alá vont honvédségi szervezet vezetőjétől, az adatkezelő bármely munkatársától írásbeli és szóbeli felvilágosítást kérhet, továbbá a vizsgált üggyel összefüggésbe hozható bármely honvédségi szervezettől vagy személytől írásbeli felvilágosítást kérhet. (2) Az adatvédelmi ellenőrzést úgy kell lefolytatni, hogy az az ellenőrzés alá vont honvédségi szervezet feladatainak ellátását csak a szükséges mértékben korlátozza. (3) Amennyiben az adatvédelmi ellenőrzés során az adatvédelmi ellenőrzést végző olyan szabálytalanságot észlel, amely a helyszínen orvosolható, javaslatot tesz annak rendezésére. (4) Az ellenőrzés alá vont honvédségi szervezet vezetője a) az adatvédelmi ellenőrzés lefolytatását elősegíti, így különösen az adatvédelmi ellenőrzést végző megkereséseit határidőn belül teljesítenie kell azzal, hogy a határidő az (1) bekezdés c) pontja szerinti esetben tizenöt napnál nem lehet rövidebb, b) tartózkodik minden olyan magatartástól és döntéstől, amely az adatvédelmi ellenőrzés indokolatlan elhúzódásával jár, vagy arra vezethet, c) az adatvédelmi ellenőrzéssel kapcsolatban észrevételt, javaslatot tehet."
     },
     {
       "provision_ref": "s10",
+      "heading": "3. Adatvédelmi ellenőrzés",
       "section": "10",
       "title": "10. §",
       "content": "10. § (1) Az adatvédelmi ellenőrzést végző az adatvédelmi ellenőrzésről annak befejezését követő 20 napon belül jelentést készít, amely tartalmazza az adatvédelmi ellenőrzés (2) bekezdés szerinti megállapításait, ennek függvényében indokolt javaslatot a jogszerű állapot helyreállításához szükséges intézkedés megtételére, adatvédelmi vizsgálat lefolytatására, illetve felelősségre vonásra irányuló más eljárás megindítására. (2) Az adatvédelmi ellenőrzést végző a jelentésben az adatvédelmi ellenőrzés során feltárt tényállás alapján megállapíthatja, hogy a) az adatkezelés megfelel a jogszabályoknak és egyéb szabályozóknak, és ezért további intézkedés nem indokolt, b) a 9. § (3) bekezdése szerinti szabálytalanságot az ellenőrzés alá vont honvédségi szervezet a helyszínen orvosolta, és ezért további intézkedés nem indokolt, vagy c) az adatkezelés nem felel meg a jogszabályoknak és egyéb szabályozóknak, a b) pont nem vagy csak részben alkalmazható, ezért a jogszerű állapot helyreállítása érdekében további intézkedés megtétele szükséges. (3) Az adatvédelmi ellenőrzést végző a (2) bekezdés c) pontja esetén a jelentés tervezetét véleményezésre megküldi az ellenőrzés alá vont honvédségi szervezet vezetőjének, aki írásbeli álláspontját elektronikus úton 10 napon belül köteles megküldeni. Az adatvédelmi ellenőrzést végző az ellenőrzés alá vont honvédségi szervezet vezetőjének álláspontja alapján a jelentés tervezetét felülvizsgálja, és egyetértése esetén pontosítja azt. (4) Az adatvédelmi ellenőrzést végző a jelentést és az annak alátámasztására szolgáló ügyiratokat jóváhagyásra felterjeszti a közigazgatási államtitkár részére. Amennyiben az adatvédelmi ellenőrzést a miniszter rendelte el, a közigazgatási államtitkár a jelentést az ügyiratokkal, az azzal kapcsolatos álláspontjával, javaslataival együtt felterjeszti a miniszternek. (5) A jóváhagyott jelentés alapján az adatvédelmi ellenőrzést végző tájékoztatja az ellenőrzés alá vont honvédségi szervezet vezetőjét az adatvédelmi ellenőrzés lezárásáról, és a (2) bekezdés függvényében a) felhívja a jogszerű állapot helyreállításához szükséges intézkedés soron kívüli megtételére, b) tájékoztatja az adatvédelmi vizsgálat elrendeléséről, illetve c) felelősségre vonásra irányuló más eljárás megindításáról."
     },
     {
       "provision_ref": "s11",
+      "heading": "4. Adatvédelmi vizsgálat",
       "section": "11",
       "title": "11. §",
       "content": "11. § (1) Adatvédelmi vizsgálat folytatható le a 12. § szerinti bejelentés alapján vagy az adatvédelmi ellenőrzést követően, a 10. § (4) bekezdése szerint jóváhagyott jelentésnek megfelelően, ha a személyes adatok kezelésére vonatkozó szabályok, a közérdekű adatok vagy a közérdekből nyilvános adatok megismeréséhez fűződő jogok gyakorlása megsértésének gyanúja merül fel. (2) Az adatvédelmi vizsgálat elrendelésére a közigazgatási államtitkár jogosult. Az adatvédelmi vizsgálatot a HM KÁT AIO az elrendelésétől számított 30 napon belül köteles befejezni. A határidőt indokolt esetben a közigazgatási államtitkár egy alkalommal, legfeljebb 30 nappal meghosszabbíthatja."
     },
     {
       "provision_ref": "s12",
+      "heading": "4. Adatvédelmi vizsgálat",
       "section": "12",
       "title": "12. §",
       "content": "12. § (1) Az adatvédelmi vizsgálat alapjául szolgáló bejelentést a szakmai irányítónál kell megtenni. A honvédségi szervezet vezetője a hozzá benyújtott bejelentést a beérkezését követő 5 napon belül átteszi a szakmai irányítóhoz. (2) A szakmai irányító megvizsgálja a bejelentést, és azt a beérkezésétől számított 5 napon belül a) az adatvédelmi vizsgálat elrendelésére vagy elutasítására vonatkozó indokolt javaslatával felterjeszti a közigazgatási államtitkár részére, vagy b) a (3) bekezdés szerint érdemi vizsgálat nélkül elutasítja. (3) Érdemi vizsgálat nélkül el kell utasítani a bejelentést, amennyiben a) az adatvédelmi vizsgálat lefolytatása nem tartozik a szakmai irányító hatáskörébe, b) a bejelentés nyilvánvalóan nem megalapozott, vagy c) az ismételt bejelentés új tényt, körülményt vagy adatot nem tartalmaz. (4) A szakmai irányító az adatvédelmi vizsgálatot a 13. § (2) bekezdés szerinti jelentés készítése nélkül megszünteti, ha annak során kiderül, hogy a (3) bekezdés alapján a bejelentés elutasításának lett volna helye, azonban az elutasítási okról a szakmai irányító csak az adatvédelmi vizsgálat megindítását követően szerzett tudomást. (5) A (3) bekezdés a) pontjában foglalt feltétel megállapítása esetén a szakmai irányító a bejelentést 5 napon belül átteszi a NAIH-hoz. (6) A közigazgatási államtitkár a szakmai irányító felterjesztése alapján dönt az adatvédelmi vizsgálat elrendeléséről vagy elutasításáról. A közigazgatási államtitkár döntéséről, a bejelentés érdemi vizsgálat nélküli elutasításáról, a bejelentés NAIH-hoz történő áttételéről a szakmai irányító írásban, elektronikus úton 5 napon belül értesíti a bejelentőt."
     },
     {
       "provision_ref": "s13",
+      "heading": "4. Adatvédelmi vizsgálat",
       "section": "13",
       "title": "13. §",
       "content": "13. § (1) Az adatvédelmi vizsgálatra az utasítás 8. § (3) és (4) bekezdését, a 9. §-át és a 10. § (3) és (5) bekezdését megfelelően alkalmazni kell. (2) A szakmai irányító az adatvédelmi vizsgálat befejezésének tényéről feljegyzést, az adatvédelmi vizsgálatról annak befejezését követő 15 napon belül jelentést készít. A jelentés tartalmazza az adatvédelmi vizsgálat megállapításait, továbbá jogsérelem vagy annak közvetlen veszélye esetén a szakmai irányító indokolt javaslatát annak megszüntetésére, illetve felelősségre vonásra irányuló más eljárás megindítására."
     },
     {
       "provision_ref": "s14",
+      "heading": "4. Adatvédelmi vizsgálat",
       "section": "14",
       "title": "14. §",
       "content": "14. § (1) A szakmai irányító a jelentést és annak alátámasztására szolgáló ügyiratokat jóváhagyásra felterjeszti a közigazgatási államtitkár részére. (2) A közigazgatási államtitkár – egyetértése esetén – jóváhagyja a jelentést, és hatáskörébe tartozóan feladatot szab, megteszi a szükséges intézkedéseket, illetve kezdeményezi a hatáskörébe nem tartozó intézkedéseket. (3) Amennyiben a közigazgatási államtitkár adatvédelmi vizsgálat továbbfolytatását tartja szükségesnek, elrendeli a jelentés kiegészítését. A jelentés kiegészítésére és a kiegészített jelentés felterjesztésére a 13–14. § rendelkezéseit azzal az eltéréssel kell alkalmazni, hogy az adatvédelmi vizsgálat határidejéről és meghosszabbításáról a közigazgatási államtitkár dönt. (4) A szakmai irányító a vizsgálat befejezéséről a bejelentőt a közigazgatási államtitkár döntését követő 10 napon belül értesíti."
     },
     {
       "provision_ref": "s15",
+      "heading": "4. Adatvédelmi vizsgálat",
       "section": "15",
       "title": "15. §",
       "content": "15. § (1) Az adatkezelő honvédségi szervezetnél a NAIH az Infotv. 38. §-a alapján vizsgálatot, hatósági eljárást, titokfelügyeleti hatósági eljárást folytathat, illetve az Infotv. 38. § (3) bekezdés d) pontja szerint bírósághoz fordulhat. (2) Az eljárás alá vont adatkezelő honvédségi szervezet a vizsgálat során köteles együttműködni a NAIH-hal."
     },
     {
       "provision_ref": "s16",
+      "heading": "5. Záró rendelkezés",
       "section": "16",
       "title": "16. §",
       "content": "16. § (1) Az utasítás a közzétételét követő 8. napon lép hatályba. (2)–(4)"
     },
     {
       "provision_ref": "s17",
+      "heading": "5. Záró rendelkezés",
       "section": "17",
       "title": "17. §",
       "content": "17. § Az Infotv. 15. § (5) bekezdése és 29. § (3) bekezdése alapján – a közérdekű adat iránti igény teljesítéséért megállapítható költségtérítés mértékéről szóló 301/2016. (IX. 30.) Korm. rendeletre figyelemmel – a közérdekű adatigénylés teljesítéséért felszámítható költségtérítést az MH Anyagellátó Raktárbázis állapítja meg, és azt évente január 31-ig közzététel céljából megküldi a szakmai irányító részére, aki azt továbbítja a HM kommunikációjáért felelős szerv részére."
     },
     {
       "provision_ref": "s18",
+      "heading": "5. Záró rendelkezés",
       "section": "18",
       "title": "18. §",
       "content": "18. §"

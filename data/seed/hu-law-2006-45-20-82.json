@@ -24,6 +24,7 @@
     {
       "provision_ref": "s3",
       "chapter": "II. Fejezet - ÁLTALÁNOS MUNKABIZTONSÁGI SZABÁLYOK",
+      "heading": "A munkavégzés személyi feltételei",
       "section": "3",
       "title": "3. §",
       "content": "3. § A szikvíz gyártását és töltését kizárólag olyan személy végezheti, aki a külön jogszabályban meghatározott végzettséggel rendelkezik, valamint megfelel a munkaköri, szakmai és személyi higiénés alkalmasság orvosi vizsgálatáról és véleményezéséről szóló külön jogszabályokban előírt feltételeknek és elsajátította a biztonságos munkavégzés követelményeit, valamint a szikvízgyártó és a szikvíztöltő berendezések használati utasításában foglalt kezelési és karbantartási szabályokat."
@@ -31,6 +32,7 @@
     {
       "provision_ref": "s4",
       "chapter": "II. Fejezet - ÁLTALÁNOS MUNKABIZTONSÁGI SZABÁLYOK",
+      "heading": "A munkavégzésre vonatkozó szabályok",
       "section": "4",
       "title": "4. §",
       "content": "4. § A szikvíz gyártására és töltésére, valamint a szikvizes palackok és ballonok tárolására szolgáló létesítmény, munkahely, technológia létesítése, átalakítása és korszerűsítése során mindenkor a jogszabályok és előírások, valamint a szabványok vagy ezzel egyenértékű más műszaki megoldások vonatkozó előírásai szerint kell eljárni."
@@ -38,6 +40,7 @@
     {
       "provision_ref": "s5",
       "chapter": "II. Fejezet - ÁLTALÁNOS MUNKABIZTONSÁGI SZABÁLYOK",
+      "heading": "A munkavégzésre vonatkozó szabályok",
       "section": "5",
       "title": "5. §",
       "content": "5. § (1) A szikvízgyártó és a szikvíztöltő berendezésen javítást, karbantartást és tisztítást a berendezés villamos hálózatról leválasztott és bekapcsolás ellen biztosított helyzetében kell végezni a külön jogszabályban, valamint a berendezés használati utasításában foglaltak szerint. (2) A szaturáló tartályon javítást, karbantartást vagy tisztítást annak nyomásmentesítése után kell végezni. (3) A szikvízgyártó és a szikvíztöltő berendezést üzemeltetésük alatt ellenőrizetlenül hagyni tilos."
@@ -45,6 +48,7 @@
     {
       "provision_ref": "s6",
       "chapter": "II. Fejezet - ÁLTALÁNOS MUNKABIZTONSÁGI SZABÁLYOK",
+      "heading": "A munkavégzésre vonatkozó szabályok",
       "section": "6",
       "title": "6. §",
       "content": "6. § (1) A szikvízgyártó berendezést a használati utasításban előírt követelményeknek megfelelő szén-dioxid nyomáscsökkentő szeleppel kell üzemeltetni. (2) A szifonfej kifolyócsövébe dugót vagy más rögzítetlen tárgyat helyezni tilos."
@@ -108,6 +112,7 @@
     {
       "provision_ref": "s15",
       "chapter": "VI. Fejezet - TÁROLÁS, SZÁLLÍTÁS",
+      "heading": "Szikvizes palack és ballon tárolása",
       "section": "15",
       "title": "15. §",
       "content": "15. § (1) Mind az üres, mind a megtöltött szikvizes palackot és ballont a külső mechanikai hatástól (dobálástól, ütődéstől) óvni kell. (2) A megtöltött szikvizes palackot a tároló eszközbe ütődésmentesen kell behelyezni és onnan kivenni. (3) A szikvizes palackok tároló eszközeit sérüléstől óvni kell. A tároló eszközöket dobálni tilos. (4) A hibás, törött tároló eszközt a forgalomból ki kell vonni."
@@ -115,6 +120,7 @@
     {
       "provision_ref": "s16",
       "chapter": "VI. Fejezet - TÁROLÁS, SZÁLLÍTÁS",
+      "heading": "Szikvizes palack és ballon tárolása",
       "section": "16",
       "title": "16. §",
       "content": "16. § A szikvizes palackot és ballont +1 °C és +25 °C közötti hőmérsékleten, napfénytől védve kell tárolni."
@@ -122,6 +128,7 @@
     {
       "provision_ref": "s17",
       "chapter": "VI. Fejezet - TÁROLÁS, SZÁLLÍTÁS",
+      "heading": "Szikvizes palack és ballon szállítása",
       "section": "17",
       "title": "17. §",
       "content": "17. § A szikvizes palackokat ép tároló eszközben, a ballonokat pedig megfelelően rögzítve, napfénytől, hőhatástól, hirtelen hőmérséklet-változástól védve kell szállítani."
@@ -129,6 +136,7 @@
     {
       "provision_ref": "s18",
       "chapter": "VI. Fejezet - TÁROLÁS, SZÁLLÍTÁS",
+      "heading": "Szikvizes palack és ballon szállítása",
       "section": "18",
       "title": "18. §",
       "content": "18. § A szikvizes palackok, ballonok rakodását végző munkavállaló részére az időjárás káros hatásai, valamint a kéz- és lábsérülés kockázatának csökkentésére egyéni védőeszközt (védőkesztyűt, védőlábbelit és védőkötényt) kell biztosítani."
@@ -136,6 +144,7 @@
     {
       "provision_ref": "s19",
       "chapter": "VI. Fejezet - TÁROLÁS, SZÁLLÍTÁS",
+      "heading": "Szén-dioxid gázpalack tárolása",
       "section": "19",
       "title": "19. §",
       "content": "19. § A szikvíz gyártásához használt szén-dioxid gázpalack szállítására, tárolására és kezelésére a vonatkozó jogszabályok és szabványok az irányadók."

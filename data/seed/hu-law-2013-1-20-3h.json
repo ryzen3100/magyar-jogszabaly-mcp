@@ -9,66 +9,77 @@
   "provisions": [
     {
       "provision_ref": "s1",
+      "heading": "1. Általános rendelkezések",
       "section": "1",
       "title": "1. §",
       "content": "1. § (1) A rendelet hatálya kiterjed a) a nemzeti frekvenciafelosztás megállapításáról szóló NMHH rendelet (a továbbiakban: Fr.) 2. mellékletében foglalt Frekvenciasávok Nemzeti Felosztási Táblázata „Nem polgári” (E) és „Közös” (G) oszlopában feltüntetett kijelölt kategóriájú frekvenciákra vagy frekvenciasávokra, valamint az ezeken a frekvenciákon vagy frekvenciasávokon működő rádióalkalmazásokra, b) a frekvenciasávok sávhasználati szabályaira, beleértve rádióállomások, rádiótávközlő hálózatok, rádiótávközlő rendszerek (a továbbiakban együtt: rádiórendszerek) frekvenciagazdálkodási követelményeit, a rádióberendezések frekvenciagazdálkodási jellemzőit, a frekvenciaelosztás módját, a frekvenciahasználat egyedi engedélyezéstől eltérő eseteit, a rádiórendszerek üzemben tartásával kapcsolatos műszaki jellemzőket és használati feltételeket. (2) A rendelet hatálya kiterjed a) a nem polgári célú frekvenciagazdálkodás rendjéről szóló NMHH rendeletben meghatározott szervre, szervezetre (a továbbiakban: felhasználó), b) azon természetes és jogi személyre, valamint jogi személyiséggel nem rendelkező más szervezetre, aki vagy amely nem polgári célú frekvenciagazdálkodás körébe tartozó, ba) rádióberendezés bejelentését, belföldi forgalomba hozatalát végzi, bb) rádióberendezés, rádiórendszer tervezése, telepítése, valamint a nem polgári célú frekvenciagazdálkodást érintő hatósági ügy vonatkozásában a felhasználóval kapcsolatban áll, c) a Nemzeti Média- és Hírközlési Hatóság (a továbbiakban: NMHH) Hivatalára (a továbbiakban: Hivatal)."
     },
     {
       "provision_ref": "s2",
+      "heading": "2. Értelmező rendelkezések",
       "section": "2",
       "title": "2. §",
       "content": "2. § (1) E rendelet alkalmazásában 1. elsősorban katonai használat: adott frekvenciasávba tartozó rádióalkalmazás használata főként a honvédség, valamint a szövetséges és a békepartnerségi országok katonai szervezetei által; 2. felhasználói gazdálkodás: a frekvenciák és frekvenciasávok, a működési terület, az alkalmazott rádióberendezések használatának – rádióengedélyben megadott feltételek közötti – felhasználó általi tervezése és ennek alapján történő üzemeltetés; 3. katonai használat: adott frekvenciasávba tartozó rádióalkalmazás használata csak a honvédség, valamint a szövetséges és a békepartnerségi országok katonai szervezetei által; 4. NATO előírás: a NATO illetékes szerve által elfogadott a szövetséges és a békepartnerségi országok érvényes frekvencia-használatát szabályozó dokumentumok és a NATO Egységesítési Egyezményének vonatkozó előírásai; 5. rádiótávközlő végberendezés: olyan termék vagy egy termék olyan része, amelynek rendeltetése a rádiótávközlő hálózatra való kapcsolódás közvetlenül vagy közvetve, a hozzáférési ponton keresztül a rádiótávközlő hálózattal való együttműködés céljából; 6. TETRA Megállapodások: mindazon koordinációs megállapodások, amelyeket a magyar igazgatás a szomszédos országok igazgatásaival kötött a 380–385/390–395 MHz frekvenciasávról, annak érdekében, hogy az adott technológiát használó rendszer kiépítése és használata során a határövezetekben kölcsönösen preferált és közös használatú frekvenciablokkok álljanak az érintett országok rendelkezésére. (2) Az e rendeletben alkalmazott egyéb frekvenciagazdálkodási fogalmakra az elektronikus hírközlésről szóló 2003. évi C. törvény (a továbbiakban: Eht.) és az Fr. fogalom-meghatározásai az irányadók."
     },
     {
       "provision_ref": "s3",
+      "heading": "3. Szabályozási rendszer",
       "section": "3",
       "title": "3. §",
       "content": "3. § (1) A nem polgári célra használható frekvenciasávok – az Fr.-ben nem polgári és közös felhasználás céljára felosztott kijelölt kategóriájú frekvenciasávok – felhasználási szabályainak e rendeletben megállapított rendszerét együtt képezik a) a sávhasználat 4. §-ban foglalt általános szabályai, b) az 1–6. mellékletben foglalt Sávhasználati szabályok, melyek a rádiószolgálatokhoz és rádióalkalmazásokhoz rendelt frekvenciasávokat, nemzeti lábjegyzeteket, valamint a sávhasználat általános szabályait továbbá a sávhasználat frekvenciagazdálkodási feltételeit és követelményeit tartalmazzák, c) a 7–8. mellékletben foglaltak. (2) Annak megállapítására, hogy a kiválasztott frekvenciasávban még milyen rádiótávközlési szolgálat vagy rádióalkalmazás működése lehetséges és ez befolyásolhatja-e a tervezett rádiótávközlési szolgálat vagy rádióalkalmazás működését, e rendelet alkalmazásakor az azt használóknak figyelembe kell venni az Fr. felosztási táblázatát és nemzeti lábjegyzeteit is. (3) Amennyiben az alkalmazni kívánt – közös felhasználás céljára felosztott – kijelölt kategóriájú frekvenciasávban az adott rádióalkalmazásra vonatkozóan e rendelet nem határoz meg előírást, akkor a polgári célra használható frekvenciasávok felhasználási szabályainak megállapításáról szóló NMHH rendelet (a továbbiakban: RAT) előírásai érvényesek."
     },
     {
       "provision_ref": "s4",
+      "heading": "3. Szabályozási rendszer",
       "section": "4",
       "title": "4. §",
       "content": "4. § (1) A nem polgári célra használható frekvenciasávokra vonatkozó általános sávhasználati szabályok: a) a frekvenciaigény kielégítése a kérelmek érkezési sorrendjében, egyedi engedélyezési eljárás keretében történik; b) az egyedi engedélyezési kötelezettség alól mentesülnek a honvédség, a nemzetbiztonsági szolgálatok, valamint titkos információgyűjtésre törvényben felhatalmazott felhasználók csak vételre szolgáló állomásai, kivéve azokat, amelyek káros zavarásokkal szembeni védelmére a felhasználó igényt jelentett be; c) a frekvenciahasználati jog nem ruházható át. (2) Amennyiben az 1–6. melléklet 1.1. és 1.2. pont táblázatának E oszlopában levő mezőben erre a bekezdésre történik hivatkozás, akkor a) az ebben a mezőben, b) az (1) bekezdésben, c) a Nemzetközi Rádiószabályzat és a nemzetközi szakmai szervezetek által meghatározottakon túl, valamint d) a rádióberendezést gyártó által megadott műszaki jellemzők határértékein túl e rendelet nem ír elő további követelményeket."
     },
     {
       "provision_ref": "s5",
+      "heading": "3. Szabályozási rendszer",
       "section": "5",
       "title": "5. §",
       "content": "5. § Az 1–6. melléklet 1.1. és 1.2. pont táblázatának A–D oszlopa tartalmazza: a) az Fr.-ben felosztott rádiószolgálatokat; b) a rádióalkalmazásokat; c) a rádióalkalmazásokhoz rendelt frekvenciasávokat; d) az Fr. vonatkozó, a kijelölt kategóriát meghatározó nemzeti lábjegyzeteit."
     },
     {
       "provision_ref": "s6",
+      "heading": "3. Szabályozási rendszer",
       "section": "6",
       "title": "6. §",
       "content": "6. § Az 1–6. melléklet 1.1. és 1.2. pont táblázatának E oszlopa meghatározza a) a nemzetközi szervezetek dokumentumai, b) az 1–6. melléklet 2. pontja, c) a 7. mellékletben foglalt koordináció szabályai alapján azokat a frekvenciagazdálkodási követelményeket és műszaki jellemzőket, valamint sávhasználati feltételeket, amelyeknek teljesítése kötelező a rádiórendszerek üzemben tartásához."
     },
     {
       "provision_ref": "s7",
+      "heading": "3. Szabályozási rendszer",
       "section": "7",
       "title": "7. §",
       "content": "7. § (1) A rádiórendszerek összehangolt működését biztosító frekvenciagazdálkodási követelmények az alábbiak: a) csatornaelrendezés, beleértve csatornaosztást, csatornaképzési szabályt, védősávot, b) moduláció, adásmód/elfoglalt sávszélesség, c) duplex irány/duplex távolság, d) adási, kisugárzott teljesítmény/teljesítménysűrűség, e) csatorna hozzáférés és csatorna foglalás szabályai, f) zavarvédelmi kritériumok. (2) A rádióberendezés – az Eht.-ban foglalt alapvető követelmények teljesítéséhez szükséges – műszaki jellemzői az alábbiak: a) adójellemzők: frekvenciaeltérés, frekvenciastabilitás, teljesítmény, szomszédoscsatorna-teljesítmény, mellékhullám-sugárzás, intermodulációs csillapítás, feléledési idő, tranziens viselkedés, moduláció pontossága, kitöltési tényező; b) vevőjellemzők: legnagyobb használható érzékenység, azonoscsatorna-szelektivitás, szomszédoscsatorna- szelektivitás, mellékhullám-szelektivitás, intermodulációs szelektivitás, lefulladás vagy érzékenységcsökkenés, mellékhullám-sugárzás, többutas érzékenység; c) antennajellemzők: nyereség, iránypontosság, keresztpolarizációs csillapítás, hátrasugárzási csillapítás, karakterisztika, aktív antenna mellékhullám-sugárzása. (3) A frekvenciaengedélyezéssel és -használattal kapcsolatos sávhasználati feltételek az alábbi csoportokba sorolhatóak: a) engedélyezési mód, b) a rádióalkalmazás célja, c) a rádióalkalmazás távközlési jellemzői, d) felhasználói gazdálkodás és szabályai, e) a rádióalkalmazás használatára vonatkozó előírások, f) a rádióalkalmazás frekvenciahasználatának harmonizáltsága, g) a nemzetközi kötelezettségek végrehajtási rendelkezései, h) adatszolgáltatási kötelezettségek, beleértve a tervezési adatszolgáltatást."
     },
     {
       "provision_ref": "s8",
+      "heading": "3. Szabályozási rendszer",
       "section": "8",
       "title": "8. §",
       "content": "8. § A nem polgári célú harmonizált frekvenciahasználatú rádióalkalmazások rádióberendezéseinek jegyzékét a 8. melléklet tartalmazza."
     },
     {
       "provision_ref": "s9",
+      "heading": "3. Szabályozási rendszer",
       "section": "9",
       "title": "9. §",
       "content": "9. § Az alkalmazott rövidítések értelmezését a 9. melléklet, a hivatkozott dokumentumok jegyzékét a 10. melléklet tartalmazza."
     },
     {
       "provision_ref": "s10",
+      "heading": "4. Záró rendelkezések",
       "section": "10",
       "title": "10. §",
       "content": "10. § Ez a rendelet a kihirdetését követő napon lép hatályba."
     },
     {
       "provision_ref": "s11",
+      "heading": "4. Záró rendelkezések",
       "section": "11",
       "title": "11. §",
       "content": "11. §"

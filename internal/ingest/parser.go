@@ -436,6 +436,7 @@ type sectionAccumulator struct {
 	key      string
 	section  string
 	chapter  string
+	heading  string
 	firstPos int
 	blocks   []string
 }
@@ -453,8 +454,8 @@ func joinChapter(number, title string) string {
 
 // accumulateSections walks the blocks in document order and groups them into
 // sections keyed by block id, explicit section marker or article marker;
-// marker-less content blocks extend the active section. Chapter markers are
-// tracked along the way so each section records the chapter it appeared in.
+// marker-less content blocks extend the active section. Headings are tracked
+// along the way so each section records the chapter and heading it stands under.
 // Annex (melléklet) blocks form their own provisions keyed ANNEX_<label>: a
 // mellekletCimke header opens one and annex/content blocks extend it until
 // the next §/article marker; without this, every document's annex text was
@@ -463,19 +464,13 @@ func joinChapter(number, title string) string {
 // legacy fallback in ParseHungarianHTML can skip them.
 func accumulateSections(blocks []njtBlock) (map[string]*sectionAccumulator, map[int]bool) {
 	sections := map[string]*sectionAccumulator{}
-	currentChapterNumber := ""
-	currentChapterTitle := ""
+	var headings headingTracker
 	activeSectionKey := ""
 	var activeAnnex *sectionAccumulator
 	annexConsumed := map[int]bool{}
 
 	for _, block := range blocks {
-		switch block.blockClass {
-		case "fejezet":
-			currentChapterNumber = HTMLToText(block.blockHTML)
-		case "fejezetCim":
-			currentChapterTitle = HTMLToText(block.blockHTML)
-		}
+		headings.add(block)
 
 		// Annex routing happens before the §/article switch so annex blocks
 		// never attach to a section and section markers close the annex.
@@ -497,7 +492,6 @@ func accumulateSections(blocks []njtBlock) (map[string]*sectionAccumulator, map[
 						activeAnnex = &sectionAccumulator{
 							key:      key,
 							section:  label,
-							chapter:  joinChapter(currentChapterNumber, currentChapterTitle),
 							firstPos: block.blockPos,
 							blocks:   []string{block.blockHTML},
 						}
@@ -560,10 +554,12 @@ func accumulateSections(blocks []njtBlock) (map[string]*sectionAccumulator, map[
 		if !ok {
 			acc = &sectionAccumulator{
 				key:      key,
-				chapter:  joinChapter(currentChapterNumber, currentChapterTitle),
+				chapter:  headings.chapter(),
+				heading:  headings.section(),
 				firstPos: block.blockPos,
 			}
 			sections[key] = acc
+			headings.addSection()
 		}
 
 		if sectionFromText != "" {
@@ -688,6 +684,7 @@ func ParseHungarianHTML(html string, act ActIndexEntry) seed.DocumentSeed {
 		provisions = append(provisions, seed.ProvisionSeed{
 			ProvisionRef: provisionRef,
 			Chapter:      sectionData.chapter,
+			Heading:      joinHeading(sectionData.heading, content),
 			Section:      section,
 			Title:        provisionTitleFromKey(sectionData.key, section),
 			Content:      content,

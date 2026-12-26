@@ -9,102 +9,119 @@
   "provisions": [
     {
       "provision_ref": "s1",
+      "heading": "1. A rendelet hatálya",
       "section": "1",
       "title": "1. §",
       "content": "1. § E rendelet hatálya kiterjed a) a vegyi anyagok, így veszélyes anyagok, veszélyes keverékek, gyógyszerek, gyógyszer hatóanyagok és segédanyagok, állatgyógyászati készítmények, növényvédő szerek, biocid anyagok, kozmetikumok, élelmiszer adalékanyagok, takarmány adalékanyagok (a továbbiakban együtt: anyagok) nem-klinikai egészségügyi- és környezetbiztonsági vizsgálataira, amelyek célja az anyagok tulajdonságaira, az emberi egészség vagy a környezet szempontjából biztonságos voltukra vonatkozó adatok szerzése; b) az a) pont szerinti vizsgálatot végző vizsgáló intézményre; c) az a) pont szerinti vizsgálatok ellenőrzésére és az azt végző hatóságra; d) bioanalitikai vizsgálatokat ellátó vizsgáló intézményeknek, a Nemzeti Népegészségügyi és Gyógyszerészeti Központ (a továbbiakban: NNGYK) által lefolytatott helyes laboratóriumi gyakorlatra, a nem-klinikai vizsgálatok szervezésére és lefolytatására vonatkozó ellenőrző tevékenységre; e) az e rendelet szerinti vizsgálatok alá tartozó anyagok engedélyező hatóságaira."
     },
     {
       "provision_ref": "s2",
+      "heading": "2. Értelmező rendelkezések",
       "section": "2",
       "title": "2. §",
       "content": "2. § E rendelet alkalmazásában: 1. állatgyógyászati készítmény: az élelmiszerláncról és hatósági felügyeletéről szóló 2008. évi XLVI. törvény melléklet 3. pontjában meghatározott készítmény; 2. egyedi vizsgálóhely: az a helyszín, vagy azon helyszínek, ahol a vizsgálat egy vagy több szakaszát végzik; 3. egyedi vizsgálóhely vezetősége: azok a személyek, akik felelősek a hatáskörükbe tartozó vizsgálati szakasznak vagy szakaszoknak az 1. melléklet szerinti alapelveknek megfelelő végrehajtásáért; 4. engedélyező hatóság: az adott anyag forgalomba hozatalát és alkalmazását engedélyező, vagy a nyilvántartásba vételt végző, jogszabályban kijelölt hatóság; 5. főkönyv: azon adatok gyűjteménye, amelynek segítségével értékelhető a vizsgáló intézményben elvégzett munka és nyomon követhetők az elvégzett vizsgálatok; 6. GLP alapelvek: helyes laboratóriumi gyakorlat, a nem-klinikai vizsgálatok szervezésére és lefolytatására vonatkozó, e rendeletben rögzített követelmények; 7. GLP megfelelőség: az NNGYK arra vonatkozó megállapítása, hogy a vizsgáló intézmény teljesíti-e a GLP követelményeit; 8. GLP megfelelőség rendszeres ellenőrzése: a vizsgáló intézmény időszakos ellenőrzése és a vizsgálatok felülvizsgálata a GLP elvek betartásának megállapítása céljából; 9. GLP Program: olyan keretrendszer, amely a Magyarország területén működő vizsgáló intézmények GLP megfelelőségének időszakos ellenőrzésére, valamint a vizsgáló intézményekben folytatott vizsgálatok felülvizsgálatára irányul; 10. gyártási tétel: a kísérleti anyagoknak vagy összehasonlító anyagoknak azon meghatározott mennyisége vagy tétele, amelyeket meghatározott gyártási ciklusban állítottak elő, és amelyek azonosnak tekinthetőek és ekként is vannak megjelenítve; 11. gyógyszer: az emberi alkalmazásra kerülő gyógyszerekről és egyéb, a gyógyszerpiacot szabályozó törvények módosításáról szóló törvény szerinti anyag; 12. helyszíni vizsgálatvezető: az a személy, aki többhelyszínű vizsgálat esetén az egyedi vizsgálóhelyen a vizsgálatvezető nevében eljár, és aki a vizsgálat rábízott szakaszaiért meghatározott felelősséggel tartozik; 13. irtószer: a biocid termékek előállításának és forgalomba hozatalának feltételeiről szóló rendelet szerinti anyag; 14. keverék: egy vagy több veszélyes anyagot tartalmazó keverék vagy oldat, amely az osztályozás során veszélyes besorolást kap; 15. kísérlet: a vizsgálat során végzett minden olyan cselekmény, amely a vizsgálat adatainak előállítására és begyűjtésére irányul; 16. kísérleti anyag: a vizsgálat tárgyát képező anyag; 17. kozmetikum: a kozmetikai termékekről szóló 2009. november 30-i 1223/2009/EK európai parlamenti és tanácsi rendelet 2. cikk (1) bekezdés a) pontjában meghatározott készítmény; 18. megbízó: az a jogi személy, vagy természetes személy, aki vizsgálatra megbízást ad, azt támogatja, illetve ilyen vizsgálatra irányuló kérelmet előterjeszt; 19. minőségbiztosítási program: az a személyzetet is magába foglaló meghatározott rendszer, amely független a vizsgálat elvégzésétől, és úgy alakították ki, hogy a vizsgáló intézmény vezetősége számára garantálja a GLP alapelveinek betartását; 20. növényvédő szer: az élelmiszerláncról és hatósági felügyeletéről szóló törvény szerinti anyag; 21. nyers adat: minden olyan eredeti vizsgáló intézményi feljegyzés és dokumentáció, vagy azok hiteles másolata, amely a vizsgálat során nyert eredeti megfigyelés, illetve egyéb tevékenység eredménye; 22. összehasonlító anyag: a kísérleti anyaggal történő összehasonlítás alapjául szolgáló anyag; 23. rövid idejű vizsgálat: széles körben alkalmazott, rutin eljárásokkal végzett, a vizsgáló intézmény által félévet meg nem haladó időtartamban meghatározott vizsgálat; 24. szabványműveleti előírások: olyan, a vizsgálatok vagy tevékenységek elvégzésének módját leíró, dokumentummal alátámasztott előírások, amelyeket rendszerint nem részleteznek a vizsgálati tervek és vizsgálati iránymutatások; 25. tagállam: az Európai Gazdasági Térség (a továbbiakban: EGT) tagállama, az Európai Közösséggel vagy az EGT-vel megkötött nemzetközi szerződés alapján az EGT tagállamával azonos jogállást élvező állam, valamint a Gazdasági Együttműködés és Fejlesztés Szervezete (a továbbiakban: OECD) tagállama; 26. veszélyes anyag: a kémiai biztonságról szóló törvény és a 2001. január 1-je előtt hatályos jogszabályok alapján veszélyesként osztályozott anyag; 27. vivőanyag: a kísérleti anyag vagy az összehasonlító anyag vizsgálati rendszerbe történő beadását vagy a vizsgálati rendszerben történő alkalmazását elősegítő anyag, amely a kísérleti vagy vizsgálati anyagok összekeverésére, eloszlatására vagy oldhatóvá tételére szolgál; 28. vizsgálat: az a kísérlet vagy kísérletsorozat, amely során valamely kísérleti anyagot laboratóriumi vagy természetes körülmények között tanulmányoznak abból a célból, hogy az illetékes engedélyező hatóságok számára benyújtandó információhoz jussanak az adott anyag tulajdonságai és biztonsága tekintetében; 29. vizsgálati minta: a vizsgálati rendszerből kísérlet, elemzés vagy megőrzés céljából vett bármely anyag; 30. vizsgálati rendszer: a vizsgálat során alkalmazott valamennyi biológiai, kémiai vagy fizikai rendszer, illetve ezek kombinációja; 31. vizsgálati terv: olyan dokumentum, és annak valamennyi módosítása, amely meghatározza a vizsgálat célkitűzéseit és kivitelezésének menetét; 32. vizsgálati terv módosítása: a vizsgálati terv megváltoztatása a vizsgálat megkezdését követően; 33. vizsgálati tervtől való eltérés: a vizsgálati tervben foglaltak nem tervezett figyelmen kívül hagyása a vizsgálat megkezdését követően; 34. vizsgálatok felülvizsgálata: a nyers adatok és az ezekkel kapcsolatos nyilvántartások összehasonlítása a közbenső vagy a zárójelentéssel, annak érdekében, hogy megállapítsák, a nyersadatok feltüntetése pontosan történt-e, valamint hogy a vizsgálat a vizsgálati tervvel és a szabványműveleti előírásokkal összhangban történt-e, továbbá annak érdekében, hogy a jelentésben nem szereplő további adatokat szerezzenek be, illetve megállapítsák, hogy nem alkalmaztak-e az adatok feldolgozása során azok hitelességét esetleg kedvezőtlenül befolyásoló módszereket; 35. vizsgálatvezető: az a személy, aki a nem-klinikai egészségügyi és környezetbiztonsági vizsgálat elvégzéséért egyszemélyben felelős; 36. vizsgáló intézmény: azon személyek, helyiségek – többhelyszínű vizsgálat esetén ideértve azokat a helyeket ahol a vizsgálatvezető található, valamint minden olyan egyedi vizsgálóhelyet, amely önmagában vagy együttesen vizsgáló intézménynek tekinthető – és műveleti egységek, amelyek a nem-klinikai egészségügyi és környezetbiztonsági vizsgálatok elvégzéséhez szükségesek; 37. vizsgáló intézmény ellenőrzése: a vizsgáló intézménynél lefolytatott eljárások és alkalmazott módszerek helyszíni átfogó felülvizsgálata a GLP megfelelőség felmérése céljából; 38. vizsgáló intézmény vezetősége: azon személy vagy személyek, akiknek hatáskörébe és hivatalos felelőssége alá tartozik a vizsgáló intézményeknek a GLP említett alapelveinek megfelelően történő szervezése és működtetése."
     },
     {
       "provision_ref": "s3",
+      "heading": "3. A vizsgáló intézményekre és a vizsgálatokra vonatkozó követelmények",
       "section": "3",
       "title": "3. §",
       "content": "3. § A vizsgáló intézményeknek meg kell felelniük az 1. melléklet szerinti GLP alapelveknek és követelményeknek, amelyet a vizsgálati eredmények közlésekor igazolniuk kell."
     },
     {
       "provision_ref": "s4",
+      "heading": "3. A vizsgáló intézményekre és a vizsgálatokra vonatkozó követelmények",
       "section": "4",
       "title": "4. §",
       "content": "4. § (1) A vizsgáló intézmény vezetősége a vizsgáló intézménynek a GLP alapelveinek megfelelően történő szervezéséért és működtetéséért felel. (2) A vizsgáló intézménynek rendelkeznie kell szabványműveleti előírásokkal. (3) A vizsgáló intézmény vezetősége a vizsgálat megkezdése előtt kinevezi a vizsgálatvezetőt. (4) A helyszíni vizsgálatvezetőre nem ruházható át a vizsgálatvezetőnek a vizsgálat elvégzésére vonatkozó általános felelőssége."
     },
     {
       "provision_ref": "s5",
+      "heading": "3. A vizsgáló intézményekre és a vizsgálatokra vonatkozó követelmények",
       "section": "5",
       "title": "5. §",
       "content": "5. § (1) A kísérlet kezdete idejének azon időpontot kell tekinteni, amikor az első, a vizsgálattal kapcsolatos adatot begyűjtik. (2) A kísérlet befejezése idejének azon időpontot kell tekinteni, amikor a vizsgálattal kapcsolatos utolsó adatok begyűjtése megtörténik. (3) A vizsgálat kezdete idejének azon időpontot kell tekinteni, amikor a vizsgálatvezető aláírja a vizsgálati tervet. (4) A vizsgálat befejezése idejének azon időpontot kell tekinteni, amikor a vizsgálatvezető aláírja a zárójelentést."
     },
     {
       "provision_ref": "s6",
+      "heading": "4. A vizsgáló intézmények ellenőrzésére vonatkozó szabályok",
       "section": "6",
       "title": "6. §",
       "content": "6. §"
     },
     {
       "provision_ref": "s7",
+      "heading": "4. A vizsgáló intézmények ellenőrzésére vonatkozó szabályok",
       "section": "7",
       "title": "7. §",
       "content": "7. § (1) (2) A GLP ellenőr az NNGYK-val munkaviszonyban, vagy munkavégzésre irányuló egyéb jogviszonyban álló, a vizsgáló intézmény ellenőrzését és a vizsgálatok felülvizsgálatát az NNGYK nevében végző személy. (3) GLP ellenőr az a biológus, vegyész, vegyészmérnök, biomérnök felsőfokú mesterképzésben megszerzett végzettséggel rendelkező vagy gyógyszerész, orvos, állatorvos felsőfokú képesítéssel rendelkező, és valamely EGT- tagállamban szervezett, a GLP-ről szóló tanfolyamot eredményesen elvégzett vagy az EGT tagállamában azonos tartalmú képesítés megszerzését igazoló személy lehet, aki legalább három alkalommal részt vett az OECD GLP munkacsoportja által szervezett szemináriumon, konszenzus-konferencián, illetve az Európai Unió, vagy az OECD valamely tagországában tevékenykedő GLP ellenőrrel közös GLP ellenőrzésen. (4) A GLP ellenőr nem lehet gazdaságilag vagy egyéb okból érdekelt az ellenőrzött vizsgáló intézményben folyó vizsgálatokban, vagy a kutatásokat szponzoráló szervezetekben. (5) Az NNGYK gondoskodik a GLP ellenőrök továbbképzéséről, és elősegíti a más OECD tagországban működő illetékes ellenőrző hatóságok személyzetével folytatott konzultációkat, illetve a velük közös tanfolyamokon való részvételt a GLP követelményeinek, továbbá az ezzel kapcsolatos ellenőrzés nemzetközi szinten egységes értelmezésének és alkalmazásának előmozdítása érdekében. (6) Amennyiben a GLP ellenőr nem az NNGYK állandó alkalmazásában álló személy, az NNGYK vállalja a felelősséget a vizsgáló intézmény GLP megfelelősége megállapításáért és a vizsgálatok felülvizsgálata minőségéért és elfogadhatóságáért, valamint a vizsgáló intézmények ellenőrzésének vagy a szükséges vizsgálatok felülvizsgálata eredményei alapján meghozott bármely szükséges intézkedésért. (7) Az NNGYK a GLP ellenőrök részére az ellenőri minőségük igazolására alkalmas megbízólevelet vagy igazolványt bocsát ki."
     },
     {
       "provision_ref": "s8",
+      "heading": "5. Részvétel a GLP Programban",
       "section": "8",
       "title": "8. §",
       "content": "8. § (1) A vizsgáló intézmény a hatósági ellenőrzés javasolt időpontjának megadásával kezdeményezheti felvételét az NNGYK által működtetett GLP Programba, az e rendeletben meghatározottak szerint. (2) A GLP Programba történő felvétel kezdeményezésének szabályait alkalmazni kell a vizsgáló intézmény időszakos ellenőrzésére is. (3) A GLP Programban való részvétel biztosítja, hogy a vizsgáló intézmények tevékenységük során betartják a GLP követelményeit, illetve ennek megfelelően képesek garantálni vizsgálati eredményeik megbízhatóságát. (4) Az (1) bekezdés szerinti regisztrációs kérelemnek a következő információkat kell tartalmaznia: a) a vizsgáló intézmény neve; b) a vizsgáló intézmény, illetve az egyedi vizsgálóhelyek címe; c) a vizsgáló intézmény vezetőségének neve, elérhetősége; d) a kapcsolattartó neve, elérhetősége; e) a vizsgálati anyag típusa; f) a végezni kívánt vizsgálatok típusa, többhelyszínű vizsgálat esetében egyedi vizsgálóhelyenként. (5) A regisztrációs kérelem NNGYK-hoz történő benyújtásának határideje a tárgyévet megelőző év december 15. napja. Az e határidőn túl benyújtott jelentkezés esetén a vizsgáló intézmény a jelentkezésben a mulasztás okát indokolni köteles. A határidőn túl érkezett jelentkezés esetén az ellenőrzés tárgyévi lefolytathatóságát az NNGYK a határidőben érkezett kérelmek előnyben részesítésével, azok munkaterhe függvényében megvizsgálja, és ez alapján tájékoztatja az ügyfelet az ellenőrzés tárgyévi lefolytathatóságáról, vagy annak tárgyévet követő évre halasztásáról. (6) (7) (8) (9) (10)"
     },
     {
       "provision_ref": "s9",
+      "heading": "6. A vizsgáló intézmények és a vizsgálatok GLP megfelelőségével kapcsolatos intézkedések",
       "section": "9",
       "title": "9. §",
       "content": "9. §"
     },
     {
       "provision_ref": "s10",
+      "heading": "6. A vizsgáló intézmények és a vizsgálatok GLP megfelelőségével kapcsolatos intézkedések",
       "section": "10",
       "title": "10. §",
       "content": "10. § (1) Amennyiben az NNGYK arról értesül, hogy valamely tagállamban működő GLP megfelelőségre hivatkozó vizsgáló intézmény egy adott vizsgálat elvégzése során nem a GLP-nek megfelelően járt el, úgy az NNGYK az érintett tagállam illetékes hatóságától ezzel kapcsolatosan indokolással ellátott információkat kérhet, és kérheti a vizsgáló intézményben elvégzett vizsgálat felülvizsgálatát, ideértve a helyszíni ellenőrzés lefolytatását is. (2) Amennyiben az NNGYK nem fogadja el a tagállami illetékes hatóságtól az (1) bekezdés alapján kért tájékoztatást, akkor ezt az NNGYK indokolással ellátva haladéktalanul közli a többi tagállammal és a Bizottsággal. (3) Amennyiben az NNGYK-t valamely tagállam illetékes hatósága arról értesíti, hogy feltételezhetően egy magyarországi vizsgáló intézmény egy adott vizsgálat elvégzése során nem a GLP-nek megfelelően járt el, az NNGYK a megkereső illetékes hatóság javaslatainak figyelembe vételével tájékoztatást ad az érintett vizsgáló intézmény és a szóban forgó vizsgálat GLP megfelelőségével kapcsolatban. (4) Amennyiben a Bizottság szakértői véleményt kér valamely vizsgáló intézmény vagy vizsgálat GLP megfelelőségével kapcsolatban, az NNGYK a véleményt a Bizottság részére megküldi."
     },
     {
       "provision_ref": "s11",
+      "heading": "6. A vizsgáló intézmények és a vizsgálatok GLP megfelelőségével kapcsolatos intézkedések",
       "section": "11",
       "title": "11. §",
       "content": "11. §"
     },
     {
       "provision_ref": "s12",
+      "heading": "6. A vizsgáló intézmények és a vizsgálatok GLP megfelelőségével kapcsolatos intézkedések",
       "section": "12",
       "title": "12. §",
       "content": "12. § (1) Az NNGYK évente jelentést készít a GLP alkalmazásáról, mely tartalmazza a GLP Program keretében ellenőrzött vizsgálóintézmények jegyzékét, az ellenőrzések dátumát és azok eredményének rövid összefoglalását. Az éves jelentést legkésőbb a tárgyévet követő év március 31-ig megküldi a Bizottság és az OECD részére. A Bizottság és az OECD által feltett kérdésekre az NNGYK 15 napon belül válaszol. (2) Az engedélyező hatóságok elismerik a bármely tagállam által kiadott GLP megfelelőségi tanúsítványt."
     },
     {
       "provision_ref": "s13",
+      "heading": "6. A vizsgáló intézmények és a vizsgálatok GLP megfelelőségével kapcsolatos intézkedések",
       "section": "13",
       "title": "13. §",
       "content": "13. §"
     },
     {
       "provision_ref": "s14",
+      "heading": "7. Záró rendelkezések",
       "section": "14",
       "title": "14. §",
       "content": "14. § Ez a rendelet 2014. szeptember 1-jén lép hatályba."
     },
     {
       "provision_ref": "s15",
+      "heading": "7. Záró rendelkezések",
       "section": "15",
       "title": "15. §",
       "content": "15. §"
     },
     {
       "provision_ref": "s16",
+      "heading": "7. Záró rendelkezések",
       "section": "16",
       "title": "16. §",
       "content": "16. § Ez a rendelet a) a GLP ellenőrzéséről és felülvizsgálatáról szóló 2004. február 11-ei 2004/9/EK európai parlamenti és tanácsi irányelvnek, és b) a helyes laboratóriumi gyakorlat alapelveinek alkalmazására és annak a vegyi anyagokkal végzett kísérleteknél történő alkalmazásának ellenőrzésére vonatkozó törvényi, rendeleti és közigazgatási rendelkezések közelítéséről szóló 2004. február 11-ei 2004/10/EK európai parlamenti és tanácsi irányelvnek való megfelelést szolgálja."
     },
     {
       "provision_ref": "s17",
+      "heading": "7. Záró rendelkezések",
       "section": "17",
       "title": "17. §",
       "content": "17. §"

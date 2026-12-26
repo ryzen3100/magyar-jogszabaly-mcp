@@ -10,6 +10,7 @@
     {
       "provision_ref": "s1",
       "chapter": "I. Fejezet BEVEZETŐ RENDELKEZÉSEK",
+      "heading": "1. A rendelet hatálya",
       "section": "1",
       "title": "1. §",
       "content": "1. § (1) A rendelet hatálya – a (2) bekezdésben foglalt kivétellel – a digitális államról és a digitális szolgáltatások nyújtásának egyes szabályairól szóló 2023. évi CIII. törvény (a továbbiakban: Dáptv.) szerinti digitális szolgáltatások nyújtására és igénybevételére, a digitális szolgáltatást biztosító szervezetekre és a felhasználókra, a támogató szolgáltatások nyújtóira, az életesemény-alapú szolgáltatások nyújtására a Kormány által kijelölt szervre, a digitális állampolgárság szolgáltatóra, valamint az együttműködő szervek közötti informatikai együttműködésre terjed ki. (2) A XII. Fejezet hatálya a papíralapú közokiratról, papíralapú magánokiratról és papíralapú számviteli bizonylatról történő elektronikus másolat készítésére, az annak során eljáró személyekre terjed ki. (3) E rendelet szabályait kell alkalmazni a szolgáltatási tevékenység megkezdésének és folytatásának általános szabályairól szóló 2009. évi LXXVI. törvény 31. §-a szerint elektronikus úton elérhető integrált tájékoztatási és ügyintézési pont kialakítására és működtetésére."
@@ -17,6 +18,7 @@
     {
       "provision_ref": "s2",
       "chapter": "I. Fejezet BEVEZETŐ RENDELKEZÉSEK",
+      "heading": "2. Értelmező rendelkezések",
       "section": "2",
       "title": "2. §",
       "content": "2. § E rendelet alkalmazásában 1. digitalizálás: olyan eljárás, amely az analóg felépítésű információt számítástechnikai eszközök számára feldolgozható, digitális információvá alakítja át; 2. elektronikus űrlap: minden olyan elektronikus formában adatszolgáltatásra szolgáló felület, amelynél a megadandó adatok formája és tartalmi köre előre rögzített, és a kitöltést követően a megadott tartalommal elektronikus dokumentum jön létre; 3. hiteles elektronikus másolat: valamely nem elektronikus dokumentumról e rendelet szabályai szerint készült, azzal képileg vagy tartalmilag egyező, joghatás kiváltására alkalmas elektronikus eszköz útján értelmezhető adategyüttes; 4. képi megfelelés: az elektronikus másolat azon tulajdonsága, amely biztosítja a papíralapú dokumentum – joghatás kiváltása szempontjából lényeges – tartalmi és formai elemeinek megismerhetőségét; 5. másolatkészítő rendszer: a másolatkészítés során alkalmazott hardver- és szoftverelemek együttese; 6. tartalmi megfelelés: az elektronikus másolat azon tulajdonsága, amely szerint az − a hozzá kapcsolódó metaadatokkal együttesen − biztosítja a papíralapú dokumentum − a joghatás kiváltása szempontjából lényeges − tartalmi elemeinek megismerhetőségét, de nem biztosítja a képi megfelelést; 7. zárt rendszer: rendeltetése szerint elkülönült elektronikus információs rendszer, amely kizárólagosan a speciális igények kielégítését, az e célra létrehozott szervezet és technika működését szolgálja, működése jogszabályon vagy meghatározott résztvevők közötti megállapodáson alapul, és harmadik felet nem érint."
@@ -24,6 +26,7 @@
     {
       "provision_ref": "s3",
       "chapter": "II. Fejezet ELŐREGISZTRÁCIÓ ÉS FELHASZNÁLÓI PROFIL",
+      "heading": "3. Digitális állampolgárság előregisztráció",
       "section": "3",
       "title": "3. §",
       "content": "3. § (1) A Dáptv. 63. § (11) bekezdése szerinti előregisztráció esetében a 14. életévét betöltött állampolgár a személyazonossága megállapítását – az ideiglenes személyazonosító igazolvány kivételével – személyazonosság igazolására alkalmas hatósági igazolványával a Dáptv. 63. § (12) bekezdésében előregisztrációra kijelölt szervnél (e § alkalmazásában a továbbiakban: szolgáltató) kezdeményezi. (2) Ha az állampolgár az előregisztrációkor rendelkezik vagy az azt megelőző évben rendelkezett személyazonosságát igazoló érvényes okmánnyal, akkor – az ideiglenes személyazonosító igazolvány kivételével – a személyazonossága megállapításához azt felhasználhatja. (3) A személyazonosság sikeres megállapítását követően a szolgáltató egyszer felhasználható, az előregisztrációs adatok megjelenítésére szolgáló adattároló kódot és az ahhoz tartozó biztonsági kódot ad át az állampolgár részére."
@@ -31,6 +34,7 @@
     {
       "provision_ref": "s4",
       "chapter": "II. Fejezet ELŐREGISZTRÁCIÓ ÉS FELHASZNÁLÓI PROFIL",
+      "heading": "4. Digitális állampolgárság felhasználói profil",
       "section": "4",
       "title": "4. §",
       "content": "4. § (1) A digitális állampolgárság felhasználói profil (a továbbiakban: felhasználói profil) aktiválását a digitális állampolgárság szolgáltató a a digitális szolgáltatások, a digitális állampolgárság szolgáltatások és támogató szolgáltatások részletes műszaki követelményeiről szóló rendelet (a továbbiakban: műszaki rendelet) szerint készített általános szerződési feltételek szerint biztosítja a felhasználó részére. (2) A felhasználói profil aktiválása során a felhasználó a digitális szolgáltatásokkal összefüggő kapcsolattartás érdekében megadja elektronikus levelezési címét és telefonszámát. (3) A sikeres aktiválásról a digitális állampolgár szolgáltató a keretalkalmazás útján értesíti a felhasználót. (4) A felhasználói profil eAzonosítás keretszolgáltatás igénybevételével az 51. § (1) bekezdése szerinti honlapon keresztül is elérhető. (5) A (4) bekezdéstől eltérően a felhasználó a 6. § (4) bekezdés b) pontja szerinti jelzést az eAzonosítás keretszolgáltatással történő azonosítás nélkül, az elektronikus levelezési címe és telefonszáma, valamint más azonosító adata közlésével kezdeményezheti."
@@ -38,6 +42,7 @@
     {
       "provision_ref": "s5",
       "chapter": "II. Fejezet ELŐREGISZTRÁCIÓ ÉS FELHASZNÁLÓI PROFIL",
+      "heading": "4. Digitális állampolgárság felhasználói profil",
       "section": "5",
       "title": "5. §",
       "content": "5. § (1) A felhasználói profil inaktiválását a felhasználó a Dáptv. 63. § (12) bekezdése szerinti szervnél személyesen kérelmezheti. (2) A felhasználói profil inaktiválása során a személyazonosság megállapítására a Dáptv. 63. § (13) bekezdése szerinti szabályokat kell alkalmazni. A személyazonosság megállapítását követően a digitális állampolgárság nyilvántartást vezető szerv a felhasználói profil inaktiválásáról igazolást állít ki. (3) A felhasználói profil inaktiválásáról kiállított igazolás tartalmazza a felhasználó a) természetes személyazonosító adatait, b) digitális állampolgár azonosítóját, c) a felhasználói profilja inaktiválásának tényét és idejét és d) elektronikus kapcsolattartás kizárására vonatkozó rendelkezése az ügyintézési rendelkezések nyilvántartásába (a továbbiakban: rendelkezési nyilvántartás) történő bejegyzését. (4) A Dáptv. 64. § (2) bekezdése szerinti esetben a digitális állampolgárság nyilvántartást vezető szerv a digitális állampolgárság szolgáltatón keresztül értesíti a felhasználót a felhasználói profil inaktiválásáról. Az értesítés közvetett módon, a felhasználó által kezdeményezett kérdésre adott válaszként is megvalósítható. (5) A felhasználó a felhasználói profil inaktiválását követően annak ismételt aktiválásáig a digitális keretszolgáltatásokat nem veheti igénybe, és a 9. § szerinti tárhely szolgáltatást a tárhely szolgáltatója az inaktiválás időszakára felfüggeszti. (6) A felhasználói profil ismételt aktiválására abban az esetben kerülhet sor, ha a felhasználó a személyiadat- és lakcímnyilvántartásban szerepel, és számára új személyi azonosító képzésére nem került sor."
@@ -45,6 +50,7 @@
     {
       "provision_ref": "s5a",
       "chapter": "II. Fejezet ELŐREGISZTRÁCIÓ ÉS FELHASZNÁLÓI PROFIL",
+      "heading": "4. Digitális állampolgárság felhasználói profil",
       "section": "5/A",
       "title": "5/A. §",
       "content": "5/A. § (1) A digitális állampolgárság szolgáltatótól – a digitális állampolgárság nyilvántartást vezető szerv 14. § (2) bekezdés 1. pontja szerinti közreműködésével – a felhasználás céljának és jogalapjának igazolása nélkül tájékoztatás kérhető az aktív felhasználói profillal rendelkező felhasználó digitális állampolgár azonosítója és természetes személyazonosító adatainak egyezősége tényéről. (2) A tájékoztatást igénylő személy a tájékoztatást csak eAzonosítás keretszolgáltatáson keresztül érheti el. A személyazonosítását követően a tájékoztatást kérő személynek meg kell adnia az általa jogszerűen ismert, a tájékoztatással érintett felhasználó digitális állampolgár azonosítóját és természetes személyazonosító adatait. (3) Az (1) bekezdés szerinti tájékoztatást a digitális állampolgárság szolgáltató az 51. § (1) bekezdése szerinti honlapon vagy a keretalkalmazáson keresztül is biztosíthatja."
@@ -73,6 +79,7 @@
     {
       "provision_ref": "s8",
       "chapter": "V. Fejezet DIGITÁLIS KERETSZOLGÁLTATÁSOK",
+      "heading": "5. Az eAzonosítás keretszolgáltatás, felhasználók számára biztosított tárhely",
       "section": "8",
       "title": "8. §",
       "content": "8. § (1) Az eAzonosítás keretszolgáltatás útján biztosított elektronikus azonosítási szolgáltatás a Dáptv. 63. §-a szerinti sikeres regisztrációt követően aktív felhasználói profillal, a keretalkalmazás használatával vehető igénybe. (2) Az eAzonosítás keretszolgáltatás használata során a felhasználó a mobiltelefonján tárolt biometrikus azonosító adat vagy az általa választott azonosító kód alkalmazásával azonosítja magát. (3) A (2) bekezdés szerinti biometrikus azonosító adat a felhasználó keretalkalmazáshoz regisztrált mobiltelefonján tárolt arcképe vagy ujjnyomata. Az eAzonosítás útján biztosított elektronikus azonosítás biometrikus azonosító adat alkalmazásával akkor sikeres, ha az azonosítás során a felhasználó a keretalkalmazáshoz regisztrált mobiltelefonján érzékelt biometrikus adat megegyezik az ezen mobiltelefonban tárolt biometrikus adattal. (4) A felhasználó felhasználói profiljának inaktiválása, valamint a 6. § (4) bekezdése szerinti esetben a digitális állampolgárság szolgáltató felfüggeszti az eAzonosítás keretszolgáltatás használatát."
@@ -80,6 +87,7 @@
     {
       "provision_ref": "s9",
       "chapter": "V. Fejezet DIGITÁLIS KERETSZOLGÁLTATÁSOK",
+      "heading": "5. Az eAzonosítás keretszolgáltatás, felhasználók számára biztosított tárhely",
       "section": "9",
       "title": "9. §",
       "content": "9. § (1) A digitális állampolgárság szolgáltató (e § alkalmazásában a továbbiakban: szolgáltató) az eAzonosítás keretszolgáltatáshoz kapcsolódóan a Dáptv. 46. § (5) bekezdése szerinti, ajánlott kézbesítési szolgáltatáshoz kapcsolódó tárhelyet biztosít a felhasználó részére. (2) Vélelmezni kell, hogy az (1) bekezdés szerinti tárhelyről érkező küldemény feladója a digitális állampolgárság nyilvántartásban szereplő, a tárhely használatára jogosult természetes személy. (3) Ha a felhasználó a digitális állampolgár felhasználói profilját inaktiválja, a szolgáltató felfüggeszti a szolgáltatás nyújtását mindaddig, amíg a felhasználó újra aktiválja a felhasználói profilját. (4) A felhasználó elhalálozása esetén a műszaki rendelet szerinti, a Kormány által kötelezően biztosított elektronikus azonosítási szolgáltatáshoz kapcsolódó tárhelyre irányadó szabályokat kell alkalmazni. (5) A digitális állampolgár egyéni vállalkozó hivatalos elérhetősége – a műszaki rendeletben a Kormány által kötelezően biztosított elektronikus azonosítási szolgáltatáshoz kapcsolódó tárhely esetén az egyéni vállalkozóra irányadó hivatalos elérhetőség helyett – az eAzonosítás keretszolgáltatáshoz kapcsolódó, e § szerinti tárhely. (6) (7) (8) (9)"
@@ -87,6 +95,7 @@
     {
       "provision_ref": "s10",
       "chapter": "V. Fejezet DIGITÁLIS KERETSZOLGÁLTATÁSOK",
+      "heading": "6. Az eAláírás keretszolgáltatás",
       "section": "10",
       "title": "10. §",
       "content": "10. § (1) Az eAláírás keretszolgáltatás a Dáptv. 63. §-a szerinti sikeres regisztrációt követően aktív felhasználói profillal vehető igénybe. (2) A felhasználó digitális állampolgárság felhasználói profiljának inaktiválása, valamint a 6. § (4) bekezdése szerinti esetben a digitális állampolgárság szolgáltató kezdeményezi az eAláíráshoz kapcsolódó tanúsítvány érvényességének törlését."
@@ -94,6 +103,7 @@
     {
       "provision_ref": "s11",
       "chapter": "V. Fejezet DIGITÁLIS KERETSZOLGÁLTATÁSOK",
+      "heading": "7. Az ePosta keretszolgáltatás",
       "section": "11",
       "title": "11. §",
       "content": "11. § Az ePosta keretszolgáltatás keretében a digitális állampolgárság szolgáltató a felhasználó szerepköreihez kapcsolódóan külön tárhelyet biztosít az elektronikus dokumentumok küldésére, fogadására, tárolására."
@@ -101,6 +111,7 @@
     {
       "provision_ref": "s12",
       "chapter": "V. Fejezet DIGITÁLIS KERETSZOLGÁLTATÁSOK",
+      "heading": "8. Az eDokumentumkezelés keretszolgáltatás",
       "section": "12",
       "title": "12. §",
       "content": "12. § Az eDokumentumkezelés keretszolgáltatás biztosítja a felhasználónak a digitális szolgáltatások igénybevétele során létrehozott, valamint kapott elektronikus dokumentumainak tárolását és kereshetőségét."
@@ -108,6 +119,7 @@
     {
       "provision_ref": "s13",
       "chapter": "V. Fejezet DIGITÁLIS KERETSZOLGÁLTATÁSOK",
+      "heading": "9. Az eFizetés keretszolgáltatás",
       "section": "13",
       "title": "13. §",
       "content": "13. § A Dáptv. 9. § (2) bekezdés a)–i) pontjában foglalt szervek az eljárásért fizetendő terhek elektronikus fizetését biztosíthatják az eFizetés keretszolgáltatással."
@@ -122,6 +134,7 @@
     {
       "provision_ref": "s15",
       "chapter": "VII. Fejezet DIGITÁLIS SZOLGÁLTATÁSOK NYÚJTÁSA ÉS IGÉNYBEVÉTELE",
+      "heading": "10. Mobilalkalmazással történő ügyintézés",
       "section": "15",
       "title": "15. §",
       "content": "15. § Ha jogszabály valamely jognyilatkozat megtételére űrlap alkalmazását írja elő vagy teszi lehetővé, a mobilalkalmazással történő ügyintézés során a digitális szolgáltatást biztosító szervezet, a digitális állampolgárság szolgáltató és az életesemény-alapú szolgáltatás szolgáltatója az űrlap helyett a nyilatkozatok megtételét a felhasználó számára az interaktív űrlapra vonatkozó rendelkezések szerint kialakított interaktív kitöltés útján is biztosíthatja."
@@ -129,6 +142,7 @@
     {
       "provision_ref": "s16",
       "chapter": "VII. Fejezet DIGITÁLIS SZOLGÁLTATÁSOK NYÚJTÁSA ÉS IGÉNYBEVÉTELE",
+      "heading": "11. Interaktív űrlap",
       "section": "16",
       "title": "16. §",
       "content": "16. § (1) Ha jogszabály a felhasználó számára valamely jognyilatkozat megtételére űrlap alkalmazását írja elő vagy teszi lehetővé, a digitális szolgáltatást biztosító szervezet, a digitális állampolgárság szolgáltató és az életesemény-alapú szolgáltatás szolgáltatója az űrlap elektronikus változata helyett a jogszabályban meghatározott adatok rögzítését és nyilatkozatok megtételét a felhasználó számára interaktív elektronikus űrlap rendszeresítése útján is biztosíthatja. (2) Az interaktív elektronikus űrlapot úgy kell kialakítani, hogy annak alkalmazásával a) megtehetőek legyenek azok a nyilatkozatok, előterjeszthetők legyenek azok a beadványok, amelyek megtételére jogszabály alapján a formanyomtatvány vagy az elektronikus űrlap szolgál, és b) valamennyi nyilatkozat vagy beadvány esetében ellenőrizhető és utólag igazolható legyen, hogy azokat a felhasználó tette meg, illetve nyújtotta be."
@@ -136,6 +150,7 @@
     {
       "provision_ref": "s17",
       "chapter": "VII. Fejezet DIGITÁLIS SZOLGÁLTATÁSOK NYÚJTÁSA ÉS IGÉNYBEVÉTELE",
+      "heading": "12. Hangkapcsolatot biztosító elektronikus út",
       "section": "17",
       "title": "17. §",
       "content": "17. § (1) Elektronikus azonosítási szolgáltatás útján azonosított felhasználó esetén a digitális szolgáltatást biztosító szervezet köteles a hangkapcsolatot biztosító elektronikus úton indított ügyet egyedi azonosítóval ellátni, az egyedi azonosítóról a felhasználót tájékoztatni. (2) A hangkapcsolatot biztosító elektronikus út több felhasználó egyidejű részvételével akkor alkalmazható, ha a hangkapcsolat során egyértelműen elkülöníthetők és azonosíthatók a felhasználók és az általuk tett jog- és egyéb nyilatkozatok, valamint minden felhasználó tekintetében teljesülnek az (1) bekezdésben és más jogszabályban előírt tájékoztatási és egyéb követelmények."
@@ -143,6 +158,7 @@
     {
       "provision_ref": "s18",
       "chapter": "VII. Fejezet DIGITÁLIS SZOLGÁLTATÁSOK NYÚJTÁSA ÉS IGÉNYBEVÉTELE",
+      "heading": "13. Az e-Papír útján történő ügyintézés",
       "section": "18",
       "title": "18. §",
       "content": "18. § (1) Az e-Papír szolgáltatás keretében a kijelölt szolgáltató biztosítja, hogy a felhasználó az azonosítását követően a digitális szolgáltatást biztosító szervezethez szabad szöveges beadványt terjesszen elő, ha a beadvány elektronikus úton történő előterjesztését a jogszabály nem zárja ki, és a beadvány elektronikus úton történő előterjesztésére jogszabály további formai követelményt nem állapít meg. (2) Az e-Papír szolgáltatás keretében előterjesztett beadványhoz a szolgáltató által meghatározott formátumban, a szolgáltató által meghatározott méretkorláton belül melléklet csatolható."
@@ -150,6 +166,7 @@
     {
       "provision_ref": "s19",
       "chapter": "VII. Fejezet DIGITÁLIS SZOLGÁLTATÁSOK NYÚJTÁSA ÉS IGÉNYBEVÉTELE",
+      "heading": "13. Az e-Papír útján történő ügyintézés",
       "section": "19",
       "title": "19. §",
       "content": "19. § (1) A digitális szolgáltatás nyújtására köteles szerv köteles biztosítani az e-Papír szolgáltatás útján előterjesztett beadványok befogadását, ha az adott ügytípus elektronikus űrlappal nem támogatott. (2) Ha a felhasználó úgy kíván az ePapír szolgáltatás útján kérelmet, iratot, egyéb beadványt (a továbbiakban együtt: beadvány) benyújtani, hogy a) az adott beadvány esetében jogszabály alapján az elektronikus kapcsolattartásra nincs lehetőség, b) az elektronikus benyújtásra jogszabály további formai követelményeket állapít meg, vagy c) az ügyre vonatkozóan a digitális szolgáltatást biztosító szervezet elektronikus űrlapot rendszeresít, – ha jogszabály eltérően nem rendelkezik – a beadványt be nem nyújtottnak kell tekinteni, és a digitális szolgáltatást biztosító szervezet erről, valamint az irat benyújtásának lehetséges módjairól a felhasználót a kapcsolattartásra szolgáló elérhetőségén a beadvány előterjesztésétől számított nyolc napon belül tájékoztatja. (3) A (2) bekezdés b) és c) pontjában foglaltaktól eltérően benyújtottnak kell tekinteni a beadványt, ha a felhasználó a 48. § szerinti okokból a beadványát csak e-Papír szolgáltatás útján tudja elektronikusan benyújtani."
@@ -157,6 +174,7 @@
     {
       "provision_ref": "s20",
       "chapter": "VII. Fejezet DIGITÁLIS SZOLGÁLTATÁSOK NYÚJTÁSA ÉS IGÉNYBEVÉTELE",
+      "heading": "14. Elektronikus ügyintézés elektronikus ügyintézési pont útján",
       "section": "20",
       "title": "20. §",
       "content": "20. § (1) Az elektronikus ügyintézési pont az elektronikus ügyintézési pont útján benyújtott kérelem benyújtásáról a) a felhasználó erre irányuló kérelmére helyben előállított papíralapú, vagy b) a felhasználó által megadott elektronikus elérhetőségre elektronikusan hitelesített okirat formátumú visszaigazolást ad. (2) Az elektronikus ügyintézési pont – ha az intézett ügytípus esetében automatikus döntéshozatali eljárás kerül lefolytatásra – az eljárásban született döntésről a) a felhasználó erre irányuló kérelmére helyben előállított papíralapú kiadmányt készít, vagy b) a felhasználó által megadott elektronikus elérhetőségre elektronikusan hitelesített okirat formátumú kiadmányt küld. (3) A (2) bekezdés a) pontja szerinti, döntésről szóló papíralapú kiadmányt az elkészítésével kézbesítettnek kell tekinteni. A (2) bekezdés b) pontja szerinti, döntésről szóló okirat kizárólag a felhasználó hivatalos elérhetőségére küldhető. (4) Az elektronikus ügyintézési pont a) által kiállított, (1) bekezdés szerinti visszaigazolás és b) közreműködésével kézbesített, (2) bekezdés szerinti döntés közokirat."
@@ -164,6 +182,7 @@
     {
       "provision_ref": "s21",
       "chapter": "VII. Fejezet DIGITÁLIS SZOLGÁLTATÁSOK NYÚJTÁSA ÉS IGÉNYBEVÉTELE",
+      "heading": "15. Videotechnológiás kapcsolattal történő ügyintézés",
       "section": "21",
       "title": "21. §",
       "content": "21. § (1) A Dáptv. 31. § (1) bekezdése szerinti kapcsolattartás során tett nyilatkozatot úgy kell tekinteni, mintha azt a felhasználó személyes jelenlét útján tette volna meg. A technológiai feltételek rendelkezésre állása esetén a felhasználó a Dáptv. 31. § (1) bekezdése szerinti kapcsolattartás során a Dáptv. 30. § (1) bekezdése szerinti írásbeli nyilatkozatot is tehet. (2) A Dáptv. 31. § (1) bekezdése szerinti kapcsolattartás útján olyan ügy is intézhető, amelyet jogszabály alapján vagy az ügy jellege okán kizárólag személyesen lehet intézni. Ebben az esetben úgy kell tekinteni, mintha a felhasználó személyesen járt volna el."
@@ -171,6 +190,7 @@
     {
       "provision_ref": "s22",
       "chapter": "VII. Fejezet DIGITÁLIS SZOLGÁLTATÁSOK NYÚJTÁSA ÉS IGÉNYBEVÉTELE",
+      "heading": "15. Videotechnológiás kapcsolattal történő ügyintézés",
       "section": "22",
       "title": "22. §",
       "content": "22. § (1) Videotechnológiás kapcsolattal történő ügyintézés esetén a Dáptv. 31. § (2) bekezdés a) pontja szerinti esetben az azonosítás érvényes személyazonosság igazolására alkalmas hatósági igazolvány (a továbbiakban: okmány) birtokában is kezdeményezhető, e § rendelkezései szerint. (2) Az azonosítás feltétele, hogy az azonosítás során használt elektronikus hírközlő eszköz képfelbontása és a kép megvilágítása alkalmas legyen a felhasználó nemének, korának, arcjellemzőinek felismerésére, valamint a felhasználó a) úgy nézzen bele a kamerába, hogy arcképe felismerhető és rögzíthető legyen, b) mutassa be okmányát, c) úgy mozgassa az okmányát, hogy az azon található biztonsági elemek és adatsorok felismerhetőek és rögzíthetőek legyenek, valamint d) okmányán megtalálható adatok megfeleltethetők a felhasználó által megadott vagy a digitális szolgáltatást biztosító szervezetnél rendelkezésre álló adatokkal. (3) Ha az azonosítás sikertelen, videotechnológiás kapcsolattal történő ügyintézésnek nincs helye. (4) Ha jogszabály a felhasználó nyilatkozatának érvényességéhez a felhasználó, illetve a digitális szolgáltatást biztosító szervezet képviselőjének aláírását követeli meg, úgy az aláírás a mesterséges intelligencián alapuló hangleiratozás szolgáltatás útján pótolható úgy, hogy a felhasználó a videotechnológiás kapcsolattal történő ügyintézés során tett nyilatkozatát az ügyintéző kérésére szóban megerősíti, majd az arról készült leiratozott dokumentumot, annak megismerését követően szóbeli nyilatkozatával ismételten jóváhagyja, és a dokumentumot a digitális szolgáltatást biztosító szervezet a) legalább minősített tanúsítványon alapuló fokozott biztonságú elektronikus bélyegzőjével és minősített elektronikus időbélyegzővel, b) a nevében nyilatkozatot tevő személy legalább fokozott biztonságú elektronikus aláírásával és minősített elektronikus időbélyegzővel vagy c) a nevében nyilatkozatot tevő személy azonosításra visszavezetett dokumentumhitelesítés szolgáltatás igénybevételével hitelesíti. (5) A videotechnológiás kapcsolattal történő ügyintézés során keletkezett érdemi nyilatkozatot tartalmazó elektronikus dokumentum megőrzési ideje megegyezik az adott ügytípus esetében előírt megőrzési idővel."
@@ -178,6 +198,7 @@
     {
       "provision_ref": "s23",
       "chapter": "VII. Fejezet DIGITÁLIS SZOLGÁLTATÁSOK NYÚJTÁSA ÉS IGÉNYBEVÉTELE",
+      "heading": "16. Életesemény-alapú szolgáltatások",
       "section": "23",
       "title": "23. §",
       "content": "23. § (1) Az életesemény-alapú szolgáltatás (ezen alcím alkalmazásában a továbbiakban: szolgáltatás) szolgáltatója (ezen alcím alkalmazásában a továbbiakban: szolgáltató) a Dáptv. 39. § (2) bekezdésében foglalt digitális szolgáltatások elérhetőségét, valamint a szolgáltatás nyújtásához szükséges adatoknak automatikus információátadás útján történő eljárási folyamatba integrálását, felhasználását biztosítja. (2) A szolgáltató a felhasználónak a szolgáltatás eredményes nyújtásához szükséges adatainak beszerzését elsősorban az aggregátum szolgáltatás igénybevételével, ennek hiányában közvetlenül az adatot tartalmazó állami nyilvántartásból vagy elektronikus információs rendszerből történő automatikus információátadási szolgáltatás igénybevételével biztosítja. (3) Ha a szolgáltatás űrlapbenyújtás-támogatási szolgáltatás igénybevételével valósul meg, az elektronikus űrlap adattartalmának kitöltését a (2) bekezdésben meghatározottak szerint kell biztosítani. (4) A szolgáltatás keretében az életeseménnyel érintett ügyek megindítására szolgáló elektronikus űrlapok helyett több ügyhöz kapcsolódó űrlap adattartalmát egységesen tartalmazó elektronikus űrlap rendszeresíthető. (5) A szolgáltató a tájékoztatási kötelezettségét a IX. Fejezetben foglaltak szerint végzi. (6) A digitális állampolgárság szolgáltató a szolgáltatás elérését az 51. § (1) bekezdése szerinti honlapon vagy a keretalkalmazáson keresztül is biztosíthatja. Az e bekezdés szerint biztosított szolgáltatás tekintetében – amennyiben az adott szolgáltatás esetében jogszabály nem jelölt ki más szolgáltatót – szolgáltatónak a digitális állampolgárság szolgáltató minősül. (7) A digitális állampolgárság szolgáltató a műszaki rendelet szerinti Egységes Digitális Kapu keretében nyújtható életesemény-alapú szolgáltatás elérését a SZÜF szolgáltató vagy a szolgáltatás esetében hatáskörrel rendelkező szerv közreműködésével, az 51. § (1) bekezdése szerinti honlapon vagy a keretalkalmazáson keresztül is elérhetővé teheti. (8) A szolgáltató és a digitális állampolgárság szolgáltató a szolgáltatás igénybevételekor a szolgáltatás részét képező ügyben hatáskörrel rendelkező szerv illetékességét – valamely szerv illetékességét kifejezetten kijelölő jogszabály eltérő rendelkezése hiányában – a felhasználó lakóhelye vagy – amennyiben tartózkodási hellyel rendelkezik – tartózkodási helye szerint határozhatja meg. A szolgáltató és a digitális állampolgárság szolgáltató e bekezdés alkalmazásakor a felhasználó lakóhelyét és tartózkodási helyét az adatot tartalmazó nyilvántartásból átveheti."
@@ -185,6 +206,7 @@
     {
       "provision_ref": "s23a",
       "chapter": "VII. Fejezet DIGITÁLIS SZOLGÁLTATÁSOK NYÚJTÁSA ÉS IGÉNYBEVÉTELE",
+      "heading": "16/A. Aggregátum szolgáltatás",
       "section": "23/A",
       "title": "23/A. §",
       "content": "23/A. § (1) Az aggregátum szolgáltató (ezen alcím alkalmazásában a továbbiakban: szolgáltató) az általa nyújtott aggregátum szolgáltatás keretében automatikus információátadási szolgáltatást (ezen alcím alkalmazásában a továbbiakban: szolgáltatás) nyújt. A szolgáltató a szolgáltatást igénybe vevőkről mint igénybe vevő felekről jogosultsági nyilvántartást vezet. (2) A szolgáltató a szolgáltatás keretében megvalósuló adattovábbítások esetében – az adatkezelési műveletek jogszerűségének ellenőrizhetősége, a személyes adatok biztonságának és megváltoztathatatlanságának biztosítása céljából – elektronikus naplózást végez oly módon, hogy a naplóbejegyzés legalább az alábbi információkat tartalmazza: a) az adattovábbítás időpontja, b) a felhasználó azonosításához szükséges adatok, c) a szolgáltatott adatok vagy adatkörök megjelölése, d) az igénybe vevő fél neve, e) az adattovábbítás jogalapja, célja. (3) A szolgáltató a tájékoztatási kötelezettségét a IX. Fejezetben foglaltak szerint végzi. (4) A szolgáltatás keretében az igénybe vevő számára átadható adatok körét és az adatátadás jogalapját a szolgáltató a (3) bekezdésben meghatározottak szerint közzéteszi."
@@ -192,6 +214,7 @@
     {
       "provision_ref": "s23b",
       "chapter": "VII. Fejezet DIGITÁLIS SZOLGÁLTATÁSOK NYÚJTÁSA ÉS IGÉNYBEVÉTELE",
+      "heading": "16/A. Aggregátum szolgáltatás",
       "section": "23/B",
       "title": "23/B. §",
       "content": "23/B. § (1) A szolgáltató az alábbi részszolgáltatásokat nyújtja az igénybe vevő fél számára: a) hozzájárulás alapú adatszolgáltatás, b) a 14. § (2) bekezdése szerinti célból elérhető szolgáltatás vagy szolgáltatásrész, valamint a nemzeti digitális irattárca részére az adatok szolgáltatása, c) egyéb, jogszabályban meghatározott szolgáltatás. d) adatváltozásértesítési szolgáltatás. (2) Az (1) bekezdés szerinti szolgáltatás alanya aktív felhasználói profillal rendelkező digitális állampolgár felhasználó lehet. (3) A szolgáltató a (2) bekezdés szerinti felhasználót – kérésére – tájékoztatja az igénybe vevő fél részére átadott adatairól. (4) Az (1) bekezdés szerinti szolgáltatás nyújtásához szükséges adatot a szolgáltató az adatot tartalmazó nyilvántartásból, illetve elektronikus információs rendszerből átveszi. (5) A szolgáltatás igénybevétele tekintetében megfelelően alkalmazandók az igénybe vevő félre irányadó, a Dáptv.-ben vagy végrehajtási rendeleteiben meghatározott kötelezettségek teljesítésére vonatkozó, a keretszolgáltatásokhoz és a támogató szolgáltatásokhoz történő csatlakozásra vonatkozó szabályok. (6) Az (1) bekezdés d) pontja szerinti részszolgáltatás az adatváltozás tényének szolgáltatására terjed ki, mely szolgáltatás önállóan vagy az (1) bekezdés a)–c) pontja szerinti résszolgáltatásokkal együtt vehető igénybe, amennyiben az igénybe vevő fél az adatváltozás ténye vagy a változással érintett adat megismerésére jogosult. (7) Az igénybevevő a szolgáltatást harmadik fél érdekében is igénybe veheti (a továbbiakban: köztes szereplő). A köztes szereplő a szolgáltatás igénybevétele során a felhasználó adatait haladéktalanul továbbítani köteles a vele jogviszonyban álló harmadik fél részére."
@@ -199,6 +222,7 @@
     {
       "provision_ref": "s23c",
       "chapter": "VII. Fejezet DIGITÁLIS SZOLGÁLTATÁSOK NYÚJTÁSA ÉS IGÉNYBEVÉTELE",
+      "heading": "16/A. Aggregátum szolgáltatás",
       "section": "23/C",
       "title": "23/C. §",
       "content": "23/C. § A szolgáltató a képviseleti jogosultság igazolása célú szolgáltatás útján a digitális szolgáltatást biztosító szerv kérelmére az egyes képviseleti jogosultságokat tartalmazó nyilvántartásokból a) ellenőrizheti és igazolhatja a képviseleti jogosultságot, valamint b) az űrlapbenyújtás-támogatási szolgáltatás során biztosíthatja az űrlap képviselettel összefüggő adatokkal történő előtöltését."
@@ -206,6 +230,7 @@
     {
       "provision_ref": "s23d",
       "chapter": "VII. Fejezet DIGITÁLIS SZOLGÁLTATÁSOK NYÚJTÁSA ÉS IGÉNYBEVÉTELE",
+      "heading": "16/B. A hozzájárulás alapú adatszolgáltatás szabályai",
       "section": "23/D",
       "title": "23/D. §",
       "content": "23/D. § (1) A Dáptv. 62. §-a szerinti hozzájárulás alapú adatszolgáltatást a digitális állampolgárság szolgáltató (e § alkalmazásában a továbbiakban: szolgáltató) a 23/B. § (1) bekezdés a) pontja szerinti szolgáltatás igénybevételével biztosítja, melynek keretében az alábbi részszolgáltatásokat nyújtja: a) eseti hozzájárulásban megjelölt adatok; b) tartós hozzájárulásban megjelölt adatok, valamint ezen adatokban bekövetkező adatváltozás esetén a változás ténye, valamint a változással érintett adatok továbbítása a felhasználó által megjelölt, az igénybe vevő fél számára. (2) A felhasználó a szolgáltatást igénybe vevő által megjelölt – az adott vállalkozás-ügyviteli eljárás lefolytatásához szükséges, illetve az igénybevevőnél fennálló jogviszonyának időtartama alatt a felhasználóról jogszerűen nyilvántartandó – 3. melléklet szerinti adatkörökre adhatja meg az (1) bekezdés szerinti részszolgáltatásokra vonatkozó hozzájárulását. Az igénybevevő által megjelölt adatkörök a felhasználó által nem módosíthatók. (3) A felhasználó az (1) bekezdés b) pontja szerinti hozzájárulását bármikor jogosult visszavonni. (4) A felhasználó a (2) bekezdés szerinti hozzájárulását, valamint a (3) bekezdés szerinti visszavonást a keretalkalmazáson keresztül elektronikus azonosítást követően teheti meg. (5) Az igénybevevő a szolgáltatónak köteles bejelenteni, ha az (1) bekezdés b) pontja szerinti hozzájárulást adó felhasználóval fennálló jogviszonya, vagy köztes szereplő esetén a harmadik fél felhasználóval fennálló jogviszonya a (3) bekezdés szerinti visszavonást megelőzően megszűnt. (6) A szolgáltató a felhasználó (3) bekezdés szerinti nyilatkozatát és az igénybevevő (5) bekezdés szerinti bejelentését a felhasználói nyilvántartásba bejegyzi, és ezt követően az igénybevevőtől érkező adatkérés teljesítését megtagadja."
@@ -213,6 +238,7 @@
     {
       "provision_ref": "s23e",
       "chapter": "VII. Fejezet DIGITÁLIS SZOLGÁLTATÁSOK NYÚJTÁSA ÉS IGÉNYBEVÉTELE",
+      "heading": "16/B. A hozzájárulás alapú adatszolgáltatás szabályai",
       "section": "23/E",
       "title": "23/E. §",
       "content": "23/E. § A 23/B. § (1) bekezdése szerinti részszolgáltatásokhoz kapcsolódóan a szolgáltató felhasználói nyilvántartást vezet, melyben nyilvántartja a) a felhasználó digitális állampolgár azonosítóját, b) hozzájárulásának eseti vagy tartós jellegét, c) a hozzájárulással érintett adat vagy adatkör megnevezését, d) a hozzájárulással érintett igénybe vevő fél megnevezését és az azonosításához szükséges adatokat, e) a 23/D. § (6) bekezdése szerinti nyilatkozatot, illetve bejelentést."
@@ -220,6 +246,7 @@
     {
       "provision_ref": "s24",
       "chapter": "VII. Fejezet DIGITÁLIS SZOLGÁLTATÁSOK NYÚJTÁSA ÉS IGÉNYBEVÉTELE",
+      "heading": "17. Ügyintézésre vonatkozó rendelkezés",
       "section": "24",
       "title": "24. §",
       "content": "24. § (1) Az ügyintézési rendelkezésben tehető jognyilatkozatok körét a szolgáltató az elektronikus tájékoztatás szabályai szerint közzéteszi. (2) Az ügyintézési rendelkezés személyes megjelenés mellett tehető. Az első alkalommal történő rendelkezés során az ügyintézési rendelkezés tételét biztosító szerv a) természetes személy esetében aa) a nyilatkozattevő személyazonosságát személyazonosító okmánnyal ellenőrzi, valamint ab) közhiteles nyilvántartásban ellenőrzi a nyilatkozattevő által használt okmányokat és adatokat, b) szervezet esetében ba) a szervezetnek megfelelő közhiteles nyilvántartásban ellenőrzi a szervezet adatait, és bb) a szervezet nevében nyilatkozó személyt az a) pont szerint azonosítja, és ellenőrzi a képviseleti jogosultságát. (3) A (2) bekezdéstől eltérően az első rendelkezés az ügyintézési rendelkezések nyilvántartásának felületén, elektronikus úton is megtehető a) a belső piacon történő elektronikus tranzakciókhoz kapcsolódó elektronikus azonosításról és bizalmi szolgáltatásokról, valamint az 1999/93/EK irányelv hatályon kívül helyezéséről szóló, 2014. július 23-i 910/2014/EU európai parlamenti és tanácsi rendelet 6. cikk (1) bekezdése szerinti feltételeknek megfelelő elektronikus azonosítóeszközzel, b) természetes személy felhasználó esetében, ha rendelkezik Kormány által kötelezően nyújtandó azonosítási szolgáltatással, és azzal azonosítja magát, vagy c) gazdálkodó szervezet esetében, ha a képviseletében eljáró természetes személy rendelkezik Kormány által kötelezően nyújtandó azonosítási szolgáltatással, azzal azonosítja magát, és képviseleti jogosultságát is igazolja. (4) Gazdálkodó szervezet esetében a rendelkezés tételének feltétele, hogy a szervezet képviseletében eljáró természetes személy képviseleti jogosultságát is igazolja."
@@ -227,6 +254,7 @@
     {
       "provision_ref": "s25",
       "chapter": "VII. Fejezet DIGITÁLIS SZOLGÁLTATÁSOK NYÚJTÁSA ÉS IGÉNYBEVÉTELE",
+      "heading": "17. Ügyintézésre vonatkozó rendelkezés",
       "section": "25",
       "title": "25. §",
       "content": "25. § (1) A felhasználó az ügyintézési rendelkezése keretében a meghatalmazását megadhatja a) a szolgáltató által közzétett lista szerint létrehozott űrlapon, vagy b) az a) pontban meghatározott listán nem szereplő ügy tekintetében az ügy megjelölésével, szabadszöveges meghatározással. (2) Az ügyintézési rendelkezésben adott meghatalmazás automatizált ügyintézés céljára kizárólag az (1) bekezdés a) pontja szerinti meghatalmazás esetében használható fel. (3) Az ügyintézési rendelkezésben meghatalmazás telefonon is adható, valamint elfogadható. A szolgáltató a meghatalmazással kapcsolatos jognyilatkozatokat telefonos ügyfélszolgálatán, a Kormány által kötelezően nyújtott, telefonos személyazonosításra alkalmas azonosítási szolgáltatások közül a szolgáltató által lehetővé tett azonosítási technikák alkalmazásával fogadja. (4) Az ügyintézési rendelkezések nyilvántartását vezető szerv attribútumszolgáltatása útján a digitális szolgáltatást biztosító szervezet igénylése alapján az egyes képviseleti jogosultságokat tartalmazó nyilvántartásokból a) ellenőrizheti és – sikeres ellenőrzés esetén – igazolhatja a képviseleti jogosultságot, valamint b) az űrlapbenyújtás-támogatási szolgáltatás szabályai szerint biztosíthatja az űrlap képviselettel összefüggő adatokkal történő előtöltését. (5) A meghatalmazott az ügyben a képviseleti jogosultságát az ügyintézési rendelkezések nyilvántartására hivatkozással is igazolhatja. A meghatalmazást a digitális szolgáltatást biztosító szervezet vagy más szolgáltató a meghatalmazás azonosítójának vagy a meghatalmazott azonosító adatainak megadásával kérdezheti le."
@@ -234,6 +262,7 @@
     {
       "provision_ref": "s26",
       "chapter": "VII. Fejezet DIGITÁLIS SZOLGÁLTATÁSOK NYÚJTÁSA ÉS IGÉNYBEVÉTELE",
+      "heading": "18. Elektronikus azonosítási kötelezettség",
       "section": "26",
       "title": "26. §",
       "content": "26. § (1) A digitális szolgáltatást biztosító szervezet az elektronikus azonosításnak a Dáptv. 34. § (5) bekezdése szerint megállapított, az elektronikus kapcsolattartás során elvárt biztonsági szintjéről az egyes ügyek vagy szolgáltatások tekintetében előzetesen, az ügyleírásban tesz közzé tájékoztatást. (2) A digitális szolgáltatást biztosító szervezet az (1) bekezdés szerinti tájékoztatásban foglaltaknál magasabb biztonsági szintet nem követelhet meg. (3) Az életvitelszerűen külföldön élő, Magyarországon bejelentett lakóhellyel vagy tartózkodási hellyel nem rendelkező külföldi természetes személy a Kormány által kijelölt szervnél az elektronikus ügyintézést igénybe vevő külföldi személyek nyilvántartásába való felvétel iránti kérelemmel egyidejűleg az ügyfélkapu regisztrációra irányuló kérelmét is előterjesztheti."
@@ -241,6 +270,7 @@
     {
       "provision_ref": "s27",
       "chapter": "VII. Fejezet DIGITÁLIS SZOLGÁLTATÁSOK NYÚJTÁSA ÉS IGÉNYBEVÉTELE",
+      "heading": "19. Képviseleti jog igazolása",
       "section": "27",
       "title": "27. §",
       "content": "27. § Elektronikus ügyintézés esetén – ha törvény vagy kormányrendelet eltérően nem rendelkezik – a jogszabályban meghatározott módok mellett a képviseleti jog igazolására az ezen alcímben foglalt rendelkezéseket kell alkalmazni."
@@ -248,6 +278,7 @@
     {
       "provision_ref": "s28",
       "chapter": "VII. Fejezet DIGITÁLIS SZOLGÁLTATÁSOK NYÚJTÁSA ÉS IGÉNYBEVÉTELE",
+      "heading": "19. Képviseleti jog igazolása",
       "section": "28",
       "title": "28. §",
       "content": "28. § (1) Az ügyintézési rendelkezésben adott meghatalmazást a felhasználó a rendelkezési nyilvántartást vezető szerv által rendelkezésre bocsátott azonosító megadásával igazolja. (2) A digitális szolgáltatást biztosító szervezet köteles elektronikus úton lekérdezni rendelkezési nyilvántartásból az ott tárolt információt, ha az az eljáró személy képviseleti jogosultságának ellenőrzéséhez szükséges. (3) Az ügyintézési rendelkezésben adott meghatalmazást a digitális szolgáltatást biztosító szervezet köteles elfogadni akkor is, ha egyébként az adott ügyben a meghatalmazásra jogszabály űrlap alkalmazását írja elő, feltéve, hogy az űrlap által megkövetelt adatokat az ügyintézési rendelkezésben adott meghatalmazás tartalmazza. (4) Az ügyintézési rendelkezésben tett, a rendelkezési nyilvántartásban elérhető meghatalmazásra a felhasználó és meghatalmazottja nem elektronikus ügyintézés esetén is hivatkozhat, a meghatalmazás nyilvántartási azonosítójának közlésével vagy a meghatalmazás képi formátumú papíralapú másolatának bemutatásával. A digitális szolgáltatást biztosító szervezet a rendelkezési nyilvántartásra irányadó szabályok szerint a rendelkezési nyilvántartásban ellenőrzi a meghatalmazás érvényességét, amely ellenőrzéshez igénybe veheti a rendelkezési nyilvántartás attribútumszolgáltatását. (5) Az ügyintézési rendelkezésben tett, a rendelkezési nyilvántartásban elérhető meghatalmazás ellenőrzésének eredményét a digitális szolgáltatást biztosító szervezet rögzíti az ügy iratanyagában. (6) Meghatalmazás akkor jelenthető be a digitális szolgáltatást biztosító szervezet telefonos ügyfélszolgálatán vagy az országos telefonos ügyfélszolgálaton (a továbbiakban együtt: telefonos ügyfélszolgálat) keresztül, ha a) a meghatalmazó személye a digitális szolgáltatást biztosító szervezet által alkalmazott, telefonon is felhasználható azonosítási eszköz útján azonosításra kerül, és b) a meghatalmazásban szereplő eljárásban a hangkapcsolatot biztosító elektronikus út alkalmazása nem kizárt. (7) A meghatalmazásról az ügyintézési rendelkezésben megadott elektronikus értesítési címen – gazdálkodó szervezet esetében a hivatalos elérhetőségén – a meghatalmazó, illetve – ha elektronikus elérhetősége a felhasználó ügyintézési rendelkezésének nyilvántartásából megállapítható – a meghatalmazott soron kívül értesítést kap."
@@ -255,6 +286,7 @@
     {
       "provision_ref": "s29",
       "chapter": "VII. Fejezet DIGITÁLIS SZOLGÁLTATÁSOK NYÚJTÁSA ÉS IGÉNYBEVÉTELE",
+      "heading": "19. Képviseleti jog igazolása",
       "section": "29",
       "title": "29. §",
       "content": "29. § (1) A jogi képviselő – jogszabály eltérő rendelkezése hiányában – jogosult az általa készített és részére adott meghatalmazás elektronikus formába alakítására. Az elektronikus formába alakított meghatalmazást a jogi képviselő hitelesíti. A jogi képviselő az eredeti meghatalmazás megőrzéséről köteles a meghatalmazás megszűnését követő 5 évig gondoskodni. (2) A digitális szolgáltatást biztosító szervezet – jogszabály eltérő rendelkezése hiányában – ellenkező bizonyításig köteles a képviseleti jog igazolásaként elfogadni a jogi képviselő által e rendelet szerint elektronikus formába alakított meghatalmazást abban az eljárásban, amelyben előterjesztették, de a jogi képviselő az eredeti meghatalmazást vagy annak hiteles másolatát köteles bemutatni azon digitális szolgáltatást biztosító szervezet felhívására, amely előtt azt felhasználta. (3) Ha a meghatalmazás űrlaphoz kötött, úgy a jogi képviselő az űrlapon rögzíti a meghatalmazás előírt adatait, és az űrlapot hitelesíti. (4) Ha a rendelkezési nyilvántartás attribútumszolgáltatása és a mögöttes háttérnyilvántartások lehetővé teszik, a digitális szolgáltatást biztosító szervezet a képviseleti jogosultságot az egyes képviseleti jogosultságokat tartalmazó nyilvántartásokból automatizált formában is ellenőrizheti."
@@ -262,6 +294,7 @@
     {
       "provision_ref": "s30",
       "chapter": "VII. Fejezet DIGITÁLIS SZOLGÁLTATÁSOK NYÚJTÁSA ÉS IGÉNYBEVÉTELE",
+      "heading": "19. Képviseleti jog igazolása",
       "section": "30",
       "title": "30. §",
       "content": "30. § Nem elektronikus ügyintézés esetén az elektronikus űrlapon adott meghatalmazásról a digitális szolgáltatást biztosító szervezet – a felhasználó vagy meghatalmazottja kérelmére – a digitális szolgáltatást biztosító szervezet számára a meghatalmazás érvényességének e rendeletben előírt, a rendelkezési nyilvántartásban történő lekérdezése céljából képi formátumú elektronikus, valamint papíralapú hiteles vagy nem hiteles másolat készítését biztosítja. A papíralapú másolaton a meghatalmazás nyilvántartási azonosítóját is fel kell tüntetni."
@@ -269,6 +302,7 @@
     {
       "provision_ref": "s31",
       "chapter": "VII. Fejezet DIGITÁLIS SZOLGÁLTATÁSOK NYÚJTÁSA ÉS IGÉNYBEVÉTELE",
+      "heading": "20. Dokumentumhitelesítés",
       "section": "31",
       "title": "31. §",
       "content": "31. § (1) Hiteles az elektronikus dokumentum, ha a) az teljes bizonyító erejű magánokiratnak vagy közokiratnak minősül, és – ha jogszabály így rendelkezik – elektronikus időbélyegzővel látták el, b) a nyilatkozattevő vagy kiállító digitális szolgáltatást biztosító szervezet bélyegzőjével vagy a szervezet annak nevében kiadmányozásra jogosultjának legalább fokozott biztonságú elektronikus aláírásával, és – ha jogszabály így rendelkezik – elektronikus időbélyegzővel látták el, c) iratérvényességi nyilvántartásban elhelyezték, d) kizárólag a digitális szolgáltatást biztosító szervezet zárt informatikai rendszerében történő felhasználás esetén a szervezet zárt informatikai rendszerében rögzítették, vagy e) jogszabályban meghatározott más módon hitelesítették. (2) Az (1) bekezdés szerint hitelesített elektronikus dokumentumba foglalt nyilatkozatról vélelmezni kell, hogy az a megtétele óta változatlan. (3) A 44. § (4) bekezdése szerinti esetben a felhasználó a beadványát digitalizálja, és azt az (1) bekezdés a) pontja szerint hitelesíti. (4) Az (1) bekezdés b)–e) pontja szerint hiteles irat akkor közokirat, ha megfelel a törvényben meghatározott, a közokiratra vonatkozó további feltételeknek."
@@ -276,6 +310,7 @@
     {
       "provision_ref": "s32",
       "chapter": "VII. Fejezet DIGITÁLIS SZOLGÁLTATÁSOK NYÚJTÁSA ÉS IGÉNYBEVÉTELE",
+      "heading": "20. Dokumentumhitelesítés",
       "section": "32",
       "title": "32. §",
       "content": "32. § (1) Ha a dokumentum az iratérvényességi nyilvántartásban szerepel, úgy a másolat és az iratérvényességi nyilvántartásban elhelyezett elektronikus dokumentum egyezése és az elektronikus dokumentum hitelessége akkor állapítható meg, ha a) az elektronikus irat egyezése megállapítható az iratérvényességi nyilvántartásban elhelyezett elektronikus dokumentummal, vagy b) a papíralapú irat tartalmi egyezése megállapítható az iratérvényességi nyilvántartásban elhelyezett elektronikus dokumentummal a képi megjelenés alapján. (2) Zárt rendszerben azonosítás alapján feljegyzett hitelesítési adat vagy hozzárendelés alapján létrehozott elektronikus dokumentum akkor tekinthető hitelesnek, ha az informatikai biztonságra vonatkozó előírásoknak megfelelően auditálással igazolt a rendszer zártsága, az azonosítás alapján történő hozzárendelés megfelelősége, valamint a hitelességi információk megváltoztatása észlelhető. (3) A (2) bekezdés szerinti zárt rendszerben hitelesnek tekintett dokumentumok zárt rendszeren kívüli felhasználását a digitális szolgáltatást biztosító szervezet a hitelesmásolat-készítés szabályai szerint készített másolattal teszi lehetővé."
@@ -283,6 +318,7 @@
     {
       "provision_ref": "s33",
       "chapter": "VII. Fejezet DIGITÁLIS SZOLGÁLTATÁSOK NYÚJTÁSA ÉS IGÉNYBEVÉTELE",
+      "heading": "20. Dokumentumhitelesítés",
       "section": "33",
       "title": "33. §",
       "content": "33. § (1) A digitális szolgáltatást biztosító szervezet a 31. § (1) bekezdés a) pontja szerinti követelmények teljesülése hiányában is hitelesnek fogadhatja el a felhasználó más digitális szolgáltatást biztosító szervezet előtt tett nyilatkozatát vagy más digitális szolgáltatást biztosító szervezet által tárolt adatot, ha a másik digitális szolgáltatást biztosító szervezet igazolja, hogy a) a nyilatkozat megtételére, az adat rögzítésére a felhasználó azonosítását követően került sor, és b) a nyilatkozat vagy adat zárt rendszerben került tárolásra úgy, hogy a nyilatkozat, illetve adat megváltoztatása észlelhető. (2) A digitális szolgáltatást biztosító szervezetek közötti adatkapcsolat és az annak keretében továbbított adat vagy dokumentum a 31. § (1) bekezdés e) pontja szerinti követelmények teljesülése hiányában is hitelesnek fogadható el, ha a) az adattovábbítás automatikus információátadási felületének biztosítása olyan zárt rendszerek között történik, ahol a továbbított adat a zárt rendszeren belül mind az információ átadását biztosító szerv, mind az információt átvevő szerv oldalán hitelesként kezelt, vagy b) jogszabály a digitális szolgáltatást biztosító szervezetek és az adatok vagy dokumentumok megjelölésével kifejezetten így rendelkezik."
@@ -290,6 +326,7 @@
     {
       "provision_ref": "s34",
       "chapter": "VII. Fejezet DIGITÁLIS SZOLGÁLTATÁSOK NYÚJTÁSA ÉS IGÉNYBEVÉTELE",
+      "heading": "20. Dokumentumhitelesítés",
       "section": "34",
       "title": "34. §",
       "content": "34. § (1) Zárt rendszer alkalmazása esetében hitelesnek kell tekinteni a dokumentumot, ha az a zárt rendszerben jön létre, és kizárólag – harmadik felet nem érintve – a zárt rendszerben kerül kezelésre. (2) Az (1) bekezdés szerinti dokumentum zárt rendszeren kívüli hitelesítéséhez a 31. § (1) bekezdése szerinti hitelesítése szükséges. (3) A 31. § (3) bekezdésében foglalt eset kivételével, valamint ha jogszabály eltérően nem rendelkezik, több nyilatkozattevő nyilatkozatát tartalmazó dokumentum akkor tekinthető hitelesnek, ha a 31. és 32. § rendelkezéseinek alkalmazásával azt valamennyi nyilatkozattevő hitelesítette, vagy azt valamennyi nyilatkozattevő tekintetében hitelesítették. (4) A polgári perrendtartásról szóló 2016. évi CXXX. törvény 325. § (1) bekezdés h) pontjára figyelemmel a kiállító saját kezű aláírására vagy egyéb biometriai jellemzőjére egyértelműen visszavezethető elektronikus aláírással történő dokumentum hitelesítési szolgáltatás csak a műszaki rendeletben meghatározottaknak megfelelő informatikai rendszeren és bizalmi szolgáltatáson keresztül nyújtható."
@@ -297,6 +334,7 @@
     {
       "provision_ref": "s35",
       "chapter": "VII. Fejezet DIGITÁLIS SZOLGÁLTATÁSOK NYÚJTÁSA ÉS IGÉNYBEVÉTELE",
+      "heading": "21. Beadványok formátumai",
       "section": "35",
       "title": "35. §",
       "content": "35. § (1) A digitális szolgáltatást biztosító szervezet az ebben az alcímben foglalt rendelkezések és a rá vonatkozó jogszabályok alapján határozza meg, hogy a digitális állampolgárság szolgáltató által közzétett műszaki irányelvekben meghatározott elfogadandó formátumokon túlmenően az elektronikus kapcsolattartás keretében milyen formátumú elektronikus dokumentumokat fogad el. (2) A digitális szolgáltatást biztosító szervezet az elektronikus tájékoztatás szabályai szerint elektronikus úton közzéteszi az (1) bekezdés szerinti fájlformátumokat. (3) A digitális szolgáltatást biztosító szervezet a (2) bekezdés szerint közzétett formátumoktól eltérő dokumentumformátumot is elfogadhat. A digitális szolgáltatást biztosító szervezet a felhasználóval kötött előzetes megállapodás esetén igényelheti az egyedi formátum elfogadásával járó költségek megtérítését. (4) Ha jogszabály eltérően nem rendelkezik, a digitális szolgáltatást biztosító szervezet olyan formátumú dokumentumokat küld a felhasználó részére, amelyeket a felhasználó ingyenesen bárki számára elektronikusan elérhető program segítségével olvasni tud. A digitális szolgáltatást biztosító szervezet ettől eltérő formátumban a felhasználó hozzájárulásával küldhet a felhasználónak dokumentumot."
@@ -304,6 +342,7 @@
     {
       "provision_ref": "s36",
       "chapter": "VII. Fejezet DIGITÁLIS SZOLGÁLTATÁSOK NYÚJTÁSA ÉS IGÉNYBEVÉTELE",
+      "heading": "21. Beadványok formátumai",
       "section": "36",
       "title": "36. §",
       "content": "36. § A digitális szolgáltatást biztosító szervezet megtagadhatja az olyan elektronikus dokumentum elfogadását, amely aktív vagy változó adattartalmat tartalmaz. A digitális szolgáltatást biztosító szervezet az ilyen dokumentumot akkor fogadhatja el, ha a) az elektronikus iratról hiteles, más formátumú elektronikus másolat készítésére vonatkozó jogszabályi rendelkezések szerint annak változó tartalmat nem tartalmazó dokumentummá alakításáról gondoskodik, b) az adott eljárástípusban ez nincs kizárva, c) a változó tartalom az ügy szempontjából releváns adatot nem tartalmaz, és d) indokolt esetben a felhasználására vonatkozó megállapításairól hivatalos feljegyzést készít."
@@ -311,6 +350,7 @@
     {
       "provision_ref": "s37",
       "chapter": "VII. Fejezet DIGITÁLIS SZOLGÁLTATÁSOK NYÚJTÁSA ÉS IGÉNYBEVÉTELE",
+      "heading": "21. Beadványok formátumai",
       "section": "37",
       "title": "37. §",
       "content": "37. § (1) Jogszabály eltérő rendelkezése hiányában csak olyan elektronikus űrlap és fájlformátum alkalmazása írható elő, amelynek a kitöltéséhez szükséges programok ingyenesen bárki számára elektronikusan elérhetőek. (2) A digitális szolgáltatást biztosító szervezet az együttműködés során űrlapot és egyéb dokumentumformátumú dokumentumokat együttesen tartalmazó összetett adatszerkezetet előíró dokumentumformátumokat is alkalmazhat. (3) A digitális szolgáltatást biztosító szervezet olyan űrlapot, amelynek adattartalma ember által olvasható és értelmezhető formában a széles körben elterjedt irodai vagy böngészőprogramokkal közvetlenül nem jeleníthető meg, és értelmezéséhez speciális program szükséges, csak akkor továbbíthat, ha a) a címzett ennek fogadásához hozzájárult, vagy b) jogszabály ezt írja elő. (4) Ha az űrlap továbbításának a (3) bekezdésben meghatározott feltételei nem állnak fenn, a digitális szolgáltatást biztosító szervezet az irat megküldését az űrlapról készített, annak elektronikus képi formáját vagy egyéb, teljes tartalmi egyezését biztosító elektronikus formáját tartalmazó, az elektronikus iratról hiteles, más formátumú elektronikus másolat készítésére vonatkozó jogszabályi rendelkezések szerint készített hitelesített másolattal teljesíti. Ez esetben a másolatkészítés költségeinek megtérítésére nem jogosult. (5) Az elektronikus űrlapot úgy kell kialakítani, hogy az azonos hatáskörben vagy feladatkörben eljáró szervek azt – saját egyedi jellegükre utaló eltérésen túl – egységesen használhassák. (6) A digitális szolgáltatást biztosító szervezet az elektronikus űrlap adatszerkezetét köteles úgy kialakítani, hogy az a kitöltéskor megadott adatokon túl az egyes adatok értelmezéséhez szükséges információt, mezőnevet tartalmazza, kivéve, ha törvény vagy kormányrendelet e feltételt nem kielégítő elektronikus űrlap vagy elektronikus űrlapkezelő rendszer alkalmazását írja elő. (7) Ha a digitális szolgáltatást biztosító szervezet az általa elfogadott elektronikus űrlapokat szabályszerűen módosította, és a felhasználó korábbi, már nem alkalmazható elektronikus űrlapot használ, az így megküldött iratot be nem nyújtottnak kell tekinteni. Erről a felhasználót hibaüzenettel értesíteni kell."
@@ -318,6 +358,7 @@
     {
       "provision_ref": "s38",
       "chapter": "VII. Fejezet DIGITÁLIS SZOLGÁLTATÁSOK NYÚJTÁSA ÉS IGÉNYBEVÉTELE",
+      "heading": "21. Beadványok formátumai",
       "section": "38",
       "title": "38. §",
       "content": "38. § (1) A digitális szolgáltatást biztosító szervezet köteles biztosítani az elektronikus űrlapról képi formátumú elektronikus, valamint papíralapú másolat készíthetőségét. A másolaton minden olyan, az elektronikus űrlapon feltüntetett adatelemek értelmezéséhez szükséges információt fel kell tüntetni, amely a kitöltéskor is megjelenítésre került. Nem kell a másolat részeként feltüntetni a kitöltést segítő segédinformációkat, amelynél külön dokumentumban történő képi formátumú elektronikus vagy papíralapú másolat létrehozhatóságát kell biztosítani. (2) Az elektronikus úton benyújtott beadványokban szereplő, a benyújtási jogosultság igazolása érdekében a felhasználó vagy képviselője által megadott személyes adatokat a digitális szolgáltatást biztosító szervezet a benyújtási jogosultság sikeres ellenőrzéséig kezeli."
@@ -325,6 +366,7 @@
     {
       "provision_ref": "s39",
       "chapter": "VII. Fejezet DIGITÁLIS SZOLGÁLTATÁSOK NYÚJTÁSA ÉS IGÉNYBEVÉTELE",
+      "heading": "22. A megtett nyilatkozatok rögzítése",
       "section": "39",
       "title": "39. §",
       "content": "39. § (1) Ha az alkalmazott elektronikus kapcsolattartási mód nem biztosítja az igénybevételével tett nyilatkozatok megtételének és tartalmának utólagos bizonyíthatóságát, vagy ha a hangkapcsolatot biztosító elektronikus úton lezajlott beszélgetést a digitális szolgáltatást biztosító szervezet a felvétel hitelességét utólagosan bizonyítható formában nem rögzíti, a digitális szolgáltatást biztosító szervezet a kapcsolattartás lényeges körülményeiről és a megtett nyilatkozatokról összefoglalót készít, amelyet a felhasználó részére elektronikus úton megküld. (2) Ha a felhasználó az (1) bekezdés szerinti összefoglalót a megküldéstől számított 3 munkanapon belül nem kifogásolja, vélelmezni kell, hogy az összefoglaló hitelesen tanúsítja az elektronikus kapcsolattartás körülményeit és az annak során megtett nyilatkozatokat. A digitális szolgáltatást biztosító szervezet erre a kapcsolattartás során figyelmezteti a felhasználót."
@@ -332,6 +374,7 @@
     {
       "provision_ref": "s40",
       "chapter": "VII. Fejezet DIGITÁLIS SZOLGÁLTATÁSOK NYÚJTÁSA ÉS IGÉNYBEVÉTELE",
+      "heading": "23. Az iratok megismerése, másolatkészítés",
       "section": "40",
       "title": "40. §",
       "content": "40. § (1) A digitális szolgáltatást biztosító szervezet a folyamatban lévő ügyben a felhasználó által megismerhető irat, kép-, hangfelvétel (ezen alcím alkalmazásában a továbbiakban együtt: irat) elektronikus úton történő megismerését és az arról való másolatkészítést a) azonosítást követően az irat, az irat hiteles vagy az 55. § (3) bekezdése szerinti másolata közvetlen letöltését vagy megtekintését biztosító megoldással, b) a felhasználó kérelme alapján az iratnak az 55. § (3) bekezdése szerinti másolata kézbesítésével, c) a felhasználó kérelme alapján az elektronikus formában rendelkezésre álló irat vagy az irat hiteles elektronikus másolata kézbesítésével vagy d) a (3) bekezdés szerinti esetben, illetve a felhasználó kérelmére a digitális szolgáltatást biztosító szervezet által biztosított helyszínen, terminál alkalmazásával biztosítja. (2) A digitális szolgáltatást biztosító szervezet a felhasználó által megismerhető iratok listájának a megismerését az ügy lefolytatása során az (1) bekezdés a) pontja szerint folyamatosan biztosítja, vagy azt a felhasználó erre irányuló kérelmének az előterjesztésétől számított egy munkanapon belül a felhasználó részére kézbesíti. (3) A digitális szolgáltatást biztosító szervezet kizárólag az (1) bekezdés d) pontja szerinti módon biztosíthatja az olyan irat elektronikus úton történő megismerését, amelyről nem lehet másolatot készíteni. (4) A digitális szolgáltatást biztosító szervezet, ha annak a jogszabályi feltételei fennállnak, és jogszabály eltérően nem rendelkezik, az erre irányuló kérelem előterjesztését – ha jogszabály azt költségtérítés vagy díj fizetéséhez köti, ennek a megfizetését vagy a várható költségek előlegezését – követő tizenöt napon belül biztosítja a) az elektronikus formában rendelkezésre nem álló irat, valamint b) a felhasználó által meg nem ismerhető adatot is tartalmazó irat felhasználó által megismerhető tartalmának elektronikus úton történő megismerését. (5) A felhasználó által megismerhető iratok listájának és a hiteles elektronikus formában a digitális szolgáltatást biztosító szervezet rendelkezésére álló irat megismerésének biztosításáért, valamint az elektronikus formában már a digitális szolgáltatást biztosító szervezet rendelkezésére álló, a felhasználó által megismerhető irat megismerésének az (1) bekezdés a) és b) pontja szerinti biztosításáért – ha törvény eltérően nem rendelkezik – költségtérítés vagy díj nem kérhető."
@@ -339,6 +382,7 @@
     {
       "provision_ref": "s41",
       "chapter": "VII. Fejezet DIGITÁLIS SZOLGÁLTATÁSOK NYÚJTÁSA ÉS IGÉNYBEVÉTELE",
+      "heading": "23. Az iratok megismerése, másolatkészítés",
       "section": "41",
       "title": "41. §",
       "content": "41. § (1) Ha jogszabály, ügyészség, bíróság vagy hatóság valamely elektronikus dokumentum zárt vagy elkülönített kezeléséről rendelkezik, a digitális szolgáltatást biztosító szervezet a dokumentum elektronikus megismerését csak olyan informatikai megoldás útján teheti lehetővé, amely a) az elektronikus dokumentumba betekintő személyének, jogosultságának, valamint a betekintés időpontjának a naplózásával biztosítja az elektronikus dokumentum megismerése jogszerűségének az ellenőrzését, vagy b) az elektronikus dokumentum titkosításával biztosítja azt, hogy az elektronikus dokumentumot csak az arra jogosult ismerhesse meg. (2) Az (1) bekezdés b) pontja szerinti titkosítást a digitális szolgáltatást biztosító szervezethez rendelt titkosító kulcs útján kell elvégezni."
@@ -346,6 +390,7 @@
     {
       "provision_ref": "s42",
       "chapter": "VII. Fejezet DIGITÁLIS SZOLGÁLTATÁSOK NYÚJTÁSA ÉS IGÉNYBEVÉTELE",
+      "heading": "24. Másolatok felhasználása",
       "section": "42",
       "title": "42. §",
       "content": "42. § (1) Ha a digitális szolgáltatást biztosító szervezet az iratot hiteles papíralapú másolatként kézbesíti, és a másolatkészítésre szolgáltatót vesz igénybe, akkor a) az ügyintézési határidő számítása szempontjából a hiteles papíralapú másolat postára adásának az időpontja irányadó, b) a döntés akkor minősül kézbesítettnek, amikor a hiteles papíralapú másolat kézbesítésre kerül, vagy azt jogszabály alapján kézbesítettnek kell tekinteni. (2) Ha az elektronikus ügyintézés során egyes eljárási cselekmények teljesítéséhez elektronikus iratot a felhasználó rendelkezése vagy jogszabály alapján nem lehet felhasználni, és az adott elektronikus irat információtartalma papír alapon megjeleníthető, a digitális szolgáltatást biztosító szervezet az elektronikus iratról jogszabályban meghatározottak szerint papíralapú másolatot készíthet vagy készíttethet."
@@ -353,6 +398,7 @@
     {
       "provision_ref": "s43",
       "chapter": "VII. Fejezet DIGITÁLIS SZOLGÁLTATÁSOK NYÚJTÁSA ÉS IGÉNYBEVÉTELE",
+      "heading": "24. Másolatok felhasználása",
       "section": "43",
       "title": "43. §",
       "content": "43. § (1) A papíralapú irat hiteles elektronikus irattá alakítását a szolgáltató úgy is nyújthatja, hogy egyúttal vállalja a digitális szolgáltatást biztosító szervezet részére benyújtandó irat átvételét, majd az erről készített elektronikus másolatnak a digitális szolgáltatást biztosító szervezet részére történő továbbítását. A szolgáltató köteles rögzíteni és a papíralapú irat átvételekor igazolni az átvétel időpontját. (2) Az (1) bekezdés szerinti esetben a beadvány a kijelölt szolgáltató részére történő átadással előterjesztettnek minősül. (3) Az elektronikus másolat elkészítését követően a szolgáltató az eredeti papíralapú iratot a) a digitális szolgáltatást biztosító szervezet eltérő rendelkezése hiányában visszaadja vagy visszaküldi a felhasználónak, b) a digitális szolgáltatást biztosító szervezet által meghatározott rendszerességgel átadja a digitális szolgáltatást biztosító szervezet részére, c) a digitális szolgáltatást biztosító szervezet által a jogszabályi előírások figyelembevételével meghatározott esetekben és feltételekkel megsemmisíti, vagy d) ha a kijelölt szolgáltató ilyen szolgáltatást is nyújt, a digitális szolgáltatást biztosító szervezet számára megőrzi."
@@ -360,6 +406,7 @@
     {
       "provision_ref": "s44",
       "chapter": "VII. Fejezet DIGITÁLIS SZOLGÁLTATÁSOK NYÚJTÁSA ÉS IGÉNYBEVÉTELE",
+      "heading": "25. Hiteles elektronikus másolat felhasználása",
       "section": "44",
       "title": "44. §",
       "content": "44. § (1) Ha olyan ügyben, ahol az elektronikus ügyintézés nem kizárt, jogszabály a felhasználótól tény vagy adat igazolására papíralapú irat, okirat vagy más beadvány (e § alkalmazásában a továbbiakban: beadvány) eredeti példányának benyújtását követeli meg, törvény vagy kormányrendelet ettől kifejezetten eltérő rendelkezése hiányában elektronikus ügyintézés esetében a felhasználó a beadvány hiteles elektronikus másolata benyújtásával teljesíti ezt a kötelezettséget. Ha a hiteles elektronikus másolat alapjául szolgáló beadvány eredeti példányának valódisága kétséges, a digitális szolgáltatást biztosító szervezet felhívására a felhasználó a beadvány eredeti példányának felmutatására köteles. (2) Az (1) bekezdés nem alkalmazható abban az esetben, ha a beadvány olyan igazolvány, okirat, amelynek bevonását vagy visszaszolgáltatását jogszabály vagy a digitális szolgáltatást biztosító szervezet elrendelte. (3) Ha jogszabály valamely beadvány több példányban történő benyújtását írja elő, törvény vagy kormányrendelet ettől kifejezetten eltérő rendelkezése hiányában elektronikus ügyintézés esetében a felhasználó csak egy elektronikus beadványt köteles benyújtani. (4) Jogszabály lehetővé teheti, hogy a felhasználó a beadvány elektronikus másolatát saját maga hitelesítse, azzal, hogy a felhasználó vállalja az eredeti beadvány jogszabályban meghatározott ideig történő megőrzését és felhívásra történő bemutatását. Jogszabályban meghatározott időn belül a digitális szolgáltatást biztosító szervezet felhívására a felhasználó a beadvány eredeti példányának felmutatására köteles. (5) Közlekedési sajátos építményfajtákkal kapcsolatos ügyekben jogszabály előírhatja, hogy jogszabályban meghatározott iratokat elektronikus kapcsolattartás esetén is papír alapon kell benyújtani."
@@ -367,6 +414,7 @@
     {
       "provision_ref": "s45",
       "chapter": "VII. Fejezet DIGITÁLIS SZOLGÁLTATÁSOK NYÚJTÁSA ÉS IGÉNYBEVÉTELE",
+      "heading": "26. Elektronikus fizetés",
       "section": "45",
       "title": "45. §",
       "content": "45. § (1) A Dáptv. 9. § (2) bekezdés a)–i) pontjában foglalt szervek az eljárásért fizetendő terhek elektronikus fizetését biztosíthatják a) az eFizetés keretszolgáltatással, b) a műszaki rendelet szerinti elektronikus fizetési és elszámolási rendszer (a továbbiakban: EFER) útján vagy c) bankkártyával vagy banki átutalással. (2) Az az (1) bekezdés a) és b) pontja szerinti szolgáltatáshoz nem csatlakozott digitális szolgáltatást biztosító szervezetek az elektronikus tájékoztatás szabályai szerint kötelesek közzétenni bankszámlaszámukat, és lehetővé tenni az eljárásukkal összefüggő illeték- és díjfizetési kötelezettségek bankkártyával vagy banki átutalással erre a bankszámlaszámra történő megfizetését."
@@ -374,6 +422,7 @@
     {
       "provision_ref": "s46",
       "chapter": "VII. Fejezet DIGITÁLIS SZOLGÁLTATÁSOK NYÚJTÁSA ÉS IGÉNYBEVÉTELE",
+      "heading": "27. A szervezet rendelkezésére álló adatok igazolása",
       "section": "46",
       "title": "46. §",
       "content": "46. § (1) A digitális szolgáltatást biztosító szervezet a nála keletkezett vagy egyébként a rendelkezésére álló adatot – jogszabály eltérő rendelkezése hiányában – saját maga által hitelesített és záradékolt elektronikus iratban igazolja. (2) Az (1) bekezdés szerinti iratnak vagy a záradéknak jogszabály eltérő rendelkezése hiányában tartalmaznia kell a) a digitális szolgáltatást biztosító szervezet vagy képviselője legalább fokozott biztonságú elektronikus aláírását vagy bélyegzőjét, b) elektronikus időbélyegzőt, c) a digitális szolgáltatást biztosító szervezet nyilatkozatát arra vonatkozóan, hogy a hitelesített és záradékolt elektronikus iratban igazolt adat a digitális szolgáltatást biztosító szervezetnek az irat záradékolásakor és hitelesítésekor a rendelkezésére álló adattal megegyezik, valamint d) szükség esetén a digitális szolgáltatást biztosító szervezetnek az igazolás felhasználásának korlátozására vagy feltételeire vonatkozó rendelkezéseit. (3) A digitális szolgáltatást biztosító szervezet az e § szerinti igazolást, ha annak a jogszabályi feltételei fennállnak, az erre irányuló kérelem előterjesztését – ha jogszabály azt illeték vagy díj fizetéséhez köti, ennek megfizetését – követő tíz napon belül ajánlott elektronikus kézbesítési szolgáltatás útján kézbesíti a felhasználó részére. (4) Zárt rendszerek közötti kapcsolat esetén az információátadási felületen kiadott információnál nincs szükség a (2) bekezdés szerinti záradékolásra, ha az üzenetközvetítő csatorna garantálja a közvetített információ, adat megváltoztathatatlanságát."
@@ -381,6 +430,7 @@
     {
       "provision_ref": "s47",
       "chapter": "VII. Fejezet DIGITÁLIS SZOLGÁLTATÁSOK NYÚJTÁSA ÉS IGÉNYBEVÉTELE",
+      "heading": "28. Az elektronikus dokumentumra történő rávezetés, feljegyzés, kijavítás, záradékolás, felülhitelesítés",
       "section": "47",
       "title": "47. §",
       "content": "47. § Ahol jogszabály valamely jognak, döntésnek, ténynek vagy más adatnak iratra történő feljegyzését vagy rávezetését rendeli el, valamely irat záradékolásáról vagy kijavításáról rendelkezik, az az elektronikus irat esetében történhet a) az eredeti irathoz elektronikus formában történő csatolással úgy, hogy a csatolás egyértelmű hozzárendeléssel, elválaszthatatlan módon történik, majd az irat a csatolt adatokkal együtt felülhitelesítésre kerül, vagy b) – ha az eredeti elektronikus irat lehetővé teszi – az adatszerkezetének kiegészítésével és felülhitelesítésével, feltéve, hogy ezzel az eredeti hitelesítési információk nem sérülnek."
@@ -388,6 +438,7 @@
     {
       "provision_ref": "s48",
       "chapter": "VII. Fejezet DIGITÁLIS SZOLGÁLTATÁSOK NYÚJTÁSA ÉS IGÉNYBEVÉTELE",
+      "heading": "29. Kötelező elektronikus ügyintézés elmulasztása",
       "section": "48",
       "title": "48. §",
       "content": "48. § (1) Nem alkalmazható a felhasználóval szemben kötelező elektronikus ügyintézés esetén hátrányos jogkövetkezmény, ha a) a felhasználó az ügyet elektronikus úton azért nem tudja intézni, mert a digitális szolgáltatást biztosító szervezet az e rendelet szerinti kötelezettségének – üzemzavar, üzemszünet vagy bármely egyéb okból – átmenetileg vagy tartósan nem tesz eleget, b) az adott ügy elektronikus intézéséhez szükséges támogató szolgáltatás vagy más kapcsolódó szolgáltatás átmenetileg vagy tartósan nem érhető el, vagy c) a felhasználó a nyilatkozatát azért nem a jogszabály vagy a digitális szolgáltatást biztosító szervezet által előírt űrlapon nyújtja be, mert az űrlap kitölthető és letölthető változatát a digitális szolgáltatást biztosító szervezet az elektronikus tájékoztatás szabályai szerint nem tette közzé. (2) Az (1) bekezdés szerinti hátrányos jogkövetkezmény alóli mentesség csak addig áll fenn, amíg az (1) bekezdés szerinti körülmények vagy események fennállnak."
@@ -395,6 +446,7 @@
     {
       "provision_ref": "s48a",
       "chapter": "VII. Fejezet DIGITÁLIS SZOLGÁLTATÁSOK NYÚJTÁSA ÉS IGÉNYBEVÉTELE",
+      "heading": "29/A. Digitális szolgáltatások korlátozása",
       "section": "48/A",
       "title": "48/A. §",
       "content": "48/A. § (1) A Kormány által biztosított kézbesítési szolgáltatás kijelölt szolgáltatója a felhasználó tekintetében jogosult ellenőrizni, hogy a hivatalos elérhetőségére küldött dokumentumok esetében egymást követően az átvétel ténye mennyi ideig nem igazolható. (2) A Dáptv. 46. § (1) bekezdés b) pontja szerinti, a Kormány által kötelezően biztosított elektronikus azonosítási szolgáltatás kijelölt szolgáltatója jogosult ellenőrizni, hogy a felhasználó a szolgáltatást mennyi ideig nem használja. (3) Amennyiben az (1) vagy (2) bekezdés szerinti feltétel az adott szolgáltatás tekintetében megszakítás nélkül hétszázharminc napig fennáll, a szolgáltató jogosult a felhasználó esetében a szolgáltatást felfüggeszteni. (4) A felfüggesztés megszüntetése az ügyfél-regisztrációs szerv előtt személyesen lehetséges."
@@ -513,7 +565,7 @@
     },
     {
       "provision_ref": "s65",
-      "chapter": "X. Fejezet ORSZÁGOS TELEFONOS ÜGYFÉLSZOLGÁLAT",
+      "chapter": "NEGYEDIK RÉSZ A DIGITÁLIS TÉR ÉS A SZOLGÁLTATÓK KAPCSOLATA",
       "section": "65",
       "title": "65. §",
       "content": "65. § Nem köteles alkalmazni a HARMADIK RÉSZ előírásait a) a Dáptv. 80. § (1) bekezdés i)–o) pontja szerinti szervezet és b) a Dáptv. 80. § (3) bekezdése szerinti szervezet."
@@ -549,6 +601,7 @@
     {
       "provision_ref": "s70",
       "chapter": "XII. Fejezet A PAPÍRALAPÚ DOKUMENTUMOKRÓL ELEKTRONIKUS ÚTON TÖRTÉNŐ MÁSOLAT KÉSZÍTÉSE",
+      "heading": "30. A másolatkészítés általános szabályai",
       "section": "70",
       "title": "70. §",
       "content": "70. § (1) A papíralapú dokumentumról elektronikus úton történő másolat készítése során a másolatkészítő biztosítja a papíralapú dokumentum és az elektronikus másolat képi vagy tartalmi megfelelését, és azt, hogy minden – az elektronikus aláírás vagy bélyegző elhelyezését követően az elektronikus másolaton tett – módosítás érzékelhető legyen. (2) Papíralapú dokumentumról elektronikus úton történő másolat készítése során a másolat készítője elkészíti az elektronikus másolatot, megállapítja a papíralapú dokumentum és az elektronikus másolat képi vagy tartalmi megfelelését, majd ellátja az elektronikus másolatot hitelesítési záradékkal − „Az eredeti papíralapú dokumentummal egyező” − és az (5) bekezdésben meghatározott követelményeknek megfelelő elektronikus aláírással vagy bélyegzővel, és ha az időpont feltüntetése szükséges, elektronikus időbélyegzővel látja el. (3) Az elektronikus másolatot a következő metaadatok elhelyezésével kell létrehozni, és azt egyértelműen az eredeti papíralapú dokumentumhoz rendelni: a) a másolatkészítő szervezet elnevezése és – ha a másolatkészítés nem az automatikus másolatkészítés szabályai szerint történik – a másolat képi vagy tartalmi egyezéséért felelős személy neve; b) a másolatkészítő rendszer, illetve a másolatkészítési szabályzat pontos megnevezése és verziószáma; c) a másolatkészítés időpontja; d) az irányadó másolatkészítési rend elérhetősége. (4) Ha a papíralapú dokumentum tulajdonságai miatt az elektronikus másolat nem tartalmazza a papíralapú dokumentum teljes tartalmát, a (2) bekezdésben foglaltakon túl azt is fel kell tüntetni, hogy a másolat a digitalizálás alapjául szolgáló papíralapú dokumentumot mely részében tartalmazza. Az igénylő ilyen rendelkezése esetén a másolatkészítő elektronikus kivonatot is készíthet a papíralapú dokumentumról, a másolaton rögzítve azt, hogy a készített elektronikus kivonat a papíralapú dokumentumot mely részében, a dokumentumba foglalt információtartalmat milyen korlátozásokkal tartalmazza. (5) A másolaton minősített vagy minősített tanúsítványon alapuló fokozott biztonságú elektronikus bélyegzőt vagy olyan, minősített vagy minősített tanúsítványon alapuló fokozott biztonságú elektronikus aláírást kell elhelyezni, amelyre vonatkozóan a bizalmi szolgáltató kizárja az álnév használatát, és igazolja, hogy a regisztráció alapjául szolgáló személyazonosság igazolására alkalmas hatósági igazolványban foglalt névvel betű szerint azonos a tanúsítványba foglalt név. (6) Több dokumentumon is elhelyezhető egy elektronikus aláírás vagy bélyegző, illetve egy elektronikus időbélyegző, valamint a (2) bekezdés szerinti megjelölések több dokumentumon együttesen is elhelyezhetőek. Ez esetben a dokumentumok a továbbiakban csak együtt kezelhetőek."
@@ -556,6 +609,7 @@
     {
       "provision_ref": "s71",
       "chapter": "XII. Fejezet A PAPÍRALAPÚ DOKUMENTUMOKRÓL ELEKTRONIKUS ÚTON TÖRTÉNŐ MÁSOLAT KÉSZÍTÉSE",
+      "heading": "30. A másolatkészítés általános szabályai",
       "section": "71",
       "title": "71. §",
       "content": "71. § (1) A másolatkészítéssel megbízott vagy arra feljogosított személyek körét belső szabályzatban kell meghatározni. (2) A másolatkészítőnek rendelkeznie kell a másolatkészítő rendszer olyan részletességű dokumentációjával, amelyből a rendszerrel szemben e rendeletben megállapított követelmények teljesülése megállapítható, vagy a rendszer gyártója/forgalmazója által kiállított, a megfelelésre vonatkozó igazolással. (3) A másolatkészítőnek rendelkeznie kell a másolatkészítés eljárási és műszaki feltételeit, valamint a kapcsolódó felelősségi kérdéseket tartalmazó másolatkészítési szabályzattal. A másolatkészítő a másolatkészítési szabályzatot nyilvánosan, elektronikus úton közzéteszi."
@@ -563,6 +617,7 @@
     {
       "provision_ref": "s72",
       "chapter": "XII. Fejezet A PAPÍRALAPÚ DOKUMENTUMOKRÓL ELEKTRONIKUS ÚTON TÖRTÉNŐ MÁSOLAT KÉSZÍTÉSE",
+      "heading": "31. Automatikus másolatkészítés",
       "section": "72",
       "title": "72. §",
       "content": "72. § (1) A másolat automatikusan is elkészíthető, ha a) a másolatkészítés külső beavatkozástól mentes zárt rendszerben történik; b) a másolatkészítő rendszer megfelelő műszaki és szervezési megoldással biztosítja a másolat olvashatóságát és a mintavételezésen alapuló minőségbiztosítást; és c) a záradék tartalmazza az automatikus másolatkészítés tényét. (2) Automatikus másolatkészítés esetén a dokumentumonkénti tartalmi ellenőrzés helyett véletlenszerű mintavételezésen alapuló ellenőrzés is alkalmazható. Ha jogszabály az eredeti dokumentum megsemmisítését lehetővé teszi, az eredeti dokumentum megőrzését ilyen esetben is legalább addig biztosítani kell, amíg a másolat olvashatóságát a másolatkészítő vagy a másolatot felhasználó nem ellenőrizte és vissza nem igazolta. (3) Az automatikusan készített másolatot elektronikus bélyegzővel és időbélyegzővel kell ellátni."
@@ -570,6 +625,7 @@
     {
       "provision_ref": "s73",
       "chapter": "XII. Fejezet A PAPÍRALAPÚ DOKUMENTUMOKRÓL ELEKTRONIKUS ÚTON TÖRTÉNŐ MÁSOLAT KÉSZÍTÉSE",
+      "heading": "32. Elektronikus másolatkészítés a közokirat kiállítására jogosult által",
       "section": "73",
       "title": "73. §",
       "content": "73. § (1) Papíralapú közokiratról vagy papíralapú magánokiratról történő elektronikus másolat készítése során a közokirat vagy arról hiteles másolat kiállítására jogosult a 70–72. § rendelkezéseit azzal az eltéréssel alkalmazza, hogy az elektronikus másolatot a) olyan elektronikus aláírással vagy bélyegzővel látja el, amely megfelel az e rendeletben és a műszaki rendeletben a digitális szolgáltatást biztosító szervezet nevében dokumentum hitelesítésére alkalmazható elektronikus aláírással vagy bélyegzővel szemben meghatározott követelményeknek, vagy b) az e rendeletben meghatározott egyéb módon hitelesíti. (2) Ha a közokirat vagy arról hiteles másolat kiállítására jogosult a 72. § szerinti automatikus másolatkészítési eljárást felhasználók vagy más szervek számára megküldendő iratok esetében alkalmazza, köteles egyedileg ellenőrizni a másolatok egyezőségét."
@@ -577,13 +633,15 @@
     {
       "provision_ref": "s74",
       "chapter": "XII. Fejezet A PAPÍRALAPÚ DOKUMENTUMOKRÓL ELEKTRONIKUS ÚTON TÖRTÉNŐ MÁSOLAT KÉSZÍTÉSE",
+      "heading": "33. Elektronikus másolatkészítés gazdálkodó szervezet által kiállított vagy őrzött okiratról",
       "section": "74",
       "title": "74. §",
       "content": "74. § (1) Ha a papíralapú teljes bizonyító erejű magánokiratot vagy egyéb magánokiratot a gazdálkodó szervezet állította ki, akkor az erről az okiratról készített elektronikus másolat esetén e gazdálkodó szervezetnek mint másolatkészítőnek a papíralapú okiratnak való képi vagy tartalmi megfelelést kell biztosítania. A másolatkészítő az elektronikus másolatot a 70. § (4) bekezdésében meghatározott követelményeknek megfelelő, minősített vagy minősített tanúsítványon alapuló fokozott biztonságú elektronikus bélyegzővel vagy elektronikus aláírással látja el, és arra elektronikus időbélyegzőt helyez el. (2) Ha a papíralapú közokiratot, a más által kiállított papíralapú teljes bizonyító erejű magánokiratot vagy egyéb magánokiratot a gazdálkodó szervezet őrzi, akkor az erről az okiratról készített elektronikus másolat esetén e gazdálkodó szervezetnek mint másolatkészítőnek a papíralapú okiratnak való képi megfelelést kell biztosítania. A másolatkészítő az elektronikus másolatot a 70. § (5) bekezdésében meghatározott követelményeknek megfelelő minősített vagy minősített tanúsítványon alapuló fokozott biztonságú elektronikus bélyegzővel vagy elektronikus aláírással látja el, és arra elektronikus időbélyegzőt helyez el."
     },
     {
       "provision_ref": "s75",
-      "chapter": "XII. Fejezet A PAPÍRALAPÚ DOKUMENTUMOKRÓL ELEKTRONIKUS ÚTON TÖRTÉNŐ MÁSOLAT KÉSZÍTÉSE",
+      "chapter": "HATODIK RÉSZ A DIGITÁLIS SZOLGÁLTATÁSOK FELÜGYELETE",
+      "heading": "34. Felhasználói jogorvoslat",
       "section": "75",
       "title": "75. §",
       "content": "75. § (1) A felhasználó felügyeleti vizsgálatot kezdeményezhet a Dáptv.-ben és e rendeletben biztosított jogainak sérelme vagy a digitális szolgáltatást biztosító szervezet, a támogató szolgáltatást, digitális állampolgárság szolgáltatást és a keretalkalmazást nyújtó szolgáltató kötelezettségeinek jogát, jogos érdekét érintő elmulasztása esetén. (2) A digitális szolgáltatások felügyelete a felügyeleti vizsgálat megindításáról a műszaki rendeletben foglaltak szerint dönt."
@@ -625,21 +683,18 @@
     },
     {
       "provision_ref": "s1mellklet",
-      "chapter": "XV. Fejezet HATÁLYON KÍVÜL HELYEZŐ RENDELKEZÉSEK",
       "section": "1. melléklet",
       "title": "1. melléklet",
       "content": "1. melléklet a 321/2024. (XI. 6.) Korm. rendelethez A digitális állampolgárság szolgáltató által a keretalkalmazás igénybevételével nyújtott életesemény-alapú szolgáltatások és a szolgáltatások keretében a közhiteles nyilvántartásból igényelhető adatok 1. A közúti közlekedési nyilvántartásban szereplő jármű esetében a tulajdonjog-változás bejegyzéséhez szükséges szerződéskötés és a kapcsolódó bejelentési kötelezettségek teljesítésének támogatása 1.1. A személyiadat- és lakcímnyilvántartásból a felhasználó számára történő elérhetővé tételhez: 1.1.1. természetes személyazonosító adatok 1.1.2. lakcímadatok 1.1.3. személyazonosság igazolására alkalmas hatósági igazolványok okmányazonosítója 1.2. A közúti közlekedési nyilvántartásból a felhasználó tulajdonában vagy üzemben tartásában lévő jármű adataira vonatkozóan a felhasználó számára történő elérhetővé tételhez: 1.2.1. azonosító és műszaki adatok 1.2.2. járműokmányok okmányazonosító jelére, kiadására, érvényességére, elvesztésére, eltulajdonítására, megsemmisülésére, egyéb okból történő érvénytelenségére vonatkozó adatok 1.3. A közúti közlekedési nyilvántartásból a felhasználó tulajdonában lévő jármű adataira vonatkozóan az adatellenőrzéshez: 1.3.1. természetes személyazonosító adatok 1.3.2. tulajdonos vagy üzembentartó szerepkörre vonatkozó adatok 1.3.3. bizalmi vagyonkezelésre vonatkozó adatok 1.3.4. azonosító és műszaki adatok 1.3.5. forgalomban tarthatóság feltételei 1.3.6. forgalmazási korlátozására vonatkozó adatok 1.3.7. járműokmányok okmányazonosító jelére, kiadására, érvényességére, elvesztésére, eltulajdonítására, megsemmisülésére, egyéb okból történő érvénytelenségére vonatkozó adatok 1.3.8. hatósági jelzés elvesztésére, eltulajdonítására, megsemmisülésére, egyéb okból történő érvénytelenségére vonatkozó adatok, megtalálására, megkerülésére vonatkozó adatok 1.4. A kötvénynyilvántartásból a felhasználó a felhasználó tulajdonában lévő járművel kapcsolatban az adatellenőrzéshez: 1.4.1. a szerződő üzembentartó természetes személyazonosító adatai, lakcíme 1.4.2. a biztosító neve 1.4.3. a biztosítást igazoló okirat száma, valamint a kockázatviselés vagy a biztosítási időszak kezdetének és megszűnése időpontja, oka 1.5. Az előzetes eredetiségvizsgálati nyilvántartásból a jármű adataira vonatkozóan az adatellenőrzéshez: 1.5.1. az előzetes eredetiségvizsgálat ténye 1.5.2. az előzetes eredetiségvizsgálat során megállapított minősítés 2. Hatósági erkölcsi bizonyítvány igénylése az igénylés szerinti kérelem adatok bűnügyi nyilvántartó szerv felé történő továbbításával, valamint a kérelem tárgyában hozott döntés letöltése 2.1. A hatósági erkölcsi bizonyítvány kérelem benyújtása céljából a kérelmezőre vonatkozóan kezelhető adatok: 2.1.1. digitális állampolgárság azonosító 2.1.2. természetes személyazonosító adatok 2.1.3. igazolni kért tény 2.1.4. állampolgárság"
     },
     {
       "provision_ref": "s2mellklet",
-      "chapter": "XV. Fejezet HATÁLYON KÍVÜL HELYEZŐ RENDELKEZÉSEK",
       "section": "2. melléklet",
       "title": "2. melléklet",
       "content": "2. melléklet a 321/2024. (XI. 6.) Korm. rendelethez A nemzeti digitális irattárca szolgáltatás keretében a 7. § (1) bekezdés a) pontja szerint a felhasználó számára megjeleníthető adatok 1. A digitális állampolgárság nyilvántartásból a digitális állampolgár azonosító 2. A személyiadat- és lakcímnyilvántartásból: 2.1. természetes személyazonosító adatok 2.2. lakcímadatok 2.3. személyi azonosító 2.4. személyazonosság igazolására alkalmas hatósági igazolványok okmányazonosítója és érvényességének ténye 2.5. arcképmás 3. Adóazonosító szám 4. Társadalombiztosítási Azonosító Jel 5. A közúti közlekedési nyilvántartásból a felhasználó tulajdonában, üzemeltetésében álló jármű adataira vonatkozóan: 5.1. tulajdonos vagy üzembentartó szerepkörre vonatkozó adatok 5.2. azonosító és műszaki adatok, műszaki érvényesség adatok, motorkód 5.3. forgalomban tarthatóság feltételei 5.4. forgalmazási korlátozására vonatkozó adatok 5.5. járműokmányok és a hatósági igazolványok, bizonyítványok, tanúsítványok okmányazonosító jelére, kiadására, érvényességére vonatkozó adatok 6. Az ingatlan-nyilvántartásból: 6.1. az ingatlan-nyilvántartási tulajdonilap-másolat tartalma 6.2. térkép tartalma 6.3. földkönyv tartalma 7. Az egyéni vállalkozók nyilvántartásából: 7.1. az egyéni vállalkozók nyilvántartásába történő felvétel napját 7.2. az egyéni vállalkozó főtevékenységét és tevékenységi köreit 7.3. a székhely, telephely és fióktelep címét 7.4. az egyéni vállalkozói tevékenység szünetelésének kezdő- és zárónapját 7.5. az egyéni vállalkozó statisztikai számjelét 7.6. az egyéni vállalkozó nyilvántartási számát 7.7. a törlés időpontját és okát"
     },
     {
       "provision_ref": "s3mellklet",
-      "chapter": "XV. Fejezet HATÁLYON KÍVÜL HELYEZŐ RENDELKEZÉSEK",
       "section": "3. melléklet",
       "title": "3. melléklet",
       "content": "3. melléklet a 321/2024. (XI. 6.) Korm. rendelethez 1. A 23/D. § (2) bekezdése szerinti, a felhasználó hozzájárulása alapján a személyiadat- és lakcímnyilvántartásból információátadási szolgáltatás útján átadható adatok: 1.1. természetes személyazonosító adatok, 1.2. állampolgárság, 1.3. neme adat, 1.4. személyi azonosító, 1.5. elhalálozása ideje, a holttá nyilvánítás vagy a halál tényének bírói megállapítása, 1.6. lakcím, 1.7. családi állapot, házasságkötés vagy bejegyzett élettársi kapcsolat létesítésének helye, 1.8. arcképmás, aláírás, 1.9. személyazonosító igazolvány kiadásának, érvényességének, cseréjének, elvesztésének, eltulajdonításának, megsemmisülésének, találásának, visszaadásának, leadásának, elvételének adatai, 1.10. személyazonosító igazolvány adatok, az igazolványon szereplő arcképmás és aláírás, 1.11. személyi azonosítót és lakcímet igazoló hatósági igazolvány adatai. 2. A 23/D. § (2) bekezdése szerinti, a felhasználó hozzájárulása alapján az úti okmány nyilvántartásból információátadási szolgáltatás útján átadható adatok: 2.1. viselt név, 2.2. születési név, 2.3. születési hely, születési idő, 2.4. neme adat, 2.5. állampolgárság, 2.6. arcképmás, 2.7. aláírás, 2.8. nemzetiségi név, 2.9. úti okmány adatok. 2.10. úti okmány típusa, száma, érvényességének ténye, kiállítás szerinti érvényességi ideje, valamint az úti okmányra való jogosultság megszűnésének okát és időpontja, 2.11. az úti okmány elvesztésére, eltulajdonítására, megsemmisülésére, megrongálódására, találására, cseréjére, pótlására, visszaadására, leadására, elvételére, valamint érvénytelenségére vonatkozó adatok. 3. A 23/D. § (2) bekezdése szerinti, a felhasználó hozzájárulása alapján a közúti közlekedési nyilvántartás engedély-nyilvántartásából információátadási szolgáltatás útján átadható adatok: 3.1. viselt név, 3.2. születési név, 3.3. születési hely, születési idő, 3.4. állampolgárság, 3.5. arcképmás, 3.6. aláírás, 3.7. vezetői engedély okmány adatok. 3.8. vezetői engedély típusára, okmányazonosító jelére, kiadására, érvényességére (idejére, kategóriájára), cseréjére és visszavonására vagy bevonására (leadására, elvételére, visszaadására) vonatkozó adatok, 3.9. vezetői engedély elvesztésére, eltulajdonítására, megsemmisülésére, egyéb okból történő érvénytelenségére, megtalálására és megkerülésére vonatkozó adatok, 3.10. vezetői engedély hivatalos feljegyzések rovatába bejegyzett adatok, 3.11. a vezetési jogosultság megszerzésének és engedély-nyilvántartásba történő bejegyzésének időpontjára és a megszerzett kategóriára vonatkozó adatok. 4. A 23/D. § (2) bekezdése szerinti, a felhasználó hozzájárulása alapján a közúti közlekedési nyilvántartás járműnyilvántartásából információátadási szolgáltatás útján átadható adatok: 4.1. tulajdonos vagy üzembentartó természetes személyazonosító adatai, 4.2. tulajdonos vagy üzembentartó szerepkörre vonatkozó adatok, 4.3. tulajdonos vagy üzembentartó rövid szöveges üzenet fogadására szolgáló elérhetősége telefonszáma vagy elektronikus levélcíme, 4.4. bizalmi vagyonkezelésre vonatkozó adatok, 4.5. lízing esetén a jogviszony kezdetének, valamint megszűnésének időpontja, 4.6. azonosító és műszaki adatok, 4.7. forgalomban tarthatóság feltételei, 4.8. az első és a magyarországi nyilvántartásba vétel időpontja, 4.9. forgalmazási korlátozására vonatkozó adatok, 4.10. járműokmányok okmányazonosító jelére, kiadására, érvényességére, elvesztésére, eltulajdonítására, megsemmisülésére, egyéb okból történő érvénytelenségére vonatkozó adatok, 4.11. hatósági jelzés elvesztésére, eltulajdonítására, megsemmisülésére, egyéb okból történő érvénytelenségére vonatkozó adatok, megtalálására, megkerülésére vonatkozó adatok, 4.12. forgalmi engedély okmány adatok, 4.13. törzskönyv okmány adatok. 5. A 23/D. § (2) bekezdése szerinti, a felhasználó hozzájárulása alapján a kötvénynyilvántartásból információátadási szolgáltatás útján átadható adatok: 5.1. a szerződő üzembentartó természetes személyazonosító adatai, lakcíme, 5.2. a biztosító neve, 5.3. a biztosítást igazoló okirat száma, valamint a kockázatviselés vagy a biztosítási időszak kezdetének és megszűnése időpontja, oka. 6. A 23/D. § (2) bekezdése szerinti, a felhasználó hozzájárulása alapján a közúti közlekedési nyilvántartás előzetes eredetiségvizsgálati nyilvántartásból információátadási szolgáltatás útján átadható adatok: 6.1. az előzetes eredetiségvizsgálat ténye, 6.2. az előzetes eredetiségvizsgálat során megállapított minősítés. 7. A 23/D. § (2) bekezdése szerinti, a felhasználó hozzájárulása alapján a közúti közlekedési nyilvántartás származás-ellenőrzési nyilvántartásból információátadási szolgáltatás útján átadható adatok: 7.1. a származás-ellenőrzés eredménye, 7.2. a származás-ellenőrzés eredményét tartalmazó hatósági bizonyítvány sorszáma. 8. A 23/D. § (2) bekezdése szerinti, a felhasználó hozzájárulása alapján az ingatlan-nyilvántartásból információátadási szolgáltatás útján átadható adatok: 8.1. az ingatlan-nyilvántartási tulajdonilap-másolat tartalma, 8.2. térkép tartalma, illetve 8.3. földkönyv tartalma. 9. A 23/D. § (2) bekezdése szerinti, a felhasználó hozzájárulása alapján az állami adóhatóság nyilvántartásából információátadási szolgáltatás útján átadható adatok: 9.1. adóazonosító szám. 10. A 23/D. § (2) bekezdése szerinti, a felhasználó hozzájárulása alapján a TAJ nyilvántartásból információátadási szolgáltatás útján átadható adatok: 10.1. Társadalombiztosítási Azonosító Jel. 11. A 23/D. § (2) bekezdése szerinti, a felhasználó hozzájárulása alapján az egyéni vállalkozók nyilvántartásából információátadási szolgáltatás útján átadható adatok: 11.1. az egyéni vállalkozók nyilvántartásába történő felvétel napja, 11.2. az egyéni vállalkozó főtevékenysége és tevékenységi körei, 11.3. a székhely, telephely és fióktelep címe, 11.4. az egyéni vállalkozói tevékenység szünetelésének kezdő- és zárónapja, 11.5. az egyéni vállalkozó statisztikai számjele, 11.6. az egyéni vállalkozó nyilvántartási száma, 11.7. a törlés időpontja és oka. 12. A 23/D. § (2) bekezdése szerinti, a felhasználó hozzájárulása alapján a digitális állampolgárság nyilvántartásából információátadási szolgáltatás útján átadható adatok: 12.1. elektronikus levelezési cím és egyéb elérhetőségek."

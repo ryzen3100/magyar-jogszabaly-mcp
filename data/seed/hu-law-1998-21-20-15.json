@@ -10,6 +10,7 @@
     {
       "provision_ref": "s1",
       "chapter": "I. Fejezet ÁLTALÁNOS RENDELKEZÉSEK",
+      "heading": "A rendelet célja",
       "section": "1",
       "title": "1. §",
       "content": "1. § E rendelet célja, hogy a) megteremtse és fenntartsa az állami légijárművek hiteles nyilvántartását; b) biztosítsa az állami légijármű és az egyes légiközlekedéssel kapcsolatos eszközök gyártása, javítása, karbantartása szakszerűségét és az ellenőrizhetőségét; c) a légiközlekedéssel kapcsolatos előírásokat érvényesítse a típus- és légialkalmassági eljárások során."
@@ -17,6 +18,7 @@
     {
       "provision_ref": "s2",
       "chapter": "I. Fejezet ÁLTALÁNOS RENDELKEZÉSEK",
+      "heading": "A rendelet hatálya",
       "section": "2",
       "title": "2. §",
       "content": "2. § E rendelet hatálya kiterjed a) az állami légijármű (a továbbiakban: légijármű) és a légiközlekedéssel kapcsolatos eszköz üzemeltetőjére, üzembentartójára, fenntartójára, valamint az üzemeltetésért és az üzemben tartásért felelős szolgálati és szakmai szervezetekre, valamint hatóságokra; b) az állami célú légiközlekedés számára az e rendeletben érintett tevékenységet folytató vagy folytatni akaró természetes vagy jogi személyekre."
@@ -24,6 +26,7 @@
     {
       "provision_ref": "s3",
       "chapter": "I. Fejezet ÁLTALÁNOS RENDELKEZÉSEK",
+      "heading": "Értelmező rendelkezések",
       "section": "3",
       "title": "3. §",
       "content": "3. § (1) E rendelet alkalmazásában a) légialkalmasság: előírt azon folyamatos műszaki állapota a légijárműnek, amely szerint annak szerkezeti, működési jellemzői megfelelnek a légijárműre vonatkozó előírásoknak, és üzemeltetése, valamint üzemben tartása ezen előírások szerint történik; b) üzemeltetés: a légijárműnek a légiközlekedésre történő előkészítése és használata; c) üzemben tartás: a légijármű üzemeltetése során időszakonként végzett ellenőrzési, karbantartási feladatok, amelyeket a típusalkalmassági bizonyítvány által érvényesnek elismert karbantartási utasítások és a gyártó vagy a Hatóság által kiadott közlönyök előírnak; d) üzemeltető: az állományilletékes szervezet; e) üzembentartó: az üzemeltető közvetlen szolgálati elöljárója; f) fenntartó: az üzemeltető – a légijárművek üzemben tartásával kapcsolatos jogait felügyelő – szakmai elöljárója; g) Hatóság: az Lt. 3. § (2) bekezdés szerinti katonai légügyi hatóság; h) légijármű: a merev- vagy forgószárnyú repülőgép, valamint a nem kizárólag mentési célt szolgáló személyi ejtőernyő; i) közlöny: a gyártó vagy a javításra jogosított szervezet által a légijármű, illetve a légiközlekedéssel kapcsolatos eszköz szerkezetének, üzemeltetésének, üzemben tartásának módosítását előíró, hivatalosan kiadott közlemény; j) laboratóriumi ellenőrzés (karbantartás): a berendezés típusára érvényes üzemeltetési utasítás szerinti, a mérési utasításban előírt pontosságú és az ellenőrzött műszer (próbapad, célkészülék stb.) segítségével végrehajtott műszeres vizsgálat; ez az ellenőrzés a berendezés lényeges megbontása nélkül (a fedelek, burkolatok szükség szerinti levételével) végezhető; k) javítás: hibaelhárítási tevékenység, amely lényeges megbontások nélkül is elvégezhető (részelemek cseréje, megerősítése stb.); a javítási munkák befejezése után el kell végezni az újraszabályozást, az üzemképesség ellenőrzését, illetve szükség szerint a laboratóriumi ellenőrzést; l) felújítás (nagyjavítás): a légijármű vagy berendezés részleges vagy teljes szétszerelésével jár, amely magában foglalja az alkatrészek tisztítását, a hiba felvételezését, a hibás, elhasználódott elemek, egységek cseréjét vagy felújítását, továbbá összeszerelés után a részegységek, illetve rendszerek üzemképességének ellenőrzését; m) formulár: a gyártó által kiadott hiteles kísérő dokumentum, amely a légijármű és főbb részegységek üzemidejének, valamint a rajtuk végzett műszaki munkák, javítások, berendezéscserék nyilvántartására továbbá hivatalos bejegyzésekre szolgál, a légijármű, illetve a részegységek teljes élettartama alatt. (2) Ahol a jogszabály katonai (állami) lajstrom megnevezését alkalmazza, azon a Magyar Állami Légijármű Nyilvántartás (a továbbiakban: Nyilvántartás) értendő."
@@ -332,6 +335,7 @@
     {
       "provision_ref": "s47",
       "chapter": "XI. Fejezet A LÉGIJÁRMŰ LÉGIALKALMASSÁGÁNAK FELTÉTELEI ÉS A VIZSGÁLAT RENDJE",
+      "heading": "A légialkalmassági vizsgálati eljárás",
       "section": "47",
       "title": "47. §",
       "content": "47. § (1) Az üzemeltető a légialkalmassági vizsgálatra történő felkészülés időszakában: a) ellenőrzi a légijármű üzemképességét, és – ha szükséges – végrehajtja a karbantartását; b) előkészíti a légijármű üzemben tartási okmányait; c) kijelöli megbízottját, aki elkészíti a szükséges kimutatásokat, és a vizsgálat idején a bizottságot feladatai végrehajtásában segíti; d) biztosítja a vizsgálathoz szükséges feltételeket; e) a vizsgálatot megelőzően a légijárművet – típustól függően – előzetes előkészítés vagy repülés előtti előkészítés terjedelmében ellenőrzi. (2) A Hatóság a vizsgálattal összefüggésben a következő okmányokat, dokumentációt tekinti át: a) az alkalmassági vizsgálatot megelőző utolsó időszakos munka okmányait; b) a légijármű munkanaplóit, a repülési lapját a vizsgálat időpontját megelőző negyedévre visszamenően; c) a vizsgálatot megelőző negyedévben előfordult meghibásodások jegyzékét, a megelőzésre tett üzemeltetői intézkedéseket; d) a légijárműbe beépített, nyilvántartásra kötelezett berendezések okmányait (formulárok, törzskönyvek) részlegesen; e) egyes berendezések okmányain lévő gyári számok és a légijármű megfelelő formulárjában lévő, valamint a légijáműre felépített berendezések gyári számának azonosságát; f) az előző vizsgálat óta a légijárművön végrehajtott és végre nem hajtott gyári közlönyök jegyzékét, a végrehajtás elmaradásának okát; g) a légijármű üzemeltetését, üzemben tartását érintő elöljárói szakintézkedések végrehajtását; h) az előző légialkalmassági vizsgálat óta a légijárművön végrehajtott változtatások jegyzékét; i) a légijárműbe feltöltött üzemi és kenőanyagok, munkafolyadékok bevizsgálási lapjait; j) a légijárműre felépített objektív kontrolleszköz feljegyzéseit. (3) Az üzembentartó és a fenntartó a típus- és légialkalmasságot érintő szakmai intézkedéseinek egy példányát a kibocsátást követően haladéktalanul megküldi a Hatóságnak."
@@ -339,6 +343,7 @@
     {
       "provision_ref": "s48",
       "chapter": "XI. Fejezet A LÉGIJÁRMŰ LÉGIALKALMASSÁGÁNAK FELTÉTELEI ÉS A VIZSGÁLAT RENDJE",
+      "heading": "A légialkalmassági vizsgálati eljárás",
       "section": "48",
       "title": "48. §",
       "content": "48. § (1) A hatósági műszaki ellenőrzés üzemképes légijárművön, az üzemeltető képviselőjének jelenlétében végezhető. Ha a bizottság a légijármű valamely rendszerénél hibát tár fel, az üzemeltető szakemberei bevonásával mélyebb szintű technológiai ellenőrzést végez. A bizottság vezetője az elvégzendő munkák körét írásban határozza meg. (2) A hatósági műszaki ellenőrzés kiterjed: a) a légijármű feliratozásai, jelzései (felségjel, fedélzeti azonosító jel, feliratok, műszerfal) láthatóságára, előírásszerűségére; b) a vész- és mentőberendezések ellenőrzésére; c) a katapultüléssel felszerelt légijárműnél a földi biztosítékok állapotának ellenőrzésére; d) a légijármű külső állapotának ellenőrzésére (a külső borítás épsége, szerelőnyílások, borítólemezek rögzítő elemei épsége, antennák, Pitot-cső, érzékelő elemek sérülésmentessége, vezetőfülke ablakok épsége stb.); e) a feltöltött üzemi és kenőanyagok, munkafolyadékok minőségi előírásoknak történő megfelelésére, a mennyiség – néhány feltöltési helyen szúrópróbaszerűen – ellenőrzésére; f) az összejelölések ellenőrzésére; továbbá g) ha a bizottság vezetője elrendeli az egyéb szerkezeti elemek, csomópontok, fedélzeti rendszerek és földi tartozékok állapotának ellenőrzésére. (3) A bizottság a hatósági műszaki ellenőrzés tapasztalatait, az átadás időpontját,,Hibafelvételi lap''-on rögzíti. A hibafelvételi lap másodpéldányát az üzemeltető képviselője kapja, aki intézkedik a hibák megszüntetésére. A hibák kijavításáról a bizottság okmányok és visszaellenőrzés alapján győződik meg."
@@ -346,6 +351,7 @@
     {
       "provision_ref": "s49",
       "chapter": "XI. Fejezet A LÉGIJÁRMŰ LÉGIALKALMASSÁGÁNAK FELTÉTELEI ÉS A VIZSGÁLAT RENDJE",
+      "heading": "A légialkalmassági vizsgálati eljárás",
       "section": "49",
       "title": "49. §",
       "content": "49. § (1) A bizottság a légijármű hajtóműpróbáját a berepülési utasításban meghatározott mértékben végzi el. (2) A hajtóműpróba elvégzésénél a paramétereket a berepülési jegyzőkönyvben kell rögzíteni, amelynek másodpéldányát az átadás időpontjának feltüntetésével az üzemeltető képviselője kapja. A feltárt hibák kijavítása után a bizottság az okmányok vagy ismételt hajtóműpróba alapján győződik meg a légijármű üzemképességéről."
@@ -353,6 +359,7 @@
     {
       "provision_ref": "s50",
       "chapter": "XI. Fejezet A LÉGIJÁRMŰ LÉGIALKALMASSÁGÁNAK FELTÉTELEI ÉS A VIZSGÁLAT RENDJE",
+      "heading": "A légialkalmassági vizsgálati eljárás",
       "section": "50",
       "title": "50. §",
       "content": "50. § (1) A légijármű légi üzemképességének megállapítása berepüléssel, ejtőernyő esetében beugrással történik. (2) A berepülés, beugrás (a továbbiakban együtt: berepülés) célja a légijármű légi üzemképességének, esetleges üzemeltetési korlátozásainak megállapítása. (3) A berepülés lehet a) hatósági légialkalmassági berepülés, amelyet el kell végezni: aa) az újonnan beszerzett légijármű átvételekor, ab) az ipari javítás utáni átvételkor, ac) időszakonként, az esedékes légialkalmassági minősítéskor, ad) a légijármű fő darabjainak üzemidő hosszabbításakor, ae) a légijármű átalakítása, a berendezések módosítása, illetve az eredeti típusra nem alkalmazott új berendezés beépítése után, af) a légijármű légialkalmasságát befolyásoló sérülés javítása után; b) javító vállalat által végrehajtott berepülés, amely az ipari javítás befejezése után a kivitelezés üzemközi ellenőrzésére és minősítésére, a légijármű üzemképességének és teljesítmény adatainak megállapítására irányul; c) üzemeltetői berepülés, amely végrehajtandó: ca) az időszakos munkák elvégzése után, cb) a hajtómű, motor, légcsavar cseréje esetén, cc) a navigációs berendezések és műszerek cseréje, illetve javítása után, cd) a szervezet vezető mérnökének döntése alapján, ce) a légijármű másik egységhez történő átadás-átvétele során, cf) minden olyan esetben, amikor a légijármű repülési stabilitására és kormányozhatóságára kiható javítást kell végezni. (4) A berepülési feladatot végrehajthatja: a) hatósági berepülés esetén a Hatóság és az általa esetenként megbízott személyzetnek a – szakszolgálati engedéllyel rendelkező – tagja; b) a javító vállalat által végrehajtandó berepülésnél hatályos berepülő szakszolgálati engedéllyel rendelkező, a javító vállalat által külön felkészített és a Hatóság által megbízott légijármű személyzetének tagja, illetve ejtőernyős; c) az üzemeltetői berepülésnél az üzemeltető által kijelölt, hatályos berepülő (beugró) szakszolgálati engedéllyel rendelkező légijármű személyzetének tagja, illetve ejtőernyős. (5) A berepülés végrehajtásakor a fedélzeti rádiósnak a feladatkörére hatályos szakszolgálati engedéllyel kell rendelkeznie, a berepülő szakszolgálati engedéllyel nem kell rendelkezzen. (6) A légiközlekedési baleset kivizsgálását rendeltetésszerűen végző szervezet vagy szervezeti egység tagja és a javító vállalat által végrehajtott berepülésekre kijelölt légijármű szakszemélyzet ugyanazon légijármű hatósági légialkalmassági berepülését nem hajthatja végre."
@@ -360,6 +367,7 @@
     {
       "provision_ref": "s51",
       "chapter": "XI. Fejezet A LÉGIJÁRMŰ LÉGIALKALMASSÁGÁNAK FELTÉTELEI ÉS A VIZSGÁLAT RENDJE",
+      "heading": "A légialkalmassági vizsgálati eljárás",
       "section": "51",
       "title": "51. §",
       "content": "51. § (1) A légijármű hatósági berepülése csak akkor kezdhető meg, ha a 47–49. §-okban előírt ellenőrzések során felmerült valamennyi hiányosságot megszüntették, és erről a bizottság meggyőződött. Az üzemeltető előkészíti a légijárművet a repülésre. (2) A bizottság vezetője tájékoztatja a berepülés megkezdése előtt a feladatot végrehajtó légijármű személyzetet a légijármű műszaki állapotáról, közli a felmerült műszaki igényeket és a berepülés időpontját. A berepüléssel kapcsolatos igényléseket (útvonal, repülésvezető stb.) a minősítő repülést végrehajtó személyzet parancsnoka végzi. (3) A személyzet a berepülést – a típusra vonatkozó légi üzemeltetési korlátozások betartásával – a Hatóság által jóváhagyott berepülési program alapján végzi. (4) A berepülés időjárási feltételeit a berepülési programok előírásai határozzák meg."
@@ -367,6 +375,7 @@
     {
       "provision_ref": "s52",
       "chapter": "XI. Fejezet A LÉGIJÁRMŰ LÉGIALKALMASSÁGÁNAK FELTÉTELEI ÉS A VIZSGÁLAT RENDJE",
+      "heading": "A légialkalmassági vizsgálati eljárás",
       "section": "52",
       "title": "52. §",
       "content": "52. § (1) A berepülés végrehajtásakor az ellenőrzött paramétereket a 65. § (1) bekezdés ac) és ad) pontja szerinti próbalapon és jegyzőkönyvben rögzíteni kell. A jegyzőkönyv másodpéldányát az üzemeltető képviselője kapja, aki intézkedik a felmerült hiányosságok megszüntetésére. (2) A szállító besorolású légijármű hatósági berepülésén a bizottság repülőmérnök tagja is a fedélzeten tartózkodhat. A bizottság vezetőjének engedélyével a berepülésen az üzemeltető megbízottja is részt vehet. (3) Ha a légijármű parancsnoka, illetve az ejtőernyős beugró a berepülés során az előírt paraméterektől eltérést tapasztal, a felmerült hibák kijavítása után az adott feladatot megismétli, kivéve, ha az ismételten ellenőrizendő részfeladat beilleszthető a berepülés következő felszállásába, és annak végrehajtását nem zavarja. (4) A bizottság vezetője az ismételt felszállás szükségességéről a légijármű parancsnokának a légijárműről adott minősítése és a szaktechnikus véleménye figyelembevételével dönt. A berepülés ismételt végrehajtásának tartalma a hiba megszüntetésének ellenőrzése. (5) A bizottság a feltárt hibák kijavítása után a javításról szóló iratok alapján meggyőződik a légijármű üzemképességéről."
@@ -374,6 +383,7 @@
     {
       "provision_ref": "s53",
       "chapter": "XI. Fejezet A LÉGIJÁRMŰ LÉGIALKALMASSÁGÁNAK FELTÉTELEI ÉS A VIZSGÁLAT RENDJE",
+      "heading": "A légialkalmassági vizsgálati eljárás",
       "section": "53",
       "title": "53. §",
       "content": "53. § (1) A bizottság a 47–52. §-okban meghatározottak végrehajtását követően a jegyzőkönyvek alapján minősíti a légijárművet, és a minősítést a hatósági vizsgálati jegyzőkönyvébe rögzíti. (2) A minősítés tartalmazza a légijármű alkalmasságát vagy azt, hogy milyen korlátozásokkal alkalmas a légiközlekedésben való részvételre. A Hatóság a minősítés alapján kiállítja vagy meghosszabbítja a légijármű légialkalmassági bizonyítványát."
@@ -381,6 +391,7 @@
     {
       "provision_ref": "s54",
       "chapter": "XI. Fejezet A LÉGIJÁRMŰ LÉGIALKALMASSÁGÁNAK FELTÉTELEI ÉS A VIZSGÁLAT RENDJE",
+      "heading": "A légialkalmassági vizsgálati eljárás",
       "section": "54",
       "title": "54. §",
       "content": "54. § A bizottság vezetője a légialkalmassági vizsgálatot felfüggeszti, ha a) az üzemeltető a műszaki dokumentációt nem készítette elő; b) a légijármű előkészítettsége, karbantartottsága nem megfelelő; c) az üzemeltető képviselője feladatának nem tesz eleget; d) a vizsgálat személyi, tárgyi feltétele nem biztosított; e) a légijárművön a vizsgálattal össze nem függő munkát végeznek; f) a légijármű berepülése során bármilyen, a légialkalmasságot vagy a berepülés eredményességét, biztonságát befolyásoló meghibásodás lép fel."
@@ -388,6 +399,7 @@
     {
       "provision_ref": "s55",
       "chapter": "XI. Fejezet A LÉGIJÁRMŰ LÉGIALKALMASSÁGÁNAK FELTÉTELEI ÉS A VIZSGÁLAT RENDJE",
+      "heading": "A légialkalmassági vizsgálati eljárás",
       "section": "55",
       "title": "55. §",
       "content": "55. § A Hatóság kiegészítő vizsgálatot rendel el, ha a légijárművön olyan rendellenességet vagy változást észlelt, amely a repülés biztonságát veszélyezteti."
@@ -395,6 +407,7 @@
     {
       "provision_ref": "s56",
       "chapter": "XI. Fejezet A LÉGIJÁRMŰ LÉGIALKALMASSÁGÁNAK FELTÉTELEI ÉS A VIZSGÁLAT RENDJE",
+      "heading": "A légialkalmassági vizsgálati eljárás",
       "section": "56",
       "title": "56. §",
       "content": "56. § (1) A Hatóság a légialkalmassági vizsgálatba bevonhat állományába nem tartozó, a feladat végrehajtási feltételeinek megfelelő, szakszolgálati engedéllyel rendelkező személyt is. (2) A Hatóság a vizsgálatba bevont személy részére megbízólevelet állít ki, amelyben meghatározza a megbízott feladatkörét és a megbízás hatályát. (3) A megbízás az időbeli hatály alatt is visszavonható."
@@ -423,6 +436,7 @@
     {
       "provision_ref": "s60",
       "chapter": "XIII. Fejezet A LÉGIALKALMASSÁGI VIZSGÁLATOK FORMÁI",
+      "heading": "Az első légialkalmassági vizsgálat végrehajtása az új típusú légijármű üzembe állítását megelőzően",
       "section": "60",
       "title": "60. §",
       "content": "60. § (1) A légialkalmassági vizsgálat ezen formája a nyilvántartásba vételi vizsgálattal egyidőben történik. (2) A vizsgálatot végrehajtó bizottság ellenőrzi a nyilvántartásba vétel szabályainak betartását, valamint a légijármű gyártója által kiadott üzemben tartási okmányokat."
@@ -430,6 +444,7 @@
     {
       "provision_ref": "s61",
       "chapter": "XIII. Fejezet A LÉGIALKALMASSÁGI VIZSGÁLATOK FORMÁI",
+      "heading": "A légialkalmassági bizonyítvány megújítása, a már üzemben tartott légijármű első légialkalmassági bizonyítvánnyal történő ellátása",
       "section": "61",
       "title": "61. §",
       "content": "61. § A bizottság és az üzemeltető a feladatait e rendelet keretei között hajtja végre."
@@ -437,6 +452,7 @@
     {
       "provision_ref": "s62",
       "chapter": "XIII. Fejezet A LÉGIALKALMASSÁGI VIZSGÁLATOK FORMÁI",
+      "heading": "A felfüggesztett, eredeti időbeli hatály alatt hatályát vesztett légialkalmassági bizonyítvány ismételt kiadása",
       "section": "62",
       "title": "62. §",
       "content": "62. § (1) A vizsgálat az üzemeltető által a Hatósághoz benyújtott kérelemre indul. Az üzemeltető a kérelemben igazolja a légijármű üzemképességének helyreállítását. (2) A bizottság és az üzemeltető feladatait e rendelet tartalmazza. (3) A Hatóság jogosult részleges vizsgálatot elrendelni. Ez esetben a légialkalmassági bizonyítvány a korábban elvégzett teljes körű vizsgálat időbeli hatálya alatt hatályos. (4) Teljes körű légialkalmassági vizsgálat lefolytatása esetén a Hatóság új időbeli hatályt állapít meg."
@@ -444,6 +460,7 @@
     {
       "provision_ref": "s63",
       "chapter": "XIII. Fejezet A LÉGIALKALMASSÁGI VIZSGÁLATOK FORMÁI",
+      "heading": "Légialkalmassági bizonyítvány megújítása a légijármű felújítását (nagyjavítását) követően",
       "section": "63",
       "title": "63. §",
       "content": "63. § (1) A vizsgálatot végrehajtó bizottság ellenőrzi: a) a felújítás (nagyjavítás) során készült okmányok közül aa) a felújítás (nagyjavítás) jegyzőkönyvét, ab) a javítás során végrehajtott változtatások jegyzékét, ac) a javítás során végrehajtásra előírt gyári közlönyök jegyzékét, az elmaradt végrehajtás okát, ad) a légi üzemeltetést, üzemben tartást érintő változások jegyzékét, ae) a javítás utáni hajtóműpróba, gyári berepülés, beugrás jegyzőkönyveit; b) a légijármű dokumentációjának kitöltöttségét, teljességét; c) a légijármű légialkalmasságát. (2) A javító vállalat a légijárművet előkészíti, és biztosítja a vizsgálat feltételeit, a vizsgálat során feltárt hiányosságokat megszünteti."
@@ -451,6 +468,7 @@
     {
       "provision_ref": "s64",
       "chapter": "XIII. Fejezet A LÉGIALKALMASSÁGI VIZSGÁLATOK FORMÁI",
+      "heading": "Egyszeri repülésre érvényes engedély",
       "section": "64",
       "title": "64. §",
       "content": "64. § (1) A fenntartó – a repülésbiztonság és a légiközlekedési szabályok betartásával – kérheti a légijármű egyszeri repülésre szóló engedélyét, ha a légialkalmassági bizonyítvány újraérvényesítése a helyszínen nem lehetséges, illetve sérülés esetén a javítás az üzemeltető telephelyén nem hajtható végre, vagy a légijármű ipari javításba adása javításközi üzemidő lejárta után következik be. (2) A Hatóság az egyszeri repülést határozattal engedélyezi. (3) A fenntartó az egyszeri repülésre szóló engedélyt öt nappal – sürgős esetben két nappal – a tervezett repülés végrehajtása előtt kéri a következők feltüntetésével: a) a légijármű üzemeltetőjének neve, címe; b) a légijármű típusa, gyári száma, fedélzeti azonosító jele; c) az üzembentartó nyilatkozata arról, hogy a légijárművön műszaki szemlét hajtatott végre, és azt az egyszeri repülésre alkalmasnak találta; d) a feladatra javasolt személyzet adatai, tervezett útvonal. (4) Külföldről történő behozatal esetén az átrepüléshez az adott ország légügyi hatósága, vagy a javítást, típusmódosítást végrehajtó üzem ellenőrző szervezete által kiadott légialkalmassági, illetve repülésre való alkalmasságot igazoló bizonyítványa is szükséges. (5) Az egyszeri repülésre szóló engedély meghatározott feladatra, személyzetre, illetve útvonalra szól, és tartalmazza az esetleges korlátozásokat."
@@ -471,63 +489,54 @@
     },
     {
       "provision_ref": "s1mellklet",
-      "chapter": "XV. Fejezet ZÁRÓ RENDELKEZÉSEK",
       "section": "1. melléklet",
       "title": "1. melléklet",
       "content": "1. számú melléklet a 21/1998. (XII. 21.) HM rendelethez"
     },
     {
       "provision_ref": "s2mellklet",
-      "chapter": "XV. Fejezet ZÁRÓ RENDELKEZÉSEK",
       "section": "2. melléklet",
       "title": "2. melléklet",
       "content": "2. számú melléklet a 21/1998. (XII. 21.) HM rendelethez"
     },
     {
       "provision_ref": "s3mellklet",
-      "chapter": "XV. Fejezet ZÁRÓ RENDELKEZÉSEK",
       "section": "3. melléklet",
       "title": "3. melléklet",
       "content": "3. számú melléklet a 21/1998. (XII. 21.) HM rendelethez"
     },
     {
       "provision_ref": "s4mellklet",
-      "chapter": "XV. Fejezet ZÁRÓ RENDELKEZÉSEK",
       "section": "4. melléklet",
       "title": "4. melléklet",
       "content": "4. számú melléklet a 21/1998 (XII. 21.) HM rendelethez"
     },
     {
       "provision_ref": "s5mellklet",
-      "chapter": "XV. Fejezet ZÁRÓ RENDELKEZÉSEK",
       "section": "5. melléklet",
       "title": "5. melléklet",
       "content": "5. számú melléklet a 21/1998. (XII. 21.) HM rendelethez"
     },
     {
       "provision_ref": "s6mellklet",
-      "chapter": "XV. Fejezet ZÁRÓ RENDELKEZÉSEK",
       "section": "6. melléklet",
       "title": "6. melléklet",
       "content": "6. számú melléklet a 21/1998. (XII. 21.) HM rendelethez"
     },
     {
       "provision_ref": "s7mellklet",
-      "chapter": "XV. Fejezet ZÁRÓ RENDELKEZÉSEK",
       "section": "7. melléklet",
       "title": "7. melléklet",
       "content": "7. számú melléklet a 21/1998. (XII. 21.) HM rendelethez"
     },
     {
       "provision_ref": "s8mellklet",
-      "chapter": "XV. Fejezet ZÁRÓ RENDELKEZÉSEK",
       "section": "8. melléklet",
       "title": "8. melléklet",
       "content": "8. számú melléklet a 21/1998. (XII. 21.) HM rendelethez"
     },
     {
       "provision_ref": "s9mellklet",
-      "chapter": "XV. Fejezet ZÁRÓ RENDELKEZÉSEK",
       "section": "9. melléklet",
       "title": "9. melléklet",
       "content": "9. számú melléklet a 21/1998. (XII. 21.) HM rendelethez"

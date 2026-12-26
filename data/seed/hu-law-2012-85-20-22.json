@@ -122,6 +122,7 @@
     {
       "provision_ref": "s16",
       "chapter": "V. Fejezet - AZONOSÍTÁS ÉS DOKUMENTUMHITELESÍTÉS",
+      "heading": "1. Azonosítás",
       "section": "16",
       "title": "16. §",
       "content": "16. § (1) Ha az adott eljárástípusban az elektronikus kapcsolattartás lehetősége biztosított, a hatóság az eljárástípus eljárási cselekményeit, valamint a tájékoztatást és egyéb ügyintézési mozzanatokat (ezen alcím alkalmazásában együtt: eljárási cselekmények) elektronikus úton az e § szerinti azonosítási biztonsági szintek szerint köteles biztosítani. (2) Ha az eljárási cselekmény nem elektronikus ügyintézés esetén azonosítás nélkül elvégezhető, úgy az eljárási cselekmény elektronikus úton az ügyfél azonosítása nélkül végrehajtható (a továbbiakban: anonim ügyintézés). (3) A hatóság a (2) bekezdés alá tartozó eljárási cselekmények tekintetében indokolt esetben megkövetelheti, hogy az azonosítás korábban elvégzett, az ügyfél személyes megjelenését igénylő személyazonosításra legyen visszavezethető, és az azonosításhoz szükséges adatok az azonosítási szolgáltatónál rendelkezésre álljanak (a továbbiakban: pszeudonim azonosítás). (4) Ha az eljárási cselekmény nem elektronikus ügyintézés esetén az ügyfél aláírásával, írásbeli dokumentum vagy teljes bizonyító erejű magánokirat útján végezhető, úgy az eljárási cselekmény elektronikus úton történő végzésének feltétele, hogy az azonosítás korábban elvégzett, az ügyfél személyes megjelenését igénylő személyazonosításra legyen visszavezethető, igazolt adatként a hatóság rendelkezésére álljon az ügyfél neve, és az azonosításhoz szükséges további adatok az azonosítási szolgáltatónál rendelkezésre álljanak (a továbbiakban: névhez kötött azonosítás). (5) Ha az eljárási cselekmény nem elektronikus ügyintézés esetén személyes megjelenéssel végezhető, úgy az eljárási cselekmény elektronikus úton történő végzésének feltétele, hogy az azonosítás korábban elvégzett, az ügyfél személyes megjelenését igénylő személyazonosításra legyen visszavezethető, és a (6) bekezdésben foglaltak szerint személye valamely személlyel egyértelműen megfeleltethető legyen. (6) Az ügyfél személye valamely személlyel akkor feleltethető meg egyértelműen, ha az azonosítás keretében igazolt adatok alapján egyértelműen megállapítható a személy azonossága, és az igazolt adatok egyeznek az ügyfélre vonatkozó, a) a személyiadat- és lakcímnyilvántartásban szereplő természetes személyazonosító adatokkal, b) a személyiadat- és lakcímnyilvántartásban szereplő természetes személyazonosító adatokkal az összerendelési nyilvántartáson keresztül közvetve egyértelműen megfeleltethető adatokkal, c) az ügyintézési rendelkezésben rögzített azonosító adatokkal, d) olyan, a hatóság informatikai rendszerében kezelt személyazonosító adatokkal, amelyekből a rendszer valamely közhiteles nyilvántartáson keresztüli ellenőrzés útján az ügyfél személyének az adott személyhez rendeltségét ellenőrizheti, vagy e) a hatóság saját nyilvántartásában szereplő, egyértelmű hozzárendeléshez elegendő adatokkal. (7) A hatóság a párbeszédre épülő elektronikus ügyintézés során indokolt esetben, különösen biztonsági szempontból kiemelt eljárási cselekmények elvégzését megelőzően köteles gondoskodni az azonosság ismételt ellenőrzéséről."
@@ -129,6 +130,7 @@
     {
       "provision_ref": "s17",
       "chapter": "V. Fejezet - AZONOSÍTÁS ÉS DOKUMENTUMHITELESÍTÉS",
+      "heading": "1. Azonosítás",
       "section": "17",
       "title": "17. §",
       "content": "17. § Elektronikus aláírás alapján valamely adat akkor tekinthető igazoltnak, ha az aláírás legalább fokozott biztonságú – az ügyfélnek az ügyintézési rendelkezésben tett ilyen korlátozása esetén minősített – elektronikus aláírás, amely megfelel a jogszabályban meghatározott követelményeknek, feltéve hogy a) az igazolni kívánt adatot a tanúsítvány tartalmazza, b) az igazolni kívánt adatot a tanúsítvány száma vagy egyéb azonosító adata alapján a hatóság a közhiteles nyilvántartásból sikeresen lekérdezi, c) az igazolni kívánt adatot kiegészítő, jogszabályban meghatározott követelményeknek megfelelő igazolás (attribútumtanúsítvány) tartalmazza, vagy d) az adatot a hatóság a tanúsítványt kibocsátó hitelesítés-szolgáltatónál sikeresen ellenőrizte."
@@ -136,6 +138,7 @@
     {
       "provision_ref": "s18",
       "chapter": "V. Fejezet - AZONOSÍTÁS ÉS DOKUMENTUMHITELESÍTÉS",
+      "heading": "1. Azonosítás",
       "section": "18",
       "title": "18. §",
       "content": "18. § A hatóság köteles elfogadni az állam által kötelezően nyújtandó azonosítási szolgáltatással történő azonosítást, feltéve, hogy azt az ügyfél az ügyintézési rendelkezésben nem zárta ki. A hatóság az általa elfogadott további azonosítási szolgáltatásokat köteles az elektronikus ügytájékoztatóban közzétenni."
@@ -143,6 +146,7 @@
     {
       "provision_ref": "s19",
       "chapter": "V. Fejezet - AZONOSÍTÁS ÉS DOKUMENTUMHITELESÍTÉS",
+      "heading": "1. Azonosítás",
       "section": "19",
       "title": "19. §",
       "content": "19. § A Ket. 163. § (4) bekezdése alkalmazásában az azonosítási szolgáltató azonosítással kapcsolatos eljárásrendjét beazonosító irata akkor tekinthető a hatóság számára elérhetőnek, ha az azonosítási szolgáltató az azonosítási szolgáltatás iránti engedélyezési eljárásban kérte a szolgáltató által biztosított azonosítási szintek közzétételét, és ez alapján a biztosított azonosítási szintek a felügyelet által közzétett nyilvántartásban szerepelnek."
@@ -150,6 +154,7 @@
     {
       "provision_ref": "s20",
       "chapter": "V. Fejezet - AZONOSÍTÁS ÉS DOKUMENTUMHITELESÍTÉS",
+      "heading": "1. Azonosítás",
       "section": "20",
       "title": "20. §",
       "content": "20. § Az elektronikus ügyintézést biztosító hatóság köteles a jogszabályban kijelölt szervezet által nyújtott azonosítási szolgáltatás központi azonosítási ügynök rész-szolgáltatásán keresztül történő azonosíthatóságot ügyfelei számára lehetővé tenni."
@@ -157,6 +162,7 @@
     {
       "provision_ref": "s21",
       "chapter": "V. Fejezet - AZONOSÍTÁS ÉS DOKUMENTUMHITELESÍTÉS",
+      "heading": "1. Azonosítás",
       "section": "21",
       "title": "21. §",
       "content": "21. §"
@@ -164,6 +170,7 @@
     {
       "provision_ref": "s22",
       "chapter": "V. Fejezet - AZONOSÍTÁS ÉS DOKUMENTUMHITELESÍTÉS",
+      "heading": "2. Dokumentumhitelesítés",
       "section": "22",
       "title": "22. §",
       "content": "22. § (1) Elektronikus kapcsolattartás keretében – a telefax kivételével – a jelen cím szerint hitelesített elektronikus dokumentum használható. (2) Az elektronikus dokumentum hitelesítése történhet: a) jogszabályban meghatározott követelményeknek megfelelő, legalább fokozott biztonságú elektronikus aláírással, b) az azonosításra visszavezetett dokumentumhitelesítés szabályai szerint, c) az iratérvényességi nyilvántartásban történő elhelyezéssel, az iratérvényességi nyilvántartásra vonatkozó szabályok szerint, d) kizárólag a hatóság zárt informatikai rendszerében történő felhasználás esetén az ilyen esetekre az e-közigazgatásért felelős miniszter által kiadott rendeletben meghatározott módon és feltételekkel, vagy e) valamely SZEÜSZ tekintetében jogszabály által megengedett további hitelesítési mód alkalmazásával."
@@ -171,6 +178,7 @@
     {
       "provision_ref": "s23",
       "chapter": "V. Fejezet - AZONOSÍTÁS ÉS DOKUMENTUMHITELESÍTÉS",
+      "heading": "2. Dokumentumhitelesítés",
       "section": "23",
       "title": "23. §",
       "content": "23. § (1) Ha a dokumentum hitelesítésére elektronikus aláírással került sor, úgy az elektronikus dokumentum hitelesnek tekinthető, ha a dokumentumon elhelyezett elektronikus aláírás az aláírás időpontjában – ha pedig ez hiteles módon nem állapítható meg, úgy az aláírás ellenőrzésének időpontjában – érvényes. (2) Ha a dokumentum az iratérvényességi nyilvántartásban szerepel, úgy a másolat és az iratérvényességi nyilvántartásban elhelyezett elektronikus dokumentum egyezése akkor állapítható meg, ha a) a hatóság által kézbesített elektronikus irat egyezése megállapítható az iratérvényességi nyilvántartásban elhelyezett elektronikus dokumentummal, b) a hatóság által kézbesített papír alapú irat tartalmi egyezése megállapítható az iratérvényességi nyilvántartásban elhelyezett elektronikus dokumentummal a képi megjelenés alapján, vagy egyedi, hamisítás felderítését segítő adat (különösen sorszámozott matrica, az iraton szereplő záradék, az irat ellenőrzési adatainak eléréséhez szükséges véletlenszerű hivatkozási kód) alapján, vagy c) az elektronikus irat hiteles papír alapú irattá alakítása kijelölt SZEÜSZ szolgáltató általi nyújtása kapcsán az iratérvényességi nyilvántartás a papír alapú irat lenyomatát tartalmazza, úgy hogy a papír alapú irat tartalmi egyezése megállapítható az eredeti elektronikus irattal való összevetés alapján, és az eredeti elektronikus irat lenyomata egyezik az iratérvényességi nyilvántartásban tárolt lenyomattal, vagy ha az eredeti irat elérhetősége nem biztosított, az iratérvényességi nyilvántartásban tárolt szöveges tartalomra vonatkozó lenyomat ellenőrzése alapján. (3) Amennyiben az elektronikus dokumentum egy olyan elektronikus űrlap, amely az ÁNYK űrlap benyújtás támogatási szolgáltatás igénybevételével került hitelesítésre, úgy a szolgáltatás által elhelyezett időbélyegző érvényessége esetén hitelesnek tekinthető a jogszabályban meghatározott felhasználási körben. A dokumentum hitelességére vonatkozó rendelkezések nem érintik az okiratok bizonyító erejére vonatkozó rendelkezéseket. (4) Zárt rendszerben, azonosítás alapján feljegyzett hitelesítési adat vagy hozzárendelés alapján az elektronikus dokumentum akkor tekinthető hitelesnek, ha az informatikai biztonságra vonatkozó előírásoknak megfelelően auditálással igazolt a) a rendszer zártsága, b) az azonosítás alapján történő hozzárendelés megfelelősége, valamint c) a hitelességi információk megváltoztathatatlansága. (5) A (4) bekezdés szerinti zárt rendszerben hitelesnek tekintett dokumentumok zárt rendszeren kívüli felhasználását a hatóság a hiteles másolat készítés szabályai szerint készített másolattal teszi lehetővé."
@@ -178,6 +186,7 @@
     {
       "provision_ref": "s24",
       "chapter": "V. Fejezet - AZONOSÍTÁS ÉS DOKUMENTUMHITELESÍTÉS",
+      "heading": "2. Dokumentumhitelesítés",
       "section": "24",
       "title": "24. §",
       "content": "24. § A hatóság köteles biztosítani a jogszabályban meghatározott követelményeknek megfelelő elektronikus aláírással aláírt elektronikus dokumentumok elfogadását."
@@ -185,6 +194,7 @@
     {
       "provision_ref": "s25",
       "chapter": "V. Fejezet - AZONOSÍTÁS ÉS DOKUMENTUMHITELESÍTÉS",
+      "heading": "2. Dokumentumhitelesítés",
       "section": "25",
       "title": "25. §",
       "content": "25. § (1) A hatóság a 23. § szerinti követelmények teljesülése hiányában is elfogadhatja az ügyfél más hatóság előtt tett nyilatkozatát vagy más hatóság által tárolt adatot, ha a másik hatóság igazolja, hogy a) a nyilatkozat megtételére, az adat rögzítésére az ügyfél azonosítását követően került sor, b) a nyilatkozat vagy adat zárt rendszerben került tárolásra úgy, hogy a nyilatkozat, illetve adat megváltoztathatatlansága biztosítva van, és c) a nyilatkozat vagy adat a 23. § (4) bekezdés rendelkezései szerint hitelesítésre kerül. (2) A hatóságok közötti adatkapcsolat és az annak keretében továbbított adat vagy dokumentum a 23. § szerinti követelmények teljesülése hiányában is hitelesnek fogadható el, ha a) az külön jogszabályban megadott feltételek szerint történik, vagy b) a továbbítás automatikus adatelérési felületének biztosítása más hatóság számára SZEÜSZ keretében, olyan zárt rendszerek között történik, ahol a továbbított adat a zárt rendszeren belül mind az adatszolgáltatói oldalon, mind az adatfogadói oldalon hitelesként kezelt."
@@ -192,6 +202,7 @@
     {
       "provision_ref": "s26",
       "chapter": "V. Fejezet - AZONOSÍTÁS ÉS DOKUMENTUMHITELESÍTÉS",
+      "heading": "2. Dokumentumhitelesítés",
       "section": "26",
       "title": "26. §",
       "content": "26. § Ha a hatósághoz beérkezett iraton nem szerepel legalább fokozott biztonságú elektronikus aláírás, a hatóság az irat beérkezését követően haladéktalanul köteles biztosítani az irat megváltoztathatatlanságát. A hatóság ezt biztosíthatja a) az iraton saját, legalább fokozott biztonságú elektronikus aláírásának elhelyezésével, vagy b) az irat olyan zárt dokumentumkezelő rendszerben történő elhelyezésével, amelyben az irat megváltoztathatatlanságának biztosítottsága külön jogszabályban meghatározottak szerinti igazolva van."
@@ -199,6 +210,7 @@
     {
       "provision_ref": "s27",
       "chapter": "V. Fejezet - AZONOSÍTÁS ÉS DOKUMENTUMHITELESÍTÉS",
+      "heading": "2. Dokumentumhitelesítés",
       "section": "27",
       "title": "27. §",
       "content": "27. § (1) Elektronikusan aláírt dokumentum esetén a hatóság köteles az aláírás, valamint szükség esetén az időbélyegző, valamint az azokhoz kapcsolódó tanúsítvány érvényességének ellenőrzését elvégezni, és ennek eredményét – ha a dokumentum nem tartalmaz érvényes időbélyegzőt, az időpont hiteles igazolása mellett – rögzíteni. Az ellenőrzést a hatóság a) saját eszközeivel vagy b) az ellenőrzést kormány által kötelezően nyújtandó szolgáltatásként nyújtó kijelölt szervezet szolgáltatásának igénybevételével végezheti. (2) Az elektronikusan aláírt dokumentumon az aláírás, valamint szükség esetén az időbélyegző, valamint az azokhoz kapcsolódó tanúsítvány érvényességének (1) bekezdés b) pontja szerinti ellenőrzését és annak igazolását a kijelölt szervezet SZEÜSZ-ként nyújtja. Az ellenőrzés eredményéről a szolgáltató legalább fokozott biztonságú elektronikus aláírással és időbélyegzővel hitelesített igazolást állít ki, amely tartalmazza az ellenőrzött elektronikus dokumentumot vagy annak lenyomatát is."
@@ -206,6 +218,7 @@
     {
       "provision_ref": "s28",
       "chapter": "V. Fejezet - AZONOSÍTÁS ÉS DOKUMENTUMHITELESÍTÉS",
+      "heading": "2. Dokumentumhitelesítés",
       "section": "28",
       "title": "28. §",
       "content": "28. § Ha a hatóság valamely elektronikus dokumentumot legalább fokozott biztonságú elektronikus aláírással hitelesít, köteles a hitelesített dokumentumot a) időbélyegzővel és hitelesítés-szolgáltató által biztosított azonnali tanúsítványállapot igazolással és időbélyegzővel ellátni, vagy b) időbélyegzővel ellátni és az elektronikus dokumentumhoz a tanúsítvány-visszavonási információ hiteles igazolását hiteles formában mellékelni."
@@ -276,6 +289,7 @@
     {
       "provision_ref": "s36",
       "chapter": "VIII. Fejezet - A PAPÍR ALAPÚ ÉS ELEKTRONIKUS ÜGYINTÉZÉS KAPCSOLATA",
+      "heading": "3. A papír alapú és elektronikus ügyintézés összekapcsolását biztosító eljárások",
       "section": "36",
       "title": "36. §",
       "content": "36. § (1) A papír alapú és elektronikus ügyintézés összekapcsolását biztosító eljárások: a) papír alapú irat átalakítása hiteles elektronikus irattá, b) elektronikus irat hiteles papír alapú irattá alakítása, c) elektronikus iratról hiteles elektronikus másolat készítése, d) elektronikus iratról hiteles, más formátumú elektronikus másolat készítése, valamint e) elektronikus adathordozón nem elektronikus úton benyújtott elektronikus dokumentumról elektronikus másolat készítése. (2) A jelen fejezet előírásai szerint készített másolat joghatása megegyezik az eredeti dokumentuméval."
@@ -283,6 +297,7 @@
     {
       "provision_ref": "s37",
       "chapter": "VIII. Fejezet - A PAPÍR ALAPÚ ÉS ELEKTRONIKUS ÜGYINTÉZÉS KAPCSOLATA",
+      "heading": "4. Elektronikus irat hiteles papír alapú irattá alakítása",
       "section": "37",
       "title": "37. §",
       "content": "37. § (1) Ha az elektronikus ügyintézés során egyes eljárási cselekmények teljesítéséhez elektronikus iratot az ügyfél rendelkezése vagy jogszabály alapján nem lehet felhasználni, és az adott elektronikus irat információtartalma papír alapon megjeleníthető, az ügyintézést biztosító szerv az eljárási cselekmény teljesítéséhez az elektronikus iratról jogszabályban meghatározottak szerint papír alapú kiadmányt vagy másolatot készíthet vagy készíttethet. (2) A másolatkészítő aláírása és bélyegzőlenyomata nélkül is az eredeti okiratéval azonos bizonyító ereje van az elektronikus okiratról jogszabályban kijelölt szervezet által, jogszabályban meghatározott módon kibocsátott papír alapú másolatnak, feltéve, hogy a) az okirat az iratérvényességi nyilvántartásban szerepel, és b) a papír alapú másolatnak az iratérvényességi nyilvántartásra vonatkozó rendelkezések szerinti ellenőrzése sikeres volt."
@@ -290,6 +305,7 @@
     {
       "provision_ref": "s38",
       "chapter": "VIII. Fejezet - A PAPÍR ALAPÚ ÉS ELEKTRONIKUS ÜGYINTÉZÉS KAPCSOLATA",
+      "heading": "5. Papír alapú irat átalakítása hiteles elektronikus irattá",
       "section": "38",
       "title": "38. §",
       "content": "38. § (1) A papír alapú irat hiteles elektronikus irattá alakítását jogszabályban meghatározott módon a hatóság maga végezheti el, vagy arra papír alapú irat hiteles elektronikus irattá alakítását biztosító SZEÜSZ szolgáltató szolgáltatását veheti igénybe. (2) A papír alapú irat hiteles elektronikus irattá alakítását a SZEÜSZ szolgáltató úgy is nyújthatja, hogy egyúttal vállalja a hatóság részére benyújtandó irat átvételét, majd az erről készített elektronikus másolatnak a hatóság részére történő továbbítását. A szolgáltató köteles rögzíteni és a papír alapú irat átvételekor igazolni az átvétel időpontját. (3) Ha a papír alapú irat hiteles elektronikus irattá alakítását a SZEÜSZ szolgáltató úgy nyújtja, hogy egyúttal vállalja az elektronikus másolatnak a hatóság részére történő továbbítását, úgy a beadvány az ilyen szolgáltató részére történő átadással előterjesztettnek minősül. Az elektronikus másolat elkészítését követően a SZEÜSZ szolgáltató az eredeti papír alapú iratot a) a hatóság eltérő rendelkezése hiányában visszaadja vagy visszaküldi az ügyfélnek, b) a hatóság által meghatározott rendszerességgel átadja a hatóság részére, c) a hatóság által a jogszabályi előírások figyelembevételével meghatározott esetekben és feltételekkel megsemmisíti; vagy d) ha a SZEÜSZ szolgáltató ilyen szolgáltatást is nyújt, a hatóság javára megőrzi. (4) A hatóság az (1) bekezdés szerinti hiteles elektronikus irattá alakítás során az elektronikus dokumentumot a) legalább fokozott biztonságú elektronikus aláírással vagy bélyegzővel, vagy b) a hatóság nevében eljáró személyhez fűzött azonosításra visszavezetett dokumentumhitelesítés szolgáltatással hitelesíti. (5) A hatósági eljárás során – ideértve a hatósági határozat bírósági felülvizsgálatát – (4) bekezdés szerint hitelesített elektronikus irat bizonyító ereje az eredeti irat bizonyító erejével azonos."
@@ -297,6 +313,7 @@
     {
       "provision_ref": "s39",
       "chapter": "VIII. Fejezet - A PAPÍR ALAPÚ ÉS ELEKTRONIKUS ÜGYINTÉZÉS KAPCSOLATA",
+      "heading": "6. Elektronikus iratról készített hiteles elektronikus másolat",
       "section": "39",
       "title": "39. §",
       "content": "39. § Amennyiben az elektronikus irat példányszámának, a másolatok számának jelentősége van vagy egyébként indokolt, a hatóság az elektronikus iratról készített hiteles elektronikus másolatot elkülönült iratként kezeli."
@@ -304,6 +321,7 @@
     {
       "provision_ref": "s40",
       "chapter": "VIII. Fejezet - A PAPÍR ALAPÚ ÉS ELEKTRONIKUS ÜGYINTÉZÉS KAPCSOLATA",
+      "heading": "7. Elektronikus iratról készített hiteles, más formátumú elektronikus másolat",
       "section": "40",
       "title": "40. §",
       "content": "40. § Az elektronikus dokumentumról hiteles, más formátumú elektronikus másolat készítése esetén a másolat készítésére jogszabályban előírt feltételeknek megfelelő számítástechnikai eszközzel kerülhet sor."
@@ -311,6 +329,7 @@
     {
       "provision_ref": "s41",
       "chapter": "VIII. Fejezet - A PAPÍR ALAPÚ ÉS ELEKTRONIKUS ÜGYINTÉZÉS KAPCSOLATA",
+      "heading": "8. Elektronikus adathordozón benyújtott beadványról készített elektronikus másolat",
       "section": "41",
       "title": "41. §",
       "content": "41. § (1) Ha a hatóság elektronikus adathordozón benyújtott beadványt is fogad, az ügyfél által szabályszerűen benyújtott beadványról vagy a hatóság által szabályszerűen megküldött iratról a benyújtással egyidejűleg, a beadványt benyújtó személy jelenlétében olyan elektronikus másolatot készít, amelyben az adathordozón rögzített elektronikus beadványon túl a hatóság a) nyilatkozik a másolat és az elektronikus adathordozón rögzített beadvány azonosságáról, b) rögzíti az elektronikus adathordozó azonosításához szükséges adatokat, valamint c) a fentieket legalább fokozott biztonságú elektronikus aláírással vagy más módon hitelesíti. (2) A felügyelet által kiadott ajánlás határozza meg azokat a számítógépes programokat, amelyek másolatkészítésre külön tanúsítás nélkül alkalmazhatók. (3) A (2) bekezdésbe nem tartozó eszközök csak a hatóság által beszerzett tanúsítás alapján alkalmazhatók, amelyben külön jogszabály alapján feljogosított tanúsító szervezet igazolja, hogy a másolatkészítésre használt számítógépes program az előírás szerinti használat esetén információtorzulás nélkül, teljeskörűen azonos másolatot készít."
@@ -318,6 +337,7 @@
     {
       "provision_ref": "s42",
       "chapter": "IX. Fejezet - EGYES PAPÍR ALAPÚ DOKUMENTUMOK KEZELÉSÉRE ÉPÜLŐ SZABÁLYOK ALKALMAZÁSA ELEKTRONIKUS DOKUMENTUM ESETÉN",
+      "heading": "9. Irat bemutatása",
       "section": "42",
       "title": "42. §",
       "content": "42. § Ha jogszabály valamely irat bemutatását írja elő, az elektronikus ügyintézés esetén kiváltható a) hiteles elektronikus másolat benyújtásával, b) kormányablaknál, kihelyezett ügyintézési pontnál történő bemutatással, ahol az iratról másolatot készítenek, azt hitelesítik, és az eljáró hatósághoz benyújtják."
@@ -325,6 +345,7 @@
     {
       "provision_ref": "s43",
       "chapter": "IX. Fejezet - EGYES PAPÍR ALAPÚ DOKUMENTUMOK KEZELÉSÉRE ÉPÜLŐ SZABÁLYOK ALKALMAZÁSA ELEKTRONIKUS DOKUMENTUM ESETÉN",
+      "heading": "10. Személyes megjelenés",
       "section": "43",
       "title": "43. §",
       "content": "43. § Ha jogszabály az ügyfél vagy más személy személyes megjelenését írja elő, jogszabály eltérő rendelkezése hiányában a személyes megjelenés követelménye kiváltható elektronikus ügyintézés keretében, ha a) az eljáráshoz vagy az eljárási cselekményhez nincs szükség az ügyfél személyes fizikai közreműködésére (különösen ujjlenyomatvételre, kézi aláírásra), vagy valamely dokumentum vagy tárgy átadására, és b) a személyes megjelenés kiváltása nem jelent túlzott kockázatot és a tényállás tisztázását nem nehezíti."
@@ -332,6 +353,7 @@
     {
       "provision_ref": "s44",
       "chapter": "IX. Fejezet - EGYES PAPÍR ALAPÚ DOKUMENTUMOK KEZELÉSÉRE ÉPÜLŐ SZABÁLYOK ALKALMAZÁSA ELEKTRONIKUS DOKUMENTUM ESETÉN",
+      "heading": "11. Hivatalos feljegyzés, jegyzőkönyv",
       "section": "44",
       "title": "44. §",
       "content": "44. § (1) Hivatalos feljegyzés kizárólag elektronikus formátumban is elkészíthető. Ilyen esetben a feljegyzés hitelesítője a feljegyzést az elektronikus dokumentumok hitelesítésére vonatkozó rendelkezések szerint az egész dokumentumra, annak minden oldalára kiterjedően, egységesen hitelesíti. (2) Hivatalos feljegyzésnek a Ket. 39. § (10) bekezdés szerinti esetekben kizárólag elektronikus formában, számítógépes programmal, automatikusan történő készítése esetén a feljegyzés hitelesítése történhet a) az ügyintéző által az elkészült elektronikus dokumentum ellenőrzését követően az (1) bekezdés szerinti hitelesítéssel vagy b) az elektronikus ügyintézést biztosító szerv elektronikus bélyegzőjével. (3) Jegyzőkönyv kizárólag elektronikus formátumban, elektronikus dokumentumként is elkészíthető, amennyiben a Ket. 39. § (3) bekezdés g) pontjában megadott személyek rendelkeznek elektronikus dokumentum hitelesítéséhez szükséges feltételekkel, és – jogszabály eltérő rendelkezése hiányában – az elektronikus hitelesítést vállalják. Nem szükséges az eljáró ügyintéző és a jegyzőkönyvvezető hozzájárulása, amennyiben a hatóság az adott eljárásban elektronikus ügyintézést alkalmaz. A kizárólag elektronikus formában felvett jegyzőkönyv hitelesítését az elektronikus dokumentumok hitelesítésére vonatkozó rendelkezések szerint az egész dokumentumra, annak minden oldalára kiterjedően egységesen hitelesíti az eljáró ügyintéző és a jegyzőkönyvvezető, majd az így hitelesített elektronikus dokumentumot az eljárási cselekményben érintett személy, az eljárási képességgel nem rendelkező személy képviselője, valamint – alkalmazása esetén – a hatósági tanú az elektronikus dokumentumok hitelesítésére vonatkozó rendelkezések szerint."
@@ -339,6 +361,7 @@
     {
       "provision_ref": "s45",
       "chapter": "IX. Fejezet - EGYES PAPÍR ALAPÚ DOKUMENTUMOK KEZELÉSÉRE ÉPÜLŐ SZABÁLYOK ALKALMAZÁSA ELEKTRONIKUS DOKUMENTUM ESETÉN",
+      "heading": "12. Hatóságok közötti elektronikus együttműködés",
       "section": "45",
       "title": "45. §",
       "content": "45. § Ha törvény vagy kormányrendelet a tényállás tisztázása és az ügyfél jogának, jogos érdekének védelme és előmozdítása érdekében az eljárás és a hatósági ellenőrzés során együttműködési kötelezettséget ír elő a feladat- és hatáskörükben érintett hatóságok részére, úgy a hatóságok az együttműködés során elektronikus úton kötelesek az adatcsere érdekében együttműködni, azzal, hogy a nyilvántartásban szereplő adatok megismerhetősége esetén a közvetlen lekérdezhetőség biztosítása helyett a hatóság csak abban az esetben választhat más kapcsolattartási formát, ha az technikailag, jogszabályi rendelkezés alapján kizárt, vagy egyébként aránytalan nehézséggel járna."
@@ -346,6 +369,7 @@
     {
       "provision_ref": "s46",
       "chapter": "IX. Fejezet - EGYES PAPÍR ALAPÚ DOKUMENTUMOK KEZELÉSÉRE ÉPÜLŐ SZABÁLYOK ALKALMAZÁSA ELEKTRONIKUS DOKUMENTUM ESETÉN",
+      "heading": "13. Ügyintéző általi aláírás, bélyegző",
       "section": "46",
       "title": "46. §",
       "content": "46. § Ha jogszabály a kiadmányozó aláírását, illetve bélyegzőlenyomatát követeli meg, úgy elektronikus formátumban történő kiadmányozás esetében ez az alábbiak szerint teljesíthető: a) a kiadmányozó külön jogszabályban meghatározott követelményeknek megfelelő elektronikus aláírásával és időbélyegzővel, b) a szervezet nevében történő elektronikus bélyegzővel és időbélyegzővel, az ügyintéző neve mellett „s.k.” jelzéssel, vagy c) az iraton az iratérvényességi nyilvántartásban történő nyilvántartás tényének feltüntetésével és az ügyintéző neve mellett „s.k.” jelzéssel, d) a kiadmányozó személyéhez fűzött azonosításra visszavezetett dokumentumhitelesítés szolgáltatással."
@@ -353,6 +377,7 @@
     {
       "provision_ref": "s47",
       "chapter": "IX. Fejezet - EGYES PAPÍR ALAPÚ DOKUMENTUMOK KEZELÉSÉRE ÉPÜLŐ SZABÁLYOK ALKALMAZÁSA ELEKTRONIKUS DOKUMENTUM ESETÉN",
+      "heading": "14. Hatósági bizonyítvány",
       "section": "47",
       "title": "47. §",
       "content": "47. § Hatósági bizonyítvány ügyfél ilyen irányú kérése esetén, jogszabályban meghatározott formai követelményeknek megfelelően állítható ki elektronikus iratként."
@@ -360,6 +385,7 @@
     {
       "provision_ref": "s48",
       "chapter": "IX. Fejezet - EGYES PAPÍR ALAPÚ DOKUMENTUMOK KEZELÉSÉRE ÉPÜLŐ SZABÁLYOK ALKALMAZÁSA ELEKTRONIKUS DOKUMENTUM ESETÉN",
+      "heading": "15. Mérlegelés nélküli bejegyzés",
       "section": "48",
       "title": "48. §",
       "content": "48. § (1) A hatósági nyilvántartásba történő hivatalbóli, mérlegelés nélküli bejegyzés elektronikus ügyintézés esetén automatizáltan is elvégezhető. (2) A Ket. 162. § (4) bekezdése szerint az ügyfél adatainak a nyilvántartó szerv értesítése alapján történő adatmódosítás esetén, valamint a jogszabály szerinti hatóságok közötti rendszeres adatszolgáltatás alapján a hatósági nyilvántartásba történt bejegyzést nem kell határozatnak tekinteni."
@@ -367,6 +393,7 @@
     {
       "provision_ref": "s49",
       "chapter": "IX. Fejezet - EGYES PAPÍR ALAPÚ DOKUMENTUMOK KEZELÉSÉRE ÉPÜLŐ SZABÁLYOK ALKALMAZÁSA ELEKTRONIKUS DOKUMENTUM ESETÉN",
+      "heading": "16. Az elektronikus dokumentumra történő rávezetés, feljegyzés, kijavítás, záradékolás, felülhitelesítés",
       "section": "49",
       "title": "49. §",
       "content": "49. § Ahol jogszabály valamely jognak, döntésnek, ténynek vagy más adatnak iratra történő feljegyzését vagy rávezetését rendeli el, illetve valamely irat záradékolásáról vagy kijavításáról rendelkezik, úgy az elektronikus dokumentum esetében történhet a) az eredeti dokumentumhoz történő elektronikus formában történő csatolással úgy, ha a csatolás egyértelmű hozzárendeléssel, elválaszthatatlan módon, az utólagos módosítás lehetőségét kizárva történik, majd az eljáró ügyintéző az iratot a csatolt adatokkal együtt újrahitelesíti, vagy b) ha az eredeti elektronikus dokumentum lehetővé teszi, annak adatszerkezetének kiegészítésével és ügyintéző általi újrahitelesítéssel, feltéve, hogy ezzel az eredeti hitelesítési információk nem sérülnek."
@@ -374,6 +401,7 @@
     {
       "provision_ref": "s50",
       "chapter": "IX. Fejezet - EGYES PAPÍR ALAPÚ DOKUMENTUMOK KEZELÉSÉRE ÉPÜLŐ SZABÁLYOK ALKALMAZÁSA ELEKTRONIKUS DOKUMENTUM ESETÉN",
+      "heading": "17. Az elektronikus dokumentum zárt kezelése",
       "section": "50",
       "title": "50. §",
       "content": "50. § (1) A tanú személyazonosító adatainak zárt kezelése esetén az ügy iratai között elkülönített, zárt kezeléssel egyenértékű megoldásnak kell tekinteni az olyan informatikai megoldást, amely csak a törvényben meghatározott személyek részére teszi megismerhetővé a zárt kezelésű adatokat, és ezen személyek köre, illetve a megismerés ténye naplózva van. (2) Az (1) bekezdésben meghatározott megoldásnak minősül különösen a külön jogszabály szerinti követelményeknek megfelelő titkosítás és titkosított formában történő tárolás, amely biztosítja, hogy a titkosított elektronikus dokumentumból az eredeti elektronikus dokumentumot kizárólag a megismerésre jogosult részére lehet visszaállítani. (3) A (2) bekezdés szerinti titkosítást a hatósághoz mint szervezethez és nem meghatározott természetes személyhez rendelt titkosító kulcs útján kell elvégezni. A titkosításra és a titkosító kulcs biztosítására csak külön jogszabály szerinti titkosítás SZEÜSZ vehető igénybe."
@@ -381,6 +409,7 @@
     {
       "provision_ref": "s51",
       "chapter": "X. Fejezet - ZÁRÓ RENDELKEZÉSEK",
+      "heading": "18. Hatályba léptető rendelkezés",
       "section": "51",
       "title": "51. §",
       "content": "51. § Ez a rendelet a kihirdetését követő napon lép hatályba."
@@ -388,6 +417,7 @@
     {
       "provision_ref": "s52",
       "chapter": "X. Fejezet - ZÁRÓ RENDELKEZÉSEK",
+      "heading": "19. Átmeneti rendelkezések",
       "section": "52",
       "title": "52. §",
       "content": "52. § Az e rendelet hatálybalépésekor az elektronikus kapcsolattartás, valamint az elektronikus ügyintézés lehetőségét biztosító hatóságok 2012. december 31-ig kötelesek a) az elektronikus kapcsolattartás, illetve az elektronikus ügyintézés lehetőségét a 2012. március 31-én hatályos szabályoknak megfelelően biztosítani, mindaddig, amíg az e rendeletnek való megfelelést nem biztosítják, b) megteremteni az e rendeletnek való megfelelés feltételeit."
@@ -395,6 +425,7 @@
     {
       "provision_ref": "s53",
       "chapter": "X. Fejezet - ZÁRÓ RENDELKEZÉSEK",
+      "heading": "20. Hatályon kívül helyező rendelkezések",
       "section": "53",
       "title": "53. §",
       "content": "53. §"
@@ -402,6 +433,7 @@
     {
       "provision_ref": "s54",
       "chapter": "X. Fejezet - ZÁRÓ RENDELKEZÉSEK",
+      "heading": "21. Az Európai Unió jogának való megfelelés",
       "section": "54",
       "title": "54. §",
       "content": "54. § Ez a rendelet a belső piaci szolgáltatásokról szóló, 2006. december 12-i 2006/123/EK európai parlamenti és tanácsi irányelv 6–8. cikkeinek való megfelelést szolgálja."

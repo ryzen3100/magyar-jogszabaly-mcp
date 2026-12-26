@@ -9,192 +9,224 @@
   "provisions": [
     {
       "provision_ref": "s1",
+      "heading": "1. Általános rendelkezések",
       "section": "1",
       "title": "1. §",
       "content": "1. § (1) E rendelet hatálya a) az elektronikus hírközlési szolgáltatóra (a továbbiakban: szolgáltató); b) a számhasználóra, valamint c) a páneurópai vasúti digitális nyalábolt rendszer (a továbbiakban: GSM-R rendszer) működtetésére és a szolgáltatás nyújtására a Kormány által kijelölt vállalkozásra terjed ki. (2) E rendeletet a kormányzati célú hírközlési szolgáltatóra és hálózatra, valamint az ilyen szolgáltató által végzett elektronikus hírközlési tevékenységre – figyelemmel az elektronikus hírközlésről szóló 2003. évi C. törvény (a továbbiakban: Eht.) 1. § (2) bekezdésére – a kormányzati célú hálózatokról szóló kormányrendeletben foglalt eltérésekkel kell alkalmazni."
     },
     {
       "provision_ref": "s2",
+      "heading": "1. Általános rendelkezések",
       "section": "2",
       "title": "2. §",
       "content": "2. § (1) A számfüggő elektronikus hírközlési szolgáltatások számozási tervét és az azonosítóikkal való gazdálkodás rendjére vonatkozó különös szabályokat az 1. melléklet tartalmazza. (2) A nemzetközi mobil előfizetői azonosítókat és az azonosítókkal való gazdálkodás rendjére vonatkozó különös szabályokat a 2. melléklet tartalmazza. (3) A jelzéspont kódok felosztását és a kódokkal való gazdálkodás rendjére vonatkozó különös szabályokat a 3. melléklet tartalmazza."
     },
     {
       "provision_ref": "s3",
+      "heading": "1. Általános rendelkezések",
       "section": "3",
       "title": "3. §",
       "content": "3. § E rendelet alkalmazásában 1. aktuális szolgáltató: az a szolgáltató, amely kijelölés vagy számhordozás folytán az azonosító használatára jogosult; 2. azonosítóátadás: szolgáltatásátadáshoz vagy számhasználó szolgáltatóváltásához kapcsolódó azonosítók kijelölésének hatóság általi visszavonása egyik szolgáltatótól és egyidejű kijelölése egy másik szolgáltatónak; 3. azonosítóengedélyezési eljárás: azonosítólekötés, azonosítókijelölés, azonosítóvisszavonás, számmezőátadás és azonosítóátadás iránti eljárás; 4. emelt díjas, díjkorlátmentes szolgáltatás: olyan emelt díjas szolgáltatás, amellyel nem érhető el felnőtt tartalom; 5. emelt díjas, díjkorlátos szolgáltatás: olyan emelt díjas szolgáltatás, amellyel nem érhető el felnőtt tartalom, valamint a szolgáltatás igénybevételének díja nem haladja meg a hatóság internetes honlapján közzétett díjat; 6. emelt díjas felnőtt szolgáltatás: olyan emelt díjas szolgáltatás, amely felnőtt tartalom elérését teszi lehetővé; 7. emelt díjas szolgáltatás: olyan szolgáltatás, amely a beszédcélú elektronikus hírközlő hálózatból értéknövelt – különösen információt, tartalmat, kényelmi funkciót nyújtó – szolgáltatások elérését teszi lehetővé emelt díjas indított hívás, vagy emelt díjas indított, vagy fogadott üzenetek útján, és az emelt díjas szolgáltatás igénybevételének díja magában foglalja az értéknövelt szolgáltatás díját is; 8. egyedi azonosító: olyan azonosító, amely egyértelműen meghatározza az igénybe venni kívánt szolgáltatást vagy hálózatot, illetve annak egy elemét; 9. felnőtt tartalom: olyan tartalom, amely alkalmas a kiskorúak fizikai, szellemi vagy erkölcsi fejlődésének kedvezőtlen befolyásolására, különösen azáltal, hogy meghatározó eleme az erőszak, illetve a szexualitás közvetlen, naturális ábrázolása; 10. hatóság: aNemzeti Média- és Hírközlési Hatóság Hivatala; 11. kijelölés: egyedi azonosító vagy számmező használatának hatóság általi engedélyezése; 12. kijelölési engedély jogosultja: az a szolgáltató, amely számára a hatóság a számmezőt, illetve egyedi azonosítót kijelölte; 13. lekötés: számmező lefoglalásának hatóság általi engedélyezése a számmező használati jogának későbbi időpontban történő megszerzése céljából; 14. nemzeti számozási terv: a nemzetközi számozási tervben meghatározott struktúrájú, Magyarország országkódjához tartozó belföldi számok, valamint az ettől eltérő struktúrájú rövid számok felosztása, felépítése és használati feltételei; 15. nemzetközi számozási terv: a Nemzetközi Távközlési Egyesület ITU-T E.164 Ajánlása; 16. nomadikus telefonszolgáltatás: olyan telefonszolgáltatás, amely a hívások kezdeményezése és fogadása céljából a nyilvános elektronikus hírközlő hálózatok tetszőleges, az alkalmazott technológiától független IP-alapú adatátvitelt biztosító előfizetői hozzáférési pontján elérhető, azáltal, hogy a szolgáltatáshoz való hozzáférés nincs egy adott előfizetői hozzáférési ponthoz vagy eszközhöz rendelve; 17. számátadási időablak: a szolgáltatóváltás és számhordozás részletes szabályairól szóló NMHH rendelet szerinti fogalom; 18. számhasználati jogviszony: az aktuális szolgáltató és a számhasználó közötti számhasználati szerződés alapján létrejött jogviszony, amelynek célja, hogy a számhasználó e jogviszony tárgyát képező azonosítón az 1. melléklet 2.5., 2.7–2.9., 3.3–3.4., 3.6–3.10. pontja szerinti szolgáltatást nyújtson; 19. számhasználó: az azonosítót használó természetes vagy jogi személy, vagy egyéb szervezet, amelyet az azonosító használatára az aktuális szolgáltató a közöttük fennálló számhasználati jogviszony alapján feljogosított; 20. számmező: a számozási tartományból kijelölhető, leköthető legkisebb egység, amelyet a kezdőszáma és a számjegyeinek száma határoz meg; 21. számmezőátadás: számmező kijelölésének hatóság általi visszavonása az egyik szolgáltatótól és egyidejű kijelölése egy másik szolgáltatónak; 22. számozási tartomány: egy adott körzetszámhoz, vagy szolgáltatás- vagy hálózatkijelölő számhoz tartozó, meghatározott célra kijelölhető előfizetői számok összessége; 23. szolgáltatásátadás: elektronikus hírközlési tevékenység végzése feltételeinek a szolgáltató által más szolgáltató részére történő átruházása; 24. visszavonás: lekötés vagy kijelölés hatóság általi megszüntetése."
     },
     {
       "provision_ref": "s4",
+      "heading": "2. Azonosítónyilvántartás",
       "section": "4",
       "title": "4. §",
       "content": "4. § (1) A hatóság az azonosítógazdálkodás körébe tartozó azonosítókról az internetes oldalán elérhető, közhiteles hatósági nyilvántartást vezet (a továbbiakban: azonosítónyilvántartás). (2) Az azonosítónyilvántartás tartalmazza: a) az azonosítókat az állapotuk (3) bekezdés szerinti megjelölésével; b) a kérelmező, illetve jogosult szolgáltató nevét (cégnevét) és c) az engedélyek iktatószámát és az érvényességükre vonatkozó adatokat. (3) Az azonosító állapota a következő lehet: a) szabad, a b)–k) pontban foglalt eseteken kívül; b) lekötésre kért, a lekötés iránti kérelem hatósághoz történő beérkezésétől az eljárást lezáró hatósági döntés véglegessé válásáig; c) lekötött, a lekötésről hozott hatósági határozat véglegessé válásától számított egy évig vagy ezt megelőzően ca) a lekötés megszüntetése tárgyában hozott hatósági határozat véglegessé válásáig vagy cb) a kijelölés iránti kérelem hatósághoz történő beérkezéséig; d) kijelölésre kért, a kijelölés iránti kérelem hatósághoz történő beérkezésétől az eljárást lezáró hatósági döntés véglegessé válásáig, vagy – a 9. § (2) bekezdés c) pontja szerinti időpontot tartalmazó kérelem esetén – az azonosítóhasználat engedélyezett időtartamának kezdetéig; e) kijelölt, az azonosítóhasználat engedélyezett időtartama alatt; f) számmezőátadás alatt, a számmezőátadás tárgyában hozott hatósági határozat véglegessé válásától annak végrehajtására meghatározott számátadási időablak időpontjáig, az azonosítónyilvántartásban az átadó szolgáltató megjelölésével; g) számmezőátvétel alatt, a számmezőátadás tárgyában hozott hatósági határozat véglegessé válásától annak végrehajtására meghatározott számátadási időablak időpontjáig, az azonosítónyilvántartásban az átvevő szolgáltató megjelölésével; h) azonosítóátadás alatt, az azonosítóátadás tárgyában hozott hatósági határozat véglegessé válásától az átadásra meghatározott napig, az azonosítónyilvántartásban az átadó szolgáltató megjelölésével; i) azonosítóátvétel alatt, az azonosítóátadás tárgyában hozott hatósági határozat véglegessé válásától az átadásra meghatározott napig, az azonosítónyilvántartásban az átvevő szolgáltató megjelölésével; j) pihentetett, az azonosítóhasználat engedélyezett időtartamának lejártától számított 6 hónapig vagy k) zárolt, ha az azonosítóra lekötési és kijelölési engedély nem adható."
     },
     {
       "provision_ref": "s5",
+      "heading": "3. Az azonosítógazdálkodással kapcsolatos hatósági eljárások közös szabályai",
       "section": "5",
       "title": "5. §",
       "content": "5. § (1) Egy azonosítóengedélyezési eljárásban többféle azonosító lekötése, kijelölése, visszavonása vagy átadása is kérelmezhető. (2) A szolgáltató kérelmére induló azonosítóengedélyezési eljárásokat a hatóság a kérelmek beérkezésének sorrendjében folytatja le. (3) Az azonosítóengedélyezési eljárások ügyintézési határideje – ide nem értve az egyeztetést igénylő és a több szolgáltatót érintő ügyeket – 21 nap. (4) A kérelmezőnek – nem elektronikus úton történő kapcsolattartás esetén – magyarországi kézbesítési címet kell megadnia. (5) A hatóság elutasítja azon szolgáltató lekötési, kijelölési, valamint – azonosító átvételére irányuló – számmezőátadási és azonosítóátadási kérelmét, amely azonosítót engedély nélkül vagy az engedélytől eltérő módon használ, vagy az azonosító használati díj megfizetésére vonatkozó kötelezettségét nem teljesíti az Eht.-ban meghatározott határidőn belül, vagy a 21. § (6) bekezdésében meghatározott együttműködési kötelezettségének az ott foglalt határidőre nem tesz eleget."
     },
     {
       "provision_ref": "s6",
+      "heading": "4. Lekötés",
       "section": "6",
       "title": "6. §",
       "content": "6. § (1) A lekötésről a hatóság kérelemre induló hatósági eljárásban dönt. Lekötés iránti kérelem az 1. melléklet 2.2–2.4. és 2.7–2.9. pontjában meghatározott számozási tartományokban lévő szabad vagy pihentetett állapotú számmezőre vonatkozóan nyújtható be. (2) A lekötés iránti kérelemnek tartalmaznia kell: a) a kérelmező nevét (cégnevét), címét (székhelyét) és b) a számmező megjelölését, használatának célját. (3) A lekötés iránti kérelemhez csatolni kell az 1. melléklet 2. pontjában meghatározott egyes azonosítók esetében az azonosító használatbavételéhez szükséges nyilatkozatokat."
     },
     {
       "provision_ref": "s7",
+      "heading": "4. Lekötés",
       "section": "7",
       "title": "7. §",
       "content": "7. § A lekötés engedélyezése esetén a határozat tartalmazza: a) a lekötési engedély jogosultjának nevét (cégnevét), címét (székhelyét); b) a lekötött számmezőt; c) a szolgáltatás meghatározását, amelynek nyújtása céljából a számmezőt lekötötték; d) a lekötés időtartamát és e) a lekötött számmező után fizetendő lekötési díj összegét."
     },
     {
       "provision_ref": "s8",
+      "heading": "4. Lekötés",
       "section": "8",
       "title": "8. §",
       "content": "8. § A lekötési engedély jogosultjának jogutódlással történő megszűnése esetében a hatóság hatósági ellenőrzési eljárás keretében vizsgálja, hogy a jogutód megfelel-e az azonosító lekötéséhez szükséges feltételeknek, és ha megfelel, akkor a jogutódlásban érintett azonosítók lekötési engedélyét a jogutód szolgáltató részére – annak erre vonatkozóan tett nyilatkozata alapján – az azonosítónyilvántartásban átvezeti. Ha a jogutód nem felel meg az azonosító lekötéséhez szükséges feltételeknek, és e feltételeket a hatóság felhívását követően sem teljesíti, a hatóság visszavonás iránti eljárás keretében az azonosító lekötését megszünteti."
     },
     {
       "provision_ref": "s9",
+      "heading": "5. Kijelölés",
       "section": "9",
       "title": "9. §",
       "content": "9. § (1) A kijelölésről a hatóság kérelemre induló hatósági eljárásban dönt. Kijelölés iránti kérelem szabad vagy pihentetett állapotú, valamint a kérelmező részére lekötött azonosítóra vonatkozóan nyújtható be. (2) A kijelölés iránti kérelemnek tartalmaznia kell: a) a kérelmező nevét (cégnevét), címét (székhelyét); b) az azonosító megjelölését, a nyújtani kívánt szolgáltatás megnevezését, rövid leírását; c) az azonosítóhasználat időtartamának kezdetét, ha ez az időpont eltér a kijelölésről szóló hatósági határozat véglegessé válása napjától; valamint d) az azonosítóhasználat időtartamának végét, ha a kérelem határozott időre szóló engedélyezésre vonatkozik. (3) Az azonosító pihentetésének időtartama alatt benyújtásra kerülő kérelemhez – ideértve azt az esetet is, ha az azonosító a kérelmező részére le van kötve – csatolni kell a kérelmező nyilatkozatát, amely szerint tudomásul veszi, hogy az azonosító korábbi használatából eredően a számhasználatban zavarok merülhetnek fel. (4) A kijelölési kérelemhez az 1. és 2. mellékletben meghatározott egyes azonosítók esetében csatolni kell az ott meghatározott, azonosító kijelöléséhez szükséges nyilatkozatokat."
     },
     {
       "provision_ref": "s10",
+      "heading": "5. Kijelölés",
       "section": "10",
       "title": "10. §",
       "content": "10. § A kijelölésről szóló határozat tartalmazza: a) a kijelölési engedély jogosultjának nevét (cégnevét), címét (székhelyét); b) a kijelölt azonosítót; c) a szolgáltatás meghatározását, amelynek nyújtása céljából az azonosítót kijelölték, megjelölve a használat jogszabályban előírt feltételeit; d) a kijelölés időtartamát és e) a kijelölt azonosító után fizetendő használati díj összegét."
     },
     {
       "provision_ref": "s11",
+      "heading": "5. Kijelölés",
       "section": "11",
       "title": "11. §",
       "content": "11. § (1) A használati jogosultság határozatlan vagy határozott időtartamra szól. A határozatlan időre szóló jogosultság visszavonással szűnik meg. A határozott időtartamra szóló jogosultság a kijelölési engedélyben megjelölt időpontban visszavonás nélkül megszűnik. (2) A kijelölési engedély jogosultjának jogutódlással történő megszűnése esetében a hatóság hatósági ellenőrzési eljárás keretében vizsgálja, hogy a jogutód megfelel-e az azonosító kijelöléséhez szükséges feltételeknek, és ha megfelel – valamint a jogutód nyilatkozik arról, hogy azt kéri –, a jogutódlásban érintett azonosítók kijelölését a jogutód szolgáltató részére az azonosítónyilvántartásban átvezeti. Ha a jogutód nem felel meg az azonosító kijelöléséhez szükséges feltételeknek, és e feltételeket a hatóság felhívását követően sem teljesíti, a hatóság visszavonás iránti eljárás keretében az azonosító kijelölését megszünteti."
     },
     {
       "provision_ref": "s12",
+      "heading": "6. Visszavonás",
       "section": "12",
       "title": "12. §",
       "content": "12. § (1) A visszavonásról a hatóság kérelemre vagy hivatalból induló hatósági eljárásban dönt. (2) Kijelölt azonosító vonatkozásában visszavonás akkor kérhető, ha a kérelemben megjelölt azonosítóhoz nem kapcsolódik szolgáltatás és – hordozható számok esetén – a számmező nem tartalmaz hordozott számot. (3) A visszavonás iránti kérelemnek tartalmaznia kell: a) a kérelmező nevét (cégnevét), címét (székhelyét); b) az azonosító megjelölését; és c) meghatározott időpontra történő visszavonási kérelem esetén a lekötés vagy kijelölés megszüntetésének időpontját."
     },
     {
       "provision_ref": "s13",
+      "heading": "6. Visszavonás",
       "section": "13",
       "title": "13. §",
       "content": "13. § (1) A hatóság a lekötést hivatalból szünteti meg, ha a) jogszabály rendelkezése ezt szükségessé teszi; b) a lekötési engedélyt a szolgáltató a kérelmében közölt valótlan vagy megtévesztő adatok alapján kapta meg; c) a lekötés jogcíméül szolgáló elektronikus hírközlési szolgáltatás vagy tevékenység végzése megszűnik; d) a jogosult szolgáltató jogutód nélkül megszűnik; vagy e) a lekötés időtartama alatt vállalt nemzetközi kötelezettség miatt a lekötött azonosító használata nem engedélyezhető. (2) A számmező lekötését megszüntető határozat véglegessé válásának időpontjától a számmező szabad állapotúnak, pihentetett számmezőre vonatkozó lekötés megszüntetése esetén a pihentetési határidőig pihentetett állapotúnak minősül."
     },
     {
       "provision_ref": "s14",
+      "heading": "6. Visszavonás",
       "section": "14",
       "title": "14. §",
       "content": "14. § (1) A hatóság a kijelölést – a hordozott számot tartalmazó számmező kivételével – hivatalból szünteti meg, ha a) jogszabály rendelkezése ezt szükségessé teszi; b) a hatóság megállapította, hogy a szolgáltató a kijelölési engedély véglegessé válását követő 90 napon belül az azonosító tényleges használatát nem kezdte meg, vagy ha az azonosító használata 6 hónapon túl szünetel; c) a kijelölési engedélyt a szolgáltató a kérelmében közölt valótlan vagy megtévesztő adatok alapján kapta meg; d) nemzetközi kötelezettségek miatt a továbbiakban az azonosító a kijelölt célra már nem használható; e) a kijelölés jogcíméül szolgáló elektronikus hírközlési szolgáltatás vagy tevékenység végzése megszűnik; vagy f) a jogosult szolgáltató jogutód nélkül megszűnik. (2) Ha jogszabály módosítása a kijelölés megszüntetését teszi szükségessé, a kijelölési engedély jogosultja részére elegendő számú, a használati célnak megfelelő azonosítót kell kijelölni azonosítócsere keretében."
     },
     {
       "provision_ref": "s15",
+      "heading": "6. Visszavonás",
       "section": "15",
       "title": "15. §",
       "content": "15. § A visszavonás tárgyában hozott határozat tartalmazza: a) a megszüntetett lekötés vagy kijelölés jogosultjának nevét (cégnevét), címét (székhelyét); b) a visszavont azonosítót; c) a visszavonás időpontját; d) kijelölés megszüntetése esetén a megszűnt díjfizetési kötelezettség mértékét és a fizetési kötelezettség megszűnésének kezdetét; és e) az azonosító pihentetése esetén a pihentetési időszakot."
     },
     {
       "provision_ref": "s16",
+      "heading": "7. Számmezőátadás",
       "section": "16",
       "title": "16. §",
       "content": "16. § (1) A számmezőátadásról a hatóság kérelemre vagy hivatalból induló hatósági eljárásban dönt. (2) A kijelölési engedély jogosultja a számmező átadását olyan – hordozott számokat tartalmazó – számmező esetén kérelmezheti, amelyben lévő számok egyikén sem nyújt előfizetői szolgáltatást. A hatóság a számmezőt – a szolgáltatók eltérő megállapodása hiányában – annak a szolgáltatónak jelöli ki, amely a számmezőben a legtöbb hordozott számmal rendelkezik, és amelynek esetében nem állnak fenn az 5. § (5) bekezdése szerinti elutasítási okok. (3) Az átvevő szolgáltató megállapításához a számmezőben lévő hordozott számokat a hatóság az eljárás megindításának időpontja szerint veszi figyelembe. Ha a számmezőben a legtöbb hordozott számmal több szolgáltató rendelkezik, a hatóság ezen szolgáltatók közül annak a szolgáltatónak adja át a számmezőt, amely a hordozható számok tartományában – a kijelölt számmezők és a hordozott számok figyelembevételével – a legtöbb szám használati jogával rendelkezik. (4) A számmezőátadás két szolgáltató megállapodása esetén is kérhető. Ez esetben az a szolgáltató nyújtja be a kérelmet, amely a számmezőt át kívánja venni. (5) A számmezőátadás iránti kérelemnek tartalmaznia kell a) a kérelmező nevét (cégnevét), címét (székhelyét) és b) a számmező megjelölését. (6) A (4) bekezdés szerinti esetben a számmezőátadás iránti kérelemhez csatolni kell az átadó szolgáltató hozzájárulását tartalmazó nyilatkozatot."
     },
     {
       "provision_ref": "s17",
+      "heading": "7. Számmezőátadás",
       "section": "17",
       "title": "17. §",
       "content": "17. § (1) A számmezőátadás iránti eljárás hivatalból indul a 14. § (1) bekezdése szerinti esetekben az olyan számmező tekintetében, amelyben lévő egyes hordozott számokon valamely más szolgáltató szolgáltatást nyújt. (2) A hatóság a számmezőt – eltérő megállapodás hiányában – annak a szolgáltatónak adja át, amelynél az adott számmezőből a legtöbb hordozott szám van, és amelynek esetében nem állnak fenn az 5. § (5) bekezdése szerinti elutasítási okok. A hatóság az átvevő szolgáltató megállapításánál a 16. § (3) bekezdése szerint jár el. (3) A hatóság hivatalból indíthat számmezőátadást olyan számmező esetében, amelyből az egy adott szolgáltatóhoz hordozott számok mennyisége meghaladja a számmezőben lévő számok 50%-át. A hatóság a számmezőt annak a szolgáltatónak adja át, amelynél a hordozott számok mennyisége meghaladja a számmezőben lévő számok 50%-át."
     },
     {
       "provision_ref": "s18",
+      "heading": "7. Számmezőátadás",
       "section": "18",
       "title": "18. §",
       "content": "18. § A számmezőátadás időpontja a számmezőátadásban közvetlenül érintett szolgáltatókkal előre egyeztetett számátadási időablak kezdő időpontja, amely időablakban a számmezőben lévő számok irányítási adatai a szolgáltatóváltás és számhordozás részletes szabályairól szóló NMHH rendeletben foglaltak alapján módosulnak."
     },
     {
       "provision_ref": "s19",
+      "heading": "7. Számmezőátadás",
       "section": "19",
       "title": "19. §",
       "content": "19. § (1) A számmezőátadás engedélyezése tárgyában hozott határozat tartalmazza: a) a számmezőt átvevő szolgáltató nevét (cégnevét), címét (székhelyét); b) a számmezőt átadó szolgáltató nevét (cégnevét), címét (székhelyét); c) az átadott számmezőt; d) a szolgáltatás meghatározását, amelynek nyújtása céljából a számmezőt átadták; e) a számmezőátadás időpontját; f) az átadott számmező használatára vonatkozó engedély időtartamát és g) a megszűnt díjfizetési kötelezettség mértékét és az átadott számmező után fizetendő használati díj összegét. (2) A hatóság – a személyes adatok és az eljárásban zártan kezelt adatok kivételével – tájékoztatást tesz közzé az internetes honlapján a) a számmezőátadás tárgyában hozott elsőfokú határozatáról a határozat ügyfelekkel történő közlése iránti intézkedés napján, b) az elsőfokú határozat véglegessé válását érintő körülményről e körülmény felmerülését követő munkanapon, valamint c) a véglegessé vált határozat végrehajtására halasztó hatállyal bíró vagy azt kizáró körülményről e körülmény felmerülése napján. (3) Számmezőátadás esetén a számmezőt átadó szolgáltató tájékoztatja a számmezőt átvevő szolgáltatót a számmezőben lévő számok használatára vonatkozó, 21. § (4) és (5) bekezdése szerinti korlátozásokkal kapcsolatos adatokról."
     },
     {
       "provision_ref": "s20",
+      "heading": "8. Azonosítóátadás",
       "section": "20",
       "title": "20. §",
       "content": "20. § (1) Az azonosítóátadásról a hatóság kérelemre induló hatósági eljárásban dönt. (2) Azonosítóátadás olyan szolgáltatásátadás esetén kérhető, amelyet a hatóság a szolgáltatókról vezetett nyilvántartásába bejegyzett. Az azonosítóátadást az átvevő szolgáltató kezdeményezheti, legkésőbb a szolgáltatásátadás bejegyzését követő 30 napon belül. (3) Azonosítóátadás kérelmezhető az 1. melléklet 2.5. és 2.7. pontjában meghatározott üzleti hálózati és gépek közötti szolgáltatás nyújtására használt átviteli szolgáltatás számmezőre, valamint az 1. melléklet 3.8. pontjában meghatározott díjmentes rövid számra, ha a számhasználó az azonosító megtartásával szolgáltatót változtat. Az azonosítóátadást a számhasználó megbízása alapján az átvevő szolgáltató az átadó szolgáltató hozzájárulásával kérelmezheti a hatóságtól. (4) Az azonosítóátadás iránti kérelemnek tartalmaznia kell: a) a kérelmező nevét (cégnevét), címét (székhelyét); b) az átadó szolgáltató nevét (cégnevét), címét (székhelyét) és c) az azonosító megjelölését; (5) A (3) bekezdés szerinti esetben az azonosítóátadás iránti kérelemhez csatolni kell az átadó szolgáltató hozzájárulását tartalmazó nyilatkozatot. (6) A hatóság a kérelemben felsorolt kijelölt azonosítókat – az érintett szolgáltatókkal egyeztetett átadási időpontban – visszavonja és ezzel egyidejűleg a szolgáltatást átvevő szolgáltató részére kijelöli. (7) Ha az átadás a hordozható számok tartományában lévő számmezőt is érint, az eljárás során a 18. §-t, valamint a 19. § (2) és (3) bekezdését is alkalmazni kell. Az azonosítóátadás nem érinti a számmezőből az átadásban nem érintett szolgáltatóhoz hordozott számokat. (8) Az azonosítóátadás engedélyezése tárgyában hozott határozat tartalmazza: a) az azonosítót átvevő szolgáltató nevét (cégnevét), címét (székhelyét); b) az azonosítót átadó szolgáltató nevét (cégnevét), címét (székhelyét); c) az átadott azonosítót; d) a szolgáltatás meghatározását, amelynek nyújtása céljából az azonosítót átadták; e) az azonosítóátadás időpontját; f) az átadott azonosító kijelölési engedélyének időtartamát és g) a megszűnt díjfizetési kötelezettség mértékét és az átadott azonosító után fizetendő használati díj összegét."
     },
     {
       "provision_ref": "s21",
+      "heading": "9. Az azonosítóhasználat általános szabályai",
       "section": "21",
       "title": "21. §",
       "content": "21. § (1) A lekötési vagy kijelölési engedély más szolgáltatónak nem engedhető át, ide értve a kiválással létrejövő jogi személyt is. (2) A kijelölt azonosítók tényleges használatát a kijelölési engedély jogosultja 90 napon belül köteles megkezdeni. (3) A kijelölési engedély jogosultja a számára kijelölt azonosító használatára – az elhordozott számok kivételével – az 1. mellékletben foglaltak szerint előfizetőt előfizetői jogviszony keretében vagy számhasználót számhasználati jogviszony keretében jogosíthat fel. (4) Az azonosító használatára az előfizetői vagy számhasználati szerződés megszűnését követő 6 hónapon belül előfizető vagy számhasználó csak kifejezett felhasználói igény alapján jogosítható fel. (5) Ha a számra utólagos számhordozás kérhető, az előfizetői vagy számhasználati szerződés megszűnését követő 31 napon belül csak a korábbi előfizető vagy számhasználó jogosítható fel annak használatára, kivéve, ha a korábbi előfizető vagy számhasználó e jogáról lemondott. (6) Az Eht. 91. § (1) és (2) bekezdésében meghatározott egységes azonosítóhasználat megvalósítása érdekében a szolgáltató a saját hálózatából biztosítja a hatóság által kijelölt azonosítók elérhetőségét az azonosítóhasználat kijelölés szerinti időtartamának kezdetétől számított 30 napon belül, illetve a hatóság által visszavont azonosítók elérhetőségének megszüntetését a kijelölés megszüntetésétől számított 30 napon belül. A számmezőátadás és azonosítóátadás miatt a hálózatban szükségessé váló módosításokat a szolgáltató az átadásra meghatározott számátadási időablakban, illetve napon hajtja végre."
     },
     {
       "provision_ref": "s22",
+      "heading": "10. Az azonosítógazdálkodás egyéb szabályai",
       "section": "22",
       "title": "22. §",
       "content": "22. § (1) A hatóság a belföldi számok számozási tartományaiban a kezdő számjeggyel meghatározott egyes résztartományokat – a hatékony azonosítógazdálkodás érdekében – zárolhatja. Ha a szabad állapotú számmezők aránya egy résztartomány 10%-a alá csökken, a hatóság megnyit egy zárolt résztartományt és a változást internetes honlapján az azonosítónyilvántartásban közzéteszi. (2) A hatóság visszavonás után – a felhasználók védelmének érdekében – legfeljebb egy évre zárolhatja azon rövid számot, amelynek újbóli kijelölése a felhasználók részére hátrányos, megtévesztő, vagy nagyszámú téves hívást eredményezne. A zárolás ismételten is elrendelhető, ha annak e bekezdés szerinti feltételei továbbra is fennállnak. (3) A hatóság tesztelés céljára – az érdekeltekkel történő egyeztetést követően – legfeljebb 6 hónap időtartamra ideiglenes engedéllyel az 1. és 2. mellékletben foglaltaktól eltérő azonosítókat jelölhet ki."
     },
     {
       "provision_ref": "s23",
+      "heading": "10. Az azonosítógazdálkodás egyéb szabályai",
       "section": "23",
       "title": "23. §",
       "content": "23. § (1) A hatóság internetes honlapján közzéteszi: a) a segélykérő számokat és használatuk feltételeit; b) az egyes, 116 kezdőszámú harmonizált közérdekű szolgáltatások harmonizált számai – jogszabályon és az Európai Unió általános hatályú, közvetlenül alkalmazandó kötelező jogi aktusán alapuló – használatának és kijelölésének feltételeit, az egyes számokhoz tartozó szervezet nevét, legfontosabb adatait és honlapjának elérhetőségét; c) az egyes, 135 és 136 kezdőszámú adománygyűjtő számokat és az adott számhoz tartozó adománygyűjtő szervezet, illetve adománygyűjtést közvetítő szervezet nevét, legfontosabb adatait és honlapjának elérhetőségét; d) az egyes, 137 kezdőszámú lelki segítő és támogató számokat és az adott számhoz tartozó szervezet nevét, legfontosabb adatait és honlapjának elérhetőségét és e) a 18 kezdőszámú közérdekű tájékoztató és támogató szolgáltatások számait, a számokon nyújtott szolgáltatásokat és használatuk jogszabályon alapuló feltételeit. (2) A hatóság internetes honlapján közzéteszi az 1. melléklet 2.1.3. pontjában felsorolt földrajzi számozási területekhez tartozó települések listáját. (3) A hatóság a szolgáltatókkal egyeztetve legalább 3 évenként felülvizsgálja, és internetes honlapján közzéteszi: a) a 135, illetve 136 kezdőszámú számtartományokban a szolgáltató által a hívott adománygyűjtő szervezetek felé elszámolható legmagasabb hívásköltséget; b) a 116, valamint a 137 kezdőszámú számtartományban a szolgáltató által a hívott szervezetek felé elszámolható legmagasabb hívásköltséget és c) az emelt díjas, díjkorlátos szolgáltatásra vonatkozó díjkorlátot, amely a szolgáltatás igénybevétele esetén az igénybevevő által fizetendő legmagasabb díj. (4) A hatóság az internetes honlapján közzéteszi az 1. melléklet 2.3.3. pontja szerint a mobil számozási tartományokhoz vagy résztartományokhoz rendelt szolgáltatók listáját."
     },
     {
       "provision_ref": "s24",
+      "heading": "10. Az azonosítógazdálkodás egyéb szabályai",
       "section": "24",
       "title": "24. §",
       "content": "24. § A hatóság ellátja az azonosítógazdálkodáshoz kapcsolódó nemzetközi kötelezettségekből származó feladatokat, így különösen: a) értesíti az érintett nemzetközi szervezeteket az azonosítókkal kapcsolatos jogszabályok módosításáról, ha a változás a nemzetközi kötelezettséget érinti; b) együttműködik az Európai Unió tagállamaival az azonosító felosztási terveknek az európai harmonizált közérdekű szolgáltatások bevezetéséhez szükséges harmonizációja tekintetében, a hazai használók körében irányítja az Európai Bizottság által e tárgyban előírt műszaki felkészülési feladatok végrehajtását és ellátja az európai harmonizált közérdekű szolgáltatások harmonizált számainak bevezetésével kapcsolatban az Európai Bizottság vonatkozó határozatai által a tagállamoknak vagy a nemzeti szabályozó hatóságnak címzett nemzeti azonosító gazdálkodási feladatokat; és c) együttműködik az Európai Unió tagállamaival az azonosítókra vonatkozó nemzetközi előírások ügyében döntéshozó nemzetközi szervezetekben és más fórumokon képviselni kívánt egyeztetett álláspont kialakításában."
     },
     {
       "provision_ref": "s25",
+      "heading": "11. Hívó azonosító",
       "section": "25",
       "title": "25. §",
       "content": "25. § (1) Számfüggő elektronikus hírközlési szolgáltatások igénybevétele során, a szolgáltatás igénybevételét kezdeményező azonosítására szolgáló hívó azonosító (a továbbiakban: hívó azonosító) csak a nemzetközi és nemzeti számozási tervben meghatározott módon és formátumban alkalmazható. Számfüggő elektronikus hírközlési szolgáltatások igénybevétele során a hívás és üzenetküldés kezdeményezésekor a hívó azonosítójaként a számjegyeken és a + karakteren kívül más karakter nem használható. (2) A hívó szolgáltatója felelős a hívás felépítése során a hálózat által ellenőrzött hívó azonosító alkalmazhatóságáért, a szám kijelölt állapotáért, számozási tervnek megfelelő formátumáért és tárcsázhatóságáért. (3) A hívó szolgáltatója a hívóval kötött megállapodás szerint a hívás és üzenetküldés kezdeményezésekor – a (4) bekezdésben foglalt kivétellel – a hívó azonosítójaként azt az SHS = 80 díjmentes számot, valamint 14cd(e) és 12cd rövid számot is alkalmazhatja, amely használatára a hívó jogosultságot szerzett. A hívó szolgáltatója felelős a hívó jogosultságának ellenőrzéséért. (4) A jogszabályban meghatározott – az állam működése, a lakosság ellátása szempontjából kiemelten fontos – létesítmények, valamint a segélyhívó szolgálatok hívószámaira, beleértve a „112” egységes európai segélyhívószámra irányuló hívások esetén a hálózat által ellenőrzött hívó azonosító alkalmazandó. (5) Hívó azonosítóként emelt díjas szolgáltatás szám nem alkalmazható."
     },
     {
       "provision_ref": "s26",
+      "heading": "12. Tárcsázási terv",
       "section": "26",
       "title": "26. §",
       "content": "26. § (1) A számfüggő elektronikus hírközlési szolgáltatások felhasználói és előfizetői hozzáférési pontjai felé kezdeményezett kommunikációban az 1. mellékletben meghatározott nemzetközi, belföldi és rövid számok, valamint előtétek alkalmazhatók. Az előtét nem része a hívószámnak, egy híváson belül több előtét is alkalmazható. Az előtétek kijelölés nélkül használhatók. (2) A nyilvános elektronikus hírközlési szolgáltatáshoz kapcsolódó adatvédelmi és titoktartási kötelezettségre, az adatkezelés és a titokvédelem különleges feltételeire, a hálózatok és a szolgáltatások biztonságára és integritására, a forgalmi és számlázási adatok kezelésére, valamint az azonosítókijelzésre és hívásátirányításra vonatkozó szabályokról szóló NMHH rendeletben előírt hívószámkijelzés engedélyezés és letiltás kiegészítő szolgáltatások igénybevételét olyan végberendezésről, olyan rendszerekben, amelyekben más szabványos megoldás nem alkalmazható, előtétekkel kell biztosítani. A hívószámkijelzés hívásonkénti engedélyezése előtét (130) alkalmazása esetén az előfizető az adott hívásra vonatkozóan feloldhatja az egyébként letiltott hívószámkijelzést. A hívószámkijelzés hívásonkénti letiltása előtét (131) alkalmazása esetén az előfizető az adott hívásra vonatkozóan letilthatja az egyébként engedélyezett hívószámkijelzést. Az előtétet a tárcsázási folyamat elején kell tárcsázni. (3) A nemzetközi számformátummal kezdeményezett kommunikációt nemzetközi előtéttel (00), a belföldi számformátumban megadott számot belföldi előtéttel (06) kell jelezni. A 00 nemzetközi előtét megjelenítésére megengedett a + karakter használata. (4) Nemzetközi hívás esetén kizárólag a nemzetközi számformátum alkalmazható. A nemzetközi hívás tárcsázási folyamata: a) 00 – nemzetközi szám vagy b) + – nemzetközi szám, ahol a nemzetközi szám első számjegyei az országkódot határozzák meg. (5) Belföldi hívás esetén a belföldi számok hívása belföldi és nemzetközi számformátummal is megengedett. A belföldi hívás tárcsázási folyamata: a) 06 – belföldi szám vagy b) 00 – 36 – belföldi szám vagy c) + – 36 – belföldi szám, ahol 36 Magyarország országkódja, és a belföldi szám első számjegyei a körzetszámot vagy a szolgáltatás- vagy hálózatkijelölő számot (SHS) határozzák meg. (6) Nemzetközi barangolás esetén a belföldi számok hívásánál csak az (5) bekezdés b) és c) pontja szerinti nemzetközi számformátum alkalmazható. (7) A földrajzi számozási területen belüli, azonos körzetszámmal rendelkező előfizetői hozzáférési pontok közötti hívás esetén megengedett az előfizetői szám formátumú tárcsázás is, belföldi előtét és körzetszám nélkül. A helyi hívás tárcsázási folyamata: előfizetői szám. (8) Az 1. melléklet 3. pontjában meghatározott rövid számok hívása belföldi hálózatból kezdeményezhető, rövid szám formátumban, előtét, valamint körzetszám és SHS nélkül. A rövid szám tárcsázási folyamata: rövid szám. (9) A számfüggő elektronikus hírközlési szolgáltatások igénybevételénél hívás, üzenetküldés és más kommunikáció kezdeményezésére a számjegyeken és a + karakteren kívül más karakter nem használható."
     },
     {
       "provision_ref": "s27",
+      "heading": "13. Záró rendelkezések",
       "section": "27",
       "title": "27. §",
       "content": "27. § (1) Ez a rendelet – a (2) és (3) bekezdésben foglalt kivétellel – 2020. december 21-én lép hatályba. (2) A 31. § (2) és (3) bekezdése 2022. január 1-jén lép hatályba. (3) A 31. § (4) bekezdése és az 1. melléklet 2.3.5. pontja 2025. december 31-én lép hatályba."
     },
     {
       "provision_ref": "s28",
+      "heading": "13. Záró rendelkezések",
       "section": "28",
       "title": "28. §",
       "content": "28. § A 21. § (5) bekezdését 2021. június 30. napjától kell alkalmazni."
     },
     {
       "provision_ref": "s29",
+      "heading": "13. Záró rendelkezések",
       "section": "29",
       "title": "29. §",
       "content": "29. § (1) A hatóság e rendelet hatálybalépését követő 90 napon belül a mobilszámok – SHS = 20, 30, 31, 50, 70 számozási tartományban – használatára vonatkozóan korábban a kizárólag mobilinternet hozzáférési szolgáltatásra kiadott kijelölési engedélyt elsőfokú eljárásban hivatalból módosítja, annak érdekében, hogy az azonosító további használata megfeleljen az e rendeletben foglalt feltételeknek. (2) A hatóság a kijelölt hívószámkijelzés hívásonkénti engedélyezése előtét (130), valamint a hívószámkijelzés hívásonkénti letiltása előtét (131) használatára vonatkozó engedélyeket 2021. március 31-i hatállyal visszavonja. (3) A hatóság e rendelet hatálybalépését követő 6 hónapon belül az SHS = 71 számozási tartományban gépek közötti szolgáltatás nyújtására kiadott kijelölési engedélyt elsőfokú eljárásban hivatalból módosítja, ha az azonosító további használata megfelel az e rendeletben foglalt feltételeknek, vagy visszavonja, ha az azonosító további használata nem felel meg az e rendeletben foglalt feltételeknek. (4) E rendelet hatálybalépését követő 5. napon az SHS = 51 számozási tartományt – a kijelölt számmezők kivételével – a hatóság zárolja. (5) A hatóság az SHS = 51 számozási tartományban kijelölt számmezők használatára vonatkozóan kiadott engedélyeket 2021. december 31-i hatállyal visszavonja. (6) A hatóság az egyes azonosítógazdálkodási tárgyú NMHH rendeletek módosításáról szóló 3/2025. (III. 11.) NMHH rendelet hatálybalépését követő 6 hónapon belül az SHS=71 számozási tartományban a gépek közötti szolgáltatás nyújtására használt átviteli szolgáltatás nyújtására kiadott kijelölési engedélyt hivatalból módosítja, ha az azonosító további használata megfelel az e rendeletben foglalt feltételeknek, vagy visszavonja, ha az azonosító további használata nem felel meg az e rendeletben foglalt feltételeknek."
     },
     {
       "provision_ref": "s30",
+      "heading": "13. Záró rendelkezések",
       "section": "30",
       "title": "30. §",
       "content": "30. § Mobilszámon gépek közötti szolgáltatás nyújtására használt átviteli szolgáltatás a 2021. december 31-ig kiadott kijelölések esetében nyújtható."
     },
     {
       "provision_ref": "s31",
+      "heading": "13. Záró rendelkezések",
       "section": "31",
       "title": "31. §",
       "content": "31. § (1) (2) (3) (4)"
     },
     {
       "provision_ref": "s32",
+      "heading": "13. Záró rendelkezések",
       "section": "32",
       "title": "32. §",
       "content": "32. § E rendelet a) az Európai Elektronikus Hírközlési Kódex létrehozásáról szóló, 2018. december 11-i (EU) 2018/1972 európai parlamenti és tanácsi irányelv 13. cikk (1) bekezdésének, 19. cikk (1) bekezdésének 93., 94., 96. és 97. cikkének, b) a 116-os nemzeti számsík harmonizált közérdekű szolgáltatások harmonizált számai részére történő fenntartásáról szóló, 2007. február 15-i 2007/116/EK bizottsági határozatnak, c) a 2007/116/EK határozatnak a további, 116-tal kezdődő, fenntartott hívószámok bevezetése tekintetében történő módosításáról szóló, 2007. október 29-i 2007/698/EK bizottsági határozatnak, d) a 2007/116/EK határozatnak további, 116-tal kezdődő, fenntartott hívószámok bevezetése tekintetében történő módosításáról szóló, 2009. november 30-i 2009/884/EK bizottsági határozatnak való megfelelést szolgálja."
