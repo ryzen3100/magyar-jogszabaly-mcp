@@ -563,29 +563,61 @@ func ToMetadataOnlyAct(act ActIndexEntry) seed.DocumentSeed {
 	}
 }
 
-var deferredBlockStartPattern = regexp.MustCompile(`class="pH borderStart"\s*data-show-order="(\d+)"`)
-
 // deferredBlockClass marks a part of a long act that njt.hu loads on scroll.
 const deferredBlockClass = `class="pH borderStart"`
 
-// ExtractDeferredBlockStarts returns the sorted show-order values of the
-// deferred blocks in an act page.
-func ExtractDeferredBlockStarts(html string) []int {
-	var starts []int
-	for _, m := range deferredBlockStartPattern.FindAllStringSubmatch(html, -1) {
-		n, err := strconv.Atoi(m[1])
-		if err != nil {
-			continue
-		}
-		starts = append(starts, n)
-	}
-	slices.Sort(starts)
-	return starts
-}
+var (
+	deferredBlockPattern = regexp.MustCompile(
+		`class="pH borderStart"\s*data-show-order="(\d+)"(?:\s+data-last-show-order="(\d+)")?`)
+	// placeholderIDPattern matches the innermost blocks of the page that are
+	// still to be loaded. The loaded block carries the same id, except that an
+	// annex anchor ("ME2") only arrives as its jhId marker. Placeholders that
+	// wrap others (slices) are not served themselves.
+	placeholderIDPattern = regexp.MustCompile(
+		`<div id="([^"]+)" class="pH\b[^>]*>(?:\s*<span id="([^"]*)"></span>)*\s*</div>`)
+	elementIDPattern = regexp.MustCompile(`<[a-z0-9]+ (?:class="jhId" )?id="([^"]+)"`)
+)
 
 type blockRange struct {
 	Start int  `json:"start"`
-	Last  *int `json:"last,omitempty"` // omitted for the final range (TS: null omitted)
+	Last  *int `json:"last,omitempty"` // only when the page states it
+}
+
+// ExtractDeferredBlocks returns the deferred block ranges of an act page in
+// document order, exactly as the site itself requests them: njt.hu returns a
+// full slice for a bare start, and only the final, shorter slice needs (and
+// states) its last block. Sending the next start as last would repeat the
+// block on every boundary.
+func ExtractDeferredBlocks(html string) []blockRange {
+	var ranges []blockRange
+	for _, m := range deferredBlockPattern.FindAllStringSubmatch(html, -1) {
+		start, err := strconv.Atoi(m[1])
+		if err != nil {
+			continue
+		}
+		r := blockRange{Start: start}
+		if last, err := strconv.Atoi(m[2]); err == nil {
+			r.Last = &last
+		}
+		ranges = append(ranges, r)
+	}
+	slices.SortFunc(ranges, func(a, b blockRange) int { return a.Start - b.Start })
+	return ranges
+}
+
+// missingBlocks counts the placeholders of page that loaded does not fill.
+func missingBlocks(page, loaded string) (missing, total int) {
+	have := map[string]bool{}
+	for _, m := range elementIDPattern.FindAllStringSubmatch(loaded, -1) {
+		have[m[1]] = true
+	}
+	for _, m := range placeholderIDPattern.FindAllStringSubmatch(page, -1) {
+		total++
+		if !have[m[1]] && !have[m[2]] {
+			missing++
+		}
+	}
+	return missing, total
 }
 
 type blockRequestBody struct {
@@ -599,27 +631,19 @@ type blockRequestBody struct {
 func (p *Pipeline) HydrateDeferredBlocks(
 	ctx context.Context, html string, act ActIndexEntry, logHydration bool,
 ) (string, error) {
-	starts := ExtractDeferredBlockStarts(html)
+	ranges := ExtractDeferredBlocks(html)
 	// njt.hu once added whitespace to this markup and every long law lost its
 	// later sections unnoticed: an unread placeholder must fail the act.
-	if n := strings.Count(html, deferredBlockClass); n != len(starts) {
-		return "", fmt.Errorf("read %d of %d deferred block markers for %s: njt.hu layout changed?", len(starts), n, act.ID)
+	if n := strings.Count(html, deferredBlockClass); n != len(ranges) {
+		return "", fmt.Errorf("read %d of %d deferred block markers for %s: njt.hu layout changed?", len(ranges), n, act.ID)
 	}
-	if len(starts) == 0 {
+	if len(ranges) == 0 {
 		return html, nil
 	}
 
 	documentID := ExtractNjtDocumentID(act.URL)
 	if documentID == "" {
 		return html, nil
-	}
-
-	ranges := make([]blockRange, len(starts))
-	for i, start := range starts {
-		ranges[i].Start = start
-		if i+1 < len(starts) {
-			ranges[i].Last = &starts[i+1]
-		}
 	}
 
 	var appended strings.Builder
@@ -650,9 +674,13 @@ func (p *Pipeline) HydrateDeferredBlocks(
 		appended.WriteString(resp.Body)
 	}
 
-	// ranges is never empty here: empty starts returned early above.
+	// ranges is never empty here: no ranges returned early above.
 	if logHydration {
 		p.printf("    -> hydrated %d deferred block ranges\n", len(ranges))
+	}
+
+	if missing, total := missingBlocks(html, appended.String()); missing > 0 {
+		return "", fmt.Errorf("%d of %d deferred blocks missing for %s", missing, total, act.ID)
 	}
 
 	// Renaming the placeholders marks them as loaded, so the hydrated page can
