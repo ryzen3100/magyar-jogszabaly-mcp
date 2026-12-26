@@ -31,7 +31,7 @@ Most useful first:
 - [x] Clients are told to search inside a law when the law is right but the section is not (#40)
 - [x] Right chapters, and the headings above the sections (#41)
 - [x] `get_provision` and `validate_citation` no longer confuse sections of the Civil Code: 699 of 1,602 were affected (#42)
-- [x] Articles A) to U) of the Fundamental Law; a citation is no longer valid when its section was not read ([spec](spec/SPEC-fundamental-law-articles.md), pull request not opened yet)
+- [x] Articles A) to U) of the Fundamental Law; a citation is no longer valid when its section was not read ([spec](spec/SPEC-fundamental-law-articles.md), #47)
 - [x] Better section ranking with keywords: tried, see [Search ideas that did not help](#search-ideas-that-did-not-help)
 
 ## Semantic search

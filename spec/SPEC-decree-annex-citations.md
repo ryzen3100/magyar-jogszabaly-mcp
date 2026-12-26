@@ -1,0 +1,71 @@
+# Spec Delta: Decree and annex citations
+
+Status: approved (2026-12-26)
+Module: `decree-annex-citations` in [`capability-map.md`](capability-map.md)
+Builds on: [`SPEC-fundamental-law-articles.md`](SPEC-fundamental-law-articles.md), R5 to R7. Everything not named here is inherited.
+
+## Objective
+
+A cited decree, instruction or resolution finds itself, not a document that mentions it. A cited annex is checked like a section. This closes the known cases where `validate_citation` says "valid" without having checked what was cited.
+
+## Current behaviour
+
+Measured on 2026-12-26 on the database of #47 (74,496 documents):
+
+| Citation | Today | Problem |
+|---|---|---|
+| `45/2014. (II. 26.) Korm. rendelet 1. §` | valid, for `1084/2014. (II. 26.) Korm. határozat` | **Wrong document** |
+| `87/2007. (IV. 25.) Korm. rendelet 1. §` | not valid, looked up in `212/2007.` | **Wrong document** |
+| `2012. évi I. törvény 99. melléklet` | valid | **False "valid"**: there is no such annex |
+| `hu-law-2012-1-00-00 s9999a` | valid | The same |
+| `210/2009. (IX. 29.) Korm. rendelet 1. melléklet` | "Document not found" | Decree and annex both exist |
+| `hu-law-2009-210-20-22 1. melléklet` | valid, without the annex | The annex is not checked |
+| `2012. évi I. törvény 3. § és 9999. §` | valid, for `3. §` only | The second section is dropped without a word |
+
+- **Decrees:** `ResolveDocumentID` takes the first title that contains the text. For 410 of 67,579 identifiers (286 decrees, 101 instructions, 23 resolutions) that is another document. This affects every tool that takes a law, not only citations.
+- **Annexes:** 54,968 provisions in 20,762 documents are annexes. `get_provision` finds them; citations do not.
+
+## New behaviour
+
+**D1. The document that carries the identifier wins.** A text that starts with an identifier (`45/2014. (II. 26.) Korm. rendelet`) finds the document whose title starts with it. Only if there is none does the search inside titles apply, as today.
+
+**D2. Never guess between two.** If several titles start with the same identifier (3 cases with a full date, more without one), the document whose title is exactly the typed text wins. Otherwise the answer is "not found".
+
+**D3. Annexes are read** wherever R5 to R7 read a section: after a law, its title or short name, a decree, or a database ID. Accepted: `1. melléklet`, `1. számú melléklet`, `3/A. melléklet`, and the inflected `melléklete`. Text after the annex, such as `2. pont`, is ignored.
+
+`normalized` reads `… 1. melléklet (Annex 1)`.
+
+**D4. Stored references after a database ID are read:** `hu-law-2012-1-00-00 s11a`, `hu-law-2009-210-20-22 s1mellklet`. They are what the tools themselves return as `provision_ref`.
+
+**D5. An annex that was not read is never "valid".** The rule R6 covers `melléklet` too. After a database ID, any text that was not understood makes the citation not valid. A plain title stays valid (322 titles contain `melléklet`).
+
+**D6. More than one section: a warning.** `2012. évi I. törvény 3. § és 9999. §` still reports on `3. §`, and a warning says that only this one was checked.
+
+## Success criteria
+
+- [ ] All 67,579 identifiers find a document whose title starts with them; the 3 shared ones find none.
+- [ ] Every row of "Current behaviour" gives the right document and an honest result.
+- [ ] In a sample of at least 500 documents with annexes, an existing annex is valid and an invented one is not, by reference and by database ID.
+- [ ] `tools/citation-eval/compare.py`, the comparison of old and new server used for #47, shows no correct citation that became wrong.
+- [ ] A lookup by identifier is not slower than today.
+- [ ] `go test ./...` passes with no database test skipped. No stored data changes, so no rebuild and no new search scores are needed.
+
+## Boundaries
+
+- **Ask first:** a new column or index in the database, if the lookup turns out too slow without one.
+- **Never:** answer with the "closest" decree or annex.
+
+## Files
+
+`internal/statute/statute.go`, `internal/tools/validate_citation.go`, `internal/tools/format_citation.go`, their tests, `TOOLS.md`, `CHANGELOG.md`, `IMPROVEMENTS.md`.
+
+## Out of scope (deferred)
+
+- **Checking every section of a list or range:** needs a result with several provisions. D6 only makes the gap visible.
+- **Well-known short names** (`Mt.`, `Ptk.`, `Infotörvény`) without the law: they need a checked list of names.
+- **Points of a resolution** (`1. pont`): not stored as provisions of their own in every document.
+- **The ranking of the Fundamental Law in the search:** stays in `IMPROVEMENTS.md`.
+
+## Decisions
+
+1. D6 warns; it does not make the citation not valid (2026-12-26).

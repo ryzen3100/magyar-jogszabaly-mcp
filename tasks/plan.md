@@ -1,50 +1,47 @@
-# Implementation Plan: Fundamental Law articles
+# Implementation Plan: Decree and annex citations
 
-Source spec: [`spec/SPEC-fundamental-law-articles.md`](../spec/SPEC-fundamental-law-articles.md)
-Status: approved (2026-12-26). Tasks: [`todo.md`](todo.md)
+Source spec: spec/SPEC-decree-annex-citations.md
+
+Status: ready to build (spec approved 2026-12-26). Tasks: [`todo.md`](todo.md). Branch: `fix/decree-and-annex-citations`.
+The plan of the previous module is in the history of these files (#47).
 
 ## Overview
 
-First make lookup and citations strict, then add the 21 articles. In this order no step can return `I.` for `I)`, and the wrong answers of today are fixed before the data changes.
+First find the right document, then read annexes and stored references, and only then reject what was not read. The other way round, correct citations would be rejected for a while.
 
 ```
-0 baseline
-1 references (R3) ──┐
-2 name of the law (R4) ──┴─→ 3 read citations (R5, R7) ─→ 4 reject unread ones (R6)
-5 parser (R1, R2)
-1, 4, 5 ─→ 6 seed file and database ─→ 7 search scores and documents
+0 old build
+1 right document (D1, D2) ─→ 2 annexes (D3) ─→ 3 references, strict IDs (D4, D5) ─→ 4 several sections (D6) ─→ 5 documents
 ```
 
-Branch: `fix/fundamental-law-articles` from `dev`, one commit for each task, one pull request to `dev`.
+## Where things are
+
+- `ResolveDocumentID` (`internal/statute/statute.go`): exact ID, then a search inside all titles, then `resolveDecreeRef`. That last one is already anchored at the start of the title and refuses to guess between two, but it knows only `rendelet`.
+- `parseLawSection` and the patterns from `lawRefRe` on (`internal/tools/validate_citation.go`): the forms added in #47. The check for unread sections is in `ValidateCitation`, `sectionMarkRe`.
+- `annexRefRe` in `internal/statute` already reads annexes for `get_provision`. `sectionLabel` writes a section the way it is cited and needs the annex form.
 
 ## Decisions
 
-- **Task 3 before task 4.** Rejecting unread sections before the usual forms are read would reject correct citations.
-- **Lettered articles get their own pattern in `internal/statute`,** checked before `articleRefRe`. That pattern stays as it is for numbers and longer Roman numerals.
-- **The names of the Fundamental Law are a fixed list** that leads to its ID if the database holds it. Sorting title matches differently would change the result for other laws.
-- **R6 compares with the title.** If the typed law reference is part of the title, it is a title and stays valid. If not, and it contains `§` or `cikk`, a section was left unread.
-- **New citation forms are tried after the existing patterns,** so that citations read today keep their result.
-- **The seed file is written by the existing re-parse test** (`HU_REPARSE=1`) on a separate folder holding only this law, then copied. Run on the whole corpus, it could rewrite other files.
+- **Move the anchored search before the search inside titles** and extend it to `határozat`, `utasítás` and `közlemény`. `6/2017.` is also part of `206/2017.`, so the start of the title matters.
+- **Two hits: an exact title wins, otherwise "not found".** No fallback to the search inside titles then, because it would pick one of them.
+- **A pattern with a wildcard at the end only** (`LIKE 'x%'`) still reads all titles, as today. Measure before thinking of an index; an index needs approval (spec, Boundaries).
+- **D6 looks at the text after the section that was read.** `(2) bekezdés`, `a) pont` and `2. pont` are not further sections; another `§`, `cikk` or `melléklet` is.
 
-## Slow steps
+## Checks
 
-| Step | How it is kept short |
-|---|---|
-| Comparing old and new parser on 74,489 pages | One worker per core; memory use watched, as about 5 GB is free |
-| `build-db` | Once, after task 5; 24 GB of disk is free, the file takes 2.4 GB |
-| `search-eval` | Question sets run at the same time; twice in total (tasks 0 and 7) |
-| Tests | The package in question during a task, everything at checkpoints |
+- `python3 tools/citation-eval/compare.py <old> <new>` cites laws, decrees and annexes from the database, about 30 s. State before the change: every annex kind wrong (1 exception: invented annexes of decrees), 2 of 150 decrees wrong, 1 title wrong, all else right.
+- All 67,579 identifiers once, at the end of task 1. Do it in Go with several workers in one process, not through the server. Keep the check out of the normal tests, or behind an environment variable like `HU_STRIP_VERIFY`.
+- The tests on the real database read `data/database.db`, which already holds the data of #47. No rebuild.
 
 ## Risks
 
 | Risk | Impact | Mitigation |
 |---|---|---|
-| R6 or R7 changes the result of a citation that is right today | High | Table of today's forms as a test before the change; checked against the real database at checkpoint B |
-| An amending law has `3. §` in its title, and it is taken for the cited section | High | The last `§` or `cikk` counts, and a plain title is recognized first; tests with real titles |
-| `V) cikk` for a treaty article `V.` is no longer found | Low | Intended: the parenthesis decides (R3). Mentioned in the changelog |
-| The parser changes another law | Medium | Class `cikkBetu` only; comparison of the whole corpus |
-| 21 new provisions shift search scores | Low | Scores before and after; limit in the spec |
+| A short form that worked by luck is now "not found", because two documents share it | Medium | Intended (D2); list the changed cases in task 1 and look at them |
+| `melléklet` in a title is taken for a cited annex | Medium | A plain title is recognized first; 322 such titles checked in task 3 |
+| D5 rejects a database ID followed by harmless text | Low | Intended; the warning says what was not read |
+| `LOWER()` in SQLite does not fold `Á`, `Ő` | Low | Existing limit; do not widen it here |
 
 ## Open questions
 
-None. R7 was approved on 2026-12-26.
+None.
