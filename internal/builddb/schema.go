@@ -31,6 +31,7 @@ CREATE TABLE legal_provisions (
   document_id TEXT NOT NULL REFERENCES legal_documents(id),
   provision_ref TEXT NOT NULL,
   chapter TEXT,
+  heading TEXT, -- the headings right above the section
   section TEXT NOT NULL,
   title TEXT,
   content TEXT NOT NULL,
@@ -70,7 +71,7 @@ END;
 -- stores no text (content=''), so excerpts come from legal_provisions. Filled
 -- by buildSearchIndex; rowid is legal_provisions.id.
 CREATE VIRTUAL TABLE provisions_stem_fts USING fts5(
-  law, chapter, content,
+  law, chapter, heading, content,
   content='',
   tokenize='unicode61'
 );

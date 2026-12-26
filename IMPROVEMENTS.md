@@ -4,7 +4,7 @@ Ideas that were looked at and put off, with what is known about them. Remove an 
 
 ## Semantic search
 
-**Status:** put off on 2026-12-26, to be revisited.
+**Status:** the next big step, planned for its own session. Keyword search is close to its limit (see "Search ideas that did not help").
 
 Search matches word stems plus a hand-written list of everyday → legal terms. It misses a question whose words are neither in the law nor on the list. Embeddings would match by meaning.
 
@@ -23,7 +23,20 @@ The keyword row predates the current ranking and word list.
 - The vectors of the laws can be built ahead of time, but every question has to go through the same model. That breaks the rule that search works offline, in little memory and without a model, so it can only be an optional extra, for example for users who run Ollama.
 - A model inside the server (Hugot with multilingual-e5-small) took about 0.25 s per question on 2 old cores and peaked at about 1.6 GB of memory. Its accuracy was not tested.
 - `modernc.org/sqlite` v1.57 already includes sqlite-vec.
-- Before starting: repeat the comparison on the full database against the current search, with the larger question set.
+- The score to beat, keyword search on the full database on 2026-12-26 (expected section in top 3 / 10 / 50, then expected law):
+
+  | Set | Section | Law |
+  |---|---|---|
+  | `hidden.json` (675) | 230 / 335 / 480 | 472 / 528 / 604 |
+  | `questions.json` + `tuning.json` (231) | 108 / 147 / 188 | 171 / 200 / 219 |
+
+- Where it could help in `hidden.json`: 145 sections are ranked 11 to 50, where a re-ranker is enough. 195 are not in the top 50, so only a better first search finds them; for 71 of these the right law is missing as well.
+- How to go about it:
+  1. Tune on `questions.json` and `tuning.json`; use `hidden.json` and `unseen.json` for totals only.
+  2. Try re-ranking the 50 to 100 best keyword results with a model first. It needs no vectors for 589,000 provisions, and shows how much a model gains.
+  3. Then try vectors for the whole text, with `chapter` and `heading` put before the text of a section, alone and combined with the keyword result.
+  4. Measure the time and memory of one question on the server hardware, and the size the vectors add to the 2.4 GB database.
+  5. Compare whole answers with `tools/answer-eval` before and after. AI clients already search with legal wording (2 searches per question with Haiku), so better ranking may change little for them.
 
 ## Missing articles of the Fundamental Law
 
@@ -33,14 +46,9 @@ Articles A) to U) of the Fundamental Law (`hu-law-2011-4301-02-00`) are not in t
 
 Seven pairs of sections still collide on `provision_ref`, for example in `hu-law-2007-323-20-22` (`s35`), and only the longer one is stored. Treaty articles, the other 6,903 cases, are kept apart by `separateArticles` in `internal/builddb`.
 
-## Headings of sections, and wrong chapters
+## Headings of older laws
 
-**Status:** measured on 2026-12-26, not implemented.
-
-- The importer (`accumulateSections`) stores only `fejezet`/`fejezetCim`. It drops the headings right above the sections (`alcim`, `tagoloCim`), for example "39. A felmondási idő" above § 69 of the Labour Code. About 83,000 sections of laws that are not repealed have one.
-- It also keeps the last chapter when a new book, part or title (`konyvcim`, `reszcim`, `cim`) starts without a chapter: Ptk. 7:58 (inheritance) is stored under "Felelősség az állatok károkozásáért". A comparison found up to 4,100 such sections in 110 laws; some of those differ only in format.
-- Effect on the search, with the headings as a fourth index column of weight 4 and the chapters corrected (section in top 3 / top 10): `tuning.json` 79/119 to 88/120 of 200, `hidden.json` 224/330 to 225/343 of 675.
-- The original pages are cached in `data/source`, so no download is needed. It changes the parser, up to 11,000 seed files, the schema and the index, and needs a database rebuild.
+The importer stores the headings above a section (`heading`) from the classes `alcim` and `tagoloCim`. Many older laws and most treaties have centred paragraphs instead (`AC mhk-…`, `AL`), which also hold signatures, forms and quoted text. Those are not stored. How many sections it concerns has not been counted.
 
 ## Laws stored twice
 
@@ -54,8 +62,26 @@ Tried on 2026-12-26 on `questions.json` and `tuning.json` (231 questions), after
 - Splitting rare compound words ("illetékkedvezmény"): no gain.
 - Scoring a law by how many of the query words it covers: worse.
 - Lowering each further section of the same law: finds more laws (top 10: 167 to 177 of 200), but no more sections.
+- More weight for the headings: weight 4 instead of 1 lifts the tuning sets a little and lowers the top 3 of `hidden.json` from 230 to 219.
 - More weight for the ranking prior, a larger candidate pool: no gain.
 
 When the search is limited to the right law, the section is in the top 10 for 165 of the 200 tuning questions, against 119 without. The tool description therefore tells clients to search again with `document_id`.
 
 What helps is reaching the wording of the law. Questions the search still misses mostly lack a word that leads there, so extend `legal_terms.txt` first.
+
+## Conversations with 25 search rounds
+
+The user reported AI clients that searched up to 25 times for one answer. This was never reproduced: Haiku needed 2 searches on average and 4 at most on 20 questions. Turn on `HUNGARIAN_LAW_QUERY_LOG_DIR` in daily use, and look at the longest runs with `go run ./tools/query-report <dir>` before changing anything for it.
+
+## Speed
+
+- A search takes about 0.45 s alone on the development machine, up from 0.2 s before the word forms and the longer word list. Most of it is one index query for each term (`scoreTerms`), up to 70,000 rows. `maxMatchedRows = 40_000` saves a fifth and costs a few hits.
+- The first search after a start also loads the ranking table and takes 1 to 2 s longer. The server could load it at startup.
+
+## Searches in repealed laws
+
+`status: "repealed"`, quoted and boolean queries use the older exact index. It knows neither the word list nor other verb forms nor missing accents, and none of the question sets cover it.
+
+## Tests that need the database
+
+CI has no database, so it skips the tests on real laws, among them the ranking checks. Run `go test ./...` locally with a fresh database before a release. `docker-publish.yml` builds a database and could run them.

@@ -62,6 +62,7 @@ func NewTestDb(t *testing.T) *sql.DB {
 			document_id TEXT NOT NULL,
 			provision_ref TEXT NOT NULL,
 			chapter TEXT,
+			heading TEXT,
 			section TEXT NOT NULL,
 			title TEXT,
 			content TEXT NOT NULL,

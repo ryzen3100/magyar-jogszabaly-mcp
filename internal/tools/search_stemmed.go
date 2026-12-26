@@ -51,9 +51,9 @@ const (
 	// best excerpt; some annexes hold megabytes of tables.
 	excerptScanChars = 60_000
 
-	// The bm25 weights are for the columns law, chapter and content.
+	// The bm25 weights are for the columns law, chapter, heading and content.
 	stemmedRankSQL = `
-      SELECT rowid, -bm25(provisions_stem_fts, 0.3, 0.5, 1.0)
+      SELECT rowid, -bm25(provisions_stem_fts, 0.3, 0.5, 1.0, 1.0)
       FROM provisions_stem_fts
       WHERE provisions_stem_fts MATCH ?`
 
@@ -62,7 +62,7 @@ const (
         WHERE ld.status = 'amended')`
 
 	provisionRowsSQL = `
-      SELECT lp.id, lp.document_id, ld.title, ld.status, lp.provision_ref, lp.chapter,
+      SELECT lp.id, lp.document_id, ld.title, ld.status, lp.provision_ref, lp.chapter, lp.heading,
         lp.section, lp.title, 0
       FROM legal_provisions lp
       JOIN legal_documents ld ON ld.id = lp.document_id
