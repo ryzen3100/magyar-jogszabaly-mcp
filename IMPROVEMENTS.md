@@ -32,3 +32,18 @@ Articles A) to U) of the Fundamental Law (`hu-law-2011-4301-02-00`) are not in t
 ## Sections that share a reference
 
 Seven pairs of sections still collide on `provision_ref`, for example in `hu-law-2007-323-20-22` (`s35`), and only the longer one is stored. Treaty articles, the other 6,903 cases, are kept apart by `separateArticles` in `internal/builddb`.
+
+## Laws stored twice
+
+A few laws are in the database under two IDs, for example the information rights act as `act-cxii-2011-info-self-determination` and `hu-law-2011-112-00-00`. Their sections compete in the results. The `act-…` and `criminal-code-cybercrime` copies come from the original project; removing them would break clients that use those IDs.
+
+## Search ideas that did not help
+
+Tried on 2026-12-26 on `questions.json` and `tuning.json` (231 questions), after the word forms and the longer word list were in:
+
+- Raising sections that hold the query words close together: +2 of 200, not worth reading 100 provisions for each search.
+- Splitting rare compound words ("illetékkedvezmény"): no gain.
+- Scoring a law by how many of the query words it covers: worse.
+- More weight for the ranking prior, a larger candidate pool: no gain.
+
+What helps is reaching the wording of the law. Questions the search still misses mostly lack a word that leads there, so extend `legal_terms.txt` first.

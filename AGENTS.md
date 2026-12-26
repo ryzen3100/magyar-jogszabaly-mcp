@@ -35,9 +35,13 @@ normalized Hungarian output, and EU directive/regulation cross-reference data.
 - TS↔Go parity harness (historical, for the port): `node tools/parity/parity.mjs`
   (TS side runs from the pre-port tree on the `dev` branch) and
   `python3 tools/parity/compare_db.py` for DB logical parity.
-- Search quality: `go run ./tools/search-eval tools/search-eval/questions.json
-  tools/search-eval/unseen.json`. Run it before and after any change to ranking, stemming or
-  the word list. Tune on `questions.json` only and check just the totals of `unseen.json`.
+- Search quality: `go run ./tools/search-eval tools/search-eval/*.json`. Run it before and
+  after any change to ranking, stemming or the word list. Tune on `questions.json` and
+  `tuning.json` only. `unseen.json` and `hidden.json` are control sets: check just their
+  totals (no `-v`), and do not open them, `tools/search-eval/raw/` (the unchecked chatbot
+  output behind `hidden.json`) or a diff of them when working on the search.
+  Check new question files with `python3 tools/search-eval/check_questions.py <file>`; it
+  prints the questions it flags.
   Changes to stemming or to the ranking prior need a database rebuild first; the word list
   does not.
 - Whole answers: `tools/answer-eval/answer_eval.py` has an AI client answer questions with the
