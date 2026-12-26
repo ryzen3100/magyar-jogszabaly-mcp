@@ -2,6 +2,17 @@
 
 All notable changes to this project will be documented in this file.
 
+## [Unreleased]
+### Added
+- Articles A) to U) of the Fundamental Law, which the importer had left out. Their `provision_ref` is `sabetu` to `subetu`, and their `section` is `A)` to `U)`
+- The Fundamental Law is found as `Alaptörvény` or `Magyarország Alaptörvénye`
+- `validate_citation` and `format_citation` read a section after the title or a short name in parentheses (`2012. évi I. törvény (Mt.) 116. §`), after the database ID, without the dot, and Roman and lettered articles
+
+### Fixed
+- `validate_citation` called a citation valid when it had not understood the section and had checked only the law. Such citations are now not valid, with a warning; ranges such as `116-118. §` are among them
+- A title that names another law ("… a 2012. évi I. törvény 3. §-áról") now finds its own document instead of that law
+- `I) cikk` no longer finds article `I.`. For the same reason `V) cikk` no longer finds article `V.` of a treaty
+
 ## [2.0.0] - 2026-08-27
 ### Changed
 - Complete TypeScript → Go rewrite; the server no longer requires Node.js

@@ -11,6 +11,7 @@ import (
 	"unicode/utf8"
 
 	"github.com/ryzen3100/magyar-jogszabaly-mcp/v2/internal/seed"
+	"github.com/ryzen3100/magyar-jogszabaly-mcp/v2/internal/statute"
 )
 
 // ActIndexEntry is one statute in the ingestion corpus.
@@ -52,6 +53,7 @@ var (
 	articleTextPattern         = regexp.MustCompile(`(?i)^([IVXLCDM]+|\d+)\s*\.\s*(?:Czikk|Cikk|CZIKK)\.?`)
 	jhIDMarkerPattern          = regexp.MustCompile(`<span class="jhId" id="([^"]+)"></span>`)
 	blockClassPattern          = regexp.MustCompile(`(?i)^<(?:div|h1|h2)\b[^>]*class="([^"]*)"`)
+	letteredArticlePattern     = regexp.MustCompile(`^([A-Z]\))\s*[Cc]ikk`)
 	szakaszJelPattern          = regexp.MustCompile(`(?i)<span class="szakasz-jel">([\s\S]*?)</span>`)
 	legacyClassPattern         = regexp.MustCompile(`(?i)preambulum`)
 	sectionContentClassPattern = regexp.MustCompile(`(?i)szakasz|bekezdes|pont|alpont|mondat|szoveg|szelet|tablazat`)
@@ -215,9 +217,31 @@ func parseArticleFromText(blockHTML string) string {
 	return strings.ToUpper(m[1])
 }
 
+// letteredArticleClass marks the articles A) to U) of the Fundamental Law. An
+// amendment quoting such an article does not carry it.
+const letteredArticleClass = "cikkBetu"
+
+// parseLetteredArticle returns "I)" for the heading "I) cikk". The parenthesis
+// is part of the name, because the Fundamental Law also has an article "I.".
+func parseLetteredArticle(block njtBlock) string {
+	if block.blockClass != letteredArticleClass {
+		return ""
+	}
+	m := letteredArticlePattern.FindStringSubmatch(HTMLToText(block.blockHTML))
+	if m == nil {
+		return ""
+	}
+	return m[1]
+}
+
 func articleToKey(article string) string {
+	if letter, ok := strings.CutSuffix(article, ")"); ok {
+		return letteredKeyPrefix + letter
+	}
 	return "ART_" + strings.ToUpper(nonAlnumPattern.ReplaceAllString(article, ""))
 }
+
+const letteredKeyPrefix = "LETTER_"
 
 type njtBlock struct {
 	blockID    string
@@ -271,6 +295,8 @@ func isLegacyContentClass(blockClass string) bool {
 
 func provisionTitleFromKey(key, section string) string {
 	switch {
+	case strings.HasPrefix(key, letteredKeyPrefix):
+		return section + " Cikk"
 	case strings.HasPrefix(key, "ART_"):
 		return section + ". Cikk"
 	case strings.HasPrefix(key, "LEGACY_"):
@@ -283,6 +309,9 @@ func provisionTitleFromKey(key, section string) string {
 }
 
 func toProvisionRef(section string) string {
+	if letter, ok := strings.CutSuffix(section, ")"); ok {
+		return statute.LetteredArticleRef(letter)
+	}
 	return "s" + strings.ToLower(nonAlnumPattern.ReplaceAllString(section, ""))
 }
 
@@ -526,7 +555,7 @@ func accumulateSections(blocks []njtBlock) (map[string]*sectionAccumulator, map[
 		} else {
 			sectionFromText = parseSectionFromText(block.blockHTML)
 		}
-		articleFromText := parseArticleFromText(block.blockHTML)
+		articleFromText := cmp.Or(parseLetteredArticle(block), parseArticleFromText(block.blockHTML))
 		keyFromID := parseSectionKeyFromBlockID(block.blockID)
 
 		key := ""

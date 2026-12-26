@@ -1,0 +1,136 @@
+# Spec: Fundamental Law articles A) to U) (V1)
+
+Status: implemented on `fix/fundamental-law-articles` (2026-12-26), one search criterion open
+Module: `fundamental-law-articles` in [`capability-map.md`](capability-map.md)
+
+## Objective
+
+A user who asks about, looks up or cites any article of the Fundamental Law (`hu-law-2011-4301-02-00`) gets that article, or a clear "not found". Never another article, another law, or a false "valid".
+
+Users are AI clients and the people who rely on their citations.
+
+### Current behaviour
+
+Measured on 2026-12-26 with the server built from `c249014ee`:
+
+| Input | Today | Problem |
+|---|---|---|
+| `get_provision` `B) cikk` | nothing | The 21 lettered articles are not in the database |
+| `get_provision` `I) cikk` (coat of arms) | article `I.` (fundamental rights) | **Wrong article** |
+| `validate_citation` `Alaptörvény I. cikk` | "Document not found" | The usual way to cite it is not understood |
+| `validate_citation` `Magyarország Alaptörvénye` | valid, as `1311/2011. (IX. 12.) Korm. határozat` | **Wrong law**: the first title that contains the words wins |
+| `validate_citation` `hu-law-2011-4301-02-00 999. cikk` | valid | **False "valid"**: the article is dropped and only the law is checked |
+| `validate_citation` `2005. évi CXXXIV. törvény I. cikk` | valid, without the article | The same, in an ordinary law |
+
+### Cause of the missing articles
+
+`articleTextPattern` in `internal/ingest/parser.go` accepts a number and a dot, not a letter and a parenthesis. The page marks these articles with the class `cikkBetu`. Of the 74,489 cached pages, only the Fundamental Law uses that class.
+
+## Requirements
+
+**R1. Import.** The parser recognizes a lettered article by the class `cikkBetu`, not by its text alone. Three other pages have a block that starts with text like `B) cikk`, apparently quotations; those stay as they are.
+
+**R2. Stored form.** The parenthesis is part of the name:
+
+| Column | Lettered `I)` | Existing `I.` (unchanged) |
+|---|---|---|
+| `section` | `I)` | `I` |
+| `provision_ref` | `sibetu` | `si` |
+| `title` | `I) Cikk` | `I. Cikk` |
+
+All 21 use this form, not only `I)`. The suffix `cikk` is not usable: lookups of `I. cikk` already try `sicikk`.
+
+**R3. Lookup.** In `get_provision`, `get_provision_eu_basis` and `validate_citation`, the parenthesis decides:
+
+- `I) cikk`, `i) cikk`, `I)` and `sibetu` find only the lettered article.
+- `I. cikk`, `I` and `si` find only the Roman one, as today.
+- `B. cikk` and `B` find nothing in the Fundamental Law. They are not guessed to mean `B)`.
+- Numbers and longer Roman numerals keep today's tolerance (`3) cikk`, `II) cikk`).
+
+**R4. Name of the law.** `Alaptörvény`, `Az Alaptörvény` and `Magyarország Alaptörvénye`, with or without `(2011. április 25.)` and in any letter case, mean `hu-law-2011-4301-02-00` in every tool that takes a law. Only these full names count: the title of a decree that contains them still finds the decree.
+
+**R5. Citations.** `validate_citation` understands an article after any name in R4 and after the database ID: lettered, Roman or Arabic. The inflected `cikke` is accepted. Text after the article, such as `(2) bekezdés`, is ignored, as it is for laws today.
+
+`normalized` reads `Magyarország Alaptörvénye (2011. április 25.) B) cikk (Article B)`.
+
+**R6. No false "valid".** If the citation names a law and also contains `§` or `cikk`, but the section cannot be read, the result is `valid: false` with a warning that says so. This applies to every law. A citation that is just the title of a law stays valid, even if the title contains `§` or `cikk` (1,402 titles do).
+
+**R7. Read the usual ways to cite a law** (added while planning, approved 2026-12-26). R6 alone would reject correct citations, because these forms are not read today; the section is ignored and the answer is "valid" even for `9999`:
+
+- with the title or a short name: `2012. évi I. törvény a munka törvénykönyvéről 116. §` (the form `normalized` itself returns), `2012. évi I. törvény (Mt.) 116. §`
+- without the dot: `2012. évi I. törvény 116 §`
+- after the database ID: `hu-law-2012-1-00-00 116. §`
+- Roman articles: `1876. évi II. törvény I. cikk` (2,671 provisions in 197 laws have such numbers)
+- a decree with a paragraph: `210/2009. Korm. rendelet 1. § (2) bekezdés`
+
+Ranges such as `116-118. §` are not read, so R6 rejects them with the warning.
+
+## Tech stack, commands and structure
+
+As in [`AGENTS.md`](../AGENTS.md); no new dependency and no schema change.
+
+```sh
+go build ./... && go vet ./... && go test ./...
+go run ./cmd/build-db
+go run ./tools/search-eval tools/search-eval/*.json   # before and after, without -v
+```
+
+| Path | Change |
+|---|---|
+| `internal/ingest/parser.go` | R1, R2 |
+| `internal/statute/statute.go` | R3, R4 |
+| `internal/tools/validate_citation.go`, `provision_ref_query.go`, `schemas.go` | R3, R5, R6, R7 |
+| `data/seed/hu-law-2011-4301-02-00.json` | Regenerated by the parser from the cached page |
+| `TOOLS.md`, `CHANGELOG.md`, `IMPROVEMENTS.md` | Documented; task ticked and its section deleted |
+
+## Code style
+
+Existing helpers are extended, not duplicated. Comments say why, with a legal example, as in `statute.go`:
+
+```go
+// ArticleSection returns the section label of an article that shares its
+// number with a section of the same document.
+func ArticleSection(number string) string { return number + articleSuffix }
+```
+
+## Testing strategy
+
+Standard `testing`, next to the code, failing test first.
+
+- **Parser:** a short excerpt of the real page with `I)` and `I.`, and a quoted `B) cikk` without the class.
+- **References and names:** tables for every form in R3 and R4.
+- **Tools:** in-memory database holding both `I)` and `I.`; one case for each row of "Current behaviour".
+- **Real database:** all 21 articles are found and validated by name. These tests skip without a database until `release-db-tests` is done.
+- **Whole corpus, once:** parse all cached pages with the old and the new parser and compare. Run in parallel.
+
+## Success criteria
+
+- [x] The Fundamental Law has 108 provisions: the 87 of today, with reference, section, title and text unchanged, and 21 new ones.
+- [x] The corpus comparison shows a difference in that one law only.
+- [x] `get_provision` finds each of `A) cikk` to `U) cikk`, and `I) cikk` returns the coat of arms.
+- [x] No row of "Current behaviour" gives a wrong law, a wrong article or a false "valid".
+- [x] `Alaptörvény B) cikk (1) bekezdés` is valid; `Alaptörvény Z) cikk` and `Alaptörvény 999. cikk` are not.
+- [x] Every form in R7 is valid for a section that exists and not valid for one that does not.
+- [ ] Searching `Magyarország hivatalos pénzneme a forint` puts article `K)` in the top 10, and in the top 3 with `document_id`. **Half met:** first with `document_id`, not in the top 50 without. Moved to `IMPROVEMENTS.md`.
+- [x] No `search-eval` total drops by more than 1 question. All totals are unchanged, so the baseline in `IMPROVEMENTS.md` still holds for `semantic-rerank`.
+- [x] Build, vet and tests pass with a fresh database, with no database test skipped.
+
+## Boundaries
+
+In addition to `AGENTS.md`:
+
+- **Always:** take the text from the cached njt.hu page through the parser; read the seed diff before committing.
+- **Ask first:** changing a stored reference of an existing provision; rewriting any other seed file; fetching from njt.hu.
+- **Never:** edit the seed file by hand; open the control question sets; answer with a "closest" article.
+
+## Out of scope (deferred)
+
+- **Preamble and closing provisions** (Nemzeti hitvallás, Záró és vegyes rendelkezések): not articles, so they need their own form of reference.
+- **Chapter titles inside the text:** the title of the next part is stored at the end of the article before it. Article XXXI ends with "AZ ÁLLAM Az Országgyűlés" today, and `U)` will end with "SZABADSÁG ÉS FELELŐSSÉG". Fixing it changes existing text.
+- **Checking the paragraph** (`(2) bekezdés`) of a citation: not done for any law today.
+- **Other laws whose short name finds the wrong title:** R4 covers the Fundamental Law only.
+
+## Decisions
+
+1. R6 covers every law, not only the Fundamental Law (2026-12-26).
+2. Chapter titles inside the text stay for now, so this change adds provisions and alters none (2026-12-26).

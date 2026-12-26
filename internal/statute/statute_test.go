@@ -204,6 +204,61 @@ func TestResolveDocumentIDCaseInsensitiveTitleFallback(t *testing.T) {
 	}
 }
 
+// The title of a decision can name a law; it is still the decision.
+func TestResolveTitleNamingAnotherLaw(t *testing.T) {
+	t.Parallel()
+	db := newTestDB(t)
+	const title = "3/2021. (I. 7.) AB határozat a 2012. évi I. törvény 3. §-áról"
+	if _, err := db.Exec(`INSERT INTO legal_documents (id, title) VALUES ('hu-law-2021-3-30-75', ?)`, title); err != nil {
+		t.Fatal(err)
+	}
+	for input, want := range map[string]string{
+		title:                         "hu-law-2021-3-30-75",
+		"a 2012. évi I. törvény":      "hu-law-2012-1-00-00", // part of that title, but means the law
+		"lásd: 2012. évi I. törvény.": "hu-law-2012-1-00-00",
+	} {
+		got, err := ResolveDocumentID(t.Context(), db, input)
+		if err != nil || got != want {
+			t.Errorf("ResolveDocumentID(%q) = %q, %v, want %q", input, got, err, want)
+		}
+	}
+}
+
+func TestResolveFundamentalLaw(t *testing.T) {
+	t.Parallel()
+	db := newTestDB(t)
+	const decree = "1311/2011. (IX. 12.) Korm. határozat Magyarország Alaptörvénye névre szóló díszkiadásával összefüggő feladatok ellátásáról"
+	insert := func(id, title string) {
+		t.Helper()
+		if _, err := db.Exec(`INSERT INTO legal_documents (id, title) VALUES (?, ?)`, id, title); err != nil {
+			t.Fatal(err)
+		}
+	}
+	check := func(input, want string) {
+		t.Helper()
+		got, err := ResolveDocumentID(t.Context(), db, input)
+		if err != nil {
+			t.Fatal(err)
+		}
+		if got != want {
+			t.Errorf("ResolveDocumentID(%q) = %q, want %q", input, got, want)
+		}
+	}
+
+	insert("hu-law-2011-1311-30-22", decree)
+	check("Alaptörvény", "hu-law-2011-1311-30-22") // without the law itself: as for any title
+
+	insert(FundamentalLawID, "Magyarország Alaptörvénye (2011. április 25.)")
+	for _, name := range []string{
+		"Alaptörvény", "alaptörvény", "ALAPTÖRVÉNY", "Az Alaptörvény", "az  Alaptörvény",
+		"Magyarország Alaptörvénye", "Magyarország Alaptörvénye (2011. április 25.)", "Alaptörvény (2011. április 25.)",
+	} {
+		check(name, FundamentalLawID)
+	}
+	check(decree, "hu-law-2011-1311-30-22")
+	check("Magyarország Alaptörvénye névre szóló", "hu-law-2011-1311-30-22")
+}
+
 func TestSectionRefCandidates(t *testing.T) {
 	t.Parallel()
 
@@ -241,7 +296,18 @@ func TestSectionRefCandidates(t *testing.T) {
 		{"12/A. cikk", []string{"12/A. cikk", "s12acikk"}},
 		{"s3cikk", []string{"3. cikk", "s3cikk"}},
 		{"XX. cikk", []string{"XX. cikk", "sxxcikk"}},
-		{"S) cikk", []string{"S. cikk", "sscikk"}},
+		{"I. cikk", []string{"I. cikk", "sicikk"}},
+		{"B. cikk", []string{"B. cikk", "sbcikk"}},
+		{"II) cikk", []string{"II. cikk", "siicikk"}},
+		{"3) cikk", []string{"3. cikk", "s3cikk"}},
+		// Lettered articles of the Fundamental Law: the parenthesis is part of
+		// the name, "I)" is not "I.".
+		{"S) cikk", []string{"S)", "ssbetu"}},
+		{"I) cikk", []string{"I)", "sibetu"}},
+		{"i) cikk (2)", []string{"I)", "sibetu"}},
+		{"I) cikke", []string{"I)", "sibetu"}},
+		{"I)", []string{"I)", "sibetu"}},
+		{"sibetu", []string{"ibetu", "sibetu"}},
 		// No usable reference at all.
 		{"", nil},
 		{"§", nil},

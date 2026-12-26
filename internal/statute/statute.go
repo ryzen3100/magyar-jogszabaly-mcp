@@ -14,6 +14,15 @@ import (
 	"strings"
 )
 
+// FundamentalLawID is the database ID of the Fundamental Law.
+const FundamentalLawID = "hu-law-2011-4301-02-00"
+
+// FundamentalLawNames is the pattern of the names the Fundamental Law is cited by. It has no formal reference like
+// "2012. évi I. törvény", and its name also stands in the titles of decrees.
+const FundamentalLawNames = `(?:az\s+)?(?:Magyarország\s+Alaptörvénye|Alaptörvény)(?:\s*\(2011\.\s*április\s*25\.\))?`
+
+var fundamentalLawRe = regexp.MustCompile(`(?i)^` + FundamentalLawNames + `$`)
+
 var hungarianRefRe = regexp.MustCompile(`(?i)(\d{4})\.\s*évi\s+([IVXLCDM]+)\.\s*törvény`)
 
 // Unanchored: matches a hu-law ID prefix, so trailing extra characters are stripped.
@@ -77,11 +86,24 @@ func ResolveDocumentID(ctx context.Context, db *sql.DB, input string) (string, e
 	// reference ("2012. évi I. törvény" → "hu-law-2012-1-00-00"), hu-law
 	// prefix with trailing extra characters stripped.
 	candidates := []string{trimmed}
+	// Titles of decrees and decisions often name a law ("… a 2012. évi I.
+	// törvény 3. §-áról"). They mean themselves, not that law.
+	if loc := hungarianRefRe.FindStringIndex(trimmed); loc != nil && loc[0] > 0 {
+		var id string
+		err := db.QueryRowContext(ctx,
+			`SELECT id FROM legal_documents WHERE LOWER(title) = LOWER(?) LIMIT 1`, trimmed).Scan(&id)
+		if !errors.Is(err, sql.ErrNoRows) {
+			return id, err
+		}
+	}
 	if hungarianID := ParseHungarianReference(trimmed); hungarianID != "" {
 		candidates = append(candidates, hungarianID)
 	}
 	if m := huLawPrefixRe.FindStringSubmatch(trimmed); m != nil {
 		candidates = append(candidates, m[1])
+	}
+	if fundamentalLawRe.MatchString(trimmed) {
+		candidates = append(candidates, FundamentalLawID)
 	}
 
 	for _, candidate := range candidates {
@@ -171,7 +193,16 @@ var annexRefRe = regexp.MustCompile(`(?i)^(\d+(?:/[A-Za-z])?)\s*\.?\s*(?:számú
 // Article refs of treaties and of the Fundamental Law: "3. cikk", "XX. cikk",
 // "s3cikk". The database builder stores an article as section "3. cikk" where
 // the document also has a 3. § of its own.
-var articleRefRe = regexp.MustCompile(`(?i)^(\d+(?:/[A-Z])?|[IVXLCDM]+|[A-Z])[.)]*\s*cikk(?:ely)?\.?$`)
+var articleRefRe = regexp.MustCompile(`(?i)^(\d+(?:/[A-Z])?|[IVXLCDM]+|[A-Z])[.)]*\s*cikk(?:ely|e)?\.?$`)
+
+// Lettered articles of the Fundamental Law: "B) cikk", "B)". The parenthesis
+// is part of the name: "I) cikk" is the coat of arms, "I. cikk" the
+// fundamental rights.
+var letteredArticleRe = regexp.MustCompile(`(?i)^([A-Z])\)\s*(?:cikke?\.?)?$`)
+
+// LetteredArticleRef returns the provision_ref of a lettered article ("I)" →
+// "sibetu"). "si" is article I., and "sicikk" is tried for "I. cikk".
+func LetteredArticleRef(letter string) string { return "s" + strings.ToLower(letter) + "betu" }
 
 // ArticleSection returns the section label of an article that shares its
 // number with a section of the same document.
@@ -229,6 +260,9 @@ func SectionRefCandidates(input string) []string {
 	}
 	if clean == "" {
 		return nil
+	}
+	if m := letteredArticleRe.FindStringSubmatch(clean); m != nil {
+		return []string{strings.ToUpper(m[1]) + ")", LetteredArticleRef(m[1])}
 	}
 	if m := articleRefRe.FindStringSubmatch(clean); m != nil {
 		return articleCandidates(m[1])

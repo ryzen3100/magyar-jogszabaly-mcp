@@ -122,3 +122,25 @@ func TestFormatCitationMissingRequiredArg(t *testing.T) {
 		t.Errorf("err = %v, want missing required argument", err)
 	}
 }
+
+func TestFormatCitationNamedLawAndLetteredArticle(t *testing.T) {
+	t.Parallel()
+	db := storetest.NewTestDb(t)
+	citationFixtures(t, db)
+	for _, tt := range []struct{ citation, format, want string }{
+		{"Alaptörvény B) cikk", "full", "Magyarország Alaptörvénye (2011. április 25.) B) cikk"},
+		{"Alaptörvény B) cikk", "pinpoint", "B) cikk"},
+		{"2012. évi I. törvény (Mt.) 116 §", "full", "2012. évi I. törvény a munka törvénykönyvéről 116. §"},
+		{"2099. évi I. törvény (X.) 5. §", "full", "2099. évi I. törvény (X.) 5. §"}, // unknown law
+		// Not a section of the first law: echoed as typed.
+		{"2012. évi I. törvény és a 2013. évi V. törvény 6:22. §", "full", "2012. évi I. törvény és a 2013. évi V. törvény 6:22. §"},
+	} {
+		got, _, err := FormatCitation(t.Context(), db, map[string]any{"citation": tt.citation, "format": tt.format})
+		if err != nil {
+			t.Fatal(err)
+		}
+		if r := got.(FormatCitationResult); r.Formatted != tt.want {
+			t.Errorf("%q (%s) = %q, want %q", tt.citation, tt.format, r.Formatted, tt.want)
+		}
+	}
+}
