@@ -46,6 +46,9 @@ type ParsedCitation struct {
 	// such as "(Mt.)" or the title. The section belongs to the law only if
 	// lawNameFits accepts it.
 	LawName string
+	// ProvisionRef is set when the citation names a stored provision_ref;
+	// SectionRef is then the way that provision is cited.
+	ProvisionRef string
 }
 
 // Citation grammars, ported regex for regex from validate-citation.ts,
@@ -64,8 +67,8 @@ var (
 	// way; their numbers can have more digits ("107027/1989. (XI. 22.) MM
 	// határozat").
 	decreeFullRe   = regexp.MustCompile(`(?i)^(\d+/\d{4}\.?.*` + decreeTypePattern + `.*)\s+(\d+(?::\d+)?(?:\/[A-Za-z])?)\s*\.?\s*(§|cikk)$`)
-	dbIDWithSecRe  = regexp.MustCompile(`(?i)^(hu-law-\d{4}-\d+-\d{2}-\d{2})\s+s?(\d+(?::\d+)?(?:\/[A-Za-z])?)$`)
-	dbIDOnlyRe     = regexp.MustCompile(`^(hu-law-\d{4}-\d+-\d{2}-\d{2})$`)
+	dbIDWithSecRe  = regexp.MustCompile(`(?i)^(hu-law-\d{4}-\d+-[0-9a-z]{2}-[0-9a-z]{2})\s+s?(\d+(?::\d+)?(?:\/[A-Za-z])?)$`)
+	dbIDOnlyRe     = regexp.MustCompile(`^(hu-law-\d{4}-\d+-[0-9a-z]{2}-[0-9a-z]{2})$`)
 	sectionFirstRe = regexp.MustCompile(`(?i)^Section\s+(\d+[A-Za-z]*(?:\(\d+\))?)\s*[,;]?\s+(.+)$`)
 	sectionLastRe  = regexp.MustCompile(`(?i)^(.+?)\s*[,;]?\s+(?:s\.?\s+|Section\s+)(\d+[A-Za-z]*(?:\(\d+\))?)$`)
 
@@ -82,8 +85,11 @@ var (
 	// "210/2009. Korm. rendelet 1. § (2) bekezdés"
 	decreeSubsectionRe = regexp.MustCompile(`(?i)^(\d+/\d{4}\.?.*` + decreeTypePattern + `.*\s\d+(?::\d+)?(?:/[A-Za-z])?\s*\.?\s*(?:§|cikk))` + subsectionPattern + `$`)
 
-	// A section or an article is mentioned. "törvénycikk" is a kind of law.
-	sectionMarkRe = regexp.MustCompile(`(?i)§|(?:^|\P{L})cikk`)
+	// Text after a database ID.
+	afterDBIDRe = regexp.MustCompile(`^hu-law-\d{4}-\d+-[0-9a-z]{2}-[0-9a-z]{2}(.+)$`)
+	// A section, an article or an annex is mentioned. "törvénycikk" is a kind
+	// of law.
+	sectionMarkRe = regexp.MustCompile(`(?i)§|(?:^|\P{L})(?:cikk|melléklet)`)
 	parenthesisRe = regexp.MustCompile(`\([^()\d§]*\)`)
 )
 
@@ -141,14 +147,32 @@ func parseLawSection(citation string) *ParsedCitation {
 // law: its title, or part of it, and short names in parentheses. In "2012. évi
 // I. törvény és a Ptk. 6:22. §" the section is one of another law.
 func lawNameFits(name, title string) bool {
-	plain := func(s string) string { return strings.Trim(parenthesisRe.ReplaceAllString(s, " "), " ,;") }
+	plain := func(s string) string {
+		s = parenthesisRe.ReplaceAllStringFunc(s, func(p string) string {
+			if sectionMarkRe.MatchString(p) {
+				return p
+			}
+			return " "
+		})
+		return strings.Trim(s, " ,;")
+	}
 	return containsFold(title, name) || containsFold(plain(title), plain(name))
 }
 
 // containsFold ignores letter case and the amount of white space.
-func containsFold(s, part string) bool {
-	fold := func(s string) string { return strings.ToLower(strings.Join(strings.Fields(s), " ")) }
-	return strings.Contains(fold(s), fold(part))
+func containsFold(s, part string) bool { return strings.Contains(fold(s), fold(part)) }
+
+func fold(s string) string { return strings.ToLower(strings.Join(strings.Fields(s), " ")) }
+
+// hasUnreadText reports whether a citation in which no section was read has
+// text that was not understood: a mention of a section or an annex that is not
+// in the title, or anything but the title after a database ID.
+func hasUnreadText(documentRef, title string) bool {
+	if m := afterDBIDRe.FindStringSubmatch(documentRef); m != nil {
+		rest := fold(strings.Trim(m[1], " .,;"))
+		return rest != "" && rest != fold(title)
+	}
+	return sectionMarkRe.MatchString(documentRef) && !lawNameFits(withoutDate(documentRef), withoutDate(title))
 }
 
 // typedSection is the SectionRef for a number cited with "§" or "cikk".
@@ -161,11 +185,15 @@ func typedSection(number, kind string) string {
 
 // sectionLabel writes a SectionRef the way it is cited.
 func sectionLabel(ref string) string {
-	if _, ok := statute.ArticleNumber(ref); ok || strings.HasSuffix(ref, letteredArticleSuffix) || strings.HasSuffix(ref, annexSuffix) {
+	if _, ok := statute.ArticleNumber(ref); ok || strings.HasSuffix(ref, letteredArticleSuffix) || strings.HasSuffix(ref, annexSuffix) || isStoredRef(ref) {
 		return ref
 	}
 	return ref + ". §"
 }
+
+// isStoredRef reports whether a SectionRef is a provision_ref, kept as typed.
+// A section never starts with a small letter.
+func isStoredRef(ref string) bool { return strings.HasPrefix(ref, "s") }
 
 // ParseCitation parses an Hungarian legal citation. Returns nil only for an
 // empty/whitespace string (the TS null). It does not read annexes; readCitation
@@ -277,13 +305,13 @@ func ValidateCitation(ctx context.Context, db *sql.DB, args map[string]any) (any
 
 	// A section that was not understood must not pass as a citation of the law.
 	// Titles can mention sections too.
-	unread := sectionMarkRe.MatchString(parsedCitation.DocumentRef) && !containsFold(title, parsedCitation.DocumentRef)
+	unread := hasUnreadText(parsedCitation.DocumentRef, title)
 	if parsedCitation.SectionRef != "" {
 		unread = !lawNameFits(parsedCitation.LawName, title)
 	}
 	if unread {
 		warnings = append(warnings, fmt.Sprintf(
-			"The section could not be read, so only the law was found: %s. Cite one section, e.g. \"2012. évi I. törvény 116. §\".", title))
+			"The section, annex or other text after the document could not be read, so only the document was found: %s. Cite one section or annex, e.g. \"2012. évi I. törvény 116. §\".", title))
 		return ValidateCitationResult{
 			Valid:         false,
 			Citation:      *parsed.Citation,
@@ -297,9 +325,11 @@ func ValidateCitation(ctx context.Context, db *sql.DB, args map[string]any) (any
 		// Same normalized exact-match candidates as get_provision (shared
 		// tolerance — audit E5): "6:272" → section "6:272"/"6272",
 		// provision_ref "s6272".
-		var provisionRef string
+		provisionRef := parsedCitation.ProvisionRef
 		err := sql.ErrNoRows
-		if where, args, ok := provisionRefQuery(docID, parsedCitation.SectionRef); ok {
+		if provisionRef != "" {
+			err = nil // found when it was read
+		} else if where, args, ok := provisionRefQuery(docID, parsedCitation.SectionRef); ok {
 			err = db.QueryRowContext(ctx,
 				"SELECT provision_ref FROM legal_provisions WHERE "+where, args...,
 			).Scan(&provisionRef)
@@ -325,6 +355,8 @@ func ValidateCitation(ctx context.Context, db *sql.DB, args map[string]any) (any
 			english = "Article " + letter
 		} else if number, ok := strings.CutSuffix(parsedCitation.SectionRef, annexSuffix); ok {
 			english = "Annex " + number
+		} else if isStoredRef(parsedCitation.SectionRef) {
+			english = "Provision " + parsedCitation.SectionRef
 		}
 		return ValidateCitationResult{
 			Valid:         true,

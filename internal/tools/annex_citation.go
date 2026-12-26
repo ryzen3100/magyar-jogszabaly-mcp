@@ -5,6 +5,7 @@ package tools
 import (
 	"context"
 	"database/sql"
+	"errors"
 	"fmt"
 	"regexp"
 	"strings"
@@ -17,15 +18,11 @@ var (
 	// is the ending: only none and "e" are read.
 	annexRe = regexp.MustCompile(`(?i)[\s,;](\d+(?:/?[A-Z])?)\s*\.?\s*(?:számú\s+)?melléklet(\p{L}*)`)
 	// The start of a decree, resolution or instruction. The type is searched
-	// before the annex only. The group is the type.
-	decreeStartRe = regexp.MustCompile(`(?i)^\d+/\d{4}\b.*?(` + decreeTypePattern + `)`)
+	// before the annex only.
+	decreeStartRe = regexp.MustCompile(`(?i)^\d+/\d{4}\b.*?` + decreeTypePattern)
 	decreeDateRe  = regexp.MustCompile(`^(\d+/\d{4})\.?(?:\s*\([^)]*\))?`)
-	// What the title of a cited law or decree starts with.
-	documentNumberRe = regexp.MustCompile(`(?i)^(?:\d+/\d{4}\b|\d{4}\.\s*évi\s+[IVXLCDM]+\.)`)
-	// "A Kormány 1936/2020. (XII. 17.) Korm. határozata": the issuer comes
-	// before the number. "határozata" and not "határozat", which could be one
-	// that the title only mentions.
-	issuerFirstRe = regexp.MustCompile(`(?i)^az?\s\D+\s(\d+/\d{4})\b\.?\s*(?:\([^)]*\)\s*)?(?:\S+\s+){0,8}?(?:határozata|utasítása)(?:\P{L}|$)`)
+	// A database ID with a provision_ref, as the tools return them.
+	storedRefRe = regexp.MustCompile(`(?i)^(hu-law-\d{4}-\d+-[0-9a-z]{2}-[0-9a-z]{2})[\s,;]+(s[0-9a-z]+)$`)
 )
 
 const (
@@ -34,9 +31,14 @@ const (
 	maxAnnexes = 10
 )
 
-// readCitation is ParseCitation for citations that can also name an annex.
-// Titles mention annexes too, so telling a cited one apart takes the database.
+// readCitation is ParseCitation for citations that can also name an annex or a
+// stored reference. Titles mention annexes too, so telling a cited one apart
+// takes the database.
 func readCitation(ctx context.Context, db *sql.DB, citation string) (*ParsedCitation, error) {
+	stored, err := readStoredRef(ctx, db, strings.TrimSpace(citation))
+	if stored != nil || err != nil {
+		return stored, err
+	}
 	annex, err := readAnnex(ctx, db, strings.TrimSpace(citation))
 	if annex != nil || err != nil {
 		return annex, err
@@ -52,24 +54,58 @@ func readCitation(ctx context.Context, db *sql.DB, citation string) (*ParsedCita
 	return parsed, nil
 }
 
-// namesOtherSection reports whether the section that was read after a
-// resolution or an instruction is not one of the document found for it. Either
-// the title of that document mentions the section ("… törvény 1. § (6)
-// bekezdéséről"), or it only mentions the resolution, which is not in the
-// database itself.
+// readStoredRef reads a provision_ref after a database ID: "s11a", "s1mellklet".
+// It returns nil when there is none, or when ParseCitation reads one that is
+// not stored ("s9999").
+func readStoredRef(ctx context.Context, db *sql.DB, citation string) (*ParsedCitation, error) {
+	m := storedRefRe.FindStringSubmatch(citation)
+	if m == nil {
+		return nil, nil
+	}
+	parsed := &ParsedCitation{DocumentRef: m[1], SectionRef: strings.ToLower(m[2]), Structured: true}
+	var section, title string
+	err := db.QueryRowContext(ctx,
+		"SELECT section, COALESCE(title, '') FROM legal_provisions WHERE document_id = ? AND provision_ref = ?",
+		parsed.DocumentRef, parsed.SectionRef).Scan(&section, &title)
+	if errors.Is(err, sql.ErrNoRows) {
+		if dbIDWithSecRe.MatchString(citation) {
+			return nil, nil
+		}
+		return parsed, nil
+	}
+	if err != nil {
+		return nil, fmt.Errorf("query stored reference: %w", err)
+	}
+	parsed.ProvisionRef = parsed.SectionRef
+	// The way it is cited. A numbered point has no such form.
+	_, isArticle := statute.ArticleNumber(section)
+	switch {
+	case isArticle || strings.HasSuffix(section, annexSuffix) || strings.HasSuffix(title, "§"):
+		parsed.SectionRef = section
+	case strings.HasSuffix(title, ") Cikk"):
+		parsed.SectionRef = section + " cikk"
+	case strings.HasSuffix(title, " Cikk"):
+		parsed.SectionRef = statute.ArticleSection(section)
+	}
+	return parsed, nil
+}
+
+// namesOtherSection reports whether the section that was read after a decree,
+// a resolution or an instruction is part of its title ("… törvény 1. § (6)
+// bekezdéséről"), and so not cited.
 func namesOtherSection(ctx context.Context, db *sql.DB, citation string, parsed *ParsedCitation) (bool, error) {
 	if parsed == nil || parsed.SectionRef == "" {
 		return false, nil
 	}
-	m := decreeStartRe.FindStringSubmatch(parsed.DocumentRef)
-	if m == nil || strings.EqualFold(m[1], "rendelet") {
+	// No title goes on with a section right after its own type.
+	if start := decreeStartRe.FindString(parsed.DocumentRef); start == "" || start == parsed.DocumentRef {
 		return false, nil
 	}
 	id, title, err := findCited(ctx, db, parsed.DocumentRef)
 	if id == "" || err != nil {
 		return false, err
 	}
-	return !carriesNumberOf(title, parsed.DocumentRef) || containsFold(withoutDate(title), withoutDate(strings.TrimSpace(citation))), nil
+	return containsFold(withoutDate(title), withoutDate(strings.TrimSpace(citation))), nil
 }
 
 // readAnnex reads the annex cited after a law, a decree, a resolution, an
@@ -113,11 +149,6 @@ func readAnnex(ctx context.Context, db *sql.DB, citation string) (*ParsedCitatio
 			continue
 		}
 		documentFound = true
-		// A law that is not in the database can still be found in the title
-		// of a document that mentions it. The annex is not one of that.
-		if id != statute.ParseHungarianReference(parses[i].DocumentRef) && !carriesNumberOf(title, parses[i].DocumentRef) {
-			return nil, nil
-		}
 		if !lawNameFits(parses[i].LawName, title) {
 			continue
 		}
@@ -155,18 +186,6 @@ func findCited(ctx context.Context, db *sql.DB, ref string) (id, title string, e
 		return "", "", fmt.Errorf("query document title: %w", err)
 	}
 	return id, title, nil
-}
-
-// carriesNumberOf reports whether title has the number and year that ref starts
-// with as its own: at the start, or after the issuer. A database ID has none,
-// and fits every title.
-func carriesNumberOf(title, ref string) bool {
-	compact := func(s string) string { return strings.ToLower(strings.Join(strings.Fields(s), "")) }
-	number := compact(documentNumberRe.FindString(ref))
-	if m := issuerFirstRe.FindStringSubmatch(title); m != nil && m[1] == number {
-		return true
-	}
-	return strings.HasPrefix(compact(title), number)
 }
 
 // withoutDate drops the date after the number of a decree.

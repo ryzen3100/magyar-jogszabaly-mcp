@@ -640,3 +640,116 @@ func TestValidateCitationResolution(t *testing.T) {
 		}
 	}
 }
+
+// What the tools return as provision_ref can be cited after the database ID.
+func TestValidateCitationStoredRef(t *testing.T) {
+	t.Parallel()
+	db := storetest.NewTestDb(t)
+	annexFixtures(t, db)
+	mustInsert(t, db, `INSERT INTO legal_provisions (document_id, provision_ref, section, title, content) VALUES
+		('hu-law-2012-1-00-00', 's11a', '11/A', '11/A. §', 'x'),
+		('hu-law-2013-5-00-00', 's22', '2:2', '2:2. §', 'x'),
+		('hu-law-2013-5-00-00', 'sptk1', 'Ptk1', 'Ptk1. §', 'x'),
+		('hu-law-1876-2-00-00', 's3', '3', '3. §', 'x'),
+		('hu-law-1876-2-00-00', 's3cikk', '3. cikk', '3. Cikk', 'x'),
+		('hu-law-2002-9-20-22', 'sii', 'II', 'II', 'x'),
+		('hu-law-1995-7-20-2e', 's1', '1', '1. §', 'x')`)
+	for _, tt := range []struct{ doc, ref, normalized string }{
+		{"hu-law-2012-1-00-00", "s11a", "11/A. § (Section 11/A)"},
+		{"hu-law-2012-1-00-00", "s116", "116. § (Section 116)"},
+		{"hu-law-2012-1-00-00", "s1mellklet", "1. melléklet (Annex 1)"},
+		{"hu-law-2012-1-00-00", "s3amellklet", "3/A. melléklet (Annex 3/A)"},
+		{"hu-law-2013-5-00-00", "s622", "6:22. § (Section 6:22)"},
+		{"hu-law-2013-5-00-00", "s22", "2:2. § (Section 2:2)"},
+		{"hu-law-2013-5-00-00", "sptk1", "Ptk1. § (Section Ptk1)"},
+		{"hu-law-1876-2-00-00", "si", "I. cikk (Article I)"},
+		{"hu-law-1876-2-00-00", "s3", "3. § (Section 3)"},
+		{"hu-law-1876-2-00-00", "s3cikk", "3. cikk (Article 3)"},
+		{"hu-law-2011-4301-02-00", "sbbetu", "B) cikk (Article B)"},
+		{"hu-law-2011-4301-02-00", "s5", "5. cikk (Article 5)"},
+		{"hu-law-2002-9-20-22", "sii", "sii (Provision sii)"}, // a point: neither § nor article
+		{"hu-law-1995-7-20-2e", "s1", "1. § (Section 1)"},
+	} {
+		for _, citation := range []string{tt.doc + " " + tt.ref, tt.doc + ", " + strings.ToUpper(tt.ref)} {
+			r := validate(t, db, citation)
+			if !r.Valid || r.DocumentID != tt.doc || r.ProvisionRef != tt.ref || r.Normalized != r.DocumentTitle+" "+tt.normalized {
+				t.Errorf("%q: %+v, want %s %q", citation, r, tt.ref, tt.normalized)
+			}
+		}
+	}
+	for _, citation := range []string{
+		"hu-law-2012-1-00-00 s9999a", "hu-law-2012-1-00-00 s9999", "hu-law-2012-1-00-00 s99mellklet",
+		"hu-law-2012-1-00-00 sbbetu", "hu-law-2013-5-00-00 s99999", "hu-law-1995-7-20-2e s9999b",
+	} {
+		r := validate(t, db, citation)
+		if r.Valid || r.DocumentID == "" || len(r.Warnings) != 1 || !strings.Contains(r.Warnings[0], "not found in") {
+			t.Errorf("%q: %+v, want no such provision", citation, r)
+		}
+	}
+}
+
+// Text after a database ID, or an annex after a law, that was not understood.
+func TestValidateCitationUnreadText(t *testing.T) {
+	t.Parallel()
+	db := storetest.NewTestDb(t)
+	annexFixtures(t, db)
+	for _, citation := range []string{
+		"hu-law-2012-1-00-00 anything",
+		"hu-law-2012-1-00-00 (anything)",
+		"hu-law-2012-1-00-00 munka",
+		"hu-law-2012-1-00-00 11a",
+		"hu-law-2012-1-00-001",
+		"hu-law-1995-7-20-2e anything",
+		"hu-law-2012-1-00-00 1. mellékletének",
+		"2012. évi I. törvény 1. mellékletének 2. pontja",
+		"2012. évi I. törvény 1-2. melléklet",
+		"2012. évi I. törvény melléklete",
+		"2012. évi I. törvény (melléklet)",
+		"a 2012. évi I. törvény 1. melléklete",
+		"Alaptörvény 1. melléklet",
+	} {
+		if r := validate(t, db, citation); r.Valid {
+			t.Errorf("%q: %+v, want not valid", citation, r)
+		}
+	}
+	for _, citation := range []string{
+		"hu-law-2012-1-00-00", "hu-law-2012-1-00-00.", "hu-law-1995-7-20-2e",
+		"hu-law-2012-1-00-00 2012. évi I. törvény a munka törvénykönyvéről",
+	} {
+		if r := validate(t, db, citation); !r.Valid || r.ProvisionRef != "" {
+			t.Errorf("%q: %+v, want the law to be valid", citation, r)
+		}
+	}
+}
+
+// A document that is not in the database is not the one that mentions it.
+func TestValidateCitationMissingDocument(t *testing.T) {
+	t.Parallel()
+	db := storetest.NewTestDb(t)
+	annexFixtures(t, db)
+	mustInsert(t, db, `INSERT INTO legal_documents (id, type, title, status) VALUES
+		('hu-law-1992-2-00-00', 'statute', '1992. évi II. törvény az 1992. évi I. törvény, a 4/1990. (I. 1.) MT rendelet 1. melléklete, az 5/1990. (I. 1.) BM utasítás 1. §-a és a 6/1990. (I. 1.) OGY határozat módosításáról', 'in_force'),
+		('hu-law-2003-1-20-22', 'statute', '1/2003. (I. 5.) Korm. rendelet a 2012. évi I. törvény 1. §', 'in_force')`)
+	mustInsert(t, db, `INSERT INTO legal_provisions (document_id, provision_ref, section, title, content) VALUES
+		('hu-law-1992-2-00-00', 's1', '1', '1. §', 'x'),
+		('hu-law-1992-2-00-00', 's1mellklet', '1. melléklet', '1. melléklet', 'x'),
+		('hu-law-2003-1-20-22', 's1', '1', '1. §', 'x')`)
+	for _, document := range []string{
+		"1992. évi I. törvény", "4/1990. (I. 1.) MT rendelet", "5/1990. (I. 1.) BM utasítás", "6/1990. (I. 1.) OGY határozat",
+	} {
+		for _, section := range []string{"", " 1. §", " 1. §-a", " 1. § (2) bekezdés", " 1. melléklet", " 1. melléklete"} {
+			if r := validate(t, db, document+section); r.Valid || r.DocumentID != "" ||
+				len(r.Warnings) != 1 || !strings.Contains(r.Warnings[0], "Document not found") {
+				t.Errorf("%q: %+v, want not found", document+section, r)
+			}
+		}
+	}
+	if r := validate(t, db, "1959. évi IV. törvény"); !r.Valid || r.DocumentID != "hu-law-1959-4-00-00" {
+		t.Errorf("law with another spelling: %+v", r)
+	}
+	// The section at the end of a decree's title is not a cited one.
+	const title = "1/2003. (I. 5.) Korm. rendelet a 2012. évi I. törvény 1. §"
+	if r := validate(t, db, title); !r.Valid || r.ProvisionRef != "" {
+		t.Errorf("%q: %+v, want only the document", title, r)
+	}
+}

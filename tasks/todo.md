@@ -26,7 +26,7 @@ Plan: [`plan.md`](plan.md). Every task starts with a failing test and ends with 
   - Verify: `go test ./internal/tools`; `compare.py`, extended with resolutions and instructions: all right, 0 answers got worse
   - Files: `internal/tools/validate_citation.go`, `internal/tools/annex_citation.go`, their tests, `tools/citation-eval/compare.py`
 
-- [ ] **Task 3: Nothing unread after a law is "valid"** (S, depends on 2b) (D4, D5, D8)
+- [x] **Task 3: Nothing unread after a law is "valid"** (S, depends on 2b) (D4, D5, D8)
   - Acceptance: `hu-law-2012-1-00-00 s11a` and `hu-law-2009-210-20-22 s1mellklet` are valid; `hu-law-2012-1-00-00 s9999a` and `hu-law-2012-1-00-00 anything` are not
   - Acceptance: an annex that could not be read makes the citation not valid; the 322 titles with `melléklet` give the same result as before or find themselves
   - Acceptance: `1992. évi I. törvény` and `1992. évi I. törvény 1. §` are "not found"; `1959. évi IV. törvény` is still found

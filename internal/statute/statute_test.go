@@ -272,7 +272,7 @@ func TestResolveIdentifier(t *testing.T) {
 		{"longer number, bare", "5/2014.", ""},
 		{"longer number with type", "6/2017. Korm. rendelet", ""},
 		{"longer number with date", "6/2017. (VII. 1.) Korm. rendelet", ""},
-		{"only mentioned, as before", "3/2010. Korm. rendelet", "mentions-fm"},
+		{"only mentioned", "3/2010. Korm. rendelet", ""},
 		{"type found only later in the title", "8/2015. Korm. rendelet", ""},
 		{"end of another ministry's name", "7/2009. VM rendelet", ""},
 
@@ -293,6 +293,75 @@ func TestResolveIdentifier(t *testing.T) {
 				t.Errorf("ResolveDocumentID(%q) = %q, want %q", tt.input, got, tt.want)
 			}
 		})
+	}
+}
+
+// A cited document that is not in the database is not found, even if a title
+// mentions it. A part of a title that cites nothing still finds the title.
+func TestResolveMissingDocument(t *testing.T) {
+	t.Parallel()
+	db := newTestDB(t)
+	const correction = "Helyesbítés: a vizekről szóló 162/1991. (XII. 20.) Korm. rendelet"
+	for _, doc := range [][2]string{
+		{"hu-law-1992-2-00-00", "1992. évi II. törvény a köztisztviselőkről szóló 1992. évi I. törvény 1. § módosításáról"},
+		{"hu-law-1959-4-00-00", "1959. IV. TÖRVÉNY a Polgári Törvénykönyvről"},
+		{"hu-law-1990-17-30-75", "17/1990. (VII. 31.) AB határozat az 1975. évi II. tv. és az 1960. évi 11. törvényerejű rendelet 3. §-áról"},
+		{"hu-law-1960-11-10-00", "1960. évi 11. törvényerejű rendelet a Polgári Törvénykönyv hatálybalépéséről"},
+		{"hu-law-1991-136-40-00", "Helyesbítés: a 143/1991. (XI. 8.) Korm. rendelet 1. §-a és melléklete"},
+		{"hu-law-1991-162-40-00", correction},
+		{"hu-law-2020-1-20-22", "1/2020. (I. 5.) Korm. rendelet a 9/2019. (V. 1.) KE határozat, a 9/2019. (V. 2.) BM utasítás és a 2019/2020. tanév rendjéről"},
+		{"hu-law-2019-9-20-0a", "9/2019. (VI. 1.) BM rendelet a 9/2019. (V. 2.) BM utasítás hatályáról"},
+		{"hu-law-2020-2-20-22", "2/2020. (I. 6.) Korm. rendelet az 1907/2006/EK európai parlamenti és tanácsi rendelet végrehajtásáról"},
+		{"hu-law-2020-3-20-22", "3/2020. (I. 7.) Korm. határozat A Kormány 1936/2020. (XII. 17.) Korm. határozata végrehajtásáról"},
+		{"hu-law-2020-1936-30-22", "A Kormány 1936/2020. (XII. 17.) Korm. határozata a kompkapcsolatról"},
+		{"hu-law-1991-8-30-76", "A Köztársaság Elnökének 8/1990. (I. 18.) KE határozata egyetemi tanárok felmentéséről"},
+		{"hu-law-2000-28-30-15", "Az Ügynökség alapításáról szóló 28/2000. (HK 12.) HM határozat egységes szerkezetben"},
+		{"hu-law-2010-50-30-27", "A 50/2010. (XII. 16.) KüM határozat a Kereskedelmi Irodáról"},
+	} {
+		if _, err := db.Exec(`INSERT INTO legal_documents (id, title) VALUES (?, ?)`, doc[0], doc[1]); err != nil {
+			t.Fatal(err)
+		}
+	}
+	for _, tt := range []struct{ input, want string }{
+		{"1992. évi I. törvény", ""},
+		{"az 1992. évi I. törvény", ""},
+		{"1992. évi I. törvény 1. §", ""},
+		{"a köztisztviselőkről szóló 1992. évi I. törvény", ""},
+		{"a köztisztviselőkről szóló 1992. évi I. törvény 1. §", ""},
+		{"1975. évi II. tv.", ""},
+		{"143/1991. (XI. 8.) Korm. rendelet", ""},
+		{"143/1991. (XI. 8.) Korm. rendelet 1. §", ""},
+		{"a 143/1991. (XI. 8.) Korm. rendelet", ""},
+		{"143/1991. (XI. 8.)", ""},
+		{"143/1991.", ""},
+		{"a vizekről szóló 162/1991. (XII. 20.) Korm. rendelet", ""},
+		{"9/2019. (V. 1.) KE határozat", ""},
+		{"9/2019. (V. 2.) BM utasítás", ""}, // the title that mentions it has the same number
+		{"1907/2006/EK európai parlamenti és tanácsi rendelet", ""},
+		// The law in the title of a missing decree is not the cited document.
+		{"73/2016. (XII. 2.) Korm. rendelet a 2012. évi I. törvény végrehajtásáról", ""},
+
+		{"1959. évi IV. törvény", "hu-law-1959-4-00-00"},
+		{"1960. évi 11. törvényerejű rendelet", "hu-law-1960-11-10-00"},
+		{"1936/2020. (XII. 17.) Korm. határozat", "hu-law-2020-1936-30-22"},
+		{"8/1990. (I. 18.) KE határozat", "hu-law-1991-8-30-76"},
+		{"28/2000. (HK 12.) HM határozat", "hu-law-2000-28-30-15"},
+		{"50/2010. (XII. 16.) KüM határozat", "hu-law-2010-50-30-27"},
+		{"A 50/2010. (XII. 16.) KüM határozat a Kereskedelmi Irodáról", "hu-law-2010-50-30-27"},
+		{"a 210/2009. (IX. 29.) Korm. rendelet", "hu-law-2009-210-20-22"},
+
+		{correction, "hu-law-1991-162-40-00"},
+		{"2019/2020. tanév rendjéről", "hu-law-2020-1-20-22"},
+		{"szóló 1992. évi I. törvény 1. § módosításáról", "hu-law-1992-2-00-00"},
+		{"Polgári Törvénykönyv hatálybalépéséről", "hu-law-1960-11-10-00"},
+	} {
+		got, err := ResolveDocumentID(t.Context(), db, tt.input)
+		if err != nil {
+			t.Fatal(err)
+		}
+		if got != tt.want {
+			t.Errorf("ResolveDocumentID(%q) = %q, want %q", tt.input, got, tt.want)
+		}
 	}
 }
 

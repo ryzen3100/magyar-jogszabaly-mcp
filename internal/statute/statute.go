@@ -26,7 +26,7 @@ var fundamentalLawRe = regexp.MustCompile(`(?i)^` + FundamentalLawNames + `$`)
 var hungarianRefRe = regexp.MustCompile(`(?i)(\d{4})\.\s*évi\s+([IVXLCDM]+)\.\s*törvény`)
 
 // Unanchored: matches a hu-law ID prefix, so trailing extra characters are stripped.
-var huLawPrefixRe = regexp.MustCompile(`^(hu-law-\d{4}-\d+-\d{2}-\d{2})`)
+var huLawPrefixRe = regexp.MustCompile(`^(hu-law-\d{4}-\d+-[0-9a-z]{2}-[0-9a-z]{2})`)
 
 // Escapes SQL LIKE wildcards in user input so % and _ match literally; paired
 // with the ESCAPE '\' clause in the substring query below (unescaped
@@ -79,6 +79,9 @@ func ParseHungarianReference(input string) string {
 // - Identifier at the start of the title (e.g., "210/2009. Korm. rendelet")
 // - Fuzzy title substring match
 //
+// A cited law, decree, resolution or instruction that is not in the database
+// is not found, even if the title of another document mentions it.
+//
 // Returns "" (TS null equivalent) with a nil error when nothing matches.
 func ResolveDocumentID(ctx context.Context, db *sql.DB, input string) (string, error) {
 	trimmed := strings.TrimSpace(input)
@@ -86,6 +89,11 @@ func ResolveDocumentID(ctx context.Context, db *sql.DB, input string) (string, e
 		return "", nil
 	}
 
+	// "a 210/2009. Korm. rendelet"
+	if m := articleBeforeNumberRe.FindStringSubmatch(trimmed); m != nil {
+		trimmed = m[1]
+	}
+	cited := citedReference(trimmed)
 	number := identifierNumberRe.FindString(trimmed)
 	if number != "" {
 		id, known, err := resolveIdentifier(ctx, db, trimmed)
@@ -108,7 +116,8 @@ func ResolveDocumentID(ctx context.Context, db *sql.DB, input string) (string, e
 			return id, err
 		}
 	}
-	if hungarianID := ParseHungarianReference(trimmed); hungarianID != "" {
+	// A decree that is not in the database is not the law in its title either.
+	if hungarianID := ParseHungarianReference(trimmed); hungarianID != "" && !strings.Contains(cited.number, "/") {
 		candidates = append(candidates, hungarianID)
 	}
 	if m := huLawPrefixRe.FindStringSubmatch(trimmed); m != nil {
@@ -139,21 +148,133 @@ func ResolveDocumentID(ctx context.Context, db *sql.DB, input string) (string, e
 	if number != "" {
 		wholeNumber = "*[^0-9]" + globWildcards.Replace(trimmed) + "*"
 	}
-	var id string
-	err := db.QueryRowContext(ctx, `
-		SELECT id FROM legal_documents
+	limit := 1
+	if cited.number != "" {
+		limit = -1 // the first title can be one that only mentions the document
+	}
+	rows, err := db.QueryContext(ctx, `
+		SELECT id, title FROM legal_documents
 		WHERE (LOWER(title) LIKE LOWER(?1) ESCAPE '\'
 		   OR LOWER(short_name) LIKE LOWER(?1) ESCAPE '\'
 		   OR LOWER(title_en) LIKE LOWER(?1) ESCAPE '\')
 		  AND LOWER(CONCAT_WS(' ', '', title, short_name, title_en)) GLOB LOWER(?2)
-		LIMIT 1`,
+		LIMIT ?3`,
 		pattern,
 		wholeNumber,
-	).Scan(&id)
-	if errors.Is(err, sql.ErrNoRows) {
-		return "", nil
+		limit,
+	)
+	if err != nil {
+		return "", err
 	}
-	return id, err
+	defer rows.Close()
+	var found []string
+	for rows.Next() {
+		var id, title string
+		if err := rows.Scan(&id, &title); err != nil {
+			return "", err
+		}
+		if strings.EqualFold(title, trimmed) {
+			return id, nil
+		}
+		if cited.number == "" || cited.isOwnOf(id, title) {
+			found = append(found, id)
+		}
+	}
+	if err := rows.Err(); err != nil || len(found) != 1 {
+		return "", err
+	}
+	return found[0], nil
+}
+
+// The number of a document inside a longer text.
+var (
+	articleBeforeNumberRe = regexp.MustCompile(`(?i)^az?\s+(\d+/\d{4}\b.*)$`)
+	// "1992. évi I. törvény", "1959. IV. TÖRVÉNY", "1960. évi 11. számú
+	// törvényerejű rendelet", "1975. évi II. tv."
+	lawNumberRe = regexp.MustCompile(`(?i)\b(\d{4})\.?\s*(?:évi\.?\s*)?([IVXLCDM]+|\d+)\.\s*(?:számú\s+)?(?:törvény(?:erejű\s+rendelet)?|t(?:vr|v|c)\b)`)
+	// "143/1991. (XI. 8.) Korm. rendelet", also without the date, or with the
+	// date only. The words between must not be about a year: "2019/2020. tanév".
+	decreeNumberRe = regexp.MustCompile(`(?i)(?:^|[^\d/.])(\d+/\d{4})\b(?:\.?\s*\([^)]*\)(?:[^\d()]{0,60}?(?:rendelet|határozat|utasítás))?|([^\d()]{0,60}?)(?:rendelet|határozat|utasítás)|\.?$)`)
+	yearWordRe     = regexp.MustCompile(`(?i)(?:^|\P{L})(?:tan)?év`)
+	beforeCitedRe  = regexp.MustCompile(`(?i)^\s*(?:az?\s+)?$`)
+	// What can follow a document that ends the text: the ending of the word,
+	// and a section or annex.
+	afterCitedRe = regexp.MustCompile(`(?i)^\p{L}*\.?(?:\s+\d+(?:[:/]\w+)*\s*\.?\s*(?:számú\s+)?(?:§|cikk|melléklet)[\p{L}-]*(?:\s*\(\d+\))?(?:\s*bekezdés\p{L}*)?)?\.?$`)
+
+	// The number that an ID is made of. Corrections (type 40) have that of the
+	// gazette instead.
+	decreeIDRe = regexp.MustCompile(`^hu-law-(\d{4})-(\d+)-(?:20|30|b0)-`)
+	// "A Kormány 1936/2020. (XII. 17.) Korm. határozata": the issuer comes
+	// before the number. "határozata" and not "határozat", which could be one
+	// that the title only mentions.
+	issuerFirstRe = regexp.MustCompile(`(?i)^az?\s\D+\s(\d+/\d{4})\b\.?\s*(?:\([^)]*\)\s*)?(?:\S+\s+){0,8}?(?:határozata|utasítása)(?:\P{L}|$)`)
+)
+
+// reference is a law, decree, resolution or instruction named in a text by its
+// number: "143/1991", or "1992 1" for a law and "1960 tvr 11" for a law-decree.
+type reference struct {
+	number     string
+	start, end int
+}
+
+func references(text string) []reference {
+	var refs []reference
+	for _, m := range lawNumberRe.FindAllStringSubmatchIndex(text, -1) {
+		year, number := text[m[2]:m[3]], text[m[4]:m[5]]
+		if number[0] <= '9' {
+			number = "tvr " + number
+		} else {
+			number = fmt.Sprint(RomanToArabic(number))
+		}
+		refs = append(refs, reference{year + " " + number, m[0], m[1]})
+	}
+	for _, m := range decreeNumberRe.FindAllStringSubmatchIndex(text, -1) {
+		if m[4] >= 0 && yearWordRe.MatchString(text[m[4]:m[5]]) {
+			continue
+		}
+		// A number alone cites a document only if it is the whole text.
+		if m[2] > 0 && strings.TrimSuffix(text[m[2]:m[1]], ".") == text[m[2]:m[3]] {
+			continue
+		}
+		refs = append(refs, reference{text[m[2]:m[3]], m[2], m[1]})
+	}
+	return refs
+}
+
+// citedReference returns the document that text cites: one that it starts or
+// ends with. A reference in the middle ("szóló 1992. évi I. törvény
+// módosításáról") makes the text a part of a title.
+func citedReference(text string) reference {
+	refs := references(text)
+	for _, ref := range refs {
+		if beforeCitedRe.MatchString(text[:ref.start]) {
+			return ref
+		}
+	}
+	for _, ref := range refs {
+		if afterCitedRe.MatchString(text[ref.end:]) {
+			return ref
+		}
+	}
+	return reference{}
+}
+
+// isOwnOf reports whether the document has the cited number itself, and does
+// not only mention it.
+func (cited reference) isOwnOf(id, title string) bool {
+	if !strings.Contains(cited.number, "/") {
+		own := references(title)
+		return len(own) > 0 && own[0].start == 0 && own[0].number == cited.number
+	}
+	// resolveIdentifier has already looked at the start of the titles.
+	if identifierNumberRe.MatchString(title) {
+		return false
+	}
+	if m := issuerFirstRe.FindStringSubmatch(title); m != nil {
+		return m[1] == cited.number
+	}
+	m := decreeIDRe.FindStringSubmatch(id)
+	return m != nil && m[2]+"/"+m[1] == cited.number
 }
 
 // Identifier of a decree, resolution, instruction or notice: number and year,
