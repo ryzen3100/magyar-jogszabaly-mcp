@@ -4,18 +4,19 @@ Plan: [`plan.md`](plan.md). Every task starts with a failing test and ends with 
 
 ## Phase 1: strict lookup
 
-- [ ] **Task 0: Record the starting point** (XS, depends on nothing)
+- [x] **Task 0: Record the starting point** (XS, depends on nothing)
   - Acceptance: branch created; `search-eval` totals of the current code and database noted here, without `-v`
   - Verify: totals match the baseline in `IMPROVEMENTS.md`, or the difference is explained
   - Files: `tasks/todo.md`
+  - Result (section @3/@10/@50, law @3/@10/@50), same as the baseline: hidden 230/335/480, 472/528/604; questions 23/27/31, 28/30/31; tuning 85/120/157, 143/170/188; unseen 24/34/36, 32/36/37
 
-- [ ] **Task 1: `I)` and `I.` are different references** (S, depends on nothing) (R3)
+- [x] **Task 1: `I)` and `I.` are different references** (S, depends on nothing) (R3)
   - Acceptance: `I) cikk`, `i) cikk`, `I)` and `sibetu` find only the lettered article; `I. cikk`, `I` and `si` only the Roman one
   - Acceptance: `B. cikk` and `B` do not find `B)`; `3) cikk` and `II) cikk` work as before
   - Verify: `go test ./internal/statute ./internal/tools`
   - Files: `internal/statute/statute.go`, `internal/statute/statute_test.go`, `internal/tools/article_ref_test.go`; `internal/tools/provision_ref_query.go` if needed
 
-- [ ] **Task 2: `Alaptörvény` means the Fundamental Law** (S, depends on nothing) (R4)
+- [x] **Task 2: `Alaptörvény` means the Fundamental Law** (S, depends on nothing) (R4)
   - Acceptance: every name in R4 resolves to `hu-law-2011-4301-02-00`, in any letter case
   - Acceptance: the full title of `1311/2011. (IX. 12.) Korm. határozat` still finds that resolution; a database without the Fundamental Law behaves as before
   - Verify: `go test ./internal/statute ./internal/tools`
@@ -23,8 +24,8 @@ Plan: [`plan.md`](plan.md). Every task starts with a failing test and ends with 
 
 ### Checkpoint A
 
-- [ ] All tests pass with the current database, none skipped
-- [ ] `get_provision` `I) cikk` answers "not found" instead of the wrong article
+- [x] All tests pass with the current database, none skipped
+- [x] `get_provision` `I) cikk` answers "not found" instead of the wrong article
 
 ## Phase 2: honest citations
 

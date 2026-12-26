@@ -14,6 +14,14 @@ import (
 	"strings"
 )
 
+// FundamentalLawID is the database ID of the Fundamental Law.
+const FundamentalLawID = "hu-law-2011-4301-02-00"
+
+// The names the Fundamental Law is cited by. It has no formal reference like
+// "2012. évi I. törvény", and its name also stands in the titles of decrees.
+var fundamentalLawRe = regexp.MustCompile(
+	`(?i)^(?:az\s+)?(?:Magyarország\s+Alaptörvénye|Alaptörvény)(?:\s*\(2011\.\s*április\s*25\.\))?$`)
+
 var hungarianRefRe = regexp.MustCompile(`(?i)(\d{4})\.\s*évi\s+([IVXLCDM]+)\.\s*törvény`)
 
 // Unanchored: matches a hu-law ID prefix, so trailing extra characters are stripped.
@@ -82,6 +90,9 @@ func ResolveDocumentID(ctx context.Context, db *sql.DB, input string) (string, e
 	}
 	if m := huLawPrefixRe.FindStringSubmatch(trimmed); m != nil {
 		candidates = append(candidates, m[1])
+	}
+	if fundamentalLawRe.MatchString(trimmed) {
+		candidates = append(candidates, FundamentalLawID)
 	}
 
 	for _, candidate := range candidates {
@@ -171,7 +182,16 @@ var annexRefRe = regexp.MustCompile(`(?i)^(\d+(?:/[A-Za-z])?)\s*\.?\s*(?:számú
 // Article refs of treaties and of the Fundamental Law: "3. cikk", "XX. cikk",
 // "s3cikk". The database builder stores an article as section "3. cikk" where
 // the document also has a 3. § of its own.
-var articleRefRe = regexp.MustCompile(`(?i)^(\d+(?:/[A-Z])?|[IVXLCDM]+|[A-Z])[.)]*\s*cikk(?:ely)?\.?$`)
+var articleRefRe = regexp.MustCompile(`(?i)^(\d+(?:/[A-Z])?|[IVXLCDM]+|[A-Z])[.)]*\s*cikk(?:ely|e)?\.?$`)
+
+// Lettered articles of the Fundamental Law: "B) cikk", "B)". The parenthesis
+// is part of the name: "I) cikk" is the coat of arms, "I. cikk" the
+// fundamental rights.
+var letteredArticleRe = regexp.MustCompile(`(?i)^([A-Z])\)\s*(?:cikke?\.?)?$`)
+
+// LetteredArticleRef returns the provision_ref of a lettered article ("I)" →
+// "sibetu"). "si" is article I., and "sicikk" is tried for "I. cikk".
+func LetteredArticleRef(letter string) string { return "s" + strings.ToLower(letter) + "betu" }
 
 // ArticleSection returns the section label of an article that shares its
 // number with a section of the same document.
@@ -229,6 +249,9 @@ func SectionRefCandidates(input string) []string {
 	}
 	if clean == "" {
 		return nil
+	}
+	if m := letteredArticleRe.FindStringSubmatch(clean); m != nil {
+		return []string{strings.ToUpper(m[1]) + ")", LetteredArticleRef(m[1])}
 	}
 	if m := articleRefRe.FindStringSubmatch(clean); m != nil {
 		return articleCandidates(m[1])
