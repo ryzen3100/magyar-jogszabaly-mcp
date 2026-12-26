@@ -184,14 +184,11 @@ func ValidateCitation(ctx context.Context, db *sql.DB, args map[string]any) (any
 		// Same normalized exact-match candidates as get_provision (shared
 		// tolerance — audit E5): "6:272" → section "6:272"/"6272",
 		// provision_ref "s6272".
-		candidates := statute.SectionRefCandidates(parsedCitation.SectionRef)
 		var provisionRef string
 		err := sql.ErrNoRows
-		if len(candidates) > 0 {
-			where, args := provisionRefQuery(docID, candidates)
+		if where, args, ok := provisionRefQuery(docID, parsedCitation.SectionRef); ok {
 			err = db.QueryRowContext(ctx,
-				"SELECT provision_ref FROM legal_provisions WHERE "+where+" ORDER BY id LIMIT 1",
-				args...,
+				"SELECT provision_ref FROM legal_provisions WHERE "+where, args...,
 			).Scan(&provisionRef)
 		}
 		if errors.Is(err, sql.ErrNoRows) {
