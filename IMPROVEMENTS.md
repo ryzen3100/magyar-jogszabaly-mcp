@@ -8,7 +8,6 @@ Most useful first:
 
 - [ ] [Semantic search](#semantic-search): planned for its own session
 - [ ] [Fundamental Law in the search results](#fundamental-law-in-the-search-results): short articles are not in the top 50
-- [ ] [Tests that need the database](#tests-that-need-the-database): run them in CI, so that a wrong section or ranking is caught before a release
 - [ ] [Conversations with 25 search rounds](#conversations-with-25-search-rounds): waits for a query log from daily use
 - [ ] [Searches in repealed laws](#searches-in-repealed-laws): still use the older search
 - [ ] [Sections that share a reference](#sections-that-share-a-reference): 7 pairs, of which only one section is stored; `4-6` finds `46. §` in `get_provision`
@@ -35,6 +34,7 @@ Most useful first:
 - [x] A cited decree finds itself and not a document that mentions it ([spec](spec/SPEC-decree-annex-citations.md), #48)
 - [x] Annexes and references in citations are read and checked (same spec)
 - [x] A single number does not find a range: `46. §` found `4–6. §` (same spec)
+- [x] The release tests the new database, search time included, before it publishes an image ([spec](spec/SPEC-release-db-tests.md))
 - [x] Better section ranking with keywords: tried, see [Search ideas that did not help](#search-ideas-that-did-not-help)
 
 ## Semantic search
@@ -148,7 +148,3 @@ Measured on 2026-12-26. Docker lists the image with 3.31 GB: 2.45 GB unpacked, o
 ## Searches in repealed laws
 
 `status: "repealed"`, quoted and boolean queries use the older exact index. It knows neither the word list nor other verb forms nor missing accents, and none of the question sets cover it.
-
-## Tests that need the database
-
-CI has no database, so it skips the tests on real laws, among them the ranking checks. Run `go test ./...` locally with a fresh database before a release. `docker-publish.yml` builds a database and could run them.

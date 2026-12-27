@@ -34,7 +34,7 @@ Plan: [`plan.md`](plan.md). Every task ends with `go build ./... && go vet ./...
   - Verify: `actionlint .github/workflows/docker-publish.yml`; both commands in both checkouts
   - Files: `.github/workflows/docker-publish.yml`
 
-- [ ] **Task 5: Documents and final check** (S, depends on 3 and 4)
+- [x] **Task 5: Documents and final check** (S, depends on 3 and 4)
   - Acceptance: `AGENTS.md` describes `HU_REQUIRE_DB`, the helper and the new release steps
   - Acceptance: the task in `IMPROVEMENTS.md` is ticked and its section deleted; `capability-map.md` and the spec have the new status
   - Acceptance: `data/database.db` has the same checksum before and after all tests
@@ -43,7 +43,7 @@ Plan: [`plan.md`](plan.md). Every task ends with `go build ./... && go vet ./...
 
 ## Done when
 
-- [ ] All tasks are ticked and committed
+- [x] All tasks are ticked and committed
 - [ ] Asked before pushing and opening the pull request to `dev`
 
 ## After the next release

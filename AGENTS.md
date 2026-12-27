@@ -24,6 +24,8 @@ normalized Hungarian output, and EU directive/regulation cross-reference data.
 - DB-backed tests skip when `data/database.db` is missing or lacks the required schema,
   so a green run may only cover in-memory tests; run `go run ./cmd/build-db` first if you
   need those results to be meaningful. (`data/database.db` is gitignored and generated.)
+  With `HU_REQUIRE_DB=1` they fail instead of skipping, as in the release. A new test on the
+  real database opens it with `storetest.OpenRealDB(t)` and has a name ending in `RealDb`.
 - Server: `go run ./cmd/hungarian-law-mcp` (stdio MCP) or
   `go run ./cmd/hungarian-law-mcp serve` (Streamable HTTP). `PORT` defaults to `3000`,
   `HOST` to `127.0.0.1`. The DB path defaults to `data/database.db` resolved relative to
@@ -78,7 +80,8 @@ Shared logic in `internal/` (no `src/`):
   and 5 EU-related (`get_eu_basis`, `get_hungarian_implementations`,
   `search_eu_implementations`, `get_provision_eu_basis`, `validate_eu_compliance`).
   Parameter contracts are documented in `TOOLS.md`.
-- `store` — SQLite access layer, metadata, capabilities; `storetest` holds test helpers.
+- `store` — SQLite access layer, metadata, capabilities; `storetest` holds test helpers (in-memory
+  fixture, `OpenRealDB`).
 - `fts` — FTS5 query construction, Hungarian stemming (`stem_exceptions.txt`) and the
   everyday → legal word list (`legal_terms.txt`); `statute` — Hungarian statute/section reference parsing.
 - `builddb` — DB schema and build pipeline incl. EU reference extraction (`eurefs.go`);
@@ -114,7 +117,8 @@ Data inputs: `data/seed/*.json` (one JSON per statute, from njt.hu HTML),
 
 - CI (`.github/workflows/ci.yml`, on `main`/`dev`/`go-port`): vet → test → govulncheck → build.
 - `docker-publish.yml` (pushes to `main` and `v*.*.*` tags): builds the DB from committed
-  seed data first (the DB is gitignored), builds the Docker image, runs a container smoke
+  seed data first (the DB is gitignored), runs all tests and the search time benchmark on it
+  with `HU_REQUIRE_DB=1` (a failure stops the release), builds the Docker image, runs a container smoke
   test (`/health`, `/mcp`, `scripts/http-smoke.py`, plus a DB sanity check via python3
   sqlite3), then pushes to `ghcr.io/ryzen3100/magyar-jogszabaly-mcp`.
 - `check-updates.yml`: daily cron builds a DB from seed data, runs `check-updates`, and

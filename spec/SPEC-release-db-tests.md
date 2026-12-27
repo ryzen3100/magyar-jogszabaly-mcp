@@ -1,6 +1,6 @@
 # Spec: Database tests before a release (V1)
 
-Status: approved (2026-12-27)
+Status: built (2026-12-27); the time on GitHub is measured at the next release
 Module: `release-db-tests` in [`capability-map.md`](capability-map.md)
 
 ## Objective
@@ -84,13 +84,13 @@ Names of such tests keep the ending `RealDb`.
 
 ## Success criteria
 
-- [ ] With a fresh database, both release commands pass, and no test that needs the database is skipped.
-- [ ] Without a database, or with an unusable one, each of these tests and the benchmark fails with `HU_REQUIRE_DB=1` and skips without it.
-- [ ] No test opens the real database without the helper.
-- [ ] Every row of R6 has a case in the new test.
-- [ ] In `docker-publish.yml`, the tests and the benchmark come before the image is built, and no step ignores their failure.
-- [ ] The tests leave `data/database.db` unchanged (same checksum before and after), so the tested file is the published one.
-- [ ] Build, vet and tests pass, and `actionlint` reports nothing for `docker-publish.yml`. (It already reports one style note in `check-updates.yml`, which this module leaves alone.)
+- [x] With a fresh database, both release commands pass, and no test that needs the database is skipped.
+- [x] Without a database, or with an unusable one, each of these tests and the benchmark fails with `HU_REQUIRE_DB=1` and skips without it.
+- [x] No test opens the real database without the helper.
+- [x] Every row of R6 has a case in the new test.
+- [x] In `docker-publish.yml`, the tests and the benchmark come before the image is built, and no step ignores their failure.
+- [x] The tests leave `data/database.db` unchanged (same checksum before and after), so the tested file is the published one.
+- [x] Build, vet and tests pass, and `actionlint` reports nothing for `docker-publish.yml`. (It already reports one style note in `check-updates.yml`, which this module leaves alone.)
 - [ ] After the next release: the added time is written here. It is at most 5 minutes, and the whole run stays under 20 of the 30 minutes.
 
 ## Boundaries
