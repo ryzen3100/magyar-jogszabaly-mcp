@@ -11,7 +11,7 @@ Most useful first:
 - [ ] [Tests that need the database](#tests-that-need-the-database): run them in CI, so that a wrong section or ranking is caught before a release
 - [ ] [Conversations with 25 search rounds](#conversations-with-25-search-rounds): waits for a query log from daily use
 - [ ] [Searches in repealed laws](#searches-in-repealed-laws): still use the older search
-- [ ] [Sections that share a reference](#sections-that-share-a-reference): 7 pairs, of which only one section is stored
+- [ ] [Sections that share a reference](#sections-that-share-a-reference): 7 pairs, of which only one section is stored; `4-6` finds `46. §` in `get_provision`
 - [ ] [Citations that are not read](#citations-that-are-not-read): lists like `3. és 5. §`, sections of law-decrees
 - [ ] [Size of the Docker image](#size-of-the-docker-image): the second copy of the database first (2.4 GB for little work)
 - [ ] [Speed](#speed): load the ranking table at startup, fewer index queries
@@ -85,6 +85,8 @@ The preamble (Nemzeti hitvallás) and the closing provisions are not stored as p
 
 Seven pairs of sections still collide on `provision_ref`, for example in `hu-law-2007-323-20-22` (`s35`), and only the longer one is stored. Treaty articles, the other 6,903 cases, are kept apart by `separateArticles` in `internal/builddb`.
 
+A typed range can still find a single section: `get_provision` with `4-6` returns `46. §` of the Labour Code (`hu-law-2012-1-00-00`). The other direction is solved.
+
 ## Citations that are not read
 
 These are not valid, or "not found", even if the document exists:
@@ -93,6 +95,7 @@ These are not valid, or "not found", even if the document exists:
 - Some lists and ranges: `3-5. §`, `3. és 5. §`, `1-2. melléklet`, and a reference followed by a section (`hu-law-… s3cikk és 5. §`).
 - Sections after a law-decree, with or without its title: `1950. évi 16. törvényerejű rendelet 1. §`. They work after the database ID. 318 titles are law-decrees.
 - Sections after the full title of the three laws that have a full stop after `törvénycikk` (`1930. évi XXXVII. törvénycikk. a Genfben …`). They work without the title and after the database ID.
+- Sections after the IDs of the old copies that start with `act-` (`act-cviii-2001-electronic-commerce 4/A. §`). Only IDs that start with `hu-law-` are read.
 - The points of a resolution have no citation form of their own. They are cited by reference (`hu-law-2015-1001-30-22 s1`).
 
 ## Headings of older laws

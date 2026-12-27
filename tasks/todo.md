@@ -79,4 +79,4 @@ Plan: [`plan.md`](plan.md). Every task starts with a failing test and ends with 
 ## Done when
 
 - [x] All tasks are ticked and committed
-- [ ] Asked before pushing and opening the pull request to `dev`
+- [x] Asked before pushing and opening the pull request to `dev`
