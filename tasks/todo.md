@@ -2,7 +2,7 @@
 
 Plan: [`plan.md`](plan.md). Every task ends with `go build ./... && go vet ./... && go test ./...`, no database test skipped, and one commit. Tasks 1 and 2 start with a failing test or check.
 
-- [ ] **Task 1: One helper opens the real database** (S, depends on nothing) (R2, R3, R4)
+- [x] **Task 1: One helper opens the real database** (S, depends on nothing) (R2, R3, R4)
   - Acceptance: a missing file, an unreadable file and a database without `legal_documents` each skip without `HU_REQUIRE_DB=1` and fail with it; the message gives path and reason
   - Acceptance: `TestRealDatabase` uses the helper, and the skip notice still appears
   - Verify: `go test ./internal/store/...`, with and without `HU_REQUIRE_DB=1`
