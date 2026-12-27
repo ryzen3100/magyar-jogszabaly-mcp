@@ -20,7 +20,7 @@ Plan: [`plan.md`](plan.md). Every task ends with `go build ./... && go vet ./...
 - [x] The same tests run as before, now 6 tests and 1 benchmark through one helper
 - [x] No test calls `RealDBPath` to open the database itself
 
-- [ ] **Task 3: Decree and annex citations are tested on real laws** (XS, depends on 2) (R6)
+- [x] **Task 3: Decree and annex citations are tested on real laws** (XS, depends on 2) (R6)
   - Acceptance: each of the 7 rows of "Current behaviour" in `SPEC-decree-annex-citations.md` has a case that checks validity, document and reference, and the warning where the spec asks for one
   - Acceptance: a real section and a real annex are valid
   - Acceptance: the test was seen to fail with a wrong expected value
