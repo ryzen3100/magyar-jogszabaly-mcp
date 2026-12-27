@@ -52,6 +52,9 @@ type ParsedCitation struct {
 	// ProvisionRef is set when the citation names a stored provision_ref;
 	// SectionRef is then the way that provision is cited.
 	ProvisionRef string
+	// Further is true when more sections, articles or annexes follow the one
+	// in SectionRef.
+	Further bool
 }
 
 // Citation grammars, ported regex for regex from validate-citation.ts,
@@ -94,6 +97,11 @@ var (
 	// of law.
 	sectionMarkRe = regexp.MustCompile(`(?i)§|(?:^|\P{L})(?:cikk|melléklet)`)
 	parenthesisRe = regexp.MustCompile(`\([^()\d§]*\)`)
+
+	// Where a cited section, article or annex ends.
+	citedEndRe = regexp.MustCompile(`(?i)(?:§` + suffixPattern + `|(?:cikk|melléklet)\p{L}*)` + subsectionPattern)
+	// What joins it to a further one: "3. § és 5. §", "3. §, 5. §", "3. § 5. §".
+	listGoesOnRe = regexp.MustCompile(`(?i)^(?:\s*[,;–-]|\s+(?:és|vagy|illetve|valamint)\s|\s+\d)`)
 )
 
 const (
@@ -177,6 +185,62 @@ func hasUnreadText(documentRef, title string) bool {
 		return rest != "" && rest != fold(title)
 	}
 	return sectionMarkRe.MatchString(documentRef) && !lawNameFits(withoutDate(documentRef), withoutDate(title))
+}
+
+// maxCitedEnds limits how many sections are tried as the first cited one, since
+// each can cost a search of all titles. No title mentions more than 8.
+const maxCitedEnds = 10
+
+// readFirstSection is readCitation for citations that can name several
+// sections, articles or annexes. It reads the first one and sets Further.
+//
+// The first one mentioned can be part of the title, so each is tried as the
+// end of the citation until one names a section of the document.
+func readFirstSection(ctx context.Context, db *sql.DB, citation string) (*ParsedCitation, error) {
+	whole, err := readCitation(ctx, db, citation)
+	if whole == nil || err != nil {
+		return whole, err
+	}
+	citation = strings.TrimSpace(citation)
+	ends := citedEndRe.FindAllStringIndex(citation, maxCitedEnds)
+	if len(ends) == 0 || !sectionMarkRe.MatchString(citation[ends[0][1]:]) {
+		return whole, nil
+	}
+	if whole.SectionRef == "" {
+		id, title, err := findCited(ctx, db, whole.DocumentRef)
+		if err != nil {
+			return nil, err
+		}
+		if id != "" && !hasUnreadText(whole.DocumentRef, title) {
+			return whole, nil // a title that mentions sections
+		}
+	}
+	for _, end := range ends {
+		typed, rest := citation[:end[1]], citation[end[1]:]
+		if !sectionMarkRe.MatchString(rest) {
+			break
+		}
+		first, err := readCitation(ctx, db, typed)
+		if err != nil {
+			return nil, err
+		}
+		// Any other text after a section is accepted only where it was before.
+		if first == nil || first.SectionRef == "" || !first.Structured || storedRefRe.MatchString(typed) ||
+			!listGoesOnRe.MatchString(rest) && (first.DocumentRef != whole.DocumentRef || first.SectionRef != whole.SectionRef) {
+			continue
+		}
+		id, title, err := findCited(ctx, db, first.DocumentRef)
+		if err != nil {
+			return nil, err
+		}
+		if id == "" || !lawNameFits(first.LawName, title) ||
+			first.LawName != "" && containsFold(title, strings.TrimPrefix(typed, first.DocumentRef)) {
+			continue
+		}
+		first.Further = true
+		return first, nil
+	}
+	return whole, nil
 }
 
 // typedSection is the SectionRef for a number cited with "§" or "cikk".
@@ -292,7 +356,7 @@ func ValidateCitation(ctx context.Context, db *sql.DB, args map[string]any) (any
 	}
 
 	warnings := []string{}
-	parsedCitation, err := readCitation(ctx, db, *parsed.Citation)
+	parsedCitation, err := readFirstSection(ctx, db, *parsed.Citation)
 	if err != nil {
 		return nil, ResponseMetadata{}, err
 	}
@@ -385,6 +449,13 @@ func ValidateCitation(ctx context.Context, db *sql.DB, args map[string]any) (any
 		}
 		if err != nil {
 			return nil, ResponseMetadata{}, fmt.Errorf("query provision: %w", err)
+		}
+
+		// "Section 3 <Act> és 5. §" has the further section after the document.
+		if parsedCitation.Further || sectionMarkRe.MatchString(parsedCitation.DocumentRef) && hasUnreadText(parsedCitation.DocumentRef, title) {
+			warnings = append(warnings, fmt.Sprintf(
+				"Only \"%s\" was checked. The citation names further sections, articles or annexes: validate each of them in a citation of its own.",
+				sectionLabel(parsedCitation.SectionRef)))
 		}
 
 		english := "Section " + parsedCitation.SectionRef

@@ -812,3 +812,123 @@ func TestValidateCitationSectionMark(t *testing.T) {
 		t.Errorf("missing number: %+v", r)
 	}
 }
+
+// Only the first section or annex is checked. A warning says so when the
+// citation names further ones.
+func TestValidateCitationFurtherSections(t *testing.T) {
+	t.Parallel()
+	db := storetest.NewTestDb(t)
+	annexFixtures(t, db)
+	const (
+		instruction    = "hu-law-2006-23-b0-0l"
+		resolution     = "hu-law-2012-25-30-75"
+		amending       = "hu-law-2021-8-00-00"
+		resolutionName = "25/2012. (V. 18.) AB határozat a 2006. évi LXV. törvény 1. § (6) bekezdéséről és 2. §-áról"
+		amendingName   = "2021. évi VIII. törvény a 2012. évi I. törvény 1. §, 3. §-ának és 1. mellékletének módosításáról"
+	)
+	mustInsert(t, db, `INSERT INTO legal_documents (id, type, title, status) VALUES
+		('`+instruction+`', 'statute', '23/2006. (MK 120.) GKM utasítás a Szabályzatról', 'repealed'),
+		('`+resolution+`', 'statute', '`+resolutionName+`', 'in_force'),
+		('`+amending+`', 'statute', '`+amendingName+`', 'in_force')`)
+	for _, doc := range []string{"hu-law-2012-1-00-00", "hu-law-1995-7-20-2e", instruction, resolution, amending} {
+		mustInsert(t, db, `INSERT INTO legal_provisions (document_id, provision_ref, section, title, content) VALUES
+			('`+doc+`', 's5a', '5/A', '5/A. §', 'x'),
+			('`+doc+`', 's7mellklet', '7. melléklet', '7. melléklet', 'x')`)
+	}
+
+	warned := func(r ValidateCitationResult, checked string) bool {
+		n := 0
+		for _, w := range r.Warnings {
+			if strings.Contains(w, "was checked") && strings.Contains(w, `"`+checked+`"`) {
+				n++
+			}
+		}
+		return n == 1
+	}
+	documents := []struct{ name, doc string }{
+		{"2012. évi I. törvény", "hu-law-2012-1-00-00"},
+		{"2012. évi I. törvény a munka törvénykönyvéről", "hu-law-2012-1-00-00"},
+		{"2012. évi I. törvény (Mt.)", "hu-law-2012-1-00-00"},
+		{"hu-law-2012-1-00-00", "hu-law-2012-1-00-00"},
+		{"7/1995. FM rendelet", "hu-law-1995-7-20-2e"},
+		{"7/1995. (II. 1.) FM rendelet a borokról", "hu-law-1995-7-20-2e"},
+		{"hu-law-1995-7-20-2e", "hu-law-1995-7-20-2e"},
+		{"23/2006. (MK 120.) GKM utasítás", instruction},
+		{"23/2006. (MK 120.) GKM utasítás a Szabályzatról", instruction},
+		{"25/2012. (V. 18.) AB határozat", resolution},
+		{resolutionName, resolution},
+		{resolution, resolution},
+		{amendingName, amending},
+		{amending, amending},
+	}
+	for _, d := range documents {
+		statusWarnings := 0
+		if d.doc == instruction {
+			statusWarnings = 1
+		}
+		for _, tt := range []struct{ sections, checked, ref string }{
+			{"5/A. § és 9999. §", "5/A. §", "s5a"},
+			{"5/A. §, 6. §", "5/A. §", "s5a"},
+			{"5/A. §; 6. § és 7. §", "5/A. §", "s5a"},
+			{"5/A. § - 6. §", "5/A. §", "s5a"},
+			{"5/A. § 6. §", "5/A. §", "s5a"},
+			{"5/A. § (2) bekezdés a) pont és 6. § (1) bekezdés", "5/A. §", "s5a"},
+			{"5/A. § és 1. melléklet", "5/A. §", "s5a"},
+			{"5/A. § és 3. cikk", "5/A. §", "s5a"},
+			{"5/A. § és a Ptk. 6:22. §", "5/A. §", "s5a"},
+			{"7. melléklet és 8. melléklet", "7. melléklet", "s7mellklet"},
+			{"7. melléklet 2. pont és 8. számú melléklete", "7. melléklet", "s7mellklet"},
+			{"7. melléklet, 5/A. §", "7. melléklet", "s7mellklet"},
+		} {
+			citation := d.name + " " + tt.sections
+			r := validate(t, db, citation)
+			if !r.Valid || r.DocumentID != d.doc || r.ProvisionRef != tt.ref || len(r.Warnings) != 1+statusWarnings || !warned(r, tt.checked) {
+				t.Errorf("%q: %+v, want %s and a warning", citation, r, tt.ref)
+			}
+		}
+		for _, tt := range []struct{ sections, ref string }{
+			{"", ""},
+			{"5/A. §", "s5a"},
+			{"5/A. § (2) bekezdés a) pont", "s5a"},
+			{"7. melléklet", "s7mellklet"},
+			{"7. melléklet 2. pont", "s7mellklet"},
+		} {
+			citation := strings.TrimSpace(d.name + " " + tt.sections)
+			if r := validate(t, db, citation); !r.Valid || r.DocumentID != d.doc || r.ProvisionRef != tt.ref || len(r.Warnings) != statusWarnings {
+				t.Errorf("%q: %+v, want %q without a warning", citation, r, tt.ref)
+			}
+		}
+		// The first section decides whether the citation is valid.
+		citation := d.name + " 9999. § és 5/A. §"
+		if r := validate(t, db, citation); r.Valid || r.DocumentID != d.doc || !strings.Contains(strings.Join(r.Warnings, " "), `"9999. §" not found`) {
+			t.Errorf("%q: %+v, want no such section", citation, r)
+		}
+	}
+
+	for _, tt := range []struct{ citation, checked, ref string }{
+		{"Alaptörvény I. cikk és II. cikk", "I. cikk", "si"},
+		{"Alaptörvény B) cikk, C) cikk", "B) cikk", "sbbetu"},
+		{"1876. évi II. törvénycikk 2. §-a és 3. §-a", "2. §", "s2"},
+		{"Section 116 2012. évi I. törvény és 5. §", "116. §", "s116"},
+	} {
+		if r := validate(t, db, tt.citation); !r.Valid || r.ProvisionRef != tt.ref || len(r.Warnings) != 1 || !warned(r, tt.checked) {
+			t.Errorf("%q: %+v, want %s and a warning", tt.citation, r, tt.ref)
+		}
+	}
+	// "törvénycikk" is a kind of law, and the title is behind the section.
+	for _, citation := range []string{
+		"1876. évi II. törvénycikk 2. §", "Section 5 2019. évi VII. törvény a 2012. évi I. törvény 3. §-ának módosításáról",
+	} {
+		if r := validate(t, db, citation); !r.Valid || r.ProvisionRef == "" || len(r.Warnings) != 0 {
+			t.Errorf("%q: %+v, want no warning", citation, r)
+		}
+	}
+	// Forms that are not read are still not valid.
+	for _, d := range documents {
+		for _, sections := range []string{"4-5/A. §", "4. és 5/A. §", "4-5/A. § és 7. §", "4. és 5/A. §, 7. §", "6. és 7. melléklet"} {
+			if r := validate(t, db, d.name+" "+sections); r.Valid {
+				t.Errorf("%q: %+v, want not valid", d.name+" "+sections, r)
+			}
+		}
+	}
+}

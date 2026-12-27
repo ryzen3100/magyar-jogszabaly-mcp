@@ -47,7 +47,7 @@ Plan: [`plan.md`](plan.md). Every task starts with a failing test and ends with 
   - Verify: `go test ./...`; `compare.py`: 0 answers got worse; `search-eval` before and after the rebuild
   - Files: `internal/ingest/parser.go`, its tests, `data/seed`
 
-- [ ] **Task 4: A warning when only the first section was checked** (S, depends on 3c) (D6)
+- [x] **Task 4: A warning when only the first section was checked** (S, depends on 3c) (D6)
   - Acceptance: `2012. évi I. törvény 3. § és 9999. §` is valid for `s3` with a warning that names what was checked
   - Acceptance: no warning for `116. § (2) bekezdés a) pont` and `1. melléklet 2. pont`
   - Verify: `go test ./internal/tools`
