@@ -40,7 +40,7 @@ Plan: [`plan.md`](plan.md). Every task starts with a failing test and ends with 
   - Verify: `go test ./internal/tools`; `compare.py`, extended with points and articles cited as `§`: 0 other answers got worse
   - Files: `internal/tools/validate_citation.go`, `internal/tools/validate_citation_test.go`, `tools/citation-eval/compare.py`
 
-- [ ] **Task 3c: Points are not stored as sections** (M, depends on 3b) (D10)
+- [x] **Task 3c: Points are not stored as sections** (M, depends on 3b) (D10)
   - Acceptance: a numbered block whose text has no `§` gets the number as title; a real `§` keeps its title, also where the text starts unusually
   - Acceptance: in `data/seed` only titles change, and only of points; the text of every provision is the same as before
   - Acceptance: after the rebuild, points of instructions cited as `§` are not valid, and every real `§` is
