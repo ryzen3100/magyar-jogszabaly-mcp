@@ -32,7 +32,7 @@ Most useful first:
 - [x] Right chapters, and the headings above the sections (#41)
 - [x] `get_provision` and `validate_citation` no longer confuse sections of the Civil Code: 699 of 1,602 were affected (#42)
 - [x] Articles A) to U) of the Fundamental Law; a citation is no longer valid when its section was not read ([spec](spec/SPEC-fundamental-law-articles.md), #47)
-- [x] A cited decree finds itself and not a document that mentions it ([spec](spec/SPEC-decree-annex-citations.md), pull request not opened yet)
+- [x] A cited decree finds itself and not a document that mentions it ([spec](spec/SPEC-decree-annex-citations.md), #48)
 - [x] Annexes and references in citations are read and checked (same spec)
 - [x] A single number does not find a range: `46. §` found `4–6. §` (same spec)
 - [x] Better section ranking with keywords: tried, see [Search ideas that did not help](#search-ideas-that-did-not-help)

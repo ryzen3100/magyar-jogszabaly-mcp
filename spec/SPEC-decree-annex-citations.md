@@ -1,6 +1,6 @@
 # Spec Delta: Decree and annex citations
 
-Status: implemented on `fix/decree-and-annex-citations` (2026-12-27)
+Status: implemented (2026-12-27, #48)
 Module: `decree-annex-citations` in [`capability-map.md`](capability-map.md)
 Builds on: [`SPEC-fundamental-law-articles.md`](SPEC-fundamental-law-articles.md), R5 to R7. Everything not named here is inherited.
 

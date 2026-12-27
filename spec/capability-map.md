@@ -12,7 +12,7 @@ Source: the open tasks in [`IMPROVEMENTS.md`](../IMPROVEMENTS.md), reordered. `I
 | `docker-single-db` | A container reads the bundled database instead of copying it to `/data` | `release-db-tests` |
 | `semantic-rerank` | An experiment: how much does a model gain by re-ranking the keyword results? Ends in a go/no-go decision, not a feature | `fundamental-law-articles` |
 
-Build order: `fundamental-law-articles` (done, #47) → `decree-annex-citations` (done, pull request not opened yet) → `release-db-tests` → `docker-single-db` → `semantic-rerank`
+Build order: `fundamental-law-articles` (done, #47) → `decree-annex-citations` (done, #48) → `release-db-tests` → `docker-single-db` → `semantic-rerank`
 
 One branch from `dev` and one pull request for each module.
 
