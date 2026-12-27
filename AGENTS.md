@@ -46,6 +46,11 @@ normalized Hungarian output, and EU directive/regulation cross-reference data.
   does not.
 - Whole answers: `tools/answer-eval/answer_eval.py` has an AI client answer questions with the
   server and counts its searches and correct citations. It uses the `claude` CLI and account.
+- Citations: `python3 tools/citation-eval/compare.py <old-binary> <new-binary>` compares two server
+  builds on citations taken from the database. Run it after any change to how citations or
+  document names are read.
+- Specs and plans: `spec/capability-map.md` lists the modules and their order; `tasks/plan.md` and
+  `tasks/todo.md` belong to the one being built.
 - Query log: opt-in through `HUNGARIAN_LAW_QUERY_LOG_DIR` (`internal/server/querylog.go`);
   summarize it with `go run ./tools/query-report <dir>`.
 - HTTP smoke test: `python3 scripts/http-smoke.py http://127.0.0.1:<port>`.
@@ -129,7 +134,8 @@ Data inputs: `data/seed/*.json` (one JSON per statute, from njt.hu HTML),
   declares a JSON-Schema `inputSchema` with field descriptions. Keep SQL parameterized;
   reuse the existing FTS/query and document-ID helpers in `internal/fts` and `internal/statute`
   rather than constructing ad-hoc search or identifier parsing.
-- Ideas that were put off, with what is known about them, are in `IMPROVEMENTS.md`.
+- Open and finished improvements, with what is known about the open ones, are in
+  `IMPROVEMENTS.md`. Tick a task there when it is done.
 - Audit/review docs live at repo root (`AUDIT_GOLANG_SKILLS.md`); check it before
   re-doing a known review.
 

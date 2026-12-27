@@ -43,3 +43,29 @@ func TestArticleAndSectionWithTheSameNumber(t *testing.T) {
 		}
 	}
 }
+
+// "I) cikk" (the coat of arms) and "I. cikk" (fundamental rights) are two
+// articles of the Fundamental Law. The parenthesis tells them apart.
+func TestLetteredArticleIsNotTheRomanOne(t *testing.T) {
+	t.Parallel()
+	db := storetest.NewTestDb(t)
+	if _, err := db.Exec(`INSERT INTO legal_provisions (document_id, provision_ref, section, title, content) VALUES
+		('doc-inforce', 'sibetu', 'I)', 'I) Cikk', 'Magyarország címere.'),
+		('doc-inforce', 'sbbetu', 'B)', 'B) Cikk', 'Független, demokratikus jogállam.'),
+		('doc-inforce', 'si', 'I', 'I. Cikk', 'Alapvető jogok.'),
+		('doc-inforce', 'sii', 'II', 'II. Cikk', 'Emberi méltóság.'),
+		('doc-inforce', 'sv', 'V', 'V. Cikk', 'Jogos védelem.')`); err != nil {
+		t.Fatal(err)
+	}
+	for typed, want := range map[string]string{
+		"I) cikk": "I)", "i) cikk": "I)", "I)": "I)", "sibetu": "I)", "I) cikk (1)": "I)",
+		"I. cikk": "I", "I": "I", "si": "I",
+		"II) cikk": "II", // no letter, so no lettered article
+		"B) cikk":  "B)",
+		"B. cikk":  "", "B": "", "V) cikk": "", "Z) cikk": "",
+	} {
+		if got := sectionOf(t, db, "doc-inforce", typed); got != want {
+			t.Errorf("%q found %q, want %q", typed, got, want)
+		}
+	}
+}

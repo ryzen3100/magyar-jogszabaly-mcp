@@ -2,6 +2,7 @@ package ingest
 
 import (
 	"os"
+	"slices"
 	"strings"
 	"testing"
 	"unicode/utf8"
@@ -901,4 +902,79 @@ func TestExtractDefinitions_TSLookaheadEquivalence(t *testing.T) {
 		}
 	}
 	t.Logf("equivalence verified on %d generated contents", cases)
+}
+
+// Lettered articles of the Fundamental Law carry the class cikkBetu. "I)" and
+// "I." are different articles.
+func TestParseHungarianHTML_LetteredArticles(t *testing.T) {
+	t.Parallel()
+	html := `<span class="jhId" id="PR"></span><div class="szoveg"><p>Isten, áldd meg a magyart!</p></div>` +
+		`<span class="jhId" id="CBA"></span><div id="a" class="cikkBetu">A) cikk</div><!--n--><div class="bekezdesNyito"><p>HAZÁNK neve Magyarország.</p></div>` +
+		`<span class="jhId" id="CBI"></span><div id="b" class="cikkBetu">I) cikk<sup class="fnSup">7</sup> </div>` +
+		`<span class="jhId" id="CBI@BE1"></span><div class="bekezdesNyito"><p><span class="jel"> (1)</span> Magyarország címere.</p></div>` +
+		`<span class="jhId" id="CRI"></span><div id="c" class="cikkRomai">I. cikk</div>` +
+		`<span class="jhId" id="CRI@BE1"></span><div class="bekezdesNyito"><p><span class="jel"> (1)</span> AZ EMBER jogai.</p></div>` +
+		// An amendment quoting an article: part of the text, not an article.
+		`<span class="jhId" id="23"></span><div class="szelet">B) cikk „(1) Idézet.”</div>`
+
+	doc := ParseHungarianHTML(html, ActIndexEntry{ID: "x"})
+	type row struct{ ref, section, title, content string }
+	var got []row
+	for _, p := range doc.Provisions {
+		got = append(got, row{p.ProvisionRef, p.Section, p.Title, p.Content})
+	}
+	want := []row{
+		{"sabetu", "A)", "A) Cikk", "A) cikk HAZÁNK neve Magyarország."},
+		{"sibetu", "I)", "I) Cikk", "I) cikk (1) Magyarország címere."},
+		{"si", "I", "I. Cikk", "I. cikk (1) AZ EMBER jogai. B) cikk „(1) Idézet.”"},
+	}
+	if !slices.Equal(got, want) {
+		t.Errorf("got  %q\nwant %q", got, want)
+	}
+}
+
+func TestParseHungarianHTML_PointsAreNotSections(t *testing.T) {
+	block := func(id, marker, text string) string {
+		return `<span class="jhId" id="` + id + `"></span><div class="bekezdesNyito"><p>` +
+			`<span class="jel"><span class="szakasz-jel">` + marker + `</span></span> ` + text + `</p></div>`
+	}
+	tests := []struct {
+		name  string
+		html  string
+		ref   string
+		title string
+		text  string
+	}{
+		{"point", block("NP13@BE0", "13.", "Az elítéltet értesíteni kell."),
+			"s13", "13", "13. Az elítéltet értesíteni kell."},
+		{"point with a letter", block("NP13A@BE0", "13/A.", "Az elítéltet értesíteni kell."),
+			"s13a", "13/A", "13/A. Az elítéltet értesíteni kell."},
+		{"point that cites a section", block("NP18@BE0", "18.", "A Bv. tv. 96. § (1) bekezdése alapján."),
+			"s18", "18", "18. A Bv. tv. 96. § (1) bekezdése alapján."},
+		{"section", block("SZ13@BE0", "13. §", "Ez az utasítás hatályba lép."),
+			"s13", "13. §", "13. § Ez az utasítás hatályba lép."},
+		{"section without a space", block("SZ13@BE0", "13.§", "Ez az utasítás hatályba lép."),
+			"s13", "13. §", "13.§ Ez az utasítás hatályba lép."},
+		{"section after repealed ones", block("SZ1", "1–2. §", "") + block("SZ1@BE1", "1. §", "A földgázellátásról."),
+			"s1", "1. §", "1–2. § 1. § A földgázellátásról."},
+		{"section after its heading", `<span class="jhId" id="SZ12"></span><div class="szakasz">Titkárság 12. § (1) A Titkárság</div>`,
+			"s12", "12. §", "Titkárság 12. § (1) A Titkárság"},
+		{"section without its number", `<span class="jhId" id="SZ20"></span><div class="szakasz">a) sajtó: az időszaki lap</div>`,
+			"s20", "20. §", "a) sajtó: az időszaki lap"},
+	}
+	for _, tt := range tests {
+		t.Run(tt.name, func(t *testing.T) {
+			doc := ParseHungarianHTML(tt.html, ActIndexEntry{ID: "hu-law-2025-21-b0-3m"})
+			if len(doc.Provisions) != 1 {
+				t.Fatalf("got %d provisions, want 1: %+v", len(doc.Provisions), doc.Provisions)
+			}
+			got := doc.Provisions[0]
+			if got.Title != tt.title {
+				t.Errorf("title = %q, want %q", got.Title, tt.title)
+			}
+			if got.ProvisionRef != tt.ref || got.Content != tt.text {
+				t.Errorf("ref, content = %q, %q, want %q, %q", got.ProvisionRef, got.Content, tt.ref, tt.text)
+			}
+		})
+	}
 }

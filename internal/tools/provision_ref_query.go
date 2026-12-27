@@ -37,6 +37,12 @@ func provisionRefQuery(documentID, input string) (query string, args []any, ok b
 		query += " AND (section NOT LIKE '%:%' OR section = ?)"
 		args = append(args, candidates[0])
 	}
+	// "4–6. §" is stored as "s46", so "46" would find it. Only a typed range or
+	// the reference itself does. The stored ranges have three kinds of dash.
+	if !strings.ContainsAny(input, "-–—") {
+		query += " AND (section NOT GLOB '*[-–—]*' OR provision_ref = ?)"
+		args = append(args, strings.ToLower(strings.TrimSpace(input)))
+	}
 	return query + " ORDER BY section = ? DESC, id LIMIT 1", append(args, candidates[0]), true
 }
 

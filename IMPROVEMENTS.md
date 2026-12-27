@@ -1,10 +1,45 @@
 # Possible improvements
 
-Ideas that were looked at and put off, with what is known about them. Remove an entry once it is done.
+What is open and what is done, as of 2026-12-27. Open tasks have a section below with what is known about them. When one is done, tick it, add the pull request, and delete its section.
+
+## Open
+
+Most useful first:
+
+- [ ] [Semantic search](#semantic-search): planned for its own session
+- [ ] [Fundamental Law in the search results](#fundamental-law-in-the-search-results): short articles are not in the top 50
+- [ ] [Tests that need the database](#tests-that-need-the-database): run them in CI, so that a wrong section or ranking is caught before a release
+- [ ] [Conversations with 25 search rounds](#conversations-with-25-search-rounds): waits for a query log from daily use
+- [ ] [Searches in repealed laws](#searches-in-repealed-laws): still use the older search
+- [ ] [Sections that share a reference](#sections-that-share-a-reference): 7 pairs, of which only one section is stored; `4-6` finds `46. §` in `get_provision`
+- [ ] [Citations that are not read](#citations-that-are-not-read): lists like `3. és 5. §`, sections of law-decrees
+- [ ] [Size of the Docker image](#size-of-the-docker-image): the second copy of the database first (2.4 GB for little work)
+- [ ] [Speed](#speed): load the ranking table at startup, fewer index queries
+- [ ] [Headings of older laws](#headings-of-older-laws)
+- [ ] [Provisions missing from the seed](#provisions-missing-from-the-seed): 5 in three laws
+- [ ] [Rest of the Fundamental Law](#rest-of-the-fundamental-law): preamble, closing provisions, chapter titles
+- [ ] [Laws stored twice](#laws-stored-twice): needs a decision about the old IDs
+
+## Done
+
+- [x] Search with word stems and an everyday → legal word list (#31)
+- [x] Treaty articles no longer replace sections with the same number: 6,903 provisions restored (#34)
+- [x] Opt-in query log, `query-report` and `answer-eval` (#34)
+- [x] 200 tuning questions and a checker for question files (#36)
+- [x] Other verb forms, missing accents and a much longer word list in the search (#37)
+- [x] 675 hidden control questions on 20 topics (#38, #40)
+- [x] Clients are told to search inside a law when the law is right but the section is not (#40)
+- [x] Right chapters, and the headings above the sections (#41)
+- [x] `get_provision` and `validate_citation` no longer confuse sections of the Civil Code: 699 of 1,602 were affected (#42)
+- [x] Articles A) to U) of the Fundamental Law; a citation is no longer valid when its section was not read ([spec](spec/SPEC-fundamental-law-articles.md), #47)
+- [x] A cited decree finds itself and not a document that mentions it ([spec](spec/SPEC-decree-annex-citations.md), #48)
+- [x] Annexes and references in citations are read and checked (same spec)
+- [x] A single number does not find a range: `46. §` found `4–6. §` (same spec)
+- [x] Better section ranking with keywords: tried, see [Search ideas that did not help](#search-ideas-that-did-not-help)
 
 ## Semantic search
 
-**Status:** the next big step, planned for its own session. Keyword search is close to its limit (see "Search ideas that did not help").
+The next big step. Keyword search is close to its limit (see [Search ideas that did not help](#search-ideas-that-did-not-help)).
 
 Search matches word stems plus a hand-written list of everyday → legal terms. It misses a question whose words are neither in the law nor on the list. Embeddings would match by meaning.
 
@@ -38,17 +73,40 @@ The keyword row predates the current ranking and word list.
   4. Measure the time and memory of one question on the server hardware, and the size the vectors add to the 2.4 GB database.
   5. Compare whole answers with `tools/answer-eval` before and after. AI clients already search with legal wording (2 searches per question with Haiku), so better ranking may change little for them.
 
-## Missing articles of the Fundamental Law
+## Fundamental Law in the search results
 
-Articles A) to U) of the Fundamental Law (`hu-law-2011-4301-02-00`) are not in the seed file, which starts at article I. The importer probably does not recognize lettered articles; this has not been investigated.
+`Magyarország hivatalos pénzneme a forint` is article K) nearly word for word, but K) is not in the top 50. It is first when the search is limited to the Fundamental Law, and 9th for `hivatalos pénznem`. `Magyarország címere` does not find article I) either. The reason has not been investigated. The scores of the question sets did not change with the 21 new articles.
+
+## Rest of the Fundamental Law
+
+The preamble (Nemzeti hitvallás) and the closing provisions are not stored as provisions of their own. The title of the next chapter stands at the end of the article before it: XXXI ends with "AZ ÁLLAM Az Országgyűlés", U) with "SZABADSÁG ÉS FELELŐSSÉG".
 
 ## Sections that share a reference
 
 Seven pairs of sections still collide on `provision_ref`, for example in `hu-law-2007-323-20-22` (`s35`), and only the longer one is stored. Treaty articles, the other 6,903 cases, are kept apart by `separateArticles` in `internal/builddb`.
 
+A typed range can still find a single section: `get_provision` with `4-6` returns `46. §` of the Labour Code (`hu-law-2012-1-00-00`). The other direction is solved.
+
+## Citations that are not read
+
+These are not valid, or "not found", even if the document exists:
+
+- A decree after its subject: `a felsőoktatási felvételi eljárásról szóló 423/2012. (XII. 29.) Korm. rendelet`.
+- Some lists and ranges: `3-5. §`, `3. és 5. §`, `1-2. melléklet`, and a reference followed by a section (`hu-law-… s3cikk és 5. §`).
+- Sections after a law-decree, with or without its title: `1950. évi 16. törvényerejű rendelet 1. §`. They work after the database ID. 318 titles are law-decrees.
+- Sections after the full title of the three laws that have a full stop after `törvénycikk` (`1930. évi XXXVII. törvénycikk. a Genfben …`). They work without the title and after the database ID.
+- Sections after the IDs of the old copies that start with `act-` (`act-cviii-2001-electronic-commerce 4/A. §`). Only IDs that start with `hu-law-` are read.
+- The points of a resolution have no citation form of their own. They are cited by reference (`hu-law-2015-1001-30-22 s1`).
+
 ## Headings of older laws
 
 The importer stores the headings above a section (`heading`) from the classes `alcim` and `tagoloCim`. Many older laws and most treaties have centred paragraphs instead (`AC mhk-…`, `AL`), which also hold signatures, forms and quoted text. Those are not stored. How many sections it concerns has not been counted.
+
+## Provisions missing from the seed
+
+The present parser finds more provisions on the cached page than the seed file has in three laws: `hu-law-2001-108-00-00` (72, seed 70), `hu-law-2011-112-00-00` (146, seed 144) and `hu-law-2018-54-00-00` (47, seed 46).
+
+In `hu-law-2024-2-b0-7z` two different points are printed with the number 87. They are stored as one provision, with the text of both.
 
 ## Laws stored twice
 
@@ -77,6 +135,15 @@ The user reported AI clients that searched up to 25 times for one answer. This w
 
 - A search takes about 0.45 s alone on the development machine, up from 0.2 s before the word forms and the longer word list. Most of it is one index query for each term (`scoreTerms`), up to 70,000 rows. `maxMatchedRows = 40_000` saves a fifth and costs a few hits.
 - The first search after a start also loads the ranking table and takes 1 to 2 s longer. The server could load it at startup.
+
+## Size of the Docker image
+
+Measured on 2026-12-26. Docker lists the image with 3.31 GB: 2.45 GB unpacked, of which the database is 2.42 GB, and 0.86 GB for the compressed download it keeps beside it. The server itself is 13 MB and Alpine 19 MB, so only the database matters.
+
+1. **No second copy of the database: saves 2.42 GB on disk for each container.** On its first start `docker-entrypoint.sh` copies the bundled database to `/data`, although the server only reads it. A container started with `--user mcp` and `HUNGARIAN_LAW_DB_PATH=/app/dist/data/database.db` passed the smoke test and used 0 B of its own. Setting only the path is not enough: `chown -R` in the entrypoint makes Docker copy the file anyway. To do: use the bundled file by default, `chown` only what has another owner, and keep `/data` for the query log. Existing `law-data` volumes keep their old copy until they are removed. The image itself does not get smaller.
+2. **Compressed law text: the database shrinks from 2.42 GB to an estimated 1.4 GB.** The text takes 1.35 GB. In a sample of 12,000 provisions, zstd with a shared dictionary cut it to 24 % (level 12), and to 35 % without a dictionary. To do: compress `content` when building, unpack it when reading, and change what reads the column inside SQLite: `snippet()` of the exact index, the `LIKE` fallback and the excerpts. The download shrinks little, because it is compressed already. Speed has not been measured.
+3. **An image without repealed laws: 34,000 of 74,000 laws, 0.79 GB of the text** and their share of the exact index. They could no longer be looked up or validated, so this can only be a second, smaller image.
+4. **Smaller indexes.** The exact index (`provisions_fts`) takes 0.40 GB and serves only quoted, boolean and repealed searches and fallbacks; the stemmed one takes 0.24 GB. `idx_provisions_chapter` (46 MB) looks unused.
 
 ## Searches in repealed laws
 
