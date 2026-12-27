@@ -48,4 +48,4 @@ Plan: [`plan.md`](plan.md). Every task ends with `go build ./... && go vet ./...
 
 ## After the next release
 
-- [ ] Read the log of the first run, write the added time into the spec and tick its last criterion
+- [x] Read the log of the first run, write the added time into the spec and tick its last criterion
