@@ -9,7 +9,7 @@ Plan: [`plan.md`](plan.md). Every task ends with `go build ./... && go vet ./...
   - Verify: the script on both small images; `shellcheck docker-entrypoint.sh scripts/entrypoint-test.sh`
   - Files: `docker-entrypoint.sh`, `scripts/entrypoint-test.sh`
 
-- [ ] **Task 2: The image and `docker-compose.yml` without the copy** (S, depends on 1) (R1, R5)
+- [x] **Task 2: The image and `docker-compose.yml` without the copy** (S, depends on 1) (R1, R5)
   - Acceptance: no default for `HUNGARIAN_LAW_DB_PATH` and no checksum file in the image; `docker-compose.yml` keeps the volume for the query log
   - Acceptance: with the real database, `/health` answers within 2 s, `/data` is empty, and the container's own size is under 1 MB
   - Acceptance: the image is not larger than today's
@@ -18,8 +18,8 @@ Plan: [`plan.md`](plan.md). Every task ends with `go build ./... && go vet ./...
 
 ### Checkpoint: after tasks 1 and 2
 
-- [ ] The real image passes the entrypoint test and the smoke test
-- [ ] No container, volume or image of the tests is left except the real test image
+- [x] The real image passes the entrypoint test and the smoke test
+- [x] No container, volume or image of the tests is left except the real test image
 
 - [ ] **Task 3: The release checks the new behaviour** (XS, depends on 2) (R6, R7)
   - Acceptance: the database check reads `/app/dist/data/database.db`, the entrypoint test runs before the push, and a container of 1 MB or more stops the release

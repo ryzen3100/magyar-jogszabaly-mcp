@@ -13,10 +13,10 @@ services:
       # reach. Exposure stays bounded by the ports mapping above.
       HOST: "0.0.0.0"
       PORT: "3000"
-      HUNGARIAN_LAW_DB_PATH: "/data/database.db"
       # Opt-in log of all questions, kept for 30 days; see PRIVACY.md.
       # HUNGARIAN_LAW_QUERY_LOG_DIR: "/data/query-log"
     volumes:
+      # Only for the query log; the database is read from the image.
       - law-data:/data
 
 volumes:
