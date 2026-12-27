@@ -1,22 +1,22 @@
 # Possible improvements
 
-What is open and what is done, as of 2026-12-26. Open tasks have a section below with what is known about them. When one is done, tick it, add the pull request, and delete its section.
+What is open and what is done, as of 2026-12-27. Open tasks have a section below with what is known about them. When one is done, tick it, add the pull request, and delete its section.
 
 ## Open
 
 Most useful first:
 
 - [ ] [Semantic search](#semantic-search): planned for its own session
-- [ ] [Citations that find another document](#citations-that-find-another-document): 2 of 60 government decrees in a sample
-- [ ] [Annexes and references in citations](#annexes-and-references-in-citations): `99. melléklet` counts as valid
 - [ ] [Fundamental Law in the search results](#fundamental-law-in-the-search-results): short articles are not in the top 50
 - [ ] [Tests that need the database](#tests-that-need-the-database): run them in CI, so that a wrong section or ranking is caught before a release
 - [ ] [Conversations with 25 search rounds](#conversations-with-25-search-rounds): waits for a query log from daily use
 - [ ] [Searches in repealed laws](#searches-in-repealed-laws): still use the older search
-- [ ] [Sections that share a reference](#sections-that-share-a-reference): 7 pairs left
+- [ ] [Sections that share a reference](#sections-that-share-a-reference): 7 pairs, of which only one section is stored; `4-6` finds `46. §` in `get_provision`
+- [ ] [Citations that are not read](#citations-that-are-not-read): lists like `3. és 5. §`, sections of law-decrees
 - [ ] [Size of the Docker image](#size-of-the-docker-image): the second copy of the database first (2.4 GB for little work)
 - [ ] [Speed](#speed): load the ranking table at startup, fewer index queries
 - [ ] [Headings of older laws](#headings-of-older-laws)
+- [ ] [Provisions missing from the seed](#provisions-missing-from-the-seed): 5 in three laws
 - [ ] [Rest of the Fundamental Law](#rest-of-the-fundamental-law): preamble, closing provisions, chapter titles
 - [ ] [Laws stored twice](#laws-stored-twice): needs a decision about the old IDs
 
@@ -31,7 +31,10 @@ Most useful first:
 - [x] Clients are told to search inside a law when the law is right but the section is not (#40)
 - [x] Right chapters, and the headings above the sections (#41)
 - [x] `get_provision` and `validate_citation` no longer confuse sections of the Civil Code: 699 of 1,602 were affected (#42)
-- [x] Articles A) to U) of the Fundamental Law; a citation is no longer valid when its section was not read ([spec](spec/SPEC-fundamental-law-articles.md), pull request not opened yet)
+- [x] Articles A) to U) of the Fundamental Law; a citation is no longer valid when its section was not read ([spec](spec/SPEC-fundamental-law-articles.md), #47)
+- [x] A cited decree finds itself and not a document that mentions it ([spec](spec/SPEC-decree-annex-citations.md), #48)
+- [x] Annexes and references in citations are read and checked (same spec)
+- [x] A single number does not find a range: `46. §` found `4–6. §` (same spec)
 - [x] Better section ranking with keywords: tried, see [Search ideas that did not help](#search-ideas-that-did-not-help)
 
 ## Semantic search
@@ -70,14 +73,6 @@ The keyword row predates the current ranking and word list.
   4. Measure the time and memory of one question on the server hardware, and the size the vectors add to the 2.4 GB database.
   5. Compare whole answers with `tools/answer-eval` before and after. AI clients already search with legal wording (2 searches per question with Haiku), so better ranking may change little for them.
 
-## Citations that find another document
-
-A law or decree that is not found by its ID is looked up as a part of any title, and the first hit wins (`ResolveDocumentID`). `45/2014. (II. 26.) Korm. rendelet 1. §` therefore finds `1084/2014. (II. 26.) Korm. határozat`, whose title names that decree, and is called valid for it. In a sample of 60 government decrees cited with their date, 2 found another document. The search anchored at the start of the title (`resolveDecreeRef`) already exists, but runs only when the first one finds nothing; running it first may be enough.
-
-## Annexes and references in citations
-
-`validate_citation` does not read annexes (`2012. évi I. törvény 99. melléklet`) or references with a letter after the database ID (`hu-law-2012-1-00-00 s9999a`). It then checks the law only and calls the citation valid. For `§` and `cikk` this is solved: a section that was not read makes the citation not valid. 54,968 provisions are annexes.
-
 ## Fundamental Law in the search results
 
 `Magyarország hivatalos pénzneme a forint` is article K) nearly word for word, but K) is not in the top 50. It is first when the search is limited to the Fundamental Law, and 9th for `hivatalos pénznem`. `Magyarország címere` does not find article I) either. The reason has not been investigated. The scores of the question sets did not change with the 21 new articles.
@@ -90,9 +85,28 @@ The preamble (Nemzeti hitvallás) and the closing provisions are not stored as p
 
 Seven pairs of sections still collide on `provision_ref`, for example in `hu-law-2007-323-20-22` (`s35`), and only the longer one is stored. Treaty articles, the other 6,903 cases, are kept apart by `separateArticles` in `internal/builddb`.
 
+A typed range can still find a single section: `get_provision` with `4-6` returns `46. §` of the Labour Code (`hu-law-2012-1-00-00`). The other direction is solved.
+
+## Citations that are not read
+
+These are not valid, or "not found", even if the document exists:
+
+- A decree after its subject: `a felsőoktatási felvételi eljárásról szóló 423/2012. (XII. 29.) Korm. rendelet`.
+- Some lists and ranges: `3-5. §`, `3. és 5. §`, `1-2. melléklet`, and a reference followed by a section (`hu-law-… s3cikk és 5. §`).
+- Sections after a law-decree, with or without its title: `1950. évi 16. törvényerejű rendelet 1. §`. They work after the database ID. 318 titles are law-decrees.
+- Sections after the full title of the three laws that have a full stop after `törvénycikk` (`1930. évi XXXVII. törvénycikk. a Genfben …`). They work without the title and after the database ID.
+- Sections after the IDs of the old copies that start with `act-` (`act-cviii-2001-electronic-commerce 4/A. §`). Only IDs that start with `hu-law-` are read.
+- The points of a resolution have no citation form of their own. They are cited by reference (`hu-law-2015-1001-30-22 s1`).
+
 ## Headings of older laws
 
 The importer stores the headings above a section (`heading`) from the classes `alcim` and `tagoloCim`. Many older laws and most treaties have centred paragraphs instead (`AC mhk-…`, `AL`), which also hold signatures, forms and quoted text. Those are not stored. How many sections it concerns has not been counted.
+
+## Provisions missing from the seed
+
+The present parser finds more provisions on the cached page than the seed file has in three laws: `hu-law-2001-108-00-00` (72, seed 70), `hu-law-2011-112-00-00` (146, seed 144) and `hu-law-2018-54-00-00` (47, seed 46).
+
+In `hu-law-2024-2-b0-7z` two different points are printed with the number 87. They are stored as one provision, with the text of both.
 
 ## Laws stored twice
 

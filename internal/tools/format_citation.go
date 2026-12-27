@@ -6,11 +6,7 @@ package tools
 import (
 	"context"
 	"database/sql"
-	"errors"
-	"fmt"
 	"strings"
-
-	"github.com/ryzen3100/magyar-jogszabaly-mcp/v2/internal/statute"
 )
 
 // formatCitationArgs mirrors FormatCitationInput.
@@ -48,40 +44,43 @@ func FormatCitation(ctx context.Context, db *sql.DB, args map[string]any) (any, 
 	}
 	trimmed := strings.TrimSpace(*parsed.Citation)
 
-	parsedCitation := ParseCitation(trimmed)
+	reader := newCitationReader(db)
+	parsedCitation, err := reader.read(ctx, trimmed)
+	if err != nil {
+		return nil, ResponseMetadata{}, err
+	}
 
-	var section string
-	var act string
-
+	act, section := trimmed, ""
 	if parsedCitation != nil {
-		// Structured references (Hungarian formal, database ID) additionally
-		// get their full title resolved from the database.
-		if parsedCitation.Structured {
-			docID, err := statute.ResolveDocumentID(ctx, db, parsedCitation.DocumentRef)
+		act = parsedCitation.DocumentRef
+		var docID, title string
+		// A section after a name of the law ("Section 1 …") is looked up only to
+		// tell it from a point or an article.
+		if parsedCitation.Structured || parsedCitation.SectionRef != "" {
+			docID, title, err = reader.findDocument(ctx, parsedCitation.DocumentRef)
 			if err != nil {
-				return nil, ResponseMetadata{}, fmt.Errorf("resolve document: %w", err)
+				return nil, ResponseMetadata{}, err
 			}
-			if docID != "" {
-				var title string
-				err := db.QueryRowContext(ctx, "SELECT title FROM legal_documents WHERE id = ?", docID).Scan(&title)
-				if errors.Is(err, sql.ErrNoRows) {
-					act = parsedCitation.DocumentRef
-				} else if err != nil {
-					return nil, ResponseMetadata{}, fmt.Errorf("query document title: %w", err)
-				} else if !lawNameFits(parsedCitation.LawName, title) {
-					act, parsedCitation.SectionRef = trimmed, "" // a section of some other law
-				} else {
-					act = title
-				}
-			} else {
+		}
+		if parsedCitation.Structured {
+			// Structured references (Hungarian formal, database ID) additionally
+			// get their full title resolved from the database.
+			switch {
+			case docID == "":
 				act = strings.TrimSpace(parsedCitation.DocumentRef + " " + parsedCitation.LawName)
+			case !lawNameFits(parsedCitation.LawName, title):
+				act, parsedCitation.SectionRef = trimmed, "" // a section of some other law
+			default:
+				act = title
 			}
-		} else {
-			act = parsedCitation.DocumentRef
+		}
+		// Writes a point or an article typed as a bare number the way it is cited.
+		if docID != "" && !parsedCitation.SectionMark && parsedCitation.SectionRef != "" {
+			if _, err := reader.findProvision(ctx, docID, parsedCitation); err != nil {
+				return nil, ResponseMetadata{}, err
+			}
 		}
 		section = parsedCitation.SectionRef
-	} else {
-		act = trimmed
 	}
 
 	var formatted string

@@ -7,10 +7,20 @@ All notable changes to this project will be documented in this file.
 - Articles A) to U) of the Fundamental Law, which the importer had left out. Their `provision_ref` is `sabetu` to `subetu`, and their `section` is `A)` to `U)`
 - The Fundamental Law is found as `Alaptörvény` or `Magyarország Alaptörvénye`
 - `validate_citation` and `format_citation` read a section after the title or a short name in parentheses (`2012. évi I. törvény (Mt.) 116. §`), after the database ID, without the dot, and Roman and lettered articles
+- They also read annexes (`210/2009. (IX. 29.) Korm. rendelet 1. melléklet`), sections and annexes of resolutions and instructions (`23/2006. (MK 120.) GKM utasítás 1. §`), and a `provision_ref` after the database ID (`hu-law-2012-1-00-00 s11a`)
+- `validate_citation` warns when a citation names several sections or annexes and only the first was checked
+
+### Changed
+- A law, decree, resolution or instruction that is not in the database is "not found" in every tool that takes a law. Before, the first document whose title mentions it was used. A number that several documents share is "not found" too
+- `validate_citation` rejects a point or an article cited as `§`, such as `1. §` for point 1 of a resolution. The warning says how to cite it
+- 5,004 points in 110 instructions have the title `13` instead of `13. §`. Their `provision_ref`, `section` and text are the same
 
 ### Fixed
+- A cited decree finds itself. `45/2014. (II. 26.) Korm. rendelet` found a resolution whose title mentions it
+- `validate_citation` called an annex valid without checking it (`2012. évi I. törvény 99. melléklet`), and any text after a database ID (`hu-law-2012-1-00-00 s9999a`)
 - `validate_citation` called a citation valid when it had not understood the section and had checked only the law. Such citations are now not valid, with a warning; ranges such as `116-118. §` are among them
 - A title that names another law ("… a 2012. évi I. törvény 3. §-áról") now finds its own document instead of that law
+- A single number no longer finds a range of sections, in any tool that looks up a section: `46. §` found `4–6. §`, whose `provision_ref` is `s46`. The range is still found by its `provision_ref`, and in `get_provision` as `4–6`
 - `I) cikk` no longer finds article `I.`. For the same reason `V) cikk` no longer finds article `V.` of a treaty
 
 ## [2.0.0] - 2026-08-27

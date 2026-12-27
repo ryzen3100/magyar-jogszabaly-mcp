@@ -1,6 +1,6 @@
 # Spec: Fundamental Law articles A) to U) (V1)
 
-Status: implemented on `fix/fundamental-law-articles` (2026-12-26), one search criterion open
+Status: implemented in #47 (2026-12-26), one search criterion open
 Module: `fundamental-law-articles` in [`capability-map.md`](capability-map.md)
 
 ## Objective

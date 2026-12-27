@@ -293,7 +293,10 @@ func isLegacyContentClass(blockClass string) bool {
 	return legacyClassPattern.MatchString(blockClass) || isSectionContentClass(blockClass)
 }
 
-func provisionTitleFromKey(key, section string) string {
+// provisionTitle returns the way a provision is cited. Instructions may consist
+// of points, which look like sections on the page but are printed "13." without
+// the "§". Their title is the bare number, as in resolutions.
+func provisionTitle(key, section, content string) string {
 	switch {
 	case strings.HasPrefix(key, letteredKeyPrefix):
 		return section + " Cikk"
@@ -303,9 +306,16 @@ func provisionTitleFromKey(key, section string) string {
 		return section
 	case strings.HasPrefix(key, "ANNEX_"):
 		return section
+	case isPoint(section, content):
+		return section
 	default:
 		return section + ". §"
 	}
+}
+
+func isPoint(section, content string) bool {
+	rest, ok := strings.CutPrefix(content, section+".")
+	return ok && !strings.HasPrefix(strings.TrimSpace(rest), "§")
 }
 
 func toProvisionRef(section string) string {
@@ -715,7 +725,7 @@ func ParseHungarianHTML(html string, act ActIndexEntry) seed.DocumentSeed {
 			Chapter:      sectionData.chapter,
 			Heading:      joinHeading(sectionData.heading, content),
 			Section:      section,
-			Title:        provisionTitleFromKey(sectionData.key, section),
+			Title:        provisionTitle(sectionData.key, section, content),
 			Content:      content,
 		})
 

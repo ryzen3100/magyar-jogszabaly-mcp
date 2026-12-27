@@ -2,24 +2,26 @@
 
 Status: approved (2026-12-26)
 
-Source: the open tasks in [`IMPROVEMENTS.md`](../IMPROVEMENTS.md), reordered. `IMPROVEMENTS.md` stays the backlog; this map covers only the four modules picked from it. Commands, code style and boundaries come from [`AGENTS.md`](../AGENTS.md) and are not repeated here.
+Source: the open tasks in [`IMPROVEMENTS.md`](../IMPROVEMENTS.md), reordered. `IMPROVEMENTS.md` stays the backlog; this map covers only the modules picked from it. Commands, code style and boundaries come from [`AGENTS.md`](../AGENTS.md) and are not repeated here.
 
 | Module id | Responsibility | Depends on |
 |---|---|---|
 | `fundamental-law-articles` | Articles A) to U) of the Fundamental Law can be found, looked up and validated, and are never confused with I. to XXXI. | none |
-| `release-db-tests` | The tests on real laws run against the freshly built database before an image is published | `fundamental-law-articles` |
+| `decree-annex-citations` | A cited decree finds itself, and a cited annex is checked (added 2026-12-26) | `fundamental-law-articles` |
+| `release-db-tests` | The tests on real laws run against the freshly built database before an image is published | `decree-annex-citations` |
 | `docker-single-db` | A container reads the bundled database instead of copying it to `/data` | `release-db-tests` |
 | `semantic-rerank` | An experiment: how much does a model gain by re-ranking the keyword results? Ends in a go/no-go decision, not a feature | `fundamental-law-articles` |
 
-Build order: `fundamental-law-articles` → `release-db-tests` → `docker-single-db` → `semantic-rerank`
+Build order: `fundamental-law-articles` (done, #47) → `decree-annex-citations` (done, #48) → `release-db-tests` → `docker-single-db` → `semantic-rerank`
 
 One branch from `dev` and one pull request for each module.
 
 ## Why these dependencies
 
-- **`release-db-tests` after `fundamental-law-articles`:** the new articles get a test on the real database, which the release then runs. This is a preferred order; the module would work without it.
+- **`decree-annex-citations` before the rest:** the same kind of false "valid" as in the first module, found while building it.
+- **`release-db-tests` after the two citation modules:** they get tests on the real database, which the release then runs. This is a preferred order; the module would work without it.
 - **`docker-single-db` after `release-db-tests`:** both edit `docker-publish.yml`. The smoke test there copies `/data/database.db` out of the container, a file this module removes.
-- **`semantic-rerank` after `fundamental-law-articles`:** new provisions change the database, so the baseline scores have to be measured again first. It does not need the two modules in between, so it can move forward if wanted.
+- **`semantic-rerank` after `fundamental-law-articles`:** new provisions change the database, so the baseline scores have to be measured again first. It does not need the modules in between, so it can move forward if wanted.
 
 ## What each spec has to settle
 
