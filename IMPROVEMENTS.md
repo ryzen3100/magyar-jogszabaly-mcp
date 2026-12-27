@@ -11,7 +11,7 @@ Most useful first:
 - [ ] [Tests that need the database](#tests-that-need-the-database): run them in CI, so that a wrong section or ranking is caught before a release
 - [ ] [Conversations with 25 search rounds](#conversations-with-25-search-rounds): waits for a query log from daily use
 - [ ] [Searches in repealed laws](#searches-in-repealed-laws): still use the older search
-- [ ] [Sections that share a reference](#sections-that-share-a-reference): `46. §` finds `4–6. §`, a false "valid"; 7 pairs left
+- [ ] [Sections that share a reference](#sections-that-share-a-reference): 7 pairs, of which only one section is stored
 - [ ] [Citations that are not read](#citations-that-are-not-read): lists like `3. és 5. §`, sections of law-decrees
 - [ ] [Size of the Docker image](#size-of-the-docker-image): the second copy of the database first (2.4 GB for little work)
 - [ ] [Speed](#speed): load the ranking table at startup, fewer index queries
@@ -34,6 +34,7 @@ Most useful first:
 - [x] Articles A) to U) of the Fundamental Law; a citation is no longer valid when its section was not read ([spec](spec/SPEC-fundamental-law-articles.md), #47)
 - [x] A cited decree finds itself and not a document that mentions it ([spec](spec/SPEC-decree-annex-citations.md), pull request not opened yet)
 - [x] Annexes and references in citations are read and checked (same spec)
+- [x] A single number does not find a range: `46. §` found `4–6. §` (same spec)
 - [x] Better section ranking with keywords: tried, see [Search ideas that did not help](#search-ideas-that-did-not-help)
 
 ## Semantic search
@@ -83,8 +84,6 @@ The preamble (Nemzeti hitvallás) and the closing provisions are not stored as p
 ## Sections that share a reference
 
 Seven pairs of sections still collide on `provision_ref`, for example in `hu-law-2007-323-20-22` (`s35`), and only the longer one is stored. Treaty articles, the other 6,903 cases, are kept apart by `separateArticles` in `internal/builddb`.
-
-A range of sections shares its reference with a single number: `4–6. §` is stored as `s46`. So `46. §` finds `4–6. §` in `hu-law-2009-91-00-00`, and `13. §` finds `1–3. §` in `hu-law-2015-41-00-00`. **This is a false "valid"**, and in these two laws the number is really that of an article. 8,999 ranges in 3,687 documents are stored this way. Of the 8,875 whose reference has digits only, 8,874 are valid when cited by that number; 2,945 of the numbers are below 100.
 
 ## Citations that are not read
 

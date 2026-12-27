@@ -270,24 +270,29 @@ func isStoredRef(ref string) bool { return strings.HasPrefix(ref, "s") }
 // otherProvision describes what a document without the cited § has under that
 // number: an article or a point. It returns "" when there is nothing.
 func otherProvision(ctx context.Context, db *sql.DB, docID, sectionRef string) (string, error) {
-	where, args, ok := provisionRefQuery(docID, sectionRef)
-	if !ok {
-		return "", nil
+	// Beside the range "4–6. §" (s46), article 46 is stored as "46. cikk".
+	for _, typed := range []string{sectionRef, statute.ArticleSection(sectionRef)} {
+		where, args, ok := provisionRefQuery(docID, typed)
+		if !ok {
+			continue
+		}
+		var ref, section, title string
+		err := db.QueryRowContext(ctx,
+			"SELECT provision_ref, section, COALESCE(title, '') FROM legal_provisions WHERE "+where, args...,
+		).Scan(&ref, &section, &title)
+		if errors.Is(err, sql.ErrNoRows) {
+			continue
+		}
+		if err != nil {
+			return "", fmt.Errorf("query other provision: %w", err)
+		}
+		if strings.HasSuffix(title, " Cikk") {
+			number, _ := statute.ArticleNumber(section)
+			return fmt.Sprintf(". The number %s is an article there, not a section (§): cite it as \"%s\".", number, statute.ArticleSection(number)), nil
+		}
+		return fmt.Sprintf(". The number %s is a point or paragraph there, not a section (§): cite it as \"%s %s\".", section, docID, ref), nil
 	}
-	var ref, section, title string
-	err := db.QueryRowContext(ctx,
-		"SELECT provision_ref, section, COALESCE(title, '') FROM legal_provisions WHERE "+where, args...,
-	).Scan(&ref, &section, &title)
-	if errors.Is(err, sql.ErrNoRows) {
-		return "", nil
-	}
-	if err != nil {
-		return "", fmt.Errorf("query other provision: %w", err)
-	}
-	if strings.HasSuffix(title, " Cikk") {
-		return fmt.Sprintf(". The number %s is an article there, not a section (§): cite it as \"%s\".", section, statute.ArticleSection(section)), nil
-	}
-	return fmt.Sprintf(". The number %s is a point or paragraph there, not a section (§): cite it as \"%s %s\".", section, docID, ref), nil
+	return "", nil
 }
 
 // ParseCitation parses an Hungarian legal citation. Returns nil only for an

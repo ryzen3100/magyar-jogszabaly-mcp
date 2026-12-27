@@ -58,7 +58,7 @@ Retrieve the full text of a specific provision from a statute.
 | Name | Type | Required | Description |
 |------|------|----------|-------------|
 | `document_id` | string | Yes | Statute identifier or title |
-| `section` | string | No | Section/article number; citation-style input is normalized (`"3"`, `"3. §"`, `"116/A"`, `"6:272. §"`, `"s13"`). Name a treaty article as `"3. cikk"`: the law promulgating it can have its own `3. §`. The Fundamental Law (`"Alaptörvény"`) has lettered articles, `"B) cikk"`; its `"I) cikk"` and `"I. cikk"` are different articles. Omit to get all provisions. |
+| `section` | string | No | Section/article number; citation-style input is normalized (`"3"`, `"3. §"`, `"116/A"`, `"6:272. §"`, `"s13"`). Name a treaty article as `"3. cikk"`: the law promulgating it can have its own `3. §`. The Fundamental Law (`"Alaptörvény"`) has lettered articles, `"B) cikk"`; its `"I) cikk"` and `"I. cikk"` are different articles. A range stored as one provision is found by its `provision_ref` (`"s46"`) or, if it ends in a number, as `"4–6"`, but not as `"46"`. Omit to get all provisions. |
 | `provision_ref` | string | No | Direct provision reference (e.g., `"s13"`); alternative to `section`, normalized the same way |
 
 **Returns:** Full provision text with its `chapter` and `heading`, and document metadata.
@@ -98,7 +98,7 @@ Validate a legal citation against the database (zero-hallucination check).
 **Not valid:**
 
 - A document that is not in the database, with or without a section.
-- A section or annex that the document does not have.
+- A section or annex that the document does not have. A range stored as one provision (`4–6. §`) is valid only by its `provision_ref`, such as `hu-law-2009-91-00-00 s46`.
 - A section or annex that cannot be read, such as a range (`116-118. §`), and any other unread text after a database ID.
 - A point or an article cited as `§`. Most resolutions have numbered points, and treaties have articles. The warning says how to cite it: `hu-law-2015-1001-30-22 s1`, `hu-law-2015-41-00-00 1. cikk`.
 - Text after a decree, resolution or instruction that is not in its title: `45/2014. (II. 26.) Korm. rendelet végrehajtásáról`.

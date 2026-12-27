@@ -6,7 +6,8 @@ Usage: python3 tools/citation-eval/compare.py [--db path] [--laws n] old-binary 
 Cites a random sample of laws, decrees, resolutions, instructions and their
 annexes, each with a provision that exists and with an invented one, and titles
 that mention "§" or "cikk". Points and articles are also cited as "§", which is
-wrong. --laws 2000 cites all such titles.
+wrong, and so is a range ("4–6. §", stored as "s46") cited as "46. §".
+--laws 2000 cites all such titles.
 Prints a table of the answers, and the first cases of each kind where the new
 build is wrong. Takes about a minute. Exits with 1 if the new build is wrong
 where the old one was right.
@@ -101,6 +102,17 @@ def sample_cases(db, laws):
             yield f"{name}-stored", f"{doc} {stored}", doc, stored
             if where == ARTICLE:
                 yield f"{name}-cikk", f"{ref} {section}. cikk", doc, stored
+
+    # A range is found by its reference, not by the digits of it.
+    titles = dict(docs)
+    ranges = con.execute(
+        "SELECT document_id, provision_ref FROM legal_provisions WHERE section GLOB '*[-–—]*'").fetchall()
+    for doc, stored in rng.sample(ranges, min(laws // 4, len(ranges))):
+        if stored[1:].isdigit():
+            for form, prefix in (("title", titles[doc]), ("id", doc)):
+                yield f"range-{form}-as-§", f"{prefix} {stored[1:]}. §", doc, None
+            yield "range-number", f"{doc} {stored[1:]}", doc, None
+        yield "range-stored", f"{doc} {stored}", doc, stored
 
 
 def ask(binary, db, cases):

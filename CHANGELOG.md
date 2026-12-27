@@ -20,6 +20,7 @@ All notable changes to this project will be documented in this file.
 - `validate_citation` called an annex valid without checking it (`2012. évi I. törvény 99. melléklet`), and any text after a database ID (`hu-law-2012-1-00-00 s9999a`)
 - `validate_citation` called a citation valid when it had not understood the section and had checked only the law. Such citations are now not valid, with a warning; ranges such as `116-118. §` are among them
 - A title that names another law ("… a 2012. évi I. törvény 3. §-áról") now finds its own document instead of that law
+- A single number no longer finds a range of sections, in any tool that looks up a section: `46. §` found `4–6. §`, whose `provision_ref` is `s46`. The range is still found by its `provision_ref`, and in `get_provision` as `4–6`
 - `I) cikk` no longer finds article `I.`. For the same reason `V) cikk` no longer finds article `V.` of a treaty
 
 ## [2.0.0] - 2026-08-27

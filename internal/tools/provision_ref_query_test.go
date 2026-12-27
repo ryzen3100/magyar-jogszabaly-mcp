@@ -61,6 +61,61 @@ func TestSectionWithBookIsNotConfused(t *testing.T) {
 	}
 }
 
+// "4–6. §" is stored as "s46". A single number must not find it (D11).
+func TestNumberDoesNotFindRange(t *testing.T) {
+	t.Parallel()
+	db := storetest.NewTestDb(t)
+	const doc = "hu-law-2009-91-00-00"
+	mustInsert(t, db, `INSERT INTO legal_documents (id, type, title, status) VALUES
+		('hu-law-2009-91-00-00', 'statute', '2009. évi XCI. törvény az Egyezmény kihirdetéséről', 'in_force')`)
+	mustInsert(t, db, `INSERT INTO legal_provisions (id, document_id, provision_ref, section, title, content) VALUES
+		(9001, 'hu-law-2009-91-00-00', 's46', '4–6', '4–6. §', 'x'),
+		(9002, 'hu-law-2009-91-00-00', 's46cikk', '46. cikk', '46. Cikk', 'x'),
+		(9003, 'hu-law-2009-91-00-00', 's3738', '37-38', '37-38. §', 'x'),
+		(9004, 'hu-law-2009-91-00-00', 's2425', '24—25', '24—25. §', 'x'),
+		(9005, 'hu-law-2009-91-00-00', 's1415a', '14–15/A', '14–15/A. §', 'x'),
+		(9006, 'hu-law-2009-91-00-00', 's256b256e', '256/B–256/E', '256/B–256/E. §', 'x'),
+		(9007, 'hu-law-2009-91-00-00', 's65736578', '6:573–6:578', '6:573–6:578. §', 'x'),
+		(9008, 'hu-law-2009-91-00-00', 'sptk179180', 'Ptk179–180', 'Ptk179–180. §', 'x'),
+		(9009, 'hu-law-2009-91-00-00', 's48', '48', '48. §', 'x')`)
+	mustInsert(t, db, `INSERT INTO eu_references (document_id, provision_id, eu_document_id, reference_type)
+		SELECT 'hu-law-2009-91-00-00', 9001, id, 'implements' FROM eu_documents LIMIT 1`)
+
+	for typed, want := range map[string]string{
+		"46": "", "46. §": "", "3738": "", "2425": "", "1415/A": "", "1415a": "", "256b256e": "", "65736578": "", "Ptk179180": "",
+		"4–6": "4–6", "4-6. §": "4–6", "37-38": "37-38", "24—25": "24—25", "6:573–6:578": "6:573–6:578", "Ptk179-180": "Ptk179–180",
+		"s46": "4–6", "S46": "4–6", "s3738": "37-38", "s2425": "24—25", "s1415a": "14–15/A", "s256b256e": "256/B–256/E",
+		"s65736578": "6:573–6:578", "sptk179180": "Ptk179–180",
+		"46. cikk": "46. cikk", "48": "48", "s48": "48",
+	} {
+		if got := sectionOf(t, db, doc, typed); got != want {
+			t.Errorf("get_provision %q found %q, want %q", typed, got, want)
+		}
+	}
+
+	for _, typed := range []string{"46. §", "46"} {
+		r := validate(t, db, doc+" "+typed)
+		if r.Valid || !strings.Contains(strings.Join(r.Warnings, " "), `The number 46 is an article there, not a section (§): cite it as "46. cikk".`) {
+			t.Errorf("validate_citation %q: %+v, want not valid, for an article", typed, r)
+		}
+	}
+	for typed, ref := range map[string]string{"s46": "s46", "s1415a": "s1415a", "s256b256e": "s256b256e", "46. cikk": "s46cikk", "48. §": "s48"} {
+		if r := validate(t, db, doc+" "+typed); !r.Valid || r.ProvisionRef != ref {
+			t.Errorf("validate_citation %q: %+v, want %s", typed, r, ref)
+		}
+	}
+
+	for typed, found := range map[string]bool{"46": false, "s46": true, "4-6": true} {
+		got, _, err := GetProvisionEUBasis(t.Context(), db, map[string]any{"document_id": doc, "provision_ref": typed})
+		if err != nil {
+			t.Fatal(err)
+		}
+		if n := len(got.([]provisionEUBasisResult)); (n > 0) != found {
+			t.Errorf("get_provision_eu_basis %q: %d results, want some = %v", typed, n, found)
+		}
+	}
+}
+
 // Every section of the Civil Code and the Labour Code must be found by its own
 // number.
 func TestEverySectionFindsItselfRealDb(t *testing.T) {
