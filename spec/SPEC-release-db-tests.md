@@ -1,6 +1,6 @@
 # Spec: Database tests before a release (V1)
 
-Status: built (2026-12-27); the time on GitHub is measured at the next release
+Status: done (2026-12-27, #50)
 Module: `release-db-tests` in [`capability-map.md`](capability-map.md)
 
 ## Objective
@@ -91,7 +91,8 @@ Names of such tests keep the ending `RealDb`.
 - [x] In `docker-publish.yml`, the tests and the benchmark come before the image is built, and no step ignores their failure.
 - [x] The tests leave `data/database.db` unchanged (same checksum before and after), so the tested file is the published one.
 - [x] Build, vet and tests pass, and `actionlint` reports nothing for `docker-publish.yml`. (It already reports one style note in `check-updates.yml`, which this module leaves alone.)
-- [ ] After the next release: the added time is written here. It is at most 5 minutes, and the whole run stays under 20 of the 30 minutes.
+- [x] After the next release: the added time is written here. It is at most 5 minutes, and the whole run stays under 20 of the 30 minutes.
+  - Measured in the release of #51 (2026-12-27): 18 s added, 17 s for the tests and 1 s for the benchmark, whose six searches took 0.7 s together. The whole run took 10 min 42 s.
 
 ## Boundaries
 

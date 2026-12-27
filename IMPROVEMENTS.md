@@ -12,7 +12,7 @@ Most useful first:
 - [ ] [Searches in repealed laws](#searches-in-repealed-laws): still use the older search
 - [ ] [Sections that share a reference](#sections-that-share-a-reference): 7 pairs, of which only one section is stored; `4-6` finds `46. §` in `get_provision`
 - [ ] [Citations that are not read](#citations-that-are-not-read): lists like `3. és 5. §`, sections of law-decrees
-- [ ] [Size of the Docker image](#size-of-the-docker-image): the second copy of the database first (2.4 GB for little work)
+- [ ] [Size of the Docker image](#size-of-the-docker-image): compressed law text first
 - [ ] [Speed](#speed): load the ranking table at startup, fewer index queries
 - [ ] [Headings of older laws](#headings-of-older-laws)
 - [ ] [Provisions missing from the seed](#provisions-missing-from-the-seed): 5 in three laws
@@ -35,6 +35,7 @@ Most useful first:
 - [x] Annexes and references in citations are read and checked (same spec)
 - [x] A single number does not find a range: `46. §` found `4–6. §` (same spec)
 - [x] The release tests the new database, search time included, before it publishes an image ([spec](spec/SPEC-release-db-tests.md), #50)
+- [x] The Docker container reads the database in its image: 2.4 GB less disk for each container ([spec](spec/SPEC-docker-single-db.md))
 - [x] Better section ranking with keywords: tried, see [Search ideas that did not help](#search-ideas-that-did-not-help)
 
 ## Semantic search
@@ -140,10 +141,9 @@ The user reported AI clients that searched up to 25 times for one answer. This w
 
 Measured on 2026-12-26. Docker lists the image with 3.31 GB: 2.45 GB unpacked, of which the database is 2.42 GB, and 0.86 GB for the compressed download it keeps beside it. The server itself is 13 MB and Alpine 19 MB, so only the database matters.
 
-1. **No second copy of the database: saves 2.42 GB on disk for each container.** On its first start `docker-entrypoint.sh` copies the bundled database to `/data`, although the server only reads it. A container started with `--user mcp` and `HUNGARIAN_LAW_DB_PATH=/app/dist/data/database.db` passed the smoke test and used 0 B of its own. Setting only the path is not enough: `chown -R` in the entrypoint makes Docker copy the file anyway. To do: use the bundled file by default, `chown` only what has another owner, and keep `/data` for the query log. Existing `law-data` volumes keep their old copy until they are removed. The image itself does not get smaller.
-2. **Compressed law text: the database shrinks from 2.42 GB to an estimated 1.4 GB.** The text takes 1.35 GB. In a sample of 12,000 provisions, zstd with a shared dictionary cut it to 24 % (level 12), and to 35 % without a dictionary. To do: compress `content` when building, unpack it when reading, and change what reads the column inside SQLite: `snippet()` of the exact index, the `LIKE` fallback and the excerpts. The download shrinks little, because it is compressed already. Speed has not been measured.
-3. **An image without repealed laws: 34,000 of 74,000 laws, 0.79 GB of the text** and their share of the exact index. They could no longer be looked up or validated, so this can only be a second, smaller image.
-4. **Smaller indexes.** The exact index (`provisions_fts`) takes 0.40 GB and serves only quoted, boolean and repealed searches and fallbacks; the stemmed one takes 0.24 GB. `idx_provisions_chapter` (46 MB) looks unused.
+1. **Compressed law text: the database shrinks from 2.42 GB to an estimated 1.4 GB.** The text takes 1.35 GB. In a sample of 12,000 provisions, zstd with a shared dictionary cut it to 24 % (level 12), and to 35 % without a dictionary. To do: compress `content` when building, unpack it when reading, and change what reads the column inside SQLite: `snippet()` of the exact index, the `LIKE` fallback and the excerpts. The download shrinks little, because it is compressed already. Speed has not been measured.
+2. **An image without repealed laws: 34,000 of 74,000 laws, 0.79 GB of the text** and their share of the exact index. They could no longer be looked up or validated, so this can only be a second, smaller image.
+3. **Smaller indexes.** The exact index (`provisions_fts`) takes 0.40 GB and serves only quoted, boolean and repealed searches and fallbacks; the stemmed one takes 0.24 GB. `idx_provisions_chapter` (46 MB) looks unused.
 
 ## Searches in repealed laws
 
