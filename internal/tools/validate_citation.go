@@ -69,17 +69,17 @@ var (
 	// "…rendelet a kereskedelmi tevékenységek végzésének feltételeiről 1. §".
 	// Greedy group 1 keeps everything up to the LAST trailing "N. §" (decree
 	// titles are long and carry the promulgation date); the section grammar
-	// matches hungarianFullRe. Resolutions and instructions are read the same
-	// way; their numbers can have more digits ("107027/1989. (XI. 22.) MM
-	// határozat").
-	decreeFullRe   = regexp.MustCompile(`(?i)^(\d+/\d{4}\.?.*` + decreeTypePattern + `.*)\s+(\d+(?::\d+)?(?:\/[A-Za-z])?)\s*\.?\s*(§|cikk)$`)
-	dbIDWithSecRe  = regexp.MustCompile(`(?i)^(hu-law-\d{4}-\d+-[0-9a-z]{2}-[0-9a-z]{2})\s+s?(\d+(?::\d+)?(?:\/[A-Za-z])?)$`)
-	dbIDOnlyRe     = regexp.MustCompile(`^(hu-law-\d{4}-\d+-[0-9a-z]{2}-[0-9a-z]{2})$`)
+	// matches hungarianFullRe. A subsection can follow ("1. § (2) bekezdés").
+	// Resolutions and instructions are read the same way; their numbers can
+	// have more digits ("107027/1989. (XI. 22.) MM határozat").
+	decreeFullRe   = regexp.MustCompile(`(?i)^(\d+/\d{4}\.?.*` + decreeTypePattern + `.*)\s+(\d+(?::\d+)?(?:\/[A-Za-z])?)\s*\.?\s*(§|cikk)` + subsectionPattern + `$`)
+	dbIDWithSecRe  = regexp.MustCompile(`(?i)^(` + dbIDPattern + `)\s+s?(\d+(?::\d+)?(?:\/[A-Za-z])?)$`)
+	dbIDOnlyRe     = regexp.MustCompile(`^(` + dbIDPattern + `)$`)
 	sectionFirstRe = regexp.MustCompile(`(?i)^Section\s+(\d+[A-Za-z]*(?:\(\d+\))?)\s*[,;]?\s+(.+)$`)
 	sectionLastRe  = regexp.MustCompile(`(?i)^(.+?)\s*[,;]?\s+(?:s\.?\s+|Section\s+)(\d+[A-Za-z]*(?:\(\d+\))?)$`)
 
 	// The laws whose sections and articles are read in the forms below.
-	lawRefRe = regexp.MustCompile(`(?i)^(\d{4}\.\s*évi\s+[IVXLCDM]+\.\s*törvény(?:-?cz?ikk)?|hu-law-\d{4}-\d+-[0-9a-z]{2}-[0-9a-z]{2})([\s,;].*)$`)
+	lawRefRe = regexp.MustCompile(`(?i)^(\d{4}\.\s*évi\s+[IVXLCDM]+\.\s*törvény(?:-?cz?ikk)?|` + dbIDPattern + `)([\s,;].*)$`)
 	// It has articles only, so "Alaptörvény 5. §" is not read as article 5.
 	fundamentalLawArticleRe = regexp.MustCompile(`(?i)^(` + statute.FundamentalLawNames + `)[,;]?\s+` + articlePattern + `(?:\P{L}.*)?$`)
 	// "116 §", "I. cikk", "B) cikk (2) bekezdés" right after the law.
@@ -88,11 +88,9 @@ var (
 	// section ends the citation: titles also cite sections ("… 3. §-ának
 	// módosításáról").
 	sectionAfterNameRe = regexp.MustCompile(`(?i)^[,;]?\s+(\S.*?)[,;]?\s+(?:` + sectionPattern + suffixPattern + `|` + articlePattern + `)` + subsectionPattern + `$`)
-	// "210/2009. Korm. rendelet 1. § (2) bekezdés"
-	decreeSubsectionRe = regexp.MustCompile(`(?i)^(\d+/\d{4}\.?.*` + decreeTypePattern + `.*\s\d+(?::\d+)?(?:/[A-Za-z])?\s*\.?\s*(?:§|cikk))` + subsectionPattern + `$`)
 
 	// Text after a database ID.
-	afterDBIDRe = regexp.MustCompile(`^hu-law-\d{4}-\d+-[0-9a-z]{2}-[0-9a-z]{2}(.+)$`)
+	afterDBIDRe = regexp.MustCompile(`^` + dbIDPattern + `(.+)$`)
 	// A section, an article or an annex is mentioned. "törvénycikk" is a kind
 	// of law.
 	sectionMarkRe = regexp.MustCompile(`(?i)§|(?:^|\P{L})(?:cikk|melléklet)`)
@@ -105,6 +103,8 @@ var (
 )
 
 const (
+	dbIDPattern = `hu-law-\d{4}-\d+-[0-9a-z]{2}-[0-9a-z]{2}`
+
 	// What is cited by number and year: decrees, resolutions, instructions.
 	decreeTypePattern = `(?:rendelet|határozat|utasítás)`
 
@@ -131,9 +131,6 @@ const letteredArticleSuffix = ") cikk"
 func parseLawSection(citation string) *ParsedCitation {
 	if m := fundamentalLawArticleRe.FindStringSubmatch(citation); m != nil {
 		return &ParsedCitation{DocumentRef: m[1], SectionRef: typedArticle(m[2], m[3], m[4]), Structured: true}
-	}
-	if m := decreeSubsectionRe.FindStringSubmatch(citation); m != nil {
-		return ParseCitation(m[1])
 	}
 	law := lawRefRe.FindStringSubmatch(citation)
 	if law == nil {
@@ -187,17 +184,17 @@ func hasUnreadText(documentRef, title string) bool {
 	return sectionMarkRe.MatchString(documentRef) && !lawNameFits(withoutDate(documentRef), withoutDate(title))
 }
 
-// maxCitedEnds limits how many sections are tried as the first cited one, since
-// each can cost a search of all titles. No title mentions more than 8.
+// maxCitedEnds limits how many sections are tried as the first cited one. No
+// title mentions more than 8.
 const maxCitedEnds = 10
 
-// readFirstSection is readCitation for citations that can name several
-// sections, articles or annexes. It reads the first one and sets Further.
+// readFirst is read for citations that can name several sections, articles or
+// annexes. It reads the first one and sets Further.
 //
 // The first one mentioned can be part of the title, so each is tried as the
 // end of the citation until one names a section of the document.
-func readFirstSection(ctx context.Context, db *sql.DB, citation string) (*ParsedCitation, error) {
-	whole, err := readCitation(ctx, db, citation)
+func (r citationReader) readFirst(ctx context.Context, citation string) (*ParsedCitation, error) {
+	whole, err := r.read(ctx, citation)
 	if whole == nil || err != nil {
 		return whole, err
 	}
@@ -207,7 +204,7 @@ func readFirstSection(ctx context.Context, db *sql.DB, citation string) (*Parsed
 		return whole, nil
 	}
 	if whole.SectionRef == "" {
-		id, title, err := findCited(ctx, db, whole.DocumentRef)
+		id, title, err := r.findDocument(ctx, whole.DocumentRef)
 		if err != nil {
 			return nil, err
 		}
@@ -220,16 +217,16 @@ func readFirstSection(ctx context.Context, db *sql.DB, citation string) (*Parsed
 		if !sectionMarkRe.MatchString(rest) {
 			break
 		}
-		first, err := readCitation(ctx, db, typed)
+		first, err := r.read(ctx, typed)
 		if err != nil {
 			return nil, err
 		}
 		// Any other text after a section is accepted only where it was before.
-		if first == nil || first.SectionRef == "" || !first.Structured || storedRefRe.MatchString(typed) ||
+		if first.SectionRef == "" || !first.Structured || storedRefRe.MatchString(typed) ||
 			!listGoesOnRe.MatchString(rest) && (first.DocumentRef != whole.DocumentRef || first.SectionRef != whole.SectionRef) {
 			continue
 		}
-		id, title, err := findCited(ctx, db, first.DocumentRef)
+		id, title, err := r.findDocument(ctx, first.DocumentRef)
 		if err != nil {
 			return nil, err
 		}
@@ -253,10 +250,17 @@ func typedSection(number, kind string) string {
 
 // sectionLabel writes a SectionRef the way it is cited.
 func sectionLabel(ref string) string {
-	if _, ok := statute.ArticleNumber(ref); ok || strings.HasSuffix(ref, letteredArticleSuffix) || strings.HasSuffix(ref, annexSuffix) || isStoredRef(ref) {
-		return ref
+	if isPlainNumber(ref) {
+		return ref + ". §"
 	}
-	return ref + ". §"
+	return ref
+}
+
+// isPlainNumber reports whether a SectionRef is a number only, and not that of
+// an article or an annex, or a provision_ref.
+func isPlainNumber(ref string) bool {
+	_, isArticle := statute.ArticleNumber(ref)
+	return !isArticle && !strings.HasSuffix(ref, letteredArticleSuffix) && !strings.HasSuffix(ref, annexSuffix) && !isStoredRef(ref)
 }
 
 // isStoredRef reports whether a SectionRef is a provision_ref, kept as typed.
@@ -287,8 +291,8 @@ func otherProvision(ctx context.Context, db *sql.DB, docID, sectionRef string) (
 }
 
 // ParseCitation parses an Hungarian legal citation. Returns nil only for an
-// empty/whitespace string (the TS null). It does not read annexes; readCitation
-// does.
+// empty/whitespace string (the TS null). It does not read annexes;
+// citationReader does.
 func ParseCitation(citation string) *ParsedCitation {
 	trimmed := strings.TrimSpace(citation)
 	if trimmed == "" {
@@ -356,7 +360,8 @@ func ValidateCitation(ctx context.Context, db *sql.DB, args map[string]any) (any
 	}
 
 	warnings := []string{}
-	parsedCitation, err := readFirstSection(ctx, db, *parsed.Citation)
+	reader := newCitationReader(db)
+	parsedCitation, err := reader.readFirst(ctx, *parsed.Citation)
 	if err != nil {
 		return nil, ResponseMetadata{}, err
 	}
@@ -368,7 +373,7 @@ func ValidateCitation(ctx context.Context, db *sql.DB, args map[string]any) (any
 		}, GenerateResponseMetadata(ctx, db), nil
 	}
 
-	docID, err := statute.ResolveDocumentID(ctx, db, parsedCitation.DocumentRef)
+	docID, err := reader.documents.Resolve(ctx, parsedCitation.DocumentRef)
 	if err != nil {
 		return nil, ResponseMetadata{}, fmt.Errorf("resolve document: %w", err)
 	}
@@ -413,32 +418,17 @@ func ValidateCitation(ctx context.Context, db *sql.DB, args map[string]any) (any
 	}
 
 	if parsedCitation.SectionRef != "" {
-		// Same normalized exact-match candidates as get_provision (shared
-		// tolerance — audit E5): "6:272" → section "6:272"/"6272",
-		// provision_ref "s6272".
-		provisionRef := parsedCitation.ProvisionRef
-		err := sql.ErrNoRows
-		if provisionRef != "" {
-			err = nil // found when it was read
-		} else if where, args, ok := provisionRefQuery(docID, parsedCitation.SectionRef); ok {
-			from := "legal_provisions"
-			if parsedCitation.SectionMark {
-				from = "(SELECT * FROM legal_provisions WHERE title LIKE '%§')"
-			}
-			err = db.QueryRowContext(ctx,
-				"SELECT provision_ref FROM "+from+" WHERE "+where, args...,
-			).Scan(&provisionRef)
+		provisionRef, err := reader.findProvision(ctx, docID, parsedCitation)
+		if err != nil {
+			return nil, ResponseMetadata{}, err
 		}
-		if errors.Is(err, sql.ErrNoRows) {
+		if provisionRef == "" {
 			warning := fmt.Sprintf("Provision \"%s\" not found in %s", sectionLabel(parsedCitation.SectionRef), title)
-			if parsedCitation.SectionMark {
-				other, err := otherProvision(ctx, db, docID, parsedCitation.SectionRef)
-				if err != nil {
-					return nil, ResponseMetadata{}, err
-				}
-				warning += other
+			other, err := otherProvision(ctx, db, docID, parsedCitation.SectionRef)
+			if err != nil {
+				return nil, ResponseMetadata{}, err
 			}
-			warnings = append(warnings, warning)
+			warnings = append(warnings, warning+other)
 			return ValidateCitationResult{
 				Valid:         false,
 				Citation:      *parsed.Citation,
@@ -446,9 +436,6 @@ func ValidateCitation(ctx context.Context, db *sql.DB, args map[string]any) (any
 				DocumentTitle: title,
 				Warnings:      warnings,
 			}, GenerateResponseMetadata(ctx, db), nil
-		}
-		if err != nil {
-			return nil, ResponseMetadata{}, fmt.Errorf("query provision: %w", err)
 		}
 
 		// "Section 3 <Act> és 5. §" has the further section after the document.

@@ -235,12 +235,16 @@ func TestResolveIdentifier(t *testing.T) {
 	for _, doc := range [][2]string{
 		{"mentions-45", amending},
 		{"rendelet-206", "206/2017. (VII. 1.) Korm. rendelet a vizekről"},
+		{"rendelet-206-2009", "206/2009. (IX. 2.) Korm. rendelet a halakról"},
+		{"rendelet-6", "6/2009. (IX. 1.) Korm. rendelet a méhekről"},
+		{"rendelet-109", "109/2009. (IX. 3.) Korm. rendelet a madarakról"},
 		{"rendelet-245", "245/2014. (II. 26.) Korm. rendelet az erdőkről"},
 		{"rendelet-45", "45/2014. (II. 26.) Korm. rendelet a hulladékról"},
 		{"kkb-206", shared + " az előterjesztés elfogadásáról"},
 		{"kkb-6", shared + " Az előterjesztés elfogadásáról"},
 		{"short-title", "10/2012. (III. 1.) KüM közlemény"},
 		{"long-title", "10/2012. (III. 1.) KüM közlemény egy szerződésről"},
+		{"mentions-notice", "11/2012. (III. 9.) KüM közlemény a 10/2012. KüM közlemény javításáról"},
 		{"mentions-fm", "8/2015. (I. 5.) FM utasítás a 3/2010. Korm. rendelet végrehajtásáról"},
 		{"fvm", "7/2009. (I. 9.) FVM rendelet a borokról"},
 		{"no-dot", "1787/2016 (XII. 17.) Korm. határozat az átcsoportosításról"},
@@ -263,6 +267,7 @@ func TestResolveIdentifier(t *testing.T) {
 		{"the mentioning document", amending, "mentions-45"},
 		{"resolution without the date", "1084/2014. Korm. határozat", "mentions-45"},
 		{"known decree, text that is not its title", "45/2014. (II. 26.) Korm. rendelet végrehajtásáról", ""},
+		{"known notice, text of a title that mentions it", "10/2012. KüM közlemény javításáról", ""},
 		{"known decree, unread annex", "45/2014. (II. 26.) Korm. rendelet 1. melléklet", ""},
 		{"instruction", "9/2013. (III. 29.) BM–KIM együttes utasítás", "joint"},
 		{"title start that names a law", joint[:len(joint)-len(" alkalmazásáról")], "joint"},
@@ -282,6 +287,9 @@ func TestResolveIdentifier(t *testing.T) {
 		{"one title is the start of the other", "10/2012. (III. 1.) KüM közlemény", "short-title"},
 		{"the longer one", "10/2012. (III. 1.) KüM közlemény egy", "long-title"},
 		{"bare number shared by two types", "1/2017.", ""},
+
+		{"title cut inside the date", "6/2009. (IX.", "rendelet-6"},
+		{"title cut inside the date, end of a longer number", "9/2009. (IX.", ""},
 	}
 	for _, tt := range tests {
 		t.Run(tt.name, func(t *testing.T) {
@@ -302,7 +310,11 @@ func TestResolveMissingDocument(t *testing.T) {
 	t.Parallel()
 	db := newTestDB(t)
 	const correction = "Helyesbítés: a vizekről szóló 162/1991. (XII. 20.) Korm. rendelet"
+	const lawCorrection = "Helyesbítés: a bányászatról szóló 1960. évi XI. törvény végrehajtásáról"
 	for _, doc := range [][2]string{
+		{"hu-law-1960-11-00-00", "1960. évi XI. törvény a bányászatról"},
+		{"hu-law-1993-142-40-00", lawCorrection},
+		{"hu-law-2018-4-20-12", "4/2018. (V. 1.) EMMI rendelet a 2018/2019. tanév rendjéről szóló rendelet és a 7/2017. EMMI rendelet módosításáról"},
 		{"hu-law-1992-2-00-00", "1992. évi II. törvény a köztisztviselőkről szóló 1992. évi I. törvény 1. § módosításáról"},
 		{"hu-law-1959-4-00-00", "1959. IV. TÖRVÉNY a Polgári Törvénykönyvről"},
 		{"hu-law-1990-17-30-75", "17/1990. (VII. 31.) AB határozat az 1975. évi II. tv. és az 1960. évi 11. törvényerejű rendelet 3. §-áról"},
@@ -352,6 +364,9 @@ func TestResolveMissingDocument(t *testing.T) {
 
 		{correction, "hu-law-1991-162-40-00"},
 		{"2019/2020. tanév rendjéről", "hu-law-2020-1-20-22"},
+		{"2018/2019. tanév rendjéről szóló rendelet", "hu-law-2018-4-20-12"},
+		{"tanév rendjéről szóló rendelet és a 7/2017.", "hu-law-2018-4-20-12"},
+		{lawCorrection, "hu-law-1993-142-40-00"},
 		{"szóló 1992. évi I. törvény 1. § módosításáról", "hu-law-1992-2-00-00"},
 		{"Polgári Törvénykönyv hatálybalépéséről", "hu-law-1960-11-10-00"},
 	} {

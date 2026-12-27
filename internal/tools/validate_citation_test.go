@@ -807,6 +807,30 @@ func TestValidateCitationSectionMark(t *testing.T) {
 			t.Errorf("%q: %+v, want %s", tt.citation, r, tt.ref)
 		}
 	}
+	// Without "§" the normalized citation must not be one that is refused above.
+	const treaty, point = "hu-law-2002-2-00-00", "hu-law-2001-1001-30-22"
+	for citation, want := range map[string]string{
+		point + " 1":                    "s1 (Provision s1)",
+		point + " s1":                   "s1 (Provision s1)",
+		"Section 1 " + resolution:       "s1 (Provision s1)",
+		treaty + " 4":                   "4. cikk (Article 4)",
+		treaty + " s4":                  "4. cikk (Article 4)",
+		law + " Section 4":              "4. cikk (Article 4)",
+		treaty + " 3":                   "3. § (Section 3)",
+		"Section 4 " + law + " és 9. §": "4. cikk (Article 4)",
+	} {
+		if r := validate(t, db, citation); !r.Valid || r.Normalized != r.DocumentTitle+" "+want {
+			t.Errorf("%q: normalized = %q, want … %s", citation, r.Normalized, want)
+		}
+		label, _, _ := strings.Cut(want, " (")
+		got, _, err := FormatCitation(t.Context(), db, map[string]any{"citation": citation, "format": "pinpoint"})
+		if err != nil {
+			t.Fatal(err)
+		}
+		if r := got.(FormatCitationResult); r.Formatted != label {
+			t.Errorf("%q: formatted = %q, want %q", citation, r.Formatted, label)
+		}
+	}
 	// A number that the document does not have gets no such hint.
 	if r := validate(t, db, resolution+" 9. §"); r.Valid || len(r.Warnings) != 1 || strings.Contains(r.Warnings[0], "number") {
 		t.Errorf("missing number: %+v", r)
@@ -922,6 +946,30 @@ func TestValidateCitationFurtherSections(t *testing.T) {
 		if r := validate(t, db, citation); !r.Valid || r.ProvisionRef == "" || len(r.Warnings) != 0 {
 			t.Errorf("%q: %+v, want no warning", citation, r)
 		}
+	}
+	// A title that mentions several sections, in full and behind a section.
+	const noticeName = "3/2026. (VI. 5.) KÜM közlemény a 450/2024. (XII. 23.) Korm. rendelet 1. § (2) bekezdése, valamint 2. § (2) bekezdése alkalmazásáról"
+	mustInsert(t, db, `INSERT INTO legal_documents (id, type, title, status) VALUES ('hu-law-2026-3-40-06', 'statute', '`+noticeName+`', 'in_force')`)
+	mustInsert(t, db, `INSERT INTO legal_provisions (document_id, provision_ref, section, title, content) VALUES ('`+amending+`', 's5', '5', '5. §', 'x')`)
+	for citation, ref := range map[string]string{noticeName: "", "Section 5 " + amendingName: "s5"} {
+		if r := validate(t, db, citation); !r.Valid || r.ProvisionRef != ref || len(r.Warnings) != 0 {
+			t.Errorf("%q: %+v, want %q without a warning", citation, r, ref)
+		}
+	}
+	// A title cut off at a section that it mentions. Only that of a decree, a
+	// resolution or an instruction is known to go on.
+	for citation, checked := range map[string]string{
+		noticeName[:strings.Index(noticeName, " (2) bekezdése,")]:          `"1. §" not found`,
+		"2021. évi VIII. törvény a 2012. évi I. törvény 1. §":              `"1. §" not found`,
+		"25/2012. (V. 18.) AB határozat a 2006. évi LXV. törvény 1. § (6)": "",
+	} {
+		if r := validate(t, db, citation); r.Valid != (checked == "") || !strings.Contains(strings.Join(r.Warnings, " "), checked) {
+			t.Errorf("%q: %+v, want %s", citation, r, checked)
+		}
+	}
+	// What follows the first section is neither its subsection nor a further one.
+	if r := validate(t, db, "2012. évi I. törvény (Mt.) 5/A. § szóló 7. §"); r.Valid {
+		t.Errorf("unread text between sections: %+v, want not valid", r)
 	}
 	// Forms that are not read are still not valid.
 	for _, d := range documents {

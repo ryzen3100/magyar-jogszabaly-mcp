@@ -4,9 +4,9 @@
 Usage: python3 tools/citation-eval/compare.py [--db path] [--laws n] old-binary new-binary
 
 Cites a random sample of laws, decrees, resolutions, instructions and their
-annexes, each with a provision that exists and with an invented one, and all
-titles that mention "§" or "cikk". Points and articles are also cited as "§",
-which is wrong.
+annexes, each with a provision that exists and with an invented one, and titles
+that mention "§" or "cikk". Points and articles are also cited as "§", which is
+wrong. --laws 2000 cites all such titles.
 Prints a table of the answers, and the first cases of each kind where the new
 build is wrong. Takes about a minute. Exits with 1 if the new build is wrong
 where the old one was right.
@@ -47,25 +47,27 @@ def sample_cases(db, laws):
             if i.endswith("-00-00") and (m := re.match(r"\d{4}\. évi [IVXLCDM]+\. törvény(cikk)?", t))]
     decrees = [(i, t, m[0]) for i, t in docs
                if (m := re.match(r"\d+/\d{4}\. \([^)]*\) Korm\. rendelet", t))]
-    for kind, group, n in (("act", acts, laws), ("decree", decrees, laws // 4)):
+    # Few documents have annexes, and few resolutions sections, so only those
+    # that do are drawn.
+    has_section, has_annex = ({doc for doc, in con.execute(
+        f"SELECT DISTINCT document_id FROM legal_provisions WHERE {where}")}
+        for where in ("title LIKE '%§'", "section LIKE '%. melléklet'"))
+    for kind, group, n, annexed in (("act", acts, laws, laws // 4), ("decree", decrees, laws // 6, laws // 15)):
         for doc, title, ref in rng.sample(group, min(n, len(group))):
             section = one(doc, "title LIKE '%§' AND section NOT GLOB '*[^0-9:/A-Z]*'")
             if section:
                 yield from cite(f"{kind}-ref", ref, doc, section, ". §")
                 yield from cite(f"{kind}-title", title, doc, section, ". §")
                 yield from cite(f"{kind}-id", doc, doc, section, ". §")
+        group = [d for d in group if d[0] in has_annex]
+        for doc, title, ref in rng.sample(group, min(annexed, len(group))):
             annex = one(doc, "section LIKE '%. melléklet'")
-            if annex:
-                yield from cite(f"{kind}-annex", ref, doc, annex, ". melléklet")
-                yield from cite(f"{kind}-annex-id", doc, doc, annex, ". melléklet")
-    for doc, title in docs:
-        if "§" in title or "cikk" in title:
-            yield "title", title, doc, ""
+            yield from cite(f"{kind}-annex", ref, doc, annex, ". melléklet")
+            yield from cite(f"{kind}-annex-id", doc, doc, annex, ". melléklet")
+    naming = [(doc, title) for doc, title in docs if "§" in title or "cikk" in title]
+    for doc, title in rng.sample(naming, min(laws * 2 // 3, len(naming))):
+        yield "title", title, doc, ""
 
-    # Few resolutions have sections or annexes, so only those that do are drawn.
-    has_section, has_annex = ({doc for doc, in con.execute(
-        f"SELECT DISTINCT document_id FROM legal_provisions WHERE {where}")}
-        for where in ("title LIKE '%§'", "section LIKE '%. melléklet'"))
     for kind, word in (("resolution", "határozat"), ("instruction", "utasítás")):
         found = [(i, t, m[0]) for i, t in docs
                  if (m := re.match(rf"\d+/\d{{4}}\. \([^)]*\) (?:[^\s\d]+ ){{1,3}}?{word}\b", t))]
@@ -102,7 +104,8 @@ def sample_cases(db, laws):
 
 
 def ask(binary, db, cases):
-    env = {**os.environ, "HUNGARIAN_LAW_DB_PATH": db}
+    # Collecting garbage less often makes the servers about 15% faster.
+    env = {**os.environ, "HUNGARIAN_LAW_DB_PATH": db, "GOGC": "400"}
     server = subprocess.Popen([binary], stdin=subprocess.PIPE, stdout=subprocess.PIPE,
                               stderr=subprocess.DEVNULL, text=True, env=env)
 

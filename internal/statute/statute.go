@@ -26,15 +26,12 @@ var fundamentalLawRe = regexp.MustCompile(`(?i)^` + FundamentalLawNames + `$`)
 var hungarianRefRe = regexp.MustCompile(`(?i)(\d{4})\.\s*évi\s+([IVXLCDM]+)\.\s*törvény`)
 
 // Unanchored: matches a hu-law ID prefix, so trailing extra characters are stripped.
-var huLawPrefixRe = regexp.MustCompile(`^(hu-law-\d{4}-\d+-[0-9a-z]{2}-[0-9a-z]{2})`)
+var huLawPrefixRe = regexp.MustCompile(`^hu-law-\d{4}-\d+-[0-9a-z]{2}-[0-9a-z]{2}`)
 
 // Escapes SQL LIKE wildcards in user input so % and _ match literally; paired
-// with the ESCAPE '\' clause in the substring query below (unescaped
+// with the ESCAPE '\' clause of the substring search below (unescaped
 // wildcards turn a title search into a corpus-wide scan).
 var likeWildcards = strings.NewReplacer(`\`, `\\`, `%`, `\%`, `_`, `\_`)
-
-// The same for GLOB, where a wildcard is escaped as a character class.
-var globWildcards = strings.NewReplacer(`*`, `[*]`, `?`, `[?]`, `[`, `[[]`)
 
 var romanValues = map[byte]int{'I': 1, 'V': 5, 'X': 10, 'L': 50, 'C': 100, 'D': 500, 'M': 1000}
 
@@ -84,6 +81,27 @@ func ParseHungarianReference(input string) string {
 //
 // Returns "" (TS null equivalent) with a nil error when nothing matches.
 func ResolveDocumentID(ctx context.Context, db *sql.DB, input string) (string, error) {
+	return NewResolver(db).Resolve(ctx, input)
+}
+
+// Resolver resolves the references that one citation can be read as. They all
+// start with the same document ("9999/2016. Korm. rendelet", "9999/2016. Korm.
+// rendelet 1. § és"), so all titles are read at most twice: for one that starts
+// with it, and for one that mentions it. A Resolver is not safe for concurrent
+// use.
+type Resolver struct {
+	db    *sql.DB
+	found map[string][]document // by condition and text
+}
+
+// document is a row found by searchTitles. The text columns can be empty.
+type document struct{ id, title, shortName, titleEN string }
+
+// NewResolver returns a Resolver for one citation.
+func NewResolver(db *sql.DB) *Resolver { return &Resolver{db, map[string][]document{}} }
+
+// Resolve is ResolveDocumentID.
+func (r *Resolver) Resolve(ctx context.Context, input string) (string, error) {
 	trimmed := strings.TrimSpace(input)
 	if trimmed == "" {
 		return "", nil
@@ -96,9 +114,13 @@ func ResolveDocumentID(ctx context.Context, db *sql.DB, input string) (string, e
 	cited := citedReference(trimmed)
 	number := identifierNumberRe.FindString(trimmed)
 	if number != "" {
-		id, known, err := resolveIdentifier(ctx, db, trimmed)
-		if err != nil || known {
-			return id, err
+		// The number has digits and a slash only, so there is nothing to escape.
+		docs, err := r.searchTitles(ctx, "title LIKE ?1", number+"%", -1)
+		if err != nil {
+			return "", err
+		}
+		if id, known := resolveIdentifier(docs, trimmed); known {
+			return id, nil
 		}
 	}
 
@@ -107,21 +129,24 @@ func ResolveDocumentID(ctx context.Context, db *sql.DB, input string) (string, e
 	// prefix with trailing extra characters stripped.
 	candidates := []string{trimmed}
 	// Titles of decrees and decisions often name a law ("… a 2012. évi I.
-	// törvény 3. §-áról"). They mean themselves, not that law.
-	if loc := hungarianRefRe.FindStringIndex(trimmed); loc != nil && loc[0] > 0 {
-		var id string
-		err := db.QueryRowContext(ctx,
-			`SELECT id FROM legal_documents WHERE LOWER(title) = LOWER(?) LIMIT 1`, trimmed).Scan(&id)
-		if !errors.Is(err, sql.ErrNoRows) {
-			return id, err
+	// törvény 3. §-áról"). They mean themselves, not that law. A title that
+	// starts with a number was looked for above, and none starts with an ID.
+	databaseID := huLawPrefixRe.FindString(trimmed)
+	if loc := hungarianRefRe.FindStringIndex(trimmed); loc != nil && loc[0] > 0 && number == "" && databaseID == "" {
+		docs, err := r.searchTitles(ctx, "LOWER(title) = LOWER(?1)", trimmed, 1)
+		if err != nil {
+			return "", err
+		}
+		if len(docs) > 0 {
+			return docs[0].id, nil
 		}
 	}
 	// A decree that is not in the database is not the law in its title either.
 	if hungarianID := ParseHungarianReference(trimmed); hungarianID != "" && !strings.Contains(cited.number, "/") {
 		candidates = append(candidates, hungarianID)
 	}
-	if m := huLawPrefixRe.FindStringSubmatch(trimmed); m != nil {
-		candidates = append(candidates, m[1])
+	if databaseID != "" {
+		candidates = append(candidates, databaseID)
 	}
 	if fundamentalLawRe.MatchString(trimmed) {
 		candidates = append(candidates, FundamentalLawID)
@@ -129,7 +154,7 @@ func ResolveDocumentID(ctx context.Context, db *sql.DB, input string) (string, e
 
 	for _, candidate := range candidates {
 		var id string
-		err := db.QueryRowContext(ctx, `SELECT id FROM legal_documents WHERE id = ?`, candidate).Scan(&id)
+		err := r.db.QueryRowContext(ctx, `SELECT id FROM legal_documents WHERE id = ?`, candidate).Scan(&id)
 		if err == nil {
 			return id, nil
 		}
@@ -138,52 +163,105 @@ func ResolveDocumentID(ctx context.Context, db *sql.DB, input string) (string, e
 		}
 	}
 
-	// Title/short_name substring match — single case-insensitive pass
-	// (LOWER() is a superset of plain LIKE: it folds ASCII case like LIKE does).
-	// ESCAPE '\' + likeWildcards keep user % and _ literal instead of letting
-	// them widen the scan. A number must not be the end of a longer one:
-	// "6/2017." is also part of "206/2017.".
-	pattern := "%" + likeWildcards.Replace(trimmed) + "%"
-	wholeNumber := "*"
-	if number != "" {
-		wholeNumber = "*[^0-9]" + globWildcards.Replace(trimmed) + "*"
+	if databaseID != "" {
+		return "", nil // no title mentions one
 	}
-	limit := 1
-	if cited.number != "" {
+
+	// Title/short_name substring match. The search is for the part that the
+	// other readings of a citation start with too.
+	search, limit := trimmed, 1
+	switch {
+	case number != "":
+		search, limit = number, -1
+	case cited.number != "":
 		limit = -1 // the first title can be one that only mentions the document
+		if cited.start == 0 {
+			search = trimmed[:cited.end]
+		}
 	}
-	rows, err := db.QueryContext(ctx, `
-		SELECT id, title FROM legal_documents
-		WHERE (LOWER(title) LIKE LOWER(?1) ESCAPE '\'
-		   OR LOWER(short_name) LIKE LOWER(?1) ESCAPE '\'
-		   OR LOWER(title_en) LIKE LOWER(?1) ESCAPE '\')
-		  AND LOWER(CONCAT_WS(' ', '', title, short_name, title_en)) GLOB LOWER(?2)
-		LIMIT ?3`,
-		pattern,
-		wholeNumber,
-		limit,
-	)
+	// Case-insensitive: LOWER() folds ASCII case like LIKE does, whatever the
+	// pragma case_sensitive_like says.
+	docs, err := r.searchTitles(ctx, `LOWER(title) LIKE LOWER(?1) ESCAPE '\'
+		OR LOWER(short_name) LIKE LOWER(?1) ESCAPE '\'
+		OR LOWER(title_en) LIKE LOWER(?1) ESCAPE '\'`, "%"+likeWildcards.Replace(search)+"%", limit)
 	if err != nil {
 		return "", err
 	}
+	var own []string
+	for _, doc := range docs {
+		if !doc.mentions(trimmed, number != "") {
+			continue
+		}
+		if cited.number == "" || strings.EqualFold(doc.title, trimmed) {
+			return doc.id, nil
+		}
+		if cited.isOwnOf(doc.id, doc.title) {
+			own = append(own, doc.id)
+		}
+	}
+	if len(own) != 1 {
+		return "", nil
+	}
+	return own[0], nil
+}
+
+// searchTitles returns the documents that meet a condition on the title and ?1,
+// which is text. It reads all titles, unless it was asked for the same before.
+func (r *Resolver) searchTitles(ctx context.Context, where, text string, limit int) ([]document, error) {
+	key := where + text
+	if found, ok := r.found[key]; ok {
+		return found, nil
+	}
+	rows, err := r.db.QueryContext(ctx,
+		"SELECT id, title, COALESCE(short_name, ''), COALESCE(title_en, '') FROM legal_documents WHERE "+where+" LIMIT ?2",
+		text, limit)
+	if err != nil {
+		return nil, err
+	}
 	defer rows.Close()
-	var found []string
+	var found []document
 	for rows.Next() {
-		var id, title string
-		if err := rows.Scan(&id, &title); err != nil {
-			return "", err
+		var doc document
+		if err := rows.Scan(&doc.id, &doc.title, &doc.shortName, &doc.titleEN); err != nil {
+			return nil, err
 		}
-		if strings.EqualFold(title, trimmed) {
-			return id, nil
-		}
-		if cited.number == "" || cited.isOwnOf(id, title) {
-			found = append(found, id)
+		found = append(found, doc)
+	}
+	if err := rows.Err(); err != nil {
+		return nil, err
+	}
+	r.found[key] = found
+	return found, nil
+}
+
+// mentions reports whether text is part of a title, in any case of the letters
+// A to Z. The number that a text starts with must not be the end of a longer
+// one: "6/2017." is also part of "206/2017.".
+func (doc document) mentions(text string, startsWithNumber bool) bool {
+	text = lowerASCII(text)
+	for _, title := range []string{doc.title, doc.shortName, doc.titleEN} {
+		title = lowerASCII(title)
+		for i := 0; ; i++ {
+			next := strings.Index(title[i:], text)
+			if next < 0 {
+				break
+			}
+			i += next
+			if !startsWithNumber || i == 0 || title[i-1] < '0' || title[i-1] > '9' {
+				return true
+			}
 		}
 	}
-	if err := rows.Err(); err != nil || len(found) != 1 {
-		return "", err
-	}
-	return found[0], nil
+	return false
+}
+
+func lowerASCII(s string) string {
+	return strings.Map(func(r rune) rune {
+		if 'A' <= r && r <= 'Z' {
+			return r + 'a' - 'A'
+		}
+		return r
+	}, s)
 }
 
 // The number of a document inside a longer text.
@@ -300,7 +378,7 @@ func parseIdentifier(s string) identifier {
 	return identifier{number: m[1], date: m[2], rest: m[3]}
 }
 
-// resolveIdentifier finds the document whose title starts with input, which
+// resolveIdentifier finds the one of docs whose title starts with input, which
 // starts with a number and year. The date can be left out, but a typed date
 // must be the one in the title.
 //
@@ -310,47 +388,34 @@ func parseIdentifier(s string) identifier {
 // known reports that the identifier belongs to a document, even if none was
 // chosen: id is "" when input fits several titles, or goes on differently than
 // the title. A document that only mentions the identifier is wrong then.
-func resolveIdentifier(ctx context.Context, db *sql.DB, input string) (id string, known bool, err error) {
+func resolveIdentifier(docs []document, input string) (id string, known bool) {
 	typed := parseIdentifier(input)
 	typed.rest = strings.TrimSuffix(typed.rest, ".")
 	issuerAndType := issuerAndTypeRe.FindString(typed.rest)
 
-	// The number has digits and a slash only, so there is nothing to escape.
-	rows, err := db.QueryContext(ctx, `SELECT id, title FROM legal_documents WHERE title LIKE ? || '%'`, typed.number)
-	if err != nil {
-		return "", false, err
-	}
-	defer rows.Close()
 	var fits, exact []string
-	for rows.Next() {
-		var docID, title string
-		if err := rows.Scan(&docID, &title); err != nil {
-			return "", false, err
-		}
-		doc := parseIdentifier(title)
-		if doc.number != typed.number || typed.date != "" && doc.date != typed.date {
+	for _, doc := range docs {
+		title := parseIdentifier(doc.title)
+		if title.number != typed.number || typed.date != "" && title.date != typed.date {
 			continue
 		}
-		if issuerAndType != "" && strings.HasPrefix(doc.rest, issuerAndType) {
+		if issuerAndType != "" && strings.HasPrefix(title.rest, issuerAndType) {
 			known = true
 		}
-		if strings.HasPrefix(doc.rest, typed.rest) {
-			fits = append(fits, docID)
+		if strings.HasPrefix(title.rest, typed.rest) {
+			fits = append(fits, doc.id)
 		}
-		if title == input {
-			exact = append(exact, docID)
+		if doc.title == input {
+			exact = append(exact, doc.id)
 		}
-	}
-	if err := rows.Err(); err != nil {
-		return "", false, err
 	}
 	switch {
 	case len(exact) == 1:
-		return exact[0], true, nil
+		return exact[0], true
 	case len(fits) == 1:
-		return fits[0], true, nil
+		return fits[0], true
 	}
-	return "", known || len(fits) > 0, nil
+	return "", known || len(fits) > 0
 }
 
 // Section-ref grammar after punctuation stripping: plain ("3"),
