@@ -2,6 +2,11 @@
 
 13 tools for searching and retrieving Hungarian legislation.
 
+Tools that take a law by title or number (`document_id`, `citation`) look it up in the same way.
+A law, decree, resolution or instruction that is not in the database is "not found", even if the title
+of another document mentions it. The same holds for a number that several documents share, such as
+`4/2017. (XII. 20.) KKB határozat`: use the database ID there.
+
 ---
 
 ## 1. search_legislation
@@ -78,7 +83,25 @@ Validate a legal citation against the database (zero-hallucination check).
 |------|------|----------|-------------|
 | `citation` | string | Yes | Citation string to validate, e.g. `"2012. évi I. törvény 116. §"` `"2005. évi CXXXIV. törvény 3. cikk"` or `"Alaptörvény B) cikk"`. The title, or a short name in parentheses, can stand between the law and the section. |
 
-**Returns:** Whether the cited document and provision exist, with warnings. A citation whose section cannot be read, such as a range (`116-118. §`), is not valid.
+**Citations it reads:**
+
+| Cited | Examples |
+|-------|----------|
+| Law | `2012. évi I. törvény 116. §` |
+| Decree, resolution or instruction, with or without the date | `210/2009. (IX. 29.) Korm. rendelet 1. §`, `210/2009. Korm. rendelet 1. §`, `23/2006. (MK 120.) GKM utasítás 1. §` |
+| Annex, after any of these or a database ID | `210/2009. (IX. 29.) Korm. rendelet 1. melléklet`, `… 1. számú melléklet`, `… 3/A. melléklet`, `… 1. melléklete`. Text after it, such as `2. pont`, is ignored. |
+| Database ID with a `provision_ref`, as the tools return them | `hu-law-2012-1-00-00 s11a`, `hu-law-2009-210-20-22 s1mellklet` |
+| Several sections or annexes | `2012. évi I. törvény 3. § és 5. §`: only the first one is checked, and a warning says so. Validate the others one by one. |
+
+**Returns:** Whether the cited document and provision exist, with warnings.
+
+**Not valid:**
+
+- A document that is not in the database, with or without a section.
+- A section or annex that the document does not have.
+- A section or annex that cannot be read, such as a range (`116-118. §`), and any other unread text after a database ID.
+- A point or an article cited as `§`. Most resolutions have numbered points, and treaties have articles. The warning says how to cite it: `hu-law-2015-1001-30-22 s1`, `hu-law-2015-41-00-00 1. cikk`.
+- Text after a decree, resolution or instruction that is not in its title: `45/2014. (II. 26.) Korm. rendelet végrehajtásáról`.
 
 ---
 
@@ -108,6 +131,10 @@ Format a legal citation per standard conventions.
 |------|------|----------|-------------|
 | `citation` | string | Yes | Citation to format |
 | `format` | string | No | `full` or `pinpoint` |
+
+Reads the same citations as `validate_citation` and writes an annex as `1. melléklet`, without `§`.
+It does not check that the section exists, and returns a citation it cannot read as it is. If several
+sections are cited, it can leave out all but the first, without a warning.
 
 **Returns:** Formatted citation string.
 

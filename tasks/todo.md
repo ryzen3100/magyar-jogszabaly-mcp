@@ -62,13 +62,14 @@ Plan: [`plan.md`](plan.md). Every task starts with a failing test and ends with 
   - Verify: `go test ./...`; `compare.py`: same table as before
   - Files: as in tasks 1 to 4, `tools/citation-eval/compare.py`
 
-- [ ] **Task 5: Documents and final check** (S, depends on 4b)
+- [x] **Task 5: Documents and final check** (S, depends on 4b)
   - Acceptance: `TOOLS.md` and `CHANGELOG.md` describe the new forms and what is now rejected
   - Acceptance: the two tasks in `IMPROVEMENTS.md` (citations that find another document; annexes and references) are ticked and their sections deleted; the status of the spec is `implemented`
   - Verify: `compare.py --laws 2000` covers at least 500 documents with annexes, 0 answers got worse; every success criterion of the spec is ticked
+  - Result: one criterion is open, two articles are valid as `§`; see `IMPROVEMENTS.md`
   - Files: `TOOLS.md`, `CHANGELOG.md`, `IMPROVEMENTS.md`, `spec/SPEC-decree-annex-citations.md`
 
 ## Done when
 
-- [ ] All tasks are ticked and committed
+- [x] All tasks are ticked and committed
 - [ ] Asked before pushing and opening the pull request to `dev`

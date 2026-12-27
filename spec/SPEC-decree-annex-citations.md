@@ -1,6 +1,6 @@
 # Spec Delta: Decree and annex citations
 
-Status: approved (2026-12-26)
+Status: implemented on `fix/decree-and-annex-citations` (2026-12-27), one criterion open
 Module: `decree-annex-citations` in [`capability-map.md`](capability-map.md)
 Builds on: [`SPEC-fundamental-law-articles.md`](SPEC-fundamental-law-articles.md), R5 to R7. Everything not named here is inherited.
 
@@ -51,15 +51,15 @@ Measured on 2026-12-26 on the database of #47 (74,496 documents):
 
 ## Success criteria
 
-- [ ] All 67,579 identifiers find a document whose title starts with them; the 3 shared ones find none.
-- [ ] Every row of "Current behaviour" gives the right document and an honest result.
-- [ ] In a sample of at least 500 documents with annexes, an existing annex is valid and an invented one is not, by reference and by database ID.
-- [ ] `tools/citation-eval/compare.py`, the comparison of old and new server used for #47, shows no correct citation that became wrong.
-- [ ] In a sample of resolutions and instructions, an existing section or annex is valid and an invented one is not.
-- [ ] No citation of a law, decree, resolution or instruction that is missing from the database is valid.
-- [ ] No point or article cited as `§` is valid, and no existing `§` became not valid.
-- [ ] A lookup by identifier is not slower than today.
-- [ ] `go test ./...` passes with no database test skipped. Only D10 changes stored data; after its rebuild the search scores are not worse.
+- [x] All 67,652 identifiers find a document whose title starts with them; the 3 shared ones find none. Counted are the different title starts up to the first `rendelet`, `határozat`, `utasítás` or `közlemény`, with or without a date; the 67,579 above are an earlier count.
+- [x] Every row of "Current behaviour" gives the right document and an honest result.
+- [x] In a sample of at least 500 documents with annexes, an existing annex is valid and an invented one is not, by reference and by database ID.
+- [x] `tools/citation-eval/compare.py`, the comparison of old and new server used for #47, shows no correct citation that became wrong.
+- [x] In a sample of resolutions and instructions, an existing section or annex is valid and an invented one is not.
+- [x] No citation of a law, decree, resolution or instruction that is missing from the database is valid.
+- [ ] No point or article cited as `§` is valid, and no existing `§` became not valid. **Open for two articles:** `46. §` in `hu-law-2009-91-00-00` and `13. §` in `hu-law-2015-41-00-00` are valid, because `4–6. §` and `1–3. §` have the same reference. In the samples all else is right. Moved to `IMPROVEMENTS.md`.
+- [x] A lookup by identifier is not slower than today.
+- [x] `go test ./...` passes with no database test skipped. Only D10 changes stored data; after its rebuild the search scores are not worse.
 
 ## Boundaries
 
