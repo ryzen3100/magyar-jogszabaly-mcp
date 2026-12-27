@@ -49,6 +49,8 @@ Measured on 2026-12-26 on the database of #47 (74,496 documents):
 
 **D10. Points are not stored as sections.** About 5,000 points of instructions have the title `13. §`, although their text starts with `13.`. The parser gives them the title `13`, like the points of resolutions; reference, section and text stay the same. The seed files are corrected from the cached pages, without fetching anything, and the database is rebuilt.
 
+**D11. A single number does not find a range.** `4–6. §` is stored with the reference `s46`, so `46. §` found it. About 9,000 ranges in 3,687 documents are stored this way. A typed number finds only the section with that number, in every tool that looks up a section. The range is still found by its reference (`hu-law-… s46`), and in `get_provision` when it is typed as a range (`4–6`).
+
 ## Success criteria
 
 - [x] All 67,652 identifiers find a document whose title starts with them; the 3 shared ones find none. Counted are the different title starts up to the first `rendelet`, `határozat`, `utasítás` or `közlemény`, with or without a date; the 67,579 above are an earlier count.
@@ -80,4 +82,4 @@ Measured on 2026-12-26 on the database of #47 (74,496 documents):
 ## Decisions
 
 1. D6 warns; it does not make the citation not valid (2026-12-26).
-2. Added while building: the last sentence of D1, and D7 to D10 (2026-12-26 and 27). D10 changes data, which was first ruled out.
+2. Added while building: the last sentence of D1, and D7 to D11 (2026-12-26 and 27). D10 changes data, which was first ruled out.

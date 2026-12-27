@@ -69,7 +69,14 @@ Plan: [`plan.md`](plan.md). Every task starts with a failing test and ends with 
   - Result: one criterion is open, two articles are valid as `§`; see `IMPROVEMENTS.md`
   - Files: `TOOLS.md`, `CHANGELOG.md`, `IMPROVEMENTS.md`, `spec/SPEC-decree-annex-citations.md`
 
+- [ ] **Task 6: A single number does not find a range** (S, depends on 5) (D11)
+  - Acceptance: `46. §` in `hu-law-2009-91-00-00` and `13. §` in `hu-law-2015-41-00-00` are not valid and say that the number is an article; no stored range is valid for a single number
+  - Acceptance: ranges are still found by reference, and in `get_provision` as a range; every stored single `§` is still found
+  - Acceptance: the open criterion of the spec is ticked, and `IMPROVEMENTS.md`, `CHANGELOG.md` and `TOOLS.md` say the same as the code
+  - Verify: `go test ./...`; `compare.py`, extended with ranges cited by a single number: 0 answers got worse
+  - Files: `internal/tools/provision_ref_query.go`, its test, `tools/citation-eval/compare.py`, the documents
+
 ## Done when
 
-- [x] All tasks are ticked and committed
+- [ ] All tasks are ticked and committed
 - [ ] Asked before pushing and opening the pull request to `dev`
