@@ -27,7 +27,7 @@ Plan: [`plan.md`](plan.md). Every task ends with `go build ./... && go vet ./...
   - Verify: `go test ./internal/tools -run RealDb`
   - Files: `internal/tools/validate_citation_test.go`
 
-- [ ] **Task 4: The release runs the tests** (XS, depends on 2) (R1, R5, R7)
+- [x] **Task 4: The release runs the tests** (XS, depends on 2) (R1, R5, R7)
   - Acceptance: between building the database and building the image, one step runs all tests with `HU_REQUIRE_DB=1` and `-count=1`, and one runs the benchmark once
   - Acceptance: no step ignores a failure, and the smoke test and the image scan are unchanged
   - Acceptance: the exact commands pass here with the database and fail in a checkout without one
