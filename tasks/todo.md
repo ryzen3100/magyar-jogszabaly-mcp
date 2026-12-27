@@ -2,7 +2,7 @@
 
 Plan: [`plan.md`](plan.md). Every task ends with `go build ./... && go vet ./... && HU_REQUIRE_DB=1 go test ./...` and one commit. Task 1 starts with a failing test.
 
-- [ ] **Task 1: The entrypoint uses the bundled database** (S, depends on nothing) (R1 to R6)
+- [x] **Task 1: The entrypoint uses the bundled database** (S, depends on nothing) (R1 to R6)
   - Acceptance: `scripts/entrypoint-test.sh <image>` has every case of the spec's testing strategy, names each failed case, exits with 1 on a failure, and removes its containers and volumes
   - Acceptance: it fails on an image with today's entrypoint and passes with the new one
   - Acceptance: other files in `/data` and an own database keep content and owner; only the files named in R3 are deleted
