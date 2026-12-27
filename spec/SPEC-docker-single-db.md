@@ -1,6 +1,6 @@
 # Spec: One database per image (V1)
 
-Status: approved (2026-12-27)
+Status: implemented (2026-12-27)
 Module: `docker-single-db` in [`capability-map.md`](capability-map.md)
 
 ## Objective
@@ -105,15 +105,15 @@ if [ -e "$OLD_DB.sha256" ]; then
 
 ## Success criteria
 
-- [ ] A new container has no copy of the database: its own size stays under 1 MB, and `/data` is empty.
-- [ ] `/health` answers within 2 s of the first start on the development machine (today 9 s).
-- [ ] An existing volume with today's settings: the server reads the bundled database, the old copy is gone, the other files in `/data` are unchanged.
-- [ ] An own database has the same checksum and owner after the start, and the server reads it.
-- [ ] Every case in the testing strategy passes on the new image, and the script fails on today's.
-- [ ] The query log is written to `/data/query-log`.
-- [ ] Going back to the previous image works: it copies its database to `/data` again.
-- [ ] The release checks the bundled file and runs the script before it pushes; the image is not larger than today.
-- [ ] Build, vet and tests pass; `actionlint` reports nothing for `docker-publish.yml`.
+- [x] A new container has no copy of the database: its own size stays under 1 MB, and `/data` is empty.
+- [x] `/health` answers within 2 s of the first start on the development machine (today 9 s).
+- [x] An existing volume with today's settings: the server reads the bundled database, the old copy is gone, the other files in `/data` are unchanged.
+- [x] An own database has the same checksum and owner after the start, and the server reads it.
+- [x] Every case in the testing strategy passes on the new image, and the script fails on today's.
+- [x] The query log is written to `/data/query-log`.
+- [x] Going back to the previous image works: it copies its database to `/data` again.
+- [x] The release checks the bundled file and runs the script before it pushes; the image is not larger than today.
+- [x] Build, vet and tests pass; `actionlint` reports nothing for `docker-publish.yml`.
 
 ## Boundaries
 

@@ -33,7 +33,7 @@ Plan: [`plan.md`](plan.md). Every task ends with `go build ./... && go vet ./...
   - Verify: the results are written into the table of the spec
   - Files: `spec/SPEC-docker-single-db.md`
 
-- [ ] **Task 5: Documents and final check** (S, depends on 3 and 4)
+- [x] **Task 5: Documents and final check** (S, depends on 3 and 4)
   - Acceptance: `README.md` (Hungarian) describes the update, the deleted old copy and how to use an own database; `AGENTS.md` and `CHANGELOG.md` describe the new behaviour
   - Acceptance: point 1 under "Size of the Docker image" in `IMPROVEMENTS.md` is removed and listed as done; `capability-map.md` and the spec have the new status
   - Verify: every success criterion of the spec is ticked; no document still says that the database is copied to `/data`
@@ -41,5 +41,5 @@ Plan: [`plan.md`](plan.md). Every task ends with `go build ./... && go vet ./...
 
 ## Done when
 
-- [ ] All tasks are ticked and committed, and the test images are removed
+- [x] All tasks are ticked and committed, and the test images are removed
 - [ ] Asked before pushing and opening the pull request to `dev`

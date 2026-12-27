@@ -12,7 +12,7 @@ Source: the open tasks in [`IMPROVEMENTS.md`](../IMPROVEMENTS.md), reordered. `I
 | `docker-single-db` | A container reads the bundled database instead of copying it to `/data` | `release-db-tests` |
 | `semantic-rerank` | An experiment: how much does a model gain by re-ranking the keyword results? Ends in a go/no-go decision, not a feature | `fundamental-law-articles` |
 
-Build order: `fundamental-law-articles` (done, #47) → `decree-annex-citations` (done, #48) → `release-db-tests` (done, #50) → `docker-single-db` → `semantic-rerank`
+Build order: `fundamental-law-articles` (done, #47) → `decree-annex-citations` (done, #48) → `release-db-tests` (done, #50) → `docker-single-db` (done) → `semantic-rerank`
 
 One branch from `dev` and one pull request for each module.
 
@@ -20,7 +20,7 @@ One branch from `dev` and one pull request for each module.
 
 - **`decree-annex-citations` before the rest:** the same kind of false "valid" as in the first module, found while building it.
 - **`release-db-tests` after the two citation modules:** they get tests on the real database, which the release then runs. This is a preferred order; the module would work without it.
-- **`docker-single-db` after `release-db-tests`:** both edit `docker-publish.yml`. The smoke test there copies `/data/database.db` out of the container, a file this module removes.
+- **`docker-single-db` after `release-db-tests`:** both edit `docker-publish.yml`. The smoke test there copies `/data/database.db` out of the container, a file this module removed.
 - **`semantic-rerank` after `fundamental-law-articles`:** new provisions change the database, so the baseline scores have to be measured again first. It does not need the modules in between, so it can move forward if wanted.
 
 ## What each spec has to settle
