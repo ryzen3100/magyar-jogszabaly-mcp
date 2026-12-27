@@ -34,7 +34,7 @@ Most useful first:
 - [x] A cited decree finds itself and not a document that mentions it ([spec](spec/SPEC-decree-annex-citations.md), #48)
 - [x] Annexes and references in citations are read and checked (same spec)
 - [x] A single number does not find a range: `46. §` found `4–6. §` (same spec)
-- [x] The release tests the new database, search time included, before it publishes an image ([spec](spec/SPEC-release-db-tests.md))
+- [x] The release tests the new database, search time included, before it publishes an image ([spec](spec/SPEC-release-db-tests.md), #50)
 - [x] Better section ranking with keywords: tried, see [Search ideas that did not help](#search-ideas-that-did-not-help)
 
 ## Semantic search

@@ -44,7 +44,7 @@ Plan: [`plan.md`](plan.md). Every task ends with `go build ./... && go vet ./...
 ## Done when
 
 - [x] All tasks are ticked and committed
-- [ ] Asked before pushing and opening the pull request to `dev`
+- [x] Asked before pushing and opening the pull request to `dev`
 
 ## After the next release
 

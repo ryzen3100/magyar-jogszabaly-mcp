@@ -2,7 +2,7 @@
 
 Source spec: spec/SPEC-release-db-tests.md
 
-Status: built, not merged (spec and plan approved 2026-12-27). Tasks: [`todo.md`](todo.md). Branch: `ci/release-db-tests` from `dev`.
+Status: built, #50 (spec and plan approved 2026-12-27). Tasks: [`todo.md`](todo.md). Branch: `ci/release-db-tests` from `dev`.
 The plan of the previous module is in the history of these files (#48).
 
 ## Overview
