@@ -13,7 +13,6 @@ import (
 	"os"
 	"path/filepath"
 	"runtime"
-	"sync"
 	"sync/atomic"
 	"testing"
 
@@ -276,7 +275,8 @@ func lastInsertID(t *testing.T, res sql.Result) int64 {
 // Real-database (data/database.db) helpers shared by DB-backed suites
 // ---------------------------------------------------------------------------
 
-// realDBPath anchors on this file's location at compile time (the Go
+// realDBPath is the absolute path of the generated production database. It
+// anchors on this file's location at compile time (the Go
 // equivalent of the TS import.meta.url anchor), so it works regardless of the
 // test binary's working directory. This file sits three levels below the repo
 // root (internal/store/storetest), hence the three ".." hops.
@@ -287,9 +287,6 @@ var realDBPath = func() string {
 	}
 	return filepath.Join(filepath.Dir(file), "..", "..", "..", "data", "database.db")
 }()
-
-// RealDBPath is the absolute path of the generated production database.
-func RealDBPath() string { return realDBPath }
 
 // skippedTests counts the tests that OpenRealDB skipped, for PrintSkipNotice.
 var skippedTests atomic.Int64
@@ -351,6 +348,3 @@ func PrintSkipNotice() {
 		fmt.Fprintf(os.Stderr, "SKIP NOTICE: %d DB-backed tests skipped — data/database.db unavailable\n", n)
 	}
 }
-
-// RealDBAvailable reports whether the real database exists and is usable.
-var RealDBAvailable = sync.OnceValue(func() bool { return checkRealDB(realDBPath) == nil })

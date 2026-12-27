@@ -8,7 +8,7 @@ Plan: [`plan.md`](plan.md). Every task ends with `go build ./... && go vet ./...
   - Verify: `go test ./internal/store/...`, with and without `HU_REQUIRE_DB=1`
   - Files: `internal/store/storetest/storetest.go`, `internal/store/storetest/storetest_test.go`, `internal/store/store_test.go`
 
-- [ ] **Task 2: All other tests on the real database use it** (M, depends on 1) (R2, R4)
+- [x] **Task 2: All other tests on the real database use it** (M, depends on 1) (R2, R4)
   - Acceptance: the five tests and the benchmark in `internal/tools` use the helper; `RealDBAvailable` and the old counters are gone
   - Acceptance: without a database, `HU_REQUIRE_DB=1` makes all six tests and the benchmark fail; without the variable all of them skip
   - Acceptance: the checks inside the tests are unchanged
@@ -17,8 +17,8 @@ Plan: [`plan.md`](plan.md). Every task ends with `go build ./... && go vet ./...
 
 ### Checkpoint: after tasks 1 and 2
 
-- [ ] The same tests run as before, now 6 tests and 1 benchmark through one helper
-- [ ] No test calls `RealDBPath` to open the database itself
+- [x] The same tests run as before, now 6 tests and 1 benchmark through one helper
+- [x] No test calls `RealDBPath` to open the database itself
 
 - [ ] **Task 3: Decree and annex citations are tested on real laws** (XS, depends on 2) (R6)
   - Acceptance: each of the 7 rows of "Current behaviour" in `SPEC-decree-annex-citations.md` has a case that checks validity, document and reference, and the warning where the spec asks for one

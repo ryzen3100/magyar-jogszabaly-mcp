@@ -6,7 +6,6 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ryzen3100/magyar-jogszabaly-mcp/v2/internal/store"
 	"github.com/ryzen3100/magyar-jogszabaly-mcp/v2/internal/store/storetest"
 )
 
@@ -216,15 +215,7 @@ func TestGetProvisionAllProvisionsCapped(t *testing.T) {
 // Real-database suite — port of tests/tools/get-provision.test.ts.
 func TestGetProvisionRealDb(t *testing.T) {
 	t.Parallel()
-	if !storetest.RealDBAvailable() {
-		dbSkippedTests++
-		t.Skip("real database not available")
-	}
-	db, err := store.OpenReadOnly(storetest.RealDBPath())
-	if err != nil {
-		t.Fatalf("open real db: %v", err)
-	}
-	defer db.Close()
+	db := storetest.OpenRealDB(t)
 
 	t.Run("Infotörvény § 1", func(t *testing.T) {
 		out, err := runHandlerJSON(t, GetProvision, db,

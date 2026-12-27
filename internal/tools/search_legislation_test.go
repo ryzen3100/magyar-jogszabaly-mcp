@@ -6,7 +6,6 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ryzen3100/magyar-jogszabaly-mcp/v2/internal/store"
 	"github.com/ryzen3100/magyar-jogszabaly-mcp/v2/internal/store/storetest"
 )
 
@@ -264,15 +263,7 @@ func TestSearchLegislationArgumentCaps(t *testing.T) {
 // guarded like the TS describeIfRealDb.
 func TestSearchLegislationRealDb(t *testing.T) {
 	t.Parallel()
-	if !storetest.RealDBAvailable() {
-		dbSkippedTests++
-		t.Skip("real database not available")
-	}
-	db, err := store.OpenReadOnly(storetest.RealDBPath())
-	if err != nil {
-		t.Fatalf("open real db: %v", err)
-	}
-	defer db.Close()
+	db := storetest.OpenRealDB(t)
 
 	cases := []struct {
 		name  string
