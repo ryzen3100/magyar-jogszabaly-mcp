@@ -5,7 +5,6 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ryzen3100/magyar-jogszabaly-mcp/v2/internal/store"
 	"github.com/ryzen3100/magyar-jogszabaly-mcp/v2/internal/store/storetest"
 )
 
@@ -119,15 +118,7 @@ func TestNumberDoesNotFindRange(t *testing.T) {
 // Every section of the Civil Code and the Labour Code must be found by its own
 // number.
 func TestEverySectionFindsItselfRealDb(t *testing.T) {
-	if !storetest.RealDBAvailable() {
-		dbSkippedTests++
-		t.Skip("real database not available")
-	}
-	db, err := store.OpenReadOnly(storetest.RealDBPath())
-	if err != nil {
-		t.Fatal(err)
-	}
-	defer db.Close()
+	db := storetest.OpenRealDB(t)
 	for _, doc := range []string{"hu-law-2013-5-00-00", "hu-law-2012-1-00-00", "hu-law-2012-100-00-00"} {
 		rows, err := db.Query(`SELECT section FROM legal_provisions WHERE document_id = ?`, doc)
 		if err != nil {
@@ -155,15 +146,7 @@ func TestEverySectionFindsItselfRealDb(t *testing.T) {
 
 // Every article of the Fundamental Law is found and validated by its own name.
 func TestFundamentalLawArticlesRealDb(t *testing.T) {
-	if !storetest.RealDBAvailable() {
-		dbSkippedTests++
-		t.Skip("real database not available")
-	}
-	db, err := store.OpenReadOnly(storetest.RealDBPath())
-	if err != nil {
-		t.Fatal(err)
-	}
-	defer db.Close()
+	db := storetest.OpenRealDB(t)
 
 	articles := map[string]string{"I. cikk": "si", "XXXI. cikk": "sxxxi", "56. cikk": "s56"}
 	for letter := 'A'; letter <= 'U'; letter++ {

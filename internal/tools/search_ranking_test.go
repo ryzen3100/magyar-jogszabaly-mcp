@@ -4,7 +4,6 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ryzen3100/magyar-jogszabaly-mcp/v2/internal/store"
 	"github.com/ryzen3100/magyar-jogszabaly-mcp/v2/internal/store/storetest"
 )
 
@@ -46,17 +45,7 @@ var rankingAcceptanceCases = []struct {
 // Acceptance ranking checks against the real full-corpus database (guarded
 // like TestSearchLegislationRealDb).
 func TestSearchRankingAcceptanceRealDb(t *testing.T) {
-	// no t.Parallel: the shared read-only handle is closed by this test's
-	// defer, which would run before parallel subtests resume
-	if !storetest.RealDBAvailable() {
-		dbSkippedTests++
-		t.Skip("real database not available")
-	}
-	db, err := store.OpenReadOnly(storetest.RealDBPath())
-	if err != nil {
-		t.Fatalf("open real db: %v", err)
-	}
-	defer db.Close()
+	db := storetest.OpenRealDB(t)
 	ctx := t.Context()
 
 	for _, tc := range rankingAcceptanceCases {
@@ -94,14 +83,7 @@ func TestSearchRankingAcceptanceRealDb(t *testing.T) {
 // itself is unchanged in spirit: a regression to PR #16's 19-25 s searches
 // still fails, via b.Fatalf, with 10x margin.
 func BenchmarkSearchRankingAcceptanceRealDb(b *testing.B) {
-	if !storetest.RealDBAvailable() {
-		b.Skip("real database not available")
-	}
-	db, err := store.OpenReadOnly(storetest.RealDBPath())
-	if err != nil {
-		b.Fatalf("open real db: %v", err)
-	}
-	defer db.Close()
+	db := storetest.OpenRealDB(b)
 	ctx := b.Context()
 
 	for b.Loop() {
