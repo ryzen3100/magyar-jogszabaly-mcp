@@ -27,7 +27,7 @@ Plan: [`plan.md`](plan.md). Every task ends with `go build ./... && go vet ./...
   - Verify: `actionlint .github/workflows/docker-publish.yml`; the commands of the changed steps on the real image
   - Files: `.github/workflows/docker-publish.yml`
 
-- [ ] **Task 4: Upgrade and way back, by hand** (S, depends on 2) (R2, R3, R5)
+- [x] **Task 4: Upgrade and way back, by hand** (S, depends on 2) (R2, R3, R5)
   - Acceptance: a volume filled by today's image, then the new image with today's `docker-compose.yml` settings and the query log on: bundled database in use, old copy gone, log written, smoke test passes
   - Acceptance: today's image on the same volume afterwards copies its database again and answers
   - Verify: the results are written into the table of the spec

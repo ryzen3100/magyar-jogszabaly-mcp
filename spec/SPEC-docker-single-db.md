@@ -22,6 +22,19 @@ Read from `docker-entrypoint.sh` and measured on 2026-12-27 with a local image:
 | Read-only container, user `mcp`, without the entrypoint | Not tried | Works with the bundled file |
 | Own database file at `HUNGARIAN_LAW_DB_PATH` | Overwritten by the bundled one, unless its checksum file matches | Not tried |
 
+Measured with the finished image on 2026-12-27. "Today" is a local image with the entrypoint of `dev`, "old settings" is the `docker-compose.yml` of `dev` with the query log on:
+
+| What | Result |
+|---|---|
+| First start until `/health` answers | 1.2 s and 0.5 s (two new containers) |
+| Container size, `/data` | 0 bytes, empty |
+| Image size | 3,314,753,628 bytes; before 3,314,757,241 |
+| Volume filled by today's image, then the new image with the old settings | Healthy after 2.9 s, bundled database in use, 2.42 GB copy gone, a file of the user unchanged, query log continued, smoke test passed |
+| Today's image again on the same volume | Copied its database again, healthy after 11.9 s, smoke test passed |
+| Own database (2.42 GB, owned by root) at `/data/own.db` | Used by the server; same checksum and owner afterwards |
+| `scripts/entrypoint-test.sh` | 15 of 15 cases pass; with today's entrypoint 14 of 15 fail. The other one checks that a link in `/data` is harmless, which was so before |
+| Changed step of `docker-publish.yml`, run locally | Passes; stops at the container size with today's image |
+
 The server opens the database read-only, and the file is not in WAL mode, so it needs no writable folder.
 
 ## Requirements
