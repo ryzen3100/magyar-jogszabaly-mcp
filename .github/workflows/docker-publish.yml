@@ -84,6 +84,10 @@ jobs:
           cache-from: type=gha,scope=docker-image
           cache-to: type=gha,mode=max,scope=docker-image
 
+      # What the entrypoint does with databases in /data, old copies included.
+      - name: Test the entrypoint
+        run: scripts/entrypoint-test.sh magyar-jogszabaly-mcp:smoke
+
       - name: Start and verify container
         shell: bash
         run: |
@@ -114,11 +118,20 @@ jobs:
           curl --fail --silent http://127.0.0.1:18080/mcp | grep -q 'streamable-http'
           python3 scripts/http-smoke.py http://127.0.0.1:18080
 
+          # The database is read from the image; a copy in the container would
+          # take 2.4 GB of disk for everybody who runs it.
+          size="$(docker inspect --size --format '{{.SizeRw}}' magyar-jogszabaly-mcp-smoke)"
+          echo "Container size: $size bytes"
+          if [ "$size" -ge 1000000 ]; then
+            echo 'The container is 1 MB or larger; is the database copied again?' >&2
+            exit 1
+          fi
+
           # Validate the bundled database actually shipped in the image
           # (replaces the former in-container node/sqlite check — the Go image
           # has no node; pull the DB out and inspect it with the runner's
           # python3 sqlite3 stdlib instead).
-          docker cp magyar-jogszabaly-mcp-smoke:/data/database.db /tmp/smoke-database.db
+          docker cp magyar-jogszabaly-mcp-smoke:/app/dist/data/database.db /tmp/smoke-database.db
           python3 - <<'PY'
           import sqlite3
 

@@ -21,7 +21,7 @@ Plan: [`plan.md`](plan.md). Every task ends with `go build ./... && go vet ./...
 - [x] The real image passes the entrypoint test and the smoke test
 - [x] No container, volume or image of the tests is left except the real test image
 
-- [ ] **Task 3: The release checks the new behaviour** (XS, depends on 2) (R6, R7)
+- [x] **Task 3: The release checks the new behaviour** (XS, depends on 2) (R6, R7)
   - Acceptance: the database check reads `/app/dist/data/database.db`, the entrypoint test runs before the push, and a container of 1 MB or more stops the release
   - Acceptance: smoke test, image scan and database tests are otherwise unchanged
   - Verify: `actionlint .github/workflows/docker-publish.yml`; the commands of the changed steps on the real image
