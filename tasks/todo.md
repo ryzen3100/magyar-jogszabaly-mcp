@@ -54,6 +54,7 @@ Plan: [`plan.md`](plan.md). Every task starts with a failing test and ends with 
   - Files: `internal/tools/validate_citation.go`, `internal/tools/validate_citation_test.go`
 
 - [ ] **Task 4b: Review of tasks 1 to 4 as a whole** (M, depends on 4)
+  - Acceptance: no citation takes longer than 1 second; today one of a missing decree with ten annexes takes 20 seconds, and one with twelve sections 5.5
   - Acceptance: each of D1 to D10 has a test that fails when its code is switched off
   - Acceptance: overlapping patterns, unneeded guards and code that the spec does not ask for are removed, without changing an answer
   - Acceptance: a `normalized` citation of a point is not one that D9 rejects (`hu-law-2025-207-30-76 1` gives `1. §` today)
