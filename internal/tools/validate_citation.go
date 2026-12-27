@@ -39,6 +39,9 @@ type ValidateCitationResult struct {
 type ParsedCitation struct {
 	DocumentRef string
 	SectionRef  string
+	// SectionMark is true when the section was typed with "§". It then means
+	// neither an article nor a point of a resolution.
+	SectionMark bool
 	// Structured is true when DocumentRef is a formal Hungarian reference or
 	// a database ID.
 	Structured bool
@@ -137,10 +140,11 @@ func parseLawSection(citation string) *ParsedCitation {
 		name, m = m[1], m[1:]
 	}
 	section := m[1]
-	if section == "" {
+	hasMark := section != ""
+	if !hasMark {
 		section = typedArticle(m[2], m[3], m[4])
 	}
-	return &ParsedCitation{DocumentRef: law[1], SectionRef: section, Structured: true, LawName: name}
+	return &ParsedCitation{DocumentRef: law[1], SectionRef: section, SectionMark: hasMark, Structured: true, LawName: name}
 }
 
 // lawNameFits reports whether the text between a law and a section names that
@@ -195,6 +199,29 @@ func sectionLabel(ref string) string {
 // A section never starts with a small letter.
 func isStoredRef(ref string) bool { return strings.HasPrefix(ref, "s") }
 
+// otherProvision describes what a document without the cited § has under that
+// number: an article or a point. It returns "" when there is nothing.
+func otherProvision(ctx context.Context, db *sql.DB, docID, sectionRef string) (string, error) {
+	where, args, ok := provisionRefQuery(docID, sectionRef)
+	if !ok {
+		return "", nil
+	}
+	var ref, section, title string
+	err := db.QueryRowContext(ctx,
+		"SELECT provision_ref, section, COALESCE(title, '') FROM legal_provisions WHERE "+where, args...,
+	).Scan(&ref, &section, &title)
+	if errors.Is(err, sql.ErrNoRows) {
+		return "", nil
+	}
+	if err != nil {
+		return "", fmt.Errorf("query other provision: %w", err)
+	}
+	if strings.HasSuffix(title, " Cikk") {
+		return fmt.Sprintf(". The number %s is an article there, not a section (§): cite it as \"%s\".", section, statute.ArticleSection(section)), nil
+	}
+	return fmt.Sprintf(". The number %s is a point or paragraph there, not a section (§): cite it as \"%s %s\".", section, docID, ref), nil
+}
+
 // ParseCitation parses an Hungarian legal citation. Returns nil only for an
 // empty/whitespace string (the TS null). It does not read annexes; readCitation
 // does.
@@ -207,7 +234,7 @@ func ParseCitation(citation string) *ParsedCitation {
 	// Hungarian formal: "2012. évi I. törvény 116. §" / "6:272. §" / "116/A. §",
 	// or an article of a treaty: "2005. évi CXXXIV. törvény 3. cikk"
 	if m := hungarianFullRe.FindStringSubmatch(trimmed); m != nil {
-		return &ParsedCitation{DocumentRef: strings.TrimSpace(m[1]), SectionRef: typedSection(m[2], m[3]), Structured: true}
+		return &ParsedCitation{DocumentRef: strings.TrimSpace(m[1]), SectionRef: typedSection(m[2], m[3]), SectionMark: m[3] == "§", Structured: true}
 	}
 
 	// Hungarian document only: "2012. évi I. törvény" (no section)
@@ -217,7 +244,7 @@ func ParseCitation(citation string) *ParsedCitation {
 
 	// Decree, resolution or instruction + section: "210/2009. Korm. rendelet 1. §"
 	if m := decreeFullRe.FindStringSubmatch(trimmed); m != nil {
-		return &ParsedCitation{DocumentRef: strings.TrimSpace(m[1]), SectionRef: typedSection(m[2], m[3]), Structured: true}
+		return &ParsedCitation{DocumentRef: strings.TrimSpace(m[1]), SectionRef: typedSection(m[2], m[3]), SectionMark: m[3] == "§", Structured: true}
 	}
 
 	// Database ID + section: "hu-law-2012-1-00-00 s116" / "… s6:272"
@@ -330,12 +357,24 @@ func ValidateCitation(ctx context.Context, db *sql.DB, args map[string]any) (any
 		if provisionRef != "" {
 			err = nil // found when it was read
 		} else if where, args, ok := provisionRefQuery(docID, parsedCitation.SectionRef); ok {
+			from := "legal_provisions"
+			if parsedCitation.SectionMark {
+				from = "(SELECT * FROM legal_provisions WHERE title LIKE '%§')"
+			}
 			err = db.QueryRowContext(ctx,
-				"SELECT provision_ref FROM legal_provisions WHERE "+where, args...,
+				"SELECT provision_ref FROM "+from+" WHERE "+where, args...,
 			).Scan(&provisionRef)
 		}
 		if errors.Is(err, sql.ErrNoRows) {
-			warnings = append(warnings, fmt.Sprintf("Provision \"%s\" not found in %s", sectionLabel(parsedCitation.SectionRef), title))
+			warning := fmt.Sprintf("Provision \"%s\" not found in %s", sectionLabel(parsedCitation.SectionRef), title)
+			if parsedCitation.SectionMark {
+				other, err := otherProvision(ctx, db, docID, parsedCitation.SectionRef)
+				if err != nil {
+					return nil, ResponseMetadata{}, err
+				}
+				warning += other
+			}
+			warnings = append(warnings, warning)
 			return ValidateCitationResult{
 				Valid:         false,
 				Citation:      *parsed.Citation,

@@ -34,7 +34,7 @@ Plan: [`plan.md`](plan.md). Every task starts with a failing test and ends with 
   - Verify: `go test ./internal/tools`; `compare.py`: 0 answers got worse
   - Files: `internal/statute/statute.go`, `internal/tools/validate_citation.go`, `internal/tools/annex_citation.go`, their tests
 
-- [ ] **Task 3b: `1. §` is valid only for a §** (S, depends on 3) (D9)
+- [x] **Task 3b: `1. §` is valid only for a §** (S, depends on 3) (D9)
   - Acceptance: a point or an article cited as `§` is not valid, by reference, title and ID, and the warning names what is there; `hu-law-… s1` still finds it
   - Acceptance: every stored `§` cited as `§` is still valid
   - Verify: `go test ./internal/tools`; `compare.py`, extended with points and articles cited as `§`: 0 other answers got worse

@@ -753,3 +753,62 @@ func TestValidateCitationMissingDocument(t *testing.T) {
 		t.Errorf("%q: %+v, want only the document", title, r)
 	}
 }
+
+// "1. §" cites a section. A point of a resolution and an article of a treaty
+// with that number are something else.
+func TestValidateCitationSectionMark(t *testing.T) {
+	t.Parallel()
+	db := storetest.NewTestDb(t)
+	mustInsert(t, db, `INSERT INTO legal_documents (id, type, title, status) VALUES
+		('hu-law-2001-1001-30-22', 'statute', '1001/2001. (I. 5.) Korm. határozat egyes feladatokról', 'in_force'),
+		('hu-law-2002-2-00-00', 'statute', '2002. évi II. törvény az Egyezmény kihirdetéséről', 'in_force')`)
+	mustInsert(t, db, `INSERT INTO legal_provisions (document_id, provision_ref, section, title, content) VALUES
+		('hu-law-2001-1001-30-22', 's1', '1', '1', 'x'),
+		('hu-law-2002-2-00-00', 's13', '13', '13. Cikk', 'x'),
+		('hu-law-2002-2-00-00', 's3cikk', '3. cikk', '3. Cikk', 'x'),
+		('hu-law-2002-2-00-00', 's3', '3', '3. §', 'x'),
+		('hu-law-2002-2-00-00', 's4', '4', '4. Cikk', 'x')`)
+
+	const (
+		resolution = "1001/2001. (I. 5.) Korm. határozat"
+		law        = "2002. évi II. törvény"
+	)
+	for _, tt := range []struct{ citation, warning string }{
+		{resolution + " 1. §", `s1`},
+		{"1001/2001. Korm. határozat 1. § (2) bekezdés", `s1`},
+		{resolution + " egyes feladatokról 1. §", `s1`},
+		{"hu-law-2001-1001-30-22 1. §", `s1`},
+		{"hu-law-2001-1001-30-22 1 § (1) bekezdés", `s1`},
+		{law + " 4. §", `"4. cikk"`},
+		{law + " 4 §", `"4. cikk"`},
+		{law + " az Egyezmény kihirdetéséről 4. §", `"4. cikk"`},
+		{"hu-law-2002-2-00-00 4. §", `"4. cikk"`},
+	} {
+		r := validate(t, db, tt.citation)
+		if r.Valid || r.DocumentID == "" || r.ProvisionRef != "" || len(r.Warnings) != 1 ||
+			!strings.Contains(r.Warnings[0], "not found in") || !strings.Contains(r.Warnings[0], tt.warning) {
+			t.Errorf("%q: %+v, want not valid and a warning with %s", tt.citation, r, tt.warning)
+		}
+	}
+	for _, tt := range []struct{ citation, ref string }{
+		{law + " 3. §", "s3"},
+		{"hu-law-2002-2-00-00 3. §", "s3"},
+		{law + " 1:3. §", "s3"}, // the book is dropped; article 13 is stored first
+		{law + " 3. cikk", "s3cikk"},
+		{law + " 4. cikk", "s4"},
+		{"hu-law-2002-2-00-00 s4", "s4"},
+		{"hu-law-2002-2-00-00 4", "s4"},
+		{law + " Section 4", "s4"},
+		{"hu-law-2001-1001-30-22 s1", "s1"},
+		{"hu-law-2001-1001-30-22 1", "s1"},
+		{"Section 1 " + resolution, "s1"},
+	} {
+		if r := validate(t, db, tt.citation); !r.Valid || r.ProvisionRef != tt.ref || len(r.Warnings) != 0 {
+			t.Errorf("%q: %+v, want %s", tt.citation, r, tt.ref)
+		}
+	}
+	// A number that the document does not have gets no such hint.
+	if r := validate(t, db, resolution+" 9. §"); r.Valid || len(r.Warnings) != 1 || strings.Contains(r.Warnings[0], "number") {
+		t.Errorf("missing number: %+v", r)
+	}
+}

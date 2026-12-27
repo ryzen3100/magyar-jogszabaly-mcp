@@ -5,7 +5,8 @@ Usage: python3 tools/citation-eval/compare.py [--db path] [--laws n] old-binary 
 
 Cites a random sample of laws, decrees, resolutions, instructions and their
 annexes, each with a provision that exists and with an invented one, and all
-titles that mention "§" or "cikk".
+titles that mention "§" or "cikk". Points and articles are also cited as "§",
+which is wrong.
 Prints a table of the answers, and the first cases of each kind where the new
 build is wrong. Takes about a minute. Exits with 1 if the new build is wrong
 where the old one was right.
@@ -22,6 +23,8 @@ import sys
 import threading
 
 MAX_LENGTH = 512  # longer citations are refused by the server
+POINT = "section = title AND section NOT GLOB '*[^0-9]*'"
+ARTICLE = "title LIKE '%. cikk' AND section NOT GLOB '*[^0-9]*'"
 
 
 def sample_cases(db, laws):
@@ -76,6 +79,27 @@ def sample_cases(db, laws):
                     for form, prefix in (("ref", ref), ("title", title), ("id", doc)):
                         yield from cite(f"{name}-{form}", prefix, doc, provision, mark)
 
+    # Points and articles are not cited as "§". Where a document has both a §
+    # and an article with a number, the section of the article is "3. cikk".
+    has_point, has_article = ({doc for doc, in con.execute(
+        f"SELECT DISTINCT document_id FROM legal_provisions WHERE {where}")}
+        for where in (POINT, ARTICLE))
+    for name, pattern, having, where in (
+            ("resolution-point", r"\d+/\d{4}\. \([^)]*\) (?:[^\s\d]+ ){1,3}?határozat\b", has_point, POINT),
+            ("instruction-point", r"\d+/\d{4}\. \([^)]*\) (?:[^\s\d]+ ){1,3}?utasítás\b", has_point, POINT),
+            ("act-article", r"\d{4}\. évi [IVXLCDM]+\. törvény(?:cikk)?\b", has_article, ARTICLE),
+            ("decree-article", r"\d+/\d{4}\. \([^)]*\) Korm\. rendelet\b", has_article, ARTICLE)):
+        found = [(i, t, m[0]) for i, t in docs if (m := re.match(pattern, t))]
+        shared = collections.Counter(ref for _, _, ref in found)
+        group = [d for d in found if d[0] in having and shared[d[2]] == 1]
+        for doc, title, ref in rng.sample(group, min(laws // 15, len(group))):
+            section, stored = one(doc, where)
+            for form, prefix in (("ref", ref), ("title", title), ("id", doc)):
+                yield f"{name}-{form}-as-§", f"{prefix} {section}. §", doc, None
+            yield f"{name}-stored", f"{doc} {stored}", doc, stored
+            if where == ARTICLE:
+                yield f"{name}-cikk", f"{ref} {section}. cikk", doc, stored
+
 
 def ask(binary, db, cases):
     env = {**os.environ, "HUNGARIAN_LAW_DB_PATH": db}
@@ -115,7 +139,7 @@ def main():
     parser.add_argument("new")
     parser.add_argument("--db", default="data/database.db")
     parser.add_argument("--laws", type=int, default=600)
-    parser.add_argument("-j", type=int, default=8, help="servers for each build")
+    parser.add_argument("-j", type=int, default=10, help="servers for each build")
     args = parser.parse_args()
 
     cases = [c for c in sample_cases(args.db, args.laws) if len(c[1]) <= MAX_LENGTH]
