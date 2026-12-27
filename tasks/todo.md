@@ -40,13 +40,28 @@ Plan: [`plan.md`](plan.md). Every task starts with a failing test and ends with 
   - Verify: `go test ./internal/tools`; `compare.py`, extended with points and articles cited as `§`: 0 other answers got worse
   - Files: `internal/tools/validate_citation.go`, `internal/tools/validate_citation_test.go`, `tools/citation-eval/compare.py`
 
-- [ ] **Task 4: A warning when only the first section was checked** (S, depends on 3b) (D6)
+- [ ] **Task 3c: Points are not stored as sections** (M, depends on 3b) (D10)
+  - Acceptance: a numbered block whose text has no `§` gets the number as title; a real `§` keeps its title, also where the text starts unusually
+  - Acceptance: in `data/seed` only titles change, and only of points; the text of every provision is the same as before
+  - Acceptance: after the rebuild, points of instructions cited as `§` are not valid, and every real `§` is
+  - Verify: `go test ./...`; `compare.py`: 0 answers got worse; `search-eval` before and after the rebuild
+  - Files: `internal/ingest/parser.go`, its tests, `data/seed`
+
+- [ ] **Task 4: A warning when only the first section was checked** (S, depends on 3c) (D6)
   - Acceptance: `2012. évi I. törvény 3. § és 9999. §` is valid for `s3` with a warning that names what was checked
   - Acceptance: no warning for `116. § (2) bekezdés a) pont` and `1. melléklet 2. pont`
   - Verify: `go test ./internal/tools`
   - Files: `internal/tools/validate_citation.go`, `internal/tools/validate_citation_test.go`
 
-- [ ] **Task 5: Documents and final check** (S, depends on 4)
+- [ ] **Task 4b: Review of tasks 1 to 4 as a whole** (M, depends on 4)
+  - Acceptance: each of D1 to D10 has a test that fails when its code is switched off
+  - Acceptance: overlapping patterns, unneeded guards and code that the spec does not ask for are removed, without changing an answer
+  - Acceptance: a `normalized` citation of a point is not one that D9 rejects (`hu-law-2025-207-30-76 1` gives `1. §` today)
+  - Acceptance: `compare.py` takes about a minute again
+  - Verify: `go test ./...`; `compare.py`: same table as before
+  - Files: as in tasks 1 to 4, `tools/citation-eval/compare.py`
+
+- [ ] **Task 5: Documents and final check** (S, depends on 4b)
   - Acceptance: `TOOLS.md` and `CHANGELOG.md` describe the new forms and what is now rejected
   - Acceptance: the two tasks in `IMPROVEMENTS.md` (citations that find another document; annexes and references) are ticked and their sections deleted; the status of the spec is `implemented`
   - Verify: `compare.py --laws 2000` covers at least 500 documents with annexes, 0 answers got worse; every success criterion of the spec is ticked

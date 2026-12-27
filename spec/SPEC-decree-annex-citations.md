@@ -47,6 +47,8 @@ Measured on 2026-12-26 on the database of #47 (74,496 documents):
 
 **D9. `1. §` is valid only for a §.** About 34,000 resolutions have only numbered points, stored with the title `1` instead of `1. §`; treaties have articles (`1. Cikk`). Cited as `1. §`, they are not valid, and the warning says what the document has under that number. This holds for every kind of document and for `§` after a database ID. References without `§` (`hu-law-… s1`, D4) still find points and articles.
 
+**D10. Points are not stored as sections.** About 5,000 points of instructions have the title `13. §`, although their text starts with `13.`. The parser gives them the title `13`, like the points of resolutions; reference, section and text stay the same. The seed files are corrected from the cached pages, without fetching anything, and the database is rebuilt.
+
 ## Success criteria
 
 - [ ] All 67,579 identifiers find a document whose title starts with them; the 3 shared ones find none.
@@ -57,7 +59,7 @@ Measured on 2026-12-26 on the database of #47 (74,496 documents):
 - [ ] No citation of a law, decree, resolution or instruction that is missing from the database is valid.
 - [ ] No point or article cited as `§` is valid, and no existing `§` became not valid.
 - [ ] A lookup by identifier is not slower than today.
-- [ ] `go test ./...` passes with no database test skipped. No stored data changes, so no rebuild and no new search scores are needed.
+- [ ] `go test ./...` passes with no database test skipped. Only D10 changes stored data; after its rebuild the search scores are not worse.
 
 ## Boundaries
 
@@ -66,7 +68,7 @@ Measured on 2026-12-26 on the database of #47 (74,496 documents):
 
 ## Files
 
-`internal/statute/statute.go`, `internal/tools/validate_citation.go`, `internal/tools/format_citation.go`, their tests, `TOOLS.md`, `CHANGELOG.md`, `IMPROVEMENTS.md`.
+`internal/statute/statute.go`, `internal/tools/validate_citation.go`, `internal/tools/format_citation.go`, `internal/ingest/parser.go`, their tests, `data/seed`, `TOOLS.md`, `CHANGELOG.md`, `IMPROVEMENTS.md`.
 
 ## Out of scope (deferred)
 
@@ -78,4 +80,4 @@ Measured on 2026-12-26 on the database of #47 (74,496 documents):
 ## Decisions
 
 1. D6 warns; it does not make the citation not valid (2026-12-26).
-2. Added while building: the last sentence of D1, and D7 to D9 (2026-12-26 and 27).
+2. Added while building: the last sentence of D1, and D7 to D10 (2026-12-26 and 27). D10 changes data, which was first ruled out.

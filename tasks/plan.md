@@ -11,7 +11,7 @@ First find the right document, then read annexes and stored references, and only
 
 ```
 0 old build
-1 right document (D1, D2) ─→ 2 annexes (D3) ─→ 2b resolutions, instructions (D7) ─→ 3 references, strict IDs, missing documents (D4, D5, D8) ─→ 3b § or point (D9) ─→ 4 several sections (D6) ─→ 5 documents
+1 right document (D1, D2) ─→ 2 annexes (D3) ─→ 2b resolutions, instructions (D7) ─→ 3 references, strict IDs, missing documents (D4, D5, D8) ─→ 3b § or point (D9) ─→ 3c points in the data (D10) ─→ 4 several sections (D6) ─→ 4b review ─→ 5 documents
 ```
 
 ## Where things are
@@ -31,7 +31,7 @@ First find the right document, then read annexes and stored references, and only
 
 - `python3 tools/citation-eval/compare.py <old> <new>` cites laws, decrees and annexes from the database, about 30 s. State before the change: every annex kind wrong (1 exception: invented annexes of decrees), 2 of 150 decrees wrong, 1 title wrong, all else right.
 - All 67,579 identifiers once, at the end of task 1. Do it in Go with several workers in one process, not through the server. Keep the check out of the normal tests, or behind an environment variable like `HU_STRIP_VERIFY`.
-- The tests on the real database read `data/database.db`, which already holds the data of #47. No rebuild.
+- The tests on the real database read `data/database.db`, which already holds the data of #47. Only task 3c rebuilds it.
 
 ## Risks
 
