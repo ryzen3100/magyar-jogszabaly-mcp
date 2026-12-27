@@ -15,8 +15,7 @@ RUN CGO_ENABLED=0 GOOS=linux go build -trimpath -ldflags="-s -w" -o /out/hungari
 FROM alpine:3.24 AS runtime
 
 ENV PORT=3000 \
-    HOST=0.0.0.0 \
-    HUNGARIAN_LAW_DB_PATH=/data/database.db
+    HOST=0.0.0.0
 
 # The base image tag lags behind Alpine security updates, and the publish
 # workflow refuses images with fixable HIGH/CRITICAL findings.
@@ -36,9 +35,7 @@ COPY --chown=mcp:mcp docker-entrypoint.sh /usr/local/bin/docker-entrypoint.sh
 
 # The binary sits two levels under /app/dist so the server's exe-dir/../icon.png
 # lookup resolves to /app/dist/icon.png — same layout as the previous image.
-RUN chmod +x /usr/local/bin/docker-entrypoint.sh /app/dist/bin/hungarian-law-mcp \
-    && sha256sum /app/dist/data/database.db | awk '{print $1}' > /app/dist/data/database.db.sha256 \
-    && chown mcp:mcp /app/dist/data/database.db.sha256
+RUN chmod +x /usr/local/bin/docker-entrypoint.sh /app/dist/bin/hungarian-law-mcp
 
 EXPOSE 3000
 

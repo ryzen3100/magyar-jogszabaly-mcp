@@ -32,7 +32,11 @@ A szolgáltatás MCP-végpontja a helyi hálózaton:
 http://openmediavault.local:3000/mcp
 ```
 
-A Docker-konténerkép az adatbázist is tartalmazza. Ha új GHCR-konténerképet szeretnél használni, futtasd újra a `docker compose pull && docker compose up -d` parancsot; a meglévő adatkötet automatikusan frissül, ha a konténerképben lévő adatbázis megváltozott. A hostgép tűzfalán a 3000-es portot csak a LAN felől engedélyezd.
+A Docker-konténerkép az adatbázist is tartalmazza. Ha új GHCR-konténerképet szeretnél használni, futtasd újra a `docker compose pull && docker compose up -d` parancsot. A hostgép tűzfalán a 3000-es portot csak a LAN felől engedélyezd.
+
+A szerver közvetlenül a konténerképben lévő adatbázist olvassa, így a frissítéssel mindig az új jogszabályokat kapod. A korábbi verziók a `/data` kötetbe másolták az adatbázist (2,4 GB). Ezt a másolatot a konténer az első indításkor törli, a kötet többi fájlját nem bántja. A régi `docker-compose.yml` is működik: a `HUNGARIAN_LAW_DB_PATH: "/data/database.db"` beállítás a konténerkép adatbázisát jelenti. A kötetre csak a kérdésnaplóhoz van szükség.
+
+Saját adatbázist a `HUNGARIAN_LAW_DB_PATH` változóval adhatsz meg, például `/data/sajat.db`. A `/data/database.db` nevet ne használd erre. A konténer a saját fájlt nem módosítja, ezért annak olvashatónak kell lennie az `mcp` felhasználó számára. Ha a fájl nem létezik, vagy van mellette egy azonos nevű, `.sha256` végződésű fájl, a szerver a konténerkép adatbázisát használja, és ezt a naplóban jelzi.
 
 ### MCP-kliensek konfigurálása
 

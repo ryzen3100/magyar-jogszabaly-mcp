@@ -56,6 +56,8 @@ normalized Hungarian output, and EU directive/regulation cross-reference data.
 - Query log: opt-in through `HUNGARIAN_LAW_QUERY_LOG_DIR` (`internal/server/querylog.go`);
   summarize it with `go run ./tools/query-report <dir>`.
 - HTTP smoke test: `python3 scripts/http-smoke.py http://127.0.0.1:<port>`.
+- Entrypoint test, after any change to `docker-entrypoint.sh` or the `Dockerfile`:
+  `scripts/entrypoint-test.sh <image>` (about 10 s; needs Docker and a built image).
 
 ## Architecture
 
@@ -118,8 +120,9 @@ Data inputs: `data/seed/*.json` (one JSON per statute, from njt.hu HTML),
 - CI (`.github/workflows/ci.yml`, on `main`/`dev`/`go-port`): vet → test → govulncheck → build.
 - `docker-publish.yml` (pushes to `main` and `v*.*.*` tags): builds the DB from committed
   seed data first (the DB is gitignored), runs all tests and the search time benchmark on it
-  with `HU_REQUIRE_DB=1` (a failure stops the release), builds the Docker image, runs a container smoke
-  test (`/health`, `/mcp`, `scripts/http-smoke.py`, plus a DB sanity check via python3
+  with `HU_REQUIRE_DB=1` (a failure stops the release), builds the Docker image, runs
+  `scripts/entrypoint-test.sh` and a container smoke test (`/health`, `/mcp`,
+  `scripts/http-smoke.py`, a container size under 1 MB, plus a DB sanity check via python3
   sqlite3), then pushes to `ghcr.io/ryzen3100/magyar-jogszabaly-mcp`.
 - `check-updates.yml`: daily cron builds a DB from seed data, runs `check-updates`, and
   opens/updates/closes a `data-update` issue as needed.
@@ -127,8 +130,10 @@ Data inputs: `data/seed/*.json` (one JSON per statute, from njt.hu HTML),
   `trivy.yml` (security scanning). Dependabot is enabled.
 - Deployment target is a LAN-only host via `docker compose up` (compose pulls the published
   GHCR image — it does not run local source; use the `Dockerfile` for local Docker testing).
-  The image bundles the DB and an entrypoint that installs it into the `/data` volume with
-  checksum verification. The server has no in-process auth; exposure is bounded to the LAN.
+  The image bundles the DB and the server reads it there. `docker-entrypoint.sh` picks the DB
+  path, deletes the copy that earlier images made in the `/data` volume, and hands `/data` (query
+  log) to the user `mcp`. It must never change the bundled file, not even its owner, or Docker
+  copies all 2.4 GB into the container. The server has no in-process auth; exposure is bounded to the LAN.
 
 ## Workflow conventions
 

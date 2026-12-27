@@ -14,8 +14,10 @@ All notable changes to this project will be documented in this file.
 - A law, decree, resolution or instruction that is not in the database is "not found" in every tool that takes a law. Before, the first document whose title mentions it was used. A number that several documents share is "not found" too
 - `validate_citation` rejects a point or an article cited as `§`, such as `1. §` for point 1 of a resolution. The warning says how to cite it
 - 5,004 points in 110 instructions have the title `13` instead of `13. §`. Their `provision_ref`, `section` and text are the same
+- The Docker container reads the database in its image instead of copying it to `/data`. This saves 2.4 GB of disk for each container or volume and about 8 seconds at the first start and after an update. The container deletes the old copy in `/data` by itself; `HUNGARIAN_LAW_DB_PATH=/data/database.db` keeps working and means the database in the image
 
 ### Fixed
+- The Docker container no longer overwrites an own database at `HUNGARIAN_LAW_DB_PATH`. It may not be `/data/database.db`, and no `.sha256` file may lie beside it
 - A cited decree finds itself. `45/2014. (II. 26.) Korm. rendelet` found a resolution whose title mentions it
 - `validate_citation` called an annex valid without checking it (`2012. évi I. törvény 99. melléklet`), and any text after a database ID (`hu-law-2012-1-00-00 s9999a`)
 - `validate_citation` called a citation valid when it had not understood the section and had checked only the law. Such citations are now not valid, with a warning; ranges such as `116-118. §` are among them
