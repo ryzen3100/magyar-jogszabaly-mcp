@@ -5,7 +5,6 @@ import (
 	"crypto/sha256"
 	"database/sql"
 	"encoding/hex"
-	"fmt"
 	"os"
 	"path/filepath"
 	"regexp"
@@ -18,16 +17,9 @@ import (
 // isoMillis mirrors the JavaScript Date#toISOString shape asserted below.
 const isoMillis = "2006-01-02T15:04:05.000Z07:00"
 
-// dbSkippedTests is incremented by every DB-backed skip site in this package;
-// TestMain turns it into one loud stderr notice (T6) so a green run can never
-// silently cover zero DB tests.
-var dbSkippedTests int
-
 func TestMain(m *testing.M) {
 	code := m.Run()
-	if dbSkippedTests > 0 {
-		fmt.Fprintf(os.Stderr, "SKIP NOTICE: %d DB-backed tests skipped — data/database.db unavailable\n", dbSkippedTests)
-	}
+	storetest.PrintSkipNotice()
 	os.Exit(code)
 }
 
@@ -362,15 +354,7 @@ func TestDBBuiltOrMtimeFallsBackToNowWhenStatFails(t *testing.T) {
 
 func TestRealDatabase(t *testing.T) {
 	t.Parallel()
-	if !storetest.RealDBAvailable() {
-		dbSkippedTests++
-		t.Skip("real database (data/database.db) not available")
-	}
-	db, err := store.OpenReadOnly(storetest.RealDBPath())
-	if err != nil {
-		t.Fatal(err)
-	}
-	defer db.Close()
+	db := storetest.OpenRealDB(t)
 
 	if !store.CoreTablesReady(t.Context(), db) {
 		t.Fatal("real database should have all core tables")

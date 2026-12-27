@@ -1,9 +1,13 @@
 package storetest
 
 import (
+	"database/sql"
+	"fmt"
 	"os"
 	"path/filepath"
+	"runtime"
 	"strings"
+	"sync"
 	"testing"
 )
 
@@ -67,12 +71,104 @@ func TestNewTestDbSmoke(t *testing.T) {
 
 func TestRealDBPath(t *testing.T) {
 	t.Parallel()
-	if !strings.HasSuffix(RealDBPath(), filepath.Join("data", "database.db")) {
-		t.Fatalf("RealDBPath = %s, want .../data/database.db", RealDBPath())
+	if !strings.HasSuffix(realDBPath, filepath.Join("data", "database.db")) {
+		t.Fatalf("realDBPath = %s, want .../data/database.db", realDBPath)
 	}
-	if RealDBAvailable() {
-		if _, err := os.Stat(RealDBPath()); err != nil {
-			t.Fatalf("RealDBAvailable true but %s missing: %v", RealDBPath(), err)
-		}
+}
+
+// fakeTB records how a helper ended the test it was given. Like the real one,
+// Skipf and Fatalf do not return.
+type fakeTB struct {
+	testing.TB
+	skipped, failed string
+	cleanups        []func()
+}
+
+func (f *fakeTB) Helper()          {}
+func (f *fakeTB) Cleanup(c func()) { f.cleanups = append(f.cleanups, c) }
+
+func (f *fakeTB) Skipf(format string, args ...any) {
+	f.skipped = fmt.Sprintf(format, args...)
+	runtime.Goexit()
+}
+
+func (f *fakeTB) Fatalf(format string, args ...any) {
+	f.failed = fmt.Sprintf(format, args...)
+	runtime.Goexit()
+}
+
+// openWith runs openRealDB to its end, also if it stops the test.
+func openWith(path string) (*fakeTB, *sql.DB) {
+	tb := &fakeTB{}
+	var db *sql.DB
+	var wg sync.WaitGroup
+	wg.Go(func() { db = openRealDB(tb, path) })
+	wg.Wait()
+	return tb, db
+}
+
+// writeDB creates a database with one table and returns its path.
+func writeDB(t *testing.T, table string) string {
+	t.Helper()
+	path := filepath.Join(t.TempDir(), "law.db")
+	db, err := sql.Open("sqlite", path)
+	if err != nil {
+		t.Fatal(err)
+	}
+	defer db.Close()
+	if _, err := db.Exec("CREATE TABLE " + table + " (id TEXT)"); err != nil {
+		t.Fatal(err)
+	}
+	return path
+}
+
+// An unusable database skips the test, and fails it with HU_REQUIRE_DB=1.
+func TestOpenRealDBUnusable(t *testing.T) {
+	notADB := filepath.Join(t.TempDir(), "text.db")
+	if err := os.WriteFile(notADB, []byte(strings.Repeat("not a database ", 100)), 0o644); err != nil {
+		t.Fatal(err)
+	}
+	for _, tc := range []struct{ name, path, reason string }{
+		{"missing", filepath.Join(t.TempDir(), "missing.db"), "no such file"},
+		{"unreadable", notADB, "not a database"},
+		{"no legal_documents", writeDB(t, "other"), "no legal_documents table"},
+	} {
+		t.Run(tc.name, func(t *testing.T) {
+			explains := func(msg string) bool {
+				return strings.Contains(msg, tc.path) && strings.Contains(msg, tc.reason)
+			}
+
+			t.Setenv("HU_REQUIRE_DB", "")
+			before := skippedTests.Load()
+			if tb, _ := openWith(tc.path); !explains(tb.skipped) || tb.failed != "" {
+				t.Errorf("without HU_REQUIRE_DB: skipped %q, failed %q, want a skip with path and reason", tb.skipped, tb.failed)
+			}
+			if got := skippedTests.Load() - before; got != 1 {
+				t.Errorf("counted %d skipped tests, want 1", got)
+			}
+
+			t.Setenv("HU_REQUIRE_DB", "1")
+			if tb, _ := openWith(tc.path); !explains(tb.failed) || tb.skipped != "" {
+				t.Errorf("with HU_REQUIRE_DB=1: skipped %q, failed %q, want a failure with path and reason", tb.skipped, tb.failed)
+			}
+		})
+	}
+}
+
+// A usable database is open during the test and closed by its cleanup.
+func TestOpenRealDBUsable(t *testing.T) {
+	t.Setenv("HU_REQUIRE_DB", "1")
+	tb, db := openWith(writeDB(t, "legal_documents"))
+	if db == nil {
+		t.Fatalf("not opened: skipped %q, failed %q", tb.skipped, tb.failed)
+	}
+	if err := db.Ping(); err != nil {
+		t.Errorf("not usable: %v", err)
+	}
+	for _, cleanup := range tb.cleanups {
+		cleanup()
+	}
+	if err := db.Ping(); err == nil {
+		t.Error("still open after the cleanup")
 	}
 }

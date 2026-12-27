@@ -37,6 +37,20 @@ jobs:
       - name: Build database from seed data
         run: go run ./cmd/build-db
 
+      # Without a database these tests are skipped; HU_REQUIRE_DB makes that a
+      # failure. The test cache does not notice a new database, hence -count=1.
+      - name: Test against the database
+        env:
+          HU_REQUIRE_DB: '1'
+        run: go test -count=1 ./...
+
+      # Fails if one search takes over 2 s. Runs alone, so that no other test
+      # slows it down.
+      - name: Check search time
+        env:
+          HU_REQUIRE_DB: '1'
+        run: go test ./internal/tools -run '^$' -bench BenchmarkSearchRankingAcceptanceRealDb -benchtime 1x
+
       - name: Set up Docker Buildx
         uses: docker/setup-buildx-action@37fe631027851001ddb9b187196cc803df7f5f0e # v4
 

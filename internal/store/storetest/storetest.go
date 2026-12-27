@@ -8,11 +8,12 @@ import (
 	"crypto/rand"
 	"database/sql"
 	"encoding/hex"
+	"errors"
 	"fmt"
 	"os"
 	"path/filepath"
 	"runtime"
-	"sync"
+	"sync/atomic"
 	"testing"
 
 	"github.com/ryzen3100/magyar-jogszabaly-mcp/v2/internal/store"
@@ -274,7 +275,8 @@ func lastInsertID(t *testing.T, res sql.Result) int64 {
 // Real-database (data/database.db) helpers shared by DB-backed suites
 // ---------------------------------------------------------------------------
 
-// realDBPath anchors on this file's location at compile time (the Go
+// realDBPath is the absolute path of the generated production database. It
+// anchors on this file's location at compile time (the Go
 // equivalent of the TS import.meta.url anchor), so it works regardless of the
 // test binary's working directory. This file sits three levels below the repo
 // root (internal/store/storetest), hence the three ".." hops.
@@ -286,30 +288,63 @@ var realDBPath = func() string {
 	return filepath.Join(filepath.Dir(file), "..", "..", "..", "data", "database.db")
 }()
 
-// RealDBPath is the absolute path of the generated production database.
-func RealDBPath() string { return realDBPath }
+// skippedTests counts the tests that OpenRealDB skipped, for PrintSkipNotice.
+var skippedTests atomic.Int64
 
-// realDBOK memoizes whether the real database exists and is usable
-// (has legal_documents) — the port of realDbExists/REAL_DB_AVAILABLE,
-// computed once per process.
-var realDBOK = sync.OnceValue(func() bool {
-	if _, err := os.Stat(realDBPath); err != nil {
-		return false
+// OpenRealDB opens the generated database read-only for one test or benchmark
+// and closes it when that ends, after its parallel subtests. If the database
+// is missing or unusable, the test is skipped; with HU_REQUIRE_DB=1, as in the
+// release, it fails.
+func OpenRealDB(tb testing.TB) *sql.DB {
+	tb.Helper()
+	return openRealDB(tb, realDBPath)
+}
+
+func openRealDB(tb testing.TB, path string) *sql.DB {
+	tb.Helper()
+	if err := checkRealDB(path); err != nil {
+		if os.Getenv("HU_REQUIRE_DB") == "1" {
+			tb.Fatalf("HU_REQUIRE_DB=1, but the real database %s is not usable: %v", path, err)
+		}
+		skippedTests.Add(1)
+		tb.Skipf("real database %s not available: %v", path, err)
 	}
-	db, err := store.OpenReadOnly(realDBPath)
+	db, err := store.OpenReadOnly(path)
 	if err != nil {
-		return false
+		tb.Fatalf("open real database %s: %v", path, err)
+	}
+	tb.Cleanup(func() { db.Close() })
+	return db
+}
+
+// checkRealDB says why the database at path cannot be used for tests.
+func checkRealDB(path string) error {
+	// SQLite reports a missing file only as "unable to open database file".
+	if _, err := os.Stat(path); err != nil {
+		return err
+	}
+	db, err := store.OpenReadOnly(path)
+	if err != nil {
+		return err
 	}
 	defer db.Close()
-	var cnt int
+	var tables int
 	if err := db.QueryRow(
-		"SELECT COUNT(*) as cnt FROM sqlite_master WHERE type='table' AND name='legal_documents'",
-	).Scan(&cnt); err != nil {
-		return false
+		"SELECT COUNT(*) FROM sqlite_master WHERE type='table' AND name='legal_documents'",
+	).Scan(&tables); err != nil {
+		return err
 	}
-	return cnt > 0
-})
+	if tables == 0 {
+		return errors.New("no legal_documents table")
+	}
+	return nil
+}
 
-// RealDBAvailable reports whether the real database exists and is usable.
-// DB-backed tests should t.Skip when false.
-func RealDBAvailable() bool { return realDBOK() }
+// PrintSkipNotice writes one loud line to stderr if OpenRealDB skipped tests,
+// so that a green run never silently covers none of them. Call it from TestMain
+// after m.Run.
+func PrintSkipNotice() {
+	if n := skippedTests.Load(); n > 0 {
+		fmt.Fprintf(os.Stderr, "SKIP NOTICE: %d DB-backed tests skipped — data/database.db unavailable\n", n)
+	}
+}

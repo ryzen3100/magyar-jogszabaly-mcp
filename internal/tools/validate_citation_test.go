@@ -980,3 +980,32 @@ func TestValidateCitationFurtherSections(t *testing.T) {
 		}
 	}
 }
+
+// The faults listed under "Current behaviour" in
+// spec/SPEC-decree-annex-citations.md, on the laws where they were found.
+func TestDecreeAndAnnexCitationsRealDb(t *testing.T) {
+	t.Parallel()
+	db := storetest.OpenRealDB(t)
+
+	const mt, shops = "hu-law-2012-1-00-00", "hu-law-2009-210-20-22"
+	for _, tt := range []struct {
+		citation, doc, ref string
+		warning            string // "" when there must be none
+	}{
+		{"45/2014. (II. 26.) Korm. rendelet 1. §", "hu-law-2014-45-20-22", "s1", ""},
+		{"87/2007. (IV. 25.) Korm. rendelet 1. §", "hu-law-2007-87-20-22", "s1", "has been repealed"},
+		{"2012. évi I. törvény 99. melléklet", mt, "", `"99. melléklet" not found`},
+		{mt + " s9999a", mt, "", `"s9999a" not found`},
+		{"210/2009. (IX. 29.) Korm. rendelet 1. melléklet", shops, "s1mellklet", ""},
+		{shops + " 1. melléklet", shops, "s1mellklet", ""},
+		{"2012. évi I. törvény 3. § és 9999. §", mt, "s3", `Only "3. §" was checked`},
+		{"2012. évi I. törvény 116. §", mt, "s116", ""},
+	} {
+		r := validate(t, db, tt.citation)
+		warnings := strings.Join(r.Warnings, " ")
+		if r.Valid != (tt.ref != "") || r.DocumentID != tt.doc || r.ProvisionRef != tt.ref ||
+			(warnings == "") != (tt.warning == "") || !strings.Contains(warnings, tt.warning) {
+			t.Errorf("%q: %+v, want document %q, reference %q, warning %q", tt.citation, r, tt.doc, tt.ref, tt.warning)
+		}
+	}
+}
