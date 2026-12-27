@@ -1,49 +1,51 @@
-# Implementation Plan: Database tests before a release
+# Implementation Plan: One database per image
 
-Source spec: spec/SPEC-release-db-tests.md
+Source spec: spec/SPEC-docker-single-db.md
 
-Status: done, #50 (spec and plan approved 2026-12-27). Tasks: [`todo.md`](todo.md). Branch: `ci/release-db-tests` from `dev`.
-The plan of the previous module is in the history of these files (#48).
+Status: approved (2026-12-27). Tasks: [`todo.md`](todo.md). Branch: `fix/docker-single-db` from `docs/release-db-tests-time`, which holds one unpushed commit that goes along; pull request to `dev`.
+The plan of the previous module is in the history of these files (#50).
 
 ## Overview
 
-First one helper that decides between skip and failure, then every test on the real database moves to it, then the release runs them.
+First the entrypoint with its test, on a small image with a stand-in database. Then the real image, the release and the upgrade.
 
 ```
-1 helper, internal/store ─→ 2 internal/tools ─┬→ 3 citation test ─┬→ 5 documents, final check
-                                              └→ 4 workflow ──────┘
+1 entrypoint and its test ─→ 2 image and compose ─┬→ 3 release workflow ──┬→ 5 documents, final check
+                                                  └→ 4 upgrade by hand ───┘
 ```
 
 ## Where things are
 
-- `RealDBPath`, `RealDBAvailable` in `internal/store/storetest/storetest.go`. The second returns only yes or no, so the reason is lost.
-- Six tests and one benchmark repeat the same block: ask `RealDBAvailable`, count the skip, open, close. One is in `internal/store`, the rest are in `internal/tools`.
-- `internal/store/store_test.go` and `internal/tools/main_test.go` each have a `TestMain` that prints how many tests were skipped, each with its own counter.
-- `docker-publish.yml`: the new steps go between "Build database from seed data" and "Set up Docker Buildx".
+- `docker-entrypoint.sh` runs twice: as root (prepares `/data`), then again as `mcp` through `su-exec`. With `--user mcp` only the second run happens.
+- `Dockerfile` sets `HUNGARIAN_LAW_DB_PATH=/data/database.db` and computes the checksum file. Both go away.
+- `docker-publish.yml`, step "Start and verify container": `docker cp …:/data/database.db` is the line that would fail.
+- `README.md`, section on Docker Compose (Hungarian): says that the volume is updated automatically.
 
 ## Decisions
 
-- **A check that returns an error, and a thin helper on top.** `checkRealDB(path) error` says why a database is unusable and is tested with temporary files. `OpenRealDB(tb testing.TB) *sql.DB` skips or fails, and closes the database with `tb.Cleanup`.
-- **`tb.Cleanup` instead of `defer`:** it waits for parallel subtests, so the comment in `search_ranking_test.go` about not using `t.Parallel` loses its reason. The test stays sequential anyway; its order is not part of this module.
-- **The skip notice moves into `storetest`,** with one counter that is safe for parallel tests. Both `TestMain` functions call it. The text stays the same.
-- **`RealDBAvailable` goes away** once nothing uses it. Otherwise a new test could still skip silently.
-- **Two steps in the workflow:** tests, then the benchmark alone. The benchmark is measured without other load, and by then the database is in the file cache.
+- **The entrypoint always exports a path,** `/app/dist/data/database.db` or the own database. One place decides, and the test reads the result with a one-line command instead of starting the server.
+- **Delete as root, before `chown`.** The database goes first and its checksum file last, so an interrupted deletion is finished at the next start.
+- **Failures in `/data` do not stop the start** (read-only volume). They are the only errors that are tolerated; `set -eu` stays.
+- **`chown` through `find`,** leaving out the own database. The bundled file is outside `/data` and is never touched, or Docker would copy it.
+- **The size check belongs in the workflow,** beside the smoke test, because it needs the running server: `docker inspect -s`, `SizeRw` under 1 MB.
 
 ## Checks
 
-- **Without a database:** a second checkout (`git worktree`) in the scratchpad or `~/.cache`; it has no `data/database.db`. The real database is never moved or renamed.
-- **With a database:** `data/database.db` on this machine is current. This module changes no data, so nothing is rebuilt (13.5 minutes saved).
-- **R6 was tried in advance** (2026-12-27): every row already gives the required answer, all of them together in 0.25 s.
-- All tests with the database take 25 s here. `internal/ingest` and `internal/tools` are the slow ones and already run at the same time.
+- **Small image for task 1:** a build context in `~/.cache` with the real `Dockerfile`, code and entrypoint, but a tiny `data/database.db`. It builds in seconds; the real context is 2.4 GB. Built once with today's entrypoint too, to see the script fail.
+- **Real image from task 2 on.** Today's image is `magyar-jogszabaly-mcp:local`; compare its entrypoint with the one in `dev` before using it as "old".
+- **Named volumes, no mounted files:** SELinux blocks files mounted from the home folder. Copy files in with `docker cp`.
+- **Port 3000 is taken** by the running container `magyar-jogszabaly-local`. Tests use `127.0.0.1:18080` and up.
+- **Disk:** 34 GB free; an image takes 3.3 GB, an old volume 2.4 GB. Remove what the tests created after each task.
+- **Go tests:** no Go code changes. They run once before each commit (24 s).
 
 ## Risks
 
 | Risk | Impact | Mitigation |
 |---|---|---|
-| The failure path is written but never works in the release | High | Task 4 runs the exact workflow commands in a checkout without a database |
-| The first real run is the release itself | Medium | A failure publishes nothing; `latest` stays. Read the log of that run and note the time in the spec |
-| A busy GitHub machine makes a search slower than 2 s | Low | Accepted (spec, decision 2): run the job again. If it happens more than once, ask before changing anything |
-| A data update changes a law used in R6 | Low | The test checks validity, document and reference, not the text of the law |
+| The entrypoint deletes something of the user's | High | Fixed names only, never a pattern from a variable; the test puts other files in `/data` and checks that they are still there, unchanged |
+| A container goes on with old laws without anybody noticing | High | Cases for the old variable and for a copy with a checksum file elsewhere; the log names the database in use |
+| An own database belongs to root and `mcp` cannot read it (today `chown` hides that) | Low | The server stops with an error; `README.md` says that the file must be readable |
+| The first real run is the release | Medium | Run the commands of the changed steps locally on the real image |
 
 ## Open questions
 
